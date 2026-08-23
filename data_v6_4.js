@@ -1306,6 +1306,7 @@ const RAW_DATA = [
     "relations": [
       "An Dương Vương",
       "Hàn Tín",
+      "Hán Quang Vũ Đế",
       "Tần Thủy Hoàng"
     ],
     "themes": [
@@ -1489,6 +1490,28 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": -45,
+    "died": 23,
+    "title": "Vương Mãng",
+    "fullName": "Vương Mãng (Wang Mang, 王莽, Hoàng đế nhà Tân)",
+    "desc": "Hoàng đế duy nhất và người sáng lập triều đại nhà Tân, nhân vật gây tranh cãi bậc nhất lịch sử Trung Hoa cổ đại. Xuất thân từ gia tộc ngoại thích quyền thế thời Tây Hán, ông từng được ca ngợi là bậc đại thánh nhân Nho giáo trước khi soán ngôi lập nên triều Tân. Lên ngôi, ông ban hành hàng loạt cải cách cấp tiến vượt thời đại như quốc hữu hóa đất đai (Vương điền chế), bãi bỏ chế độ nô tì, độc quyền tiền tệ và bình ổn giá cả. Tuy nhiên, các chính sách duy tâm, áp đặt cứng nhắc cùng thiên tai vỡ đê sông Hoàng Hà đã khiến xã hội hỗn loạn, dẫn đến khởi nghĩa Lục Lâm - Xích Mày bùng nổ và cái chết bi thảm của ông khi kinh thành Trường An thất thủ.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/WUL-he21_01467_%E6%96%B0%E5%AE%A4%E7%8E%8B%E8%8E%BD.jpg",
+    "relations": [
+      "Hán Quang Vũ Đế",
+      "Lưu Bang",
+      "Tư Mã Thiên",
+      "Tần Thủy Hoàng"
+    ],
+    "themes": []
+  },
+  {
     "born": -18,
     "died": 21,
     "title": "Arminius",
@@ -1577,6 +1600,29 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": -5,
+    "died": 57,
+    "title": "Hán Quang Vũ Đế",
+    "fullName": "Hán Quang Vũ Đế (Lưu Tú, Han Guangwu, 劉秀, Quang Vũ Trung Hưng)",
+    "desc": "Hoàng đế khai quốc triều đại Đông Hán, người có công khôi phục lại cơ nghiệp vĩ đại của nhà Hán sau thời kỳ biến loạn nhà Tân của Vương Mãng. Vốn là dòng dõi xa của Hán Cao Tổ Lưu Bang, ông dựng cờ khởi nghĩa cùng nghĩa quân Lục Lâm, lập chiến công vang dội đánh tan 40 vạn quân Tân trong trận Côn Dương lịch sử. Sau khi xưng đế năm 25 CN, ông lần lượt tiêu diệt các tập đoàn cát cứ, thống nhất toàn bộ giang sơn Trung Hoa. Triều đại của ông nổi tiếng với chính sách nhu trị, giảm nhẹ thuế khóa, phục hồi kinh tế nông nghiệp và trọng dụng hiền tài, mở ra thời kỳ thịnh trị 'Quang Vũ trung hưng' rực rỡ.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Military"
+    ],
+    "nationality": "Chinese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Han_Guangwu_Di.jpg",
+    "relations": [
+      "Gia Cát Lượng",
+      "Lưu Bang",
+      "Tào Tháo",
+      "Vương Mãng"
+    ],
+    "themes": []
+  },
+  {
     "born": 12,
     "died": 43,
     "title": "Trưng Trắc",
@@ -1644,6 +1690,27 @@ const RAW_DATA = [
     "themes": [
       "Ancient Philosophy"
     ]
+  },
+  {
+    "born": 47,
+    "died": 165,
+    "title": "Thái Tổ Đại Vương",
+    "fullName": "Thái Tổ Đại Vương (Taejo of Goguryeo, 太祖大王, Gukjo of Goguryeo)",
+    "desc": "Vị quân vương thứ 6 kiệt xuất của vương quốc Cao Câu Ly (Goguryeo) thời Tam Quốc Triều Tiên. Dưới thời trị vì huyền thoại kéo dài gần một thế kỷ của ông, Cao Câu Ly từ một liên minh bộ lạc nhỏ bé đã chuyển hóa thành một vương quốc tập quyền hùng mạnh. Ông liên tục phát động các chiến dịch quân sự mở rộng lãnh thổ, sáp nhập các bộ tộc Đông Uế (Dongye), Ốc Trở (Okjeo) và đẩy lùi sự bành trướng của quân đội nhà Hán ở Liêu Đông, đặt nền móng vững chắc cho sự hưng thịnh quân sự của Cao Câu Ly suốt hàng trăm năm sau đó.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Military"
+    ],
+    "nationality": "Korean",
+    "image": "",
+    "relations": [
+      "Hán Quang Vũ Đế",
+      "Vương Mãng"
+    ],
+    "themes": []
   },
   {
     "born": 56,
@@ -2888,6 +2955,7 @@ const RAW_DATA = [
     "relations": [
       "An Lộc Sơn",
       "Charlemagne",
+      "Christian de Castries",
       "Quách Tử Nghi"
     ],
     "themes": []
@@ -3333,6 +3401,29 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 927,
+    "died": 976,
+    "title": "Tống Thái Tổ",
+    "fullName": "Tống Thái Tổ (Triệu Khuông Dận, Triệu Khuông Dẫn, Zhao Kuangyin, 趙匡胤)",
+    "desc": "Hoàng đế khai quốc vĩ đại của triều đại nhà Tống (tên thật là Triệu Khuông Dận), người đã chấm dứt thời kỳ phân tranh loạn lạc Ngũ Đại Thập Quốc kéo dài hơn nửa thế kỷ để tái thống nhất phần lớn Trung Hoa. Sau cuộc binh biến Trần Kiều nổi tiếng năm 960 khi được binh sĩ khoác hoàng bào tôn lên làm vua, ông đã thực hiện kế sách trứ danh 'Tước binh quyền bằng chén rượu' (Bôi tửu thích binh quyền), khéo léo thu hồi quyền lực quân sự từ các tướng lĩnh mà không đổ máu. Ông thiết lập chính sách 'Trọng văn khinh võ' và xây dựng nền tảng hành chính Nho học mẫu mực, đưa nhà Tống trở thành triều đại hoàng kim về kinh tế, văn hóa và khoa học kỹ thuật.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Military"
+    ],
+    "nationality": "Chinese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Song_Taizu.jpg",
+    "relations": [
+      "Chu Hi",
+      "Lý Thường Kiệt",
+      "Nhạc Phi",
+      "Tần Cối"
+    ],
+    "themes": []
+  },
+  {
     "born": 929,
     "died": 965,
     "title": "Ngô Xương Ngập",
@@ -3390,6 +3481,7 @@ const RAW_DATA = [
     "fullName": "Sư Vạn Hạnh",
     "image": "",
     "relations": [
+      "Hồng y Phạm Minh Mẫn",
       "Thành Thái",
       "Thích Tuệ Sỹ",
       "Trần Anh Tông"
@@ -3484,6 +3576,30 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 980,
+    "died": 1037,
+    "title": "Avicenna",
+    "fullName": "Avicenna (Ibn Sina, Abu Ali Sina, Cha đẻ y học hiện đại)",
+    "desc": "Bác sĩ, triết gia và nhà bác học thiên tài người Ba Tư, được xem là một trong những khối óc vĩ đại nhất của Thời kỳ Hoàng kim Hồi giáo và là 'người cha của nền y học hiện đại thời kỳ đầu'. Bộ kiệt tác đồ sộ 'The Canon of Medicine' (Quy chuẩn Y học) của ông đã hệ thống hóa toàn diện tri thức y khoa thời cổ đại và Trung Cổ, trở thành cuốn giáo trình y khoa tiêu chuẩn bắt buộc tại hầu hết các trường đại học danh tiếng ở châu Âu và thế giới Hồi giáo suốt hơn 500 năm. Bên cạnh y học, ông còn có những đóng góp nền tảng cho triết học Aristotle, thiên văn học, toán học và địa chất học thông qua bách khoa toàn thư 'The Book of Healing'.",
+    "color": "#2ec4b6",
+    "position": "bottom",
+    "primary_tag": "Medical",
+    "tags": [
+      "Medical",
+      "Philosophy",
+      "Science"
+    ],
+    "nationality": "Iranian",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Avicenna_Bust%2C_left_profile_%28cropped%29.jpg",
+    "relations": [
+      "Al-Ghazali",
+      "Aristotle",
+      "Galileo Galilei",
+      "Hippocrates"
+    ],
+    "themes": []
+  },
+  {
     "born": 986,
     "died": 1009,
     "title": "Lê Long Đĩnh",
@@ -3565,7 +3681,8 @@ const RAW_DATA = [
     "relations": [
       "Rutherford B. Hayes",
       "Thái tử Shotoku",
-      "Tần Cối"
+      "Tần Cối",
+      "Ung Chính"
     ],
     "themes": []
   },
@@ -3849,8 +3966,7 @@ const RAW_DATA = [
     "relations": [
       "Frederick Barbarossa",
       "Nhạc Phi",
-      "Saladin",
-      "Tôn Thất Thuyết"
+      "Saladin"
     ],
     "themes": []
   },
@@ -3989,6 +4105,27 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1194,
+    "died": 1226,
+    "title": "Lý Huệ Tông",
+    "fullName": "Lý Huệ Tông (Lý Sảm)",
+    "desc": "Vị hoàng đế thứ tám của nhà Lý, trị vì trong giai đoạn triều đại này suy vong nghiêm trọng và quyền lực chuyển dần sang họ Trần. Ông truyền ngôi cho con gái Lý Chiêu Hoàng (nữ hoàng duy nhất trong lịch sử Việt Nam) rồi đi tu, sau đó bị Trần Thủ Độ ép tự tử.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Lê Văn Hưu",
+      "Trần Hưng Đạo",
+      "Tô Hiến Thành"
+    ],
+    "themes": []
+  },
+  {
     "born": 1229,
     "died": 1300,
     "title": "Trần Hưng Đạo",
@@ -4123,6 +4260,28 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1240,
+    "died": 1290,
+    "title": "Trần Thánh Tông",
+    "fullName": "Trần Thánh Tông (Trần Hoảng)",
+    "desc": "Vị hoàng đế thứ hai của triều đại nhà Trần, trị vì từ năm 1258 đến 1278 trước khi làm Thái thượng hoàng. Ông cùng với cha (Trần Thái Tông) và con trai (Trần Nhân Tông) đã lãnh đạo Đại Việt chiến thắng hai cuộc xâm lược của quân Nguyên-Mông năm 1285 và 1287.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Trần Hưng Đạo",
+      "Trần Nhân Tông",
+      "Trần Quang Khải",
+      "Trần Ích Tắc"
+    ],
+    "themes": []
+  },
+  {
     "born": 1241,
     "died": 1294,
     "title": "Trần Quang Khải",
@@ -4186,6 +4345,28 @@ const RAW_DATA = [
       "Leif Ericson",
       "Theresa Hak Kyung Cha",
       "Vasco da Gama"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1254,
+    "died": 1329,
+    "title": "Trần Ích Tắc",
+    "fullName": "Trần Ích Tắc",
+    "desc": "Hoàng tử nhà Trần, con trai của vua Trần Thái Tông và là em trai của vua Trần Thánh Tông. Trong cuộc kháng chiến chống quân Nguyên lần thứ hai (1285), ông đầu hàng nhà Nguyên và được phong làm An Nam Quốc vương. Sau đó, ông sống lưu vong tại Trung Quốc cho đến cuối đời.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Trần Hưng Đạo",
+      "Trần Nhật Duật",
+      "Trần Quang Khải",
+      "Trần Thánh Tông"
     ],
     "themes": []
   },
@@ -4539,7 +4720,8 @@ const RAW_DATA = [
     "relations": [
       "Alexandre Dumas cha",
       "Gia Cát Lượng",
-      "Thi Nại Am"
+      "Thi Nại Am",
+      "Tào Tuyết Cần"
     ],
     "themes": []
   },
@@ -4609,6 +4791,27 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1335,
+    "died": 1408,
+    "title": "Triều Tiên Thái Tổ",
+    "fullName": "Triều Tiên Thái Tổ (Lý Thành Quế, Yi Seong-gye, Taejo of Joseon)",
+    "desc": "Triều Tiên Thái Tổ (1335 – 1408), tên thật là Lý Thành Quế (Yi Seong-gye), là vị vua sáng lập nên triều đại Triều Tiên (Joseon). Ông là một tướng quân tài ba đã lật đổ nhà Cao Ly và thiết lập triều đại Joseon kéo dài hơn 500 năm trong lịch sử Triều Tiên.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Korean",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Portrait_of_King_Taejo_of_Joseon.jpg",
+    "relations": [
+      "Triều Tiên Nhân Tổ",
+      "Thiếp Mộc Nhi",
+      "Minh Thành Tổ"
+    ],
+    "themes": []
+  },
+  {
     "born": 1336,
     "died": 1407,
     "title": "Hồ Quý Ly",
@@ -4648,7 +4851,8 @@ const RAW_DATA = [
     "relations": [
       "Chu Nguyên Chương",
       "Thiết Mộc Nhĩ",
-      "Trương Sĩ Thành"
+      "Trương Sĩ Thành",
+      "Triều Tiên Thái Tổ"
     ],
     "themes": []
   },
@@ -4714,7 +4918,8 @@ const RAW_DATA = [
       "Henry V",
       "Khang Hi",
       "Quách Tử Nghi",
-      "Trần Dụ Tông"
+      "Trần Dụ Tông",
+      "Triều Tiên Thái Tổ"
     ],
     "themes": []
   },
@@ -4826,7 +5031,31 @@ const RAW_DATA = [
       "Lê Lai",
       "Lê Sát",
       "Nguyễn Chích",
+      "Nguyễn Xí",
       "Phan Thị Bích Hằng"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1386,
+    "died": 1422,
+    "title": "Henry V",
+    "fullName": "Henry V (King of England)",
+    "desc": "Một trong những vị vua quân sự xuất chúng nhất của nước Anh thời Trung cổ. Ông đã dẫn dắt quân Anh giành chiến thắng lẫy lừng trước quân Pháp tại trận Agincourt trong Chiến tranh Trăm năm, suýt chút nữa đã thống nhất vương quyền hai nước.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Military"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/King_Henry_V_from_NPG.jpg/500px-King_Henry_V_from_NPG.jpg",
+    "relations": [
+      "Eugène de Savoie-Carignan",
+      "Jeanne d'Arc",
+      "Louis XI",
+      "Minh Thành Tổ"
     ],
     "themes": []
   },
@@ -4872,6 +5101,30 @@ const RAW_DATA = [
       "Lê Sát",
       "Nguyễn Chích",
       "Ngô Thị Ngọc Dao"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1397,
+    "died": 1465,
+    "title": "Nguyễn Xí",
+    "fullName": "Nguyễn Xí (Thái sư Cương Quốc công)",
+    "desc": "Đại danh tướng kiêm khai quốc công thần kiệt xuất thời Hậu Lê, người phò tá 4 đời vua Lê (Lê Thái Tổ, Lê Thái Tông, Lê Nhân Tông, Lê Thánh Tông). Tham gia khởi nghĩa Lam Sơn từ những ngày đầu bên cạnh Bình Định Vương Lê Lợi, ông lập nhiều chiến công hiển hách đánh tan giặc Minh xâm lược tại các trận đánh lẫy lừng như Tốt Động - Chúc Động và Chi Lăng - Xương Giang. Dưới triều vua Lê Nhân Tông, khi nghịch thần Lê Nghi Dân làm phản cướp ngôi, ông đã cùng các trung thần mưu trí dẹp tan loạn đảng, rước Hoàng tử Tư Thành lên ngôi (tức hoàng đế Lê Thánh Tông), mở ra thời kỳ thịnh trị Hồng Đức rực rỡ bậc nhất trong lịch sử Đại Việt. Ông được phong tới chức Thái sư Cương Quốc công và được nhân dân tôn kính lập đền thờ phụng.",
+    "color": "#780606",
+    "position": "top",
+    "primary_tag": "Military",
+    "tags": [
+      "Military",
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tetuong-NguyenXi.jpg",
+    "relations": [
+      "Lê Lai",
+      "Lê Ngân",
+      "Lê Thái Tổ",
+      "Lê Thánh Tông",
+      "Trần Nguyên Hãn"
     ],
     "themes": []
   },
@@ -5176,6 +5429,7 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg",
     "relations": [
       "Ferdinand Magellan",
+      "Juan Ponce de León",
       "Leif Ericson",
       "Marco Polo",
       "Vasco da Gama"
@@ -5269,6 +5523,29 @@ const RAW_DATA = [
       "Gerolamo Cardano",
       "Raphael",
       "Tullia d'Aragona"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1474,
+    "died": 1521,
+    "title": "Juan Ponce de León",
+    "fullName": "Juan Ponce de León (Nhà thám hiểm Florida, Suối nguồn tươi trẻ)",
+    "desc": "Nhà thám hiểm, nhà chinh phục (Conquistador) và quý tộc người Tây Ban Nha, người dẫn đầu đoàn thám hiểm châu Âu đầu tiên đặt chân lên bán đảo Florida vào năm 1513 và đặt tên cho vùng đất này (La Florida). Ông từng phục vụ trong các cuộc viễn chinh của Christopher Columbus, trở thành Thống đốc hoàng gia đầu tiên của Puerto Rico và sáng lập khu định cư cổ nhất châu Âu tại đây. Trong văn hóa dân gian và lịch sử thám hiểm, tên tuổi của ông gắn liền với huyền thoại nổi tiếng về cuộc tìm kiếm 'Suối nguồn tươi trẻ' (Fountain of Youth) tại châu Mỹ trước khi tử thương trong một cuộc giao tranh với người bản địa Calusa.",
+    "color": "#780606",
+    "position": "bottom",
+    "primary_tag": "Military",
+    "tags": [
+      "Military",
+      "Political"
+    ],
+    "nationality": "Spanish",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Ponce_de_Le%C3%B3n.jpg",
+    "relations": [
+      "Christopher Columbus",
+      "Ferdinand Magellan",
+      "Hernán Cortés",
+      "Vasco da Gama"
     ],
     "themes": []
   },
@@ -6003,7 +6280,8 @@ const RAW_DATA = [
       "Chu Nguyên Chương",
       "Lý Tự Thành",
       "Ngụy Trung Hiền",
-      "Thành Cát Tư Hãn"
+      "Thành Cát Tư Hãn",
+      "Đa Nhĩ Cổn"
     ],
     "themes": []
   },
@@ -6189,6 +6467,27 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1572,
+    "died": 1633,
+    "title": "Cornelis Drebbel",
+    "fullName": "Cornelis Drebbel (Cornelis Jacobszoon Drebbel)",
+    "desc": "Cornelis Drebbel (1572 – 1633) là một nhà phát minh và kỹ sư kiệt xuất người Hà Lan. Ông nổi tiếng thế giới khi chế tạo thành công chiếc tàu ngầm có thể điều khiển đầu tiên trong lịch sử vào năm 1620, cùng nhiều đóng góp cho quang học và hóa học.",
+    "color": "#00b4d8",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "Dutch",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Drebbel_Van_Sichem_ca_1631_groot.jpg",
+    "relations": [
+      "Orville Wright",
+      "Wilbur Wright",
+      "René Descartes"
+    ],
+    "themes": []
+  },
+  {
     "born": 1574,
     "died": 1646,
     "title": "Phùng Mộng Long",
@@ -6205,7 +6504,8 @@ const RAW_DATA = [
     "relations": [
       "Anton Chekhov",
       "Thái Kỳ",
-      "William Shakespeare"
+      "William Shakespeare",
+      "Tào Tuyết Cần"
     ],
     "themes": []
   },
@@ -6335,7 +6635,9 @@ const RAW_DATA = [
     "relations": [
       "Bohdan Khmelnytsky",
       "Khang Hi",
-      "Lý Tự Thành"
+      "Lý Tự Thành",
+      "Đa Nhĩ Cổn",
+      "Triều Tiên Nhân Tổ"
     ],
     "themes": []
   },
@@ -6383,6 +6685,27 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1595,
+    "died": 1649,
+    "title": "Triều Tiên Nhân Tổ",
+    "fullName": "Triều Tiên Nhân Tổ (Lý Tông, Injo of Joseon)",
+    "desc": "Triều Tiên Nhân Tổ (1595 – 1649) là vị quốc vương thứ 16 của triều đại Triều Tiên (Joseon). Triều đại của ông gắn liền với cuộc đảo chính Nhân Tổ phản chính và sự kiện Trận chiến Bính Tý khi Triều Tiên chịu đầu hàng trước sự xâm lược của nhà Thanh.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Korean",
+    "image": "",
+    "relations": [
+      "Triều Tiên Thái Tổ",
+      "Đa Nhĩ Cổn",
+      "Hoàng Thái Cực"
+    ],
+    "themes": []
+  },
+  {
     "born": 1596,
     "died": 1650,
     "title": "René Descartes",
@@ -6399,7 +6722,8 @@ const RAW_DATA = [
     "relations": [
       "Blaise Pascal",
       "Gilles Deleuze",
-      "Nicolas Malebranche"
+      "Nicolas Malebranche",
+      "Cornelis Drebbel"
     ],
     "themes": []
   },
@@ -6549,7 +6873,31 @@ const RAW_DATA = [
       "Bohdan Khmelnytsky",
       "Hoàng Thái Cực",
       "Nỗ Nhĩ Cáp Xích",
-      "Oliver Cromwell"
+      "Oliver Cromwell",
+      "Đa Nhĩ Cổn"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1612,
+    "died": 1650,
+    "title": "Đa Nhĩ Cổn",
+    "fullName": "Đa Nhĩ Cổn (Dorgon, Hòa Thạc Duệ Thân vương)",
+    "desc": "Đa Nhĩ Cổn (1612 – 1650) là Hoàng thúc Nhiếp chính vương kiệt xuất của nhà Thanh trong lịch sử Trung Quốc. Ông là người chỉ huy quân Mãn Châu vượt Sơn Hải Quan, đánh bại nhà Đại Thuận và đặt nền móng vững chắc cho sự cai trị của nhà Thanh trên toàn Trung Hoa.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Dorgon%2C_the_Prince_Rui_(17th_century).jpg",
+    "relations": [
+      "Hoàng Thái Cực",
+      "Nỗ Nhĩ Cáp Xích",
+      "Lý Tự Thành",
+      "Triều Tiên Nhân Tổ",
+      "Ung Chính"
     ],
     "themes": []
   },
@@ -7100,6 +7448,28 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1646,
+    "died": 1715,
+    "title": "Antoine Galland",
+    "fullName": "Antoine Galland (Dịch giả Nghìn lẻ một đêm, Nhà Đông phương học)",
+    "desc": "Nhà Đông phương học, nhà khảo cổ học và dịch giả uyên bác người Pháp. Ông đi vào lịch sử văn học thế giới với tư cách là người đầu tiên dịch và biên soạn bộ truyện cổ dân gian Ả Rập vĩ đại 'Nghìn lẻ một đêm' (Les Mille et Une Nuits, 1704–1717) sang tiếng Pháp, đưa các câu chuyện kinh điển như 'Aladdin và cây đèn thần', 'Ali Baba và bốn mươi tên cướp' đến với độc giả phương Tây và tạo nên làn sóng say mê văn hóa phương Đông sâu rộng khắp châu Âu.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Science"
+    ],
+    "nationality": "French",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/QT_-_Antoine_Galland.PNG",
+    "relations": [
+      "Jean-Baptiste-Siméon Chardin",
+      "Montesquieu",
+      "Voltaire"
+    ],
+    "themes": []
+  },
+  {
     "born": 1650,
     "died": 1700,
     "title": "Nguyễn Hữu Cảnh",
@@ -7207,7 +7577,8 @@ const RAW_DATA = [
       "Càn Long",
       "Hoàng Thái Cực",
       "Madame de Montespan",
-      "Minh Thành Tổ"
+      "Minh Thành Tổ",
+      "Ung Chính"
     ],
     "themes": []
   },
@@ -7320,6 +7691,50 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Apraxin.jpg"
   },
   {
+    "born": 1663,
+    "died": 1736,
+    "title": "Eugène de Savoie-Carignan",
+    "fullName": "Eugène de Savoie-Carignan (Prince Eugene of Savoy)",
+    "desc": "Mãnh tướng và nhà ngoại giao xuất chúng của Thánh chế La Mã và hoàng triều Habsburg (Áo). Ông là một trong những nhà quân sự vĩ đại nhất lịch sử châu Âu, nổi danh qua các chiến thắng trước Đế quốc Ottoman và liên minh với Anh trong Chiến tranh Kế vị Tây Ban Nha.",
+    "color": "#990000",
+    "position": "bottom",
+    "primary_tag": "Military",
+    "tags": [
+      "Military"
+    ],
+    "nationality": "Austrian",
+    "image": "",
+    "relations": [
+      "Anne, Nữ vương Đại Anh",
+      "Henry V",
+      "Karl XII của Thụy Điển",
+      "Pyotr Đại đế"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1665,
+    "died": 1714,
+    "title": "Anne, Nữ vương Đại Anh",
+    "fullName": "Anne, Nữ vương Đại Anh (Queen Anne)",
+    "desc": "Nữ vương đầu tiên của Vương quốc Đại Anh sau Đạo luật Liên hợp năm 1707 thống nhất Anh và Scotland. Triều đại của bà gắn liền với sự trỗi dậy của chế độ nội các và sự tham gia của Anh trong Chiến tranh Kế vị Tây Ban Nha.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "British",
+    "image": "",
+    "relations": [
+      "Daniel Defoe",
+      "Eugène de Savoie-Carignan",
+      "Georg Friedrich Händel",
+      "Louis XIV"
+    ],
+    "themes": []
+  },
+  {
     "born": 1667,
     "died": 1748,
     "title": "Johann Bernoulli",
@@ -7388,6 +7803,28 @@ const RAW_DATA = [
     "themes": [
       "Classical Music"
     ]
+  },
+  {
+    "born": 1678,
+    "died": 1735,
+    "title": "Ung Chính",
+    "fullName": "Ung Chính Đế (Yongzheng Emperor)",
+    "desc": "Ung Chính Đế (1678 – 1735) là vị hoàng đế thứ năm của nhà Thanh trong lịch sử Trung Quốc. Ông là một nhà trị vì kiên quyết, siêng năng, đã thực hiện nhiều cải cách hành chính và tài chính quan trọng, củng cố quyền lực tối cao của hoàng quyền.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "",
+    "relations": [
+      "Khang Hi",
+      "Đa Nhĩ Cổn",
+      "Vương An Thạch",
+      "Tôn Trung Sơn"
+    ],
+    "themes": []
   },
   {
     "title": "Georg Philipp Telemann",
@@ -7880,6 +8317,28 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1715,
+    "died": 1763,
+    "title": "Tào Tuyết Cần",
+    "fullName": "Tào Tuyết Cần (Cao Xueqin)",
+    "desc": "Tào Tuyết Cần (khoảng 1715 – 1763) là nhà văn vĩ đại người Trung Quốc thời nhà Thanh. Ông là tác giả của kiệt tác 'Hồng Lâu Mộng', một trong bốn tác phẩm cổ điển danh tiếng nhất của văn học Trung Hoa (Tứ đại danh tác).",
+    "color": "#f26419",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Chinese",
+    "image": "",
+    "relations": [
+      "Chu Nhữ Xương",
+      "Hồ Thích",
+      "Phùng Mộng Long",
+      "La Quán Trung"
+    ],
+    "themes": []
+  },
+  {
     "born": 1716,
     "died": 1767,
     "title": "Nguyễn Cư Trinh",
@@ -8214,6 +8673,28 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1734,
+    "died": 1782,
+    "title": "Taksin",
+    "fullName": "Taksin (Vua Taksin Đại đế của Thonburi)",
+    "desc": "Vị vua duy nhất của vương quốc Thonburi (Thái Lan). Ông là anh hùng dân tộc có công giải phóng Xiêm khỏi ách thống trị của người Miến Điện sau sự sụp đổ của Ayutthaya năm 1767, thống nhất đất nước trước khi bị phế truất.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Military"
+    ],
+    "nationality": "Thai",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/King_Taksin_monument.jpg/500px-King_Taksin_monument.jpg",
+    "relations": [
+      "Lê Văn Duyệt",
+      "Rama I",
+      "Rama II"
+    ],
+    "themes": []
+  },
+  {
     "born": 1735,
     "died": 1826,
     "title": "John Adams",
@@ -8300,6 +8781,28 @@ const RAW_DATA = [
       "André Marie Ampère",
       "Johann Bernoulli",
       "Pierre-Simon Laplace"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1737,
+    "died": 1809,
+    "title": "Rama I",
+    "fullName": "Rama I (Phra Phutthayotfa Chulalok)",
+    "desc": "Vị hoàng đế sáng lập vương triều Chakri trị vì Thái Lan cho đến ngày nay. Ông đã dời đô về Bangkok, xây dựng Hoàng cung và tái thiết luật pháp, văn hóa Xiêm sau thời kỳ chiến tranh loạn lạc.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Thai",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/King_Rama_I_of_Thailand.jpg/500px-King_Rama_I_of_Thailand.jpg",
+    "relations": [
+      "Gia Long",
+      "Rama II",
+      "Rama III",
+      "Taksin"
     ],
     "themes": []
   },
@@ -8613,6 +9116,28 @@ const RAW_DATA = [
     ],
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Kutuzov_by_Volkov.jpg/500px-Kutuzov_by_Volkov.jpg"
+  },
+  {
+    "born": 1746,
+    "died": 1828,
+    "title": "Francisco de Goya",
+    "fullName": "Francisco de Goya (Francisco José de Goya y Lucientes)",
+    "desc": "Danh họa và nghệ sĩ đồ họa bậc thầy người Tây Ban Nha, được xem là một trong những nghệ sĩ thị giác vĩ đại nhất cuối thế kỷ 18 và đầu thế kỷ 19. Ông giữ vai trò họa sĩ hoàng gia triều đình Tây Ban Nha, đồng thời là cây cầu nối quan trọng giữa thời kỳ Hội họa Cổ điển và Nghệ thuật Hiện đại. Các tác phẩm của ông trải dài từ những bức chân dung vương triều lộng lẫy đến loạt tác phẩm mang tính phê phán xã hội gay gắt và bộ 'Tranh đen' (Black Paintings) đầy ám ảnh phản ánh nỗi kinh hoàng của chiến tranh và bản chất tăm tối của con người.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "Spanish",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg",
+    "relations": [
+      "Diego Velázquez",
+      "Eugène Delacroix",
+      "Pablo Picasso",
+      "Rembrandt"
+    ],
+    "themes": []
   },
   {
     "born": 1749,
@@ -9263,6 +9788,28 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1767,
+    "died": 1824,
+    "title": "Rama II",
+    "fullName": "Rama II (Phra Phutthaloetla Naphalai)",
+    "desc": "Vua thứ hai của vương triều Chakri. Triều đại của ông được coi là thời kỳ hoàng kim của nghệ thuật và văn học Xiêm, bản thân nhà vua cũng là một nhà thơ lớn và đã cho xây dựng đền Wat Arun nổi tiếng.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Thai",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Rama_II.jpg/500px-Rama_II.jpg",
+    "relations": [
+      "Rama I",
+      "Rama III",
+      "Rama IV",
+      "Taksin"
+    ],
+    "themes": []
+  },
+  {
     "title": "Võ Tánh",
     "fullName": "Võ Tánh",
     "born": 1768,
@@ -9417,6 +9964,28 @@ const RAW_DATA = [
       "Jane Austen",
       "Nguyễn Du",
       "Vũ Trinh"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1772,
+    "died": 1823,
+    "title": "David Ricardo",
+    "fullName": "David Ricardo",
+    "desc": "Nhà kinh tế học cổ điển xuất chúng người Anh, người đã xây dựng các lý thuyết nền tảng về lợi thế so sánh trong thương mại quốc tế, lý thuyết phân phối và giá trị lao động, có ảnh hưởng sâu sắc đến cả kinh tế học tân cổ điển và Marx.",
+    "color": "#ff9f1c",
+    "position": "bottom",
+    "primary_tag": "Business",
+    "tags": [
+      "Business"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/David_Ricardo_by_Thomas_Phillips_clean.jpg/500px-David_Ricardo_by_Thomas_Phillips_clean.jpg",
+    "relations": [
+      "Adam Smith",
+      "Charles Babbage",
+      "James Watt",
+      "John Stuart Mill"
     ],
     "themes": []
   },
@@ -9681,6 +10250,28 @@ const RAW_DATA = [
       "Germán Busch",
       "José Mujica",
       "Otto von Bismarck"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1787,
+    "died": 1851,
+    "title": "Rama III",
+    "fullName": "Rama III (Nangklao)",
+    "desc": "Vua thứ ba của vương triều Chakri. Ông nổi tiếng với các hoạt động phát triển kinh tế thương mại mạnh mẽ với Trung Quốc và củng cố hệ thống phòng thủ của Xiêm chống lại các mối đe dọa bên ngoài.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Thai",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Portrait_of_Rama_III.jpg/500px-Portrait_of_Rama_III.jpg",
+    "relations": [
+      "Rama I",
+      "Rama II",
+      "Rama IV",
+      "Thiệu Trị"
     ],
     "themes": []
   },
@@ -10009,6 +10600,8 @@ const RAW_DATA = [
     "relations": [
       "Alexandre Dumas cha",
       "Heinrich Heine",
+      "Nikolai Gogol",
+      "Nikolay Nekrasov",
       "William Shakespeare"
     ],
     "themes": []
@@ -10200,6 +10793,29 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1803,
+    "died": 1870,
+    "title": "Prosper Mérimée",
+    "fullName": "Prosper Mérimée (Tác giả kiệt tác Carmen)",
+    "desc": "Nhà văn, nhà viết kịch, sử gia và Tổng thanh tra Di tích Lịch sử người Pháp. Ông là bậc thầy của thể loại truyện ngắn và tiểu thuyết vừa với lối kể chuyện súc tích, tâm lý sắc sảo và kịch tính. Tác phẩm bất hủ 'Carmen' (1845) của ông về số phận bi kịch của nàng Digan kiều diễm sau này đã truyền cảm hứng cho nhà soạn nhạc Georges Bizet tạo nên một trong những vở opera nổi tiếng và được biểu diễn nhiều nhất trong lịch sử âm nhạc thế giới.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Science"
+    ],
+    "nationality": "French",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prosper_M%C3%A9rim%C3%A9e.jpg",
+    "relations": [
+      "Gustave Flaubert",
+      "Honoré de Balzac",
+      "Stendhal",
+      "Victor Hugo"
+    ],
+    "themes": []
+  },
+  {
     "born": 1804,
     "died": 1857,
     "title": "Mikhail Ivanovich Glinka",
@@ -10222,6 +10838,27 @@ const RAW_DATA = [
     "themes": [
       "Classical Music"
     ]
+  },
+  {
+    "born": 1804,
+    "died": 1868,
+    "title": "Rama IV",
+    "fullName": "Rama IV (Mongkut)",
+    "desc": "Vua thứ tư của vương triều Chakri. Ông là người đã mở cửa Xiêm với phương Tây, khởi xướng các cải cách hiện đại hóa khoa học và giáo dục quốc gia, truyền cảm hứng cho tác phẩm 'Anna và đức vua'.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Thai",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Mongkut.JPG/500px-Mongkut.JPG",
+    "relations": [
+      "Rama II",
+      "Rama III",
+      "Rama V"
+    ],
+    "themes": []
   },
   {
     "born": 1805,
@@ -10288,6 +10925,27 @@ const RAW_DATA = [
       "Hector Berlioz",
       "Shota Rustaveli"
     ]
+  },
+  {
+    "born": 1805,
+    "died": 1875,
+    "title": "Hans Christian Andersen",
+    "fullName": "Hans Christian Andersen",
+    "desc": "Nhà văn người Đan Mạch nổi tiếng thế giới với những câu chuyện cổ tích kinh điển dành cho trẻ em. Các tác phẩm của ông như 'Nàng tiên cá', 'Vịt con xấu xí', 'Bà chúa Tuyết' và 'Cô bé bán diêm' đã trở thành một phần di sản văn hóa nhân loại.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Danish",
+    "image": "",
+    "relations": [
+      "Charles Perrault",
+      "Søren Kierkegaard",
+      "Victor Hugo"
+    ],
+    "themes": []
   },
   {
     "born": 1806,
@@ -10502,7 +11160,6 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg/500px-Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg",
     "relations": [
       "Alexandre Dumas cha",
-      "Fyodor Dostoyevsky",
       "Huỳnh Mẫn Đạt",
       "Ray Bradbury",
       "Stephen King"
@@ -10580,6 +11237,48 @@ const RAW_DATA = [
       "Hector Berlioz",
       "Johann Pachelbel"
     ]
+  },
+  {
+    "born": 1809,
+    "died": 1852,
+    "title": "Nikolai Gogol",
+    "fullName": "Nikolai Vasilievich Gogol",
+    "desc": "Nikolai Gogol (1809 – 1852) là một trong những nhà văn, nhà viết kịch lỗi lạc nhất lịch sử văn học Nga thế kỷ 19. Ông nổi tiếng với phong cách hiện thực phê phán pha lẫn châm biếm sâu cay qua kiệt tác \"Những linh hồn chết\" và vở kịch \"Quan thanh tra\".",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Russian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/N.Gogol_by_F.Moller_%281840%2C_Tretyakov_gallery%29.jpg",
+    "relations": [
+      "Alexander Pushkin",
+      "Fyodor Dostoyevsky",
+      "Ivan Turgenev",
+      "Nikolay Nekrasov"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1809,
+    "died": 1865,
+    "title": "Pierre-Joseph Proudhon",
+    "fullName": "Pierre-Joseph Proudhon",
+    "desc": "Nhà lý luận chính trị, triết gia xã hội và nhà kinh tế học người Pháp, người đầu tiên tự nhận mình là 'nhà vô chính phủ' (Anarchist) và được coi là một trong những người cha đẻ của chủ nghĩa vô chính phủ. Ông nổi tiếng với luận điểm đanh thép 'Tài sản là trộm cắp!' (Property is theft!) trong tác phẩm 'Tài sản là gì?' (1840). Proudhon đề xướng chủ nghĩa tương hỗ (Mutualism), một hệ thống kinh tế tự do dựa trên sự hợp tác tự nguyện, tín dụng miễn phí và trao đổi công bằng giữa những người lao động mà không cần sự can thiệp của nhà nước độc quyền.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy",
+      "Political"
+    ],
+    "nationality": "French",
+    "relations": [
+      "Karl Marx",
+      "Mikhail Bakunin"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Pierre_Joseph_Proudhon_1865.jpg"
   },
   {
     "born": 1810,
@@ -10674,6 +11373,28 @@ const RAW_DATA = [
       "Antonio Meucci",
       "David Cronenberg",
       "Otto Rank"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1812,
+    "died": 1870,
+    "title": "Charles Dickens",
+    "fullName": "Charles Dickens (Charles John Huffam Dickens)",
+    "desc": "Đại văn hào và nhà hoạt động xã hội kiệt xuất người Anh thời kỳ Victoria, một trong những tiểu thuyết gia vĩ đại và có tầm ảnh hưởng sâu rộng nhất trong lịch sử văn học nhân loại. Bằng ngòi bút hiện thực sắc bén kết hợp tính nhân đạo sâu sắc và nghệ thuật xây dựng nhân vật phi thường, các kiệt tác của ông như 'Oliver Twist', 'David Copperfield', 'Chuyện hai thành phố', 'Những kỳ vọng lớn lao' và 'Bài ca Giáng sinh' đã khắc họa sống động bức tranh xã hội Anh thời Cách mạng Công nghiệp và đấu tranh không ngừng cho quyền lợi của trẻ em nghèo cùng tầng lớp lao động bị áp bức.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "British",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dickens_Gurney_head.jpg",
+    "relations": [
+      "Jane Austen",
+      "Mark Twain",
+      "Thomas Hardy",
+      "William Shakespeare"
     ],
     "themes": []
   },
@@ -10815,6 +11536,26 @@ const RAW_DATA = [
     "image": ""
   },
   {
+    "born": 1814,
+    "died": 1876,
+    "title": "Mikhail Bakunin",
+    "fullName": "Mikhail Alexandrovich Bakunin (Михаил Бакунин)",
+    "desc": "Nhà lý luận chính trị, nhà tư tưởng cách mạng và triết gia người Nga, một trong những nhân vật đặt nền móng quan trọng nhất cho chủ nghĩa vô chính phủ (Anarchism) và chủ nghĩa vô chính phủ tập thể (Collectivist Anarchism). Ông nổi tiếng với tinh thần phản kháng mãnh liệt chống lại mọi hình thức nhà nước, tôn giáo và quyền lực tập trung. Bakunin tham gia nhiều cuộc khởi nghĩa tại châu Âu năm 1848 và là đối thủ tư tưởng kịch liệt của Karl Marx trong Quốc tế thứ Nhất (First International), nơi ông cảnh báo rằng việc thành lập 'chuyên chính vô sản' sẽ chỉ dẫn đến một hình thức độc tài bạo ngược mới.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy",
+      "Political"
+    ],
+    "nationality": "Russian",
+    "relations": [
+      "Karl Marx",
+      "Pierre-Joseph Proudhon"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail_Bakunin_Nader_(3x4_cropped).jpg"
+  },
+  {
     "born": 1815,
     "died": 1898,
     "title": "Otto von Bismarck",
@@ -10897,7 +11638,8 @@ const RAW_DATA = [
       "Daniel Defoe",
       "Fyodor Dostoyevsky",
       "Jules Verne",
-      "Lev Tolstoy"
+      "Nikolai Gogol",
+      "Nikolay Nekrasov"
     ],
     "themes": []
   },
@@ -10916,10 +11658,13 @@ const RAW_DATA = [
     "fullName": "Karl Marx",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored_%26_Adjusted_%283x4_cropped_b%29.png/500px-Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored_%26_Adjusted_%283x4_cropped_b%29.png",
     "relations": [
+      "Bertolt Brecht",
       "Flora Tristan",
       "Frederick Barbarossa",
       "Jürgen Habermas",
-      "Émile Durkheim"
+      "Émile Durkheim",
+      "Mikhail Bakunin",
+      "Pierre-Joseph Proudhon"
     ],
     "themes": []
   },
@@ -10966,6 +11711,27 @@ const RAW_DATA = [
       "Alexandre Dumas con",
       "Gustave Flaubert",
       "Lev Tolstoy"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1818,
+    "died": 1865,
+    "title": "Ignaz Semmelweis",
+    "fullName": "Ignaz Semmelweis (Ignaz Philipp Semmelweis, Vị cứu tinh của các bà mẹ)",
+    "desc": "Bác sĩ sản khoa lỗi lạc người Hungary, người tiên phong đặt nền móng cho quy trình vô trùng và kiểm soát nhiễm khuẩn trong y học hiện đại. Khi làm việc tại Bệnh viện Đa khoa Vienna, ông phát hiện ra rằng tỷ lệ tử vong do sốt hậu sản ở sản phụ giảm mạnh khi các bác sĩ rửa tay sát trùng bằng dung dịch vôi clo trước khi đỡ đẻ. Mặc dù các phát hiện mang tính đột phá của ông từng bị giới y khoa đương thời phản đối kịch liệt dẫn đến cái chết bi kịch trong bệnh viện tâm thần, hậu thế đã vinh danh ông là 'Vị cứu tinh của các bà mẹ'.",
+    "color": "#2ec4b6",
+    "position": "bottom",
+    "primary_tag": "Medical",
+    "tags": [
+      "Medical"
+    ],
+    "nationality": "European",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg",
+    "relations": [
+      "Alexander Fleming",
+      "Florence Nightingale",
+      "Louis Pasteur"
     ],
     "themes": []
   },
@@ -11098,10 +11864,11 @@ const RAW_DATA = [
     "fullName": "Fyodor Dostoyevsky (Fyodor Mikhailovich Dostoevsky, Достоевский)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
     "relations": [
-      "Edgar Allan Poe",
       "Ivan Turgenev",
       "Jack London",
-      "Nguyễn Khuyến"
+      "Nguyễn Khuyến",
+      "Nikolai Gogol",
+      "Nikolay Nekrasov"
     ],
     "themes": [
       null,
@@ -11152,6 +11919,51 @@ const RAW_DATA = [
       "Phạm Hy Lượng",
       "Rama V",
       "Thiệu Trị"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1821,
+    "died": 1867,
+    "title": "Charles Baudelaire",
+    "fullName": "Charles Baudelaire (Charles Pierre Baudelaire, Những bông hoa ác)",
+    "desc": "Đại thi hào và nhà phê bình nghệ thuật người Pháp, ngọn cờ tiên phong vĩ đại của Chủ nghĩa Tượng trưng và thơ ca Hiện đại phương Tây. Tập thơ kiệt xuất 'Những bông hoa ác' (Les Fleurs du mal, 1857) của ông đã tạo nên một cuộc cách mạng thi ca chấn động khi dám khai phá cái đẹp ẩn tàng trong bóng tối, sự suy đồi, nỗi sầu muộn đô thị (spleen) và thân phận bi kịch của con người, đặt nền móng mở đường cho toàn bộ trào lưu văn học hiện đại thế kỷ 20.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "French",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg",
+    "relations": [
+      "Gustave Flaubert",
+      "Paul Verlaine",
+      "Victor Hugo",
+      "Édouard Manet"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1821,
+    "died": 1878,
+    "title": "Nikolay Nekrasov",
+    "fullName": "Nikolay Alexeyevich Nekrasov",
+    "desc": "Nikolay Nekrasov (1821 – 1878) là nhà thơ, nhà báo lỗi lạc người Nga thế kỷ 19, nổi tiếng với các tác phẩm thấm đẫm tình yêu thương nhân dân lao động và nông nô nghèo khổ. Tác phẩm tiêu biểu nhất của ông là trường ca \"Ai được sống sung sướng ở nước Nga?\".",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Russian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Konstantin_Makovsky_%E2%80%93_Portrait_of_poet_Nikolay_Nekrasov_%281856%29.jpg",
+    "relations": [
+      "Alexander Pushkin",
+      "Fyodor Dostoyevsky",
+      "Ivan Turgenev",
+      "Lev Tolstoy",
+      "Nikolai Gogol"
     ],
     "themes": []
   },
@@ -11355,7 +12167,7 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Leo_Tolstoy_1908_Portrait_%283x4_cropped%29.jpg",
     "relations": [
       "Emily Bronte",
-      "Ivan Turgenev",
+      "Nikolay Nekrasov",
       "Ocean Vuong",
       "Octavio Paz",
       "Thomas Hardy"
@@ -11447,6 +12259,7 @@ const RAW_DATA = [
       "Khải Định",
       "Lê Khiết",
       "Maximilian I của Mexico",
+      "Nguyễn Trường Tộ",
       "Phạm Hy Lượng",
       "Trương Định"
     ],
@@ -11491,6 +12304,29 @@ const RAW_DATA = [
       "Gustave Flaubert",
       "Jules Verne",
       "Paul Verlaine"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1830,
+    "died": 1871,
+    "title": "Nguyễn Trường Tộ",
+    "fullName": "Nguyễn Trường Tộ (Nhà canh tân, Trí thức Công giáo)",
+    "desc": "Danh sĩ, trí thức Công giáo và nhà cải cách lỗi lạc của Việt Nam thế kỷ 19. Xuất thân trong một gia đình Công giáo tại Nghệ An, ông từng có thời gian sang Pháp và các nước phương Tây khảo sát thực địa, qua đó nhận thức sâu sắc về sự phát triển vượt bậc của khoa học kỹ thuật và nền văn minh công nghiệp. Từ năm 1863 đến 1871, ông liên tục gửi lên triều đình vua Tự Đức hàng chục bản điều trần tâm huyết (tiêu biểu là 'Tế cấp bát điều'), đề xuất canh tân toàn diện đất nước từ chính trị, quân sự, ngoại giao, kinh tế đến giáo dục và khoa học kỹ thuật. Dù phần lớn các đề xuất tiến bộ của ông không được triều đình bảo thủ chấp thuận trọn vẹn, ông vẫn được lịch sử ghi nhận là ngọn cờ tiên phong cho tư tưởng duy tân tự cường của dân tộc.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Philosophy"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nguyễn Tri Phương",
+      "Phan Thanh Giản",
+      "Phạm Phú Thứ",
+      "Tự Đức"
     ],
     "themes": []
   },
@@ -11787,7 +12623,7 @@ const RAW_DATA = [
     "born": 1835,
     "died": 1909,
     "title": "Nguyễn Khuyến",
-    "desc": "Nhà thơ và học giả Việt Nam nổi tiếng với sự thông thạo chữ Nôm và thơ ca cổ điển Trung Quốc, được nhớ đến với tinh thần yêu nước sâu sắc và những miêu tả gợi nhiều liên tưởng về cuộc sống nông thôn.",
+    "desc": "Tên thật là Nguyễn Văn Thắng, tự Mẫn Hiên, hiệu Tam Nguyên Yên Đổ (đỗ đầu cả ba kỳ thi Hương, Hội, Đình). Ông là bậc đại thi hào, nhà giáo và quan lại thời Nguyễn. Đứng trước cảnh nước mất nhà tan dưới ách thống trị của thực dân Pháp, ông cáo quan về quê ẩn dật. Thơ văn Nguyễn Khuyến nổi tiếng với chùm ba bài thơ thu kiệt tác (Thu điếu, Thu ẩm, Thu vịnh), khắc họa không gian làng quê Bắc Bộ thanh bình nhưng chan chứa tâm sự yêu nước sầu đời, cùng những bài thơ trào phúng châm biếm sâu cay thói đời lai căng thời bấy giờ.",
     "color": "#2f5233",
     "position": "top",
     "primary_tag": "Literature",
@@ -11796,7 +12632,7 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "fullName": "Nguyễn Khuyến",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Chan_dung_tam_nguyen_yen_do_nguyen_khuyen.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chan_dung_tam_nguyen_yen_do_nguyen_khuyen.jpg",
     "relations": [
       "Fyodor Dostoyevsky",
       "Mạc Ngôn",
@@ -11822,8 +12658,8 @@ const RAW_DATA = [
     "relations": [
       "Bùi Thị Xuân",
       "Cao Thắng",
-      "Richard Sư Tử Tâm",
       "Trần Xuân Soạn",
+      "Tạ Hiện",
       "Tống Duy Tân"
     ],
     "themes": [
@@ -11912,6 +12748,7 @@ const RAW_DATA = [
     "relations": [
       "Nguyễn Trung Trực",
       "Trưng Nhị",
+      "Tạ Hiện",
       "Đinh Công Tráng"
     ],
     "themes": [
@@ -11935,8 +12772,7 @@ const RAW_DATA = [
     "relations": [
       "Henri Rivière",
       "Hijikata Toshizō",
-      "Otto von Bismarck",
-      "Phan Đình Phùng"
+      "Otto von Bismarck"
     ],
     "themes": []
   },
@@ -12207,6 +13043,27 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1840,
+    "died": 1928,
+    "title": "Thomas Hardy",
+    "fullName": "Thomas Hardy",
+    "desc": "Nhà văn và nhà thơ người Anh thuộc thời kỳ Victoria. Bị ảnh hưởng bởi chủ nghĩa lãng mạn và sự suy tàn của nông thôn truyền thống, các tiểu thuyết nổi tiếng của ông như 'Tess of the d'Urbervilles' và 'Jude the Obscure' chứa đựng sự bi quan sâu sắc về số phận con người.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "British",
+    "image": "",
+    "relations": [
+      "Lev Tolstoy",
+      "Marcel Proust",
+      "Virginia Woolf"
+    ],
+    "themes": []
+  },
+  {
     "born": 1841,
     "died": 1904,
     "title": "Antonín Dvořák",
@@ -12274,6 +13131,27 @@ const RAW_DATA = [
       "Paul von Hindenburg",
       "Woodrow Wilson"
     ]
+  },
+  {
+    "born": 1841,
+    "died": 1893,
+    "title": "Tạ Hiện",
+    "fullName": "Tạ Hiện (Tạ Quang Hiện)",
+    "desc": "Tạ Hiện (1841 – 1887/1893), tên thật là Tạ Quang Hiện, là một võ quan nhà Nguyễn và lãnh tụ xuất sắc của phong trào Cần Vương yêu nước chống Pháp tại vùng đồng bằng Bắc Bộ cuối thế kỷ 19. Tên ông được đặt cho con phố Tạ Hiện nổi tiếng ở phố cổ Hà Nội.",
+    "color": "#990000",
+    "position": "top",
+    "primary_tag": "Military",
+    "tags": [
+      "Military"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Hoàng Hoa Thám",
+      "Phan Đình Phùng",
+      "Tôn Thất Thuyết"
+    ],
+    "themes": []
   },
   {
     "title": "Đinh Công Tráng",
@@ -12502,10 +13380,10 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Portrait_of_Phan_%C4%90%C3%ACnh_Ph%C3%B9ng.png/500px-Portrait_of_Phan_%C4%90%C3%ACnh_Ph%C3%B9ng.png",
     "relations": [
       "Cầm Bá Thước",
-      "Enomoto Takeaki",
       "Francis Garnier",
       "Madame de Maintenon",
-      "Nguyễn Duy Hiệu"
+      "Nguyễn Duy Hiệu",
+      "Tạ Hiện"
     ],
     "themes": [
       "Khang chien chong Phap"
@@ -13023,7 +13901,8 @@ const RAW_DATA = [
     "relations": [
       "Alexander Graham Bell",
       "Hendrik Lorentz",
-      "Joseph John Thomson"
+      "Joseph John Thomson",
+      "Konstantin Tsiolkovsky"
     ],
     "themes": []
   },
@@ -13145,6 +14024,27 @@ const RAW_DATA = [
       "Jacqueline du Pré",
       "Richard Strauss"
     ]
+  },
+  {
+    "born": 1857,
+    "died": 1935,
+    "title": "Konstantin Tsiolkovsky",
+    "fullName": "Konstantin Tsiolkovsky (Konstantin Eduardovich Tsiolkovsky)",
+    "desc": "Konstantin Tsiolkovsky (1857 – 1935) là nhà khoa học, lý luận gia hàng không vũ trụ kiệt xuất người Nga. Ông được tôn vinh là cha đẻ của ngành khoa học tên lửa và hàng không vũ trụ hiện đại với phương trình Tsiolkovsky nổi tiếng.",
+    "color": "#00b4d8",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "Russian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tsiolkovsky_1913.jpg",
+    "relations": [
+      "Orville Wright",
+      "Wilbur Wright",
+      "Nikola Tesla"
+    ],
+    "themes": []
   },
   {
     "born": 1858,
@@ -13337,6 +14237,27 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1858,
+    "died": 1917,
+    "title": "Émile Durkheim",
+    "fullName": "David Émile Durkheim",
+    "desc": "Nhà xã hội học người Pháp lỗi lạc, được coi là một trong những người đặt nền móng cho ngành xã hội học hiện đại. Ông nổi tiếng với nghiên cứu kinh điển về các sự kiện xã hội, hiện tượng tự tử và khái niệm 'anomie' (vô chuẩn mực).",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "French",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile_Durkheim.jpg",
+    "relations": [
+      "Henri Bergson",
+      "Karl Marx",
+      "Sigmund Freud"
+    ],
+    "themes": []
+  },
+  {
     "born": 1859,
     "died": 1930,
     "title": "Arthur Conan Doyle",
@@ -13450,6 +14371,29 @@ const RAW_DATA = [
       "Homer"
     ],
     "themes": []
+  },
+  {
+    "born": 1859,
+    "died": 1952,
+    "title": "Knut Hamsun",
+    "fullName": "Knut Hamsun (Knut Pedersen, Nobel Văn học 1920)",
+    "desc": "Đại văn hào người Na Uy, người đoạt giải Nobel Văn học năm 1920 với kiệt tác sử thi nông nghiệp 'Đất lành' (Markens Grøde). Ông được các bậc thầy văn chương như Franz Kafka và Thomas Mann xem là người tiên phong cho kỹ thuật độc thoại nội tâm và dòng ý thức trong tiểu thuyết hiện đại. Tác phẩm đột phá 'Đói' (Sult, 1890) của ông đã đi sâu vào những xung động tâm lý vô thức, sự tha hóa và trạng thái ảo giác của một tâm hồn nghệ sĩ bần hàn, mở ra một kỷ nguyên mới cho nghệ thuật viết tiểu thuyết thế kỷ 20.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Scandinavian",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamsun_bldsa_HA0341.jpg",
+    "relations": [
+      "Franz Kafka",
+      "Henrik Ibsen",
+      "Thomas Mann"
+    ],
+    "themes": [
+      "Giai Nobel"
+    ]
   },
   {
     "born": 1860,
@@ -14006,7 +14950,9 @@ const RAW_DATA = [
     "relations": [
       "Trần Cao Vân",
       "Tống Khánh Linh",
-      "Vladimir Lenin"
+      "Vladimir Lenin",
+      "Ung Chính",
+      "Hồ Thích"
     ],
     "themes": []
   },
@@ -14211,6 +15157,27 @@ const RAW_DATA = [
     "themes": [
       "World War II"
     ]
+  },
+  {
+    "born": 1867,
+    "died": 1912,
+    "title": "Wilbur Wright",
+    "fullName": "Wilbur Wright (Wright Brothers)",
+    "desc": "Wilbur Wright (1867 – 1912) là nhà phát minh và tiên phong hàng không vĩ đại người Mỹ. Cùng với em trai Orville Wright, ông đã phát minh ra máy bay thành công đầu tiên, mở ra kỷ nguyên hàng không hiện đại cho nhân loại.",
+    "color": "#00b4d8",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Wilbur_Wright-crop.jpg",
+    "relations": [
+      "Orville Wright",
+      "Konstantin Tsiolkovsky",
+      "Cornelis Drebbel"
+    ],
+    "themes": []
   },
   {
     "born": 1868,
@@ -14465,6 +15432,28 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1870,
+    "died": 1952,
+    "title": "Maria Montessori",
+    "fullName": "Maria Tecla Artemisia Montessori",
+    "desc": "Bác sĩ, nhà giáo dục và nhà nhân đạo người Ý, nổi tiếng với phương pháp giáo dục Montessori mang tên bà. Đây là phương pháp giáo dục tiên phong dựa trên sự tự lập, tự do trong khuôn khổ cho phép và tôn trọng sự phát triển tự nhiên của trẻ.",
+    "color": "#2ec4b6",
+    "position": "bottom",
+    "primary_tag": "Medical",
+    "tags": [
+      "Medical",
+      "Science"
+    ],
+    "nationality": "Italian",
+    "image": "",
+    "relations": [
+      "Florence Nightingale",
+      "Marie Curie",
+      "Sigmund Freud"
+    ],
+    "themes": []
+  },
+  {
     "born": 1871,
     "died": 1922,
     "title": "Marcel Proust",
@@ -14534,6 +15523,27 @@ const RAW_DATA = [
       "Max Planck",
       "Peter Debye"
     ]
+  },
+  {
+    "born": 1871,
+    "died": 1948,
+    "title": "Orville Wright",
+    "fullName": "Orville Wright (Wright Brothers)",
+    "desc": "Orville Wright (1871 – 1948) là nhà phát minh và tiên phong hàng không người Mỹ. Cùng với anh trai Wilbur Wright, ông đã chế tạo và thực hiện thành công chuyến bay có điều khiển, duy trì năng lượng đầu tiên trên thế giới vào năm 1903.",
+    "color": "#00b4d8",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Orville_Wright_1905-crop.jpg",
+    "relations": [
+      "Wilbur Wright",
+      "Konstantin Tsiolkovsky",
+      "Cornelis Drebbel"
+    ],
+    "themes": []
   },
   {
     "born": 1872,
@@ -14805,6 +15815,27 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1874,
+    "died": 1942,
+    "title": "L. M. Montgomery",
+    "fullName": "L. M. Montgomery (Lucy Maud Montgomery, Anne tóc đỏ dưới chái nhà xanh)",
+    "desc": "Nữ tiểu thuyết gia lừng danh người Canada, tác giả của bộ tiểu thuyết kinh điển dành cho thanh thiếu niên được yêu thích trên toàn cầu 'Anne tóc đỏ dưới chái nhà xanh' (Anne of Green Gables, 1908). Tác phẩm kể về cô bé mồ côi giàu trí tưởng tượng và lạc quan Anne Shirley tại đảo Hoàng tử Edward đã sưởi ấm trái tim hàng trăm triệu độc giả thuộc nhiều thế hệ, được dịch ra hơn 36 ngôn ngữ và chuyển thể thành vô số bộ phim điện ảnh, truyền hình nổi tiếng.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Others",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LMM_signed_photo.jpg",
+    "relations": [
+      "Jane Austen",
+      "Mark Twain",
+      "Virginia Woolf"
+    ],
+    "themes": []
+  },
+  {
     "born": 1875,
     "died": 1937,
     "title": "Maurice Ravel",
@@ -14934,6 +15965,7 @@ const RAW_DATA = [
     "nationality": "German",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Thomas_Mann_1929.jpg",
     "relations": [
+      "Bertolt Brecht",
       "Han Kang",
       "Maurice Maeterlinck",
       "Nikos Kazantzakis"
@@ -14980,6 +16012,7 @@ const RAW_DATA = [
     "relations": [
       "Bùi Bằng Đoàn",
       "Nguyễn Hải Thần",
+      "Nguyễn Văn Tố",
       "Ngô Tử Hạ"
     ],
     "themes": []
@@ -15275,7 +16308,6 @@ const RAW_DATA = [
       "World War II"
     ],
     "relations": [
-      "Adolf Hitler",
       "Benito Mussolini",
       "Kurt von Schleicher",
       "Rudolf Hess",
@@ -15417,6 +16449,28 @@ const RAW_DATA = [
     "themes": [
       "Chess"
     ]
+  },
+  {
+    "born": 1880,
+    "died": 1968,
+    "title": "Helen Keller",
+    "fullName": "Helen Keller (Helen Adams Keller, Biểu tượng nghị lực sống)",
+    "desc": "Nữ tác giả, nhà hoạt động chính trị và nhà giáo dục phi thường người Mỹ, người khiếm thị và khiếm thính đầu tiên trong lịch sử giành được bằng Cử nhân Nghệ thuật. Bị cướp đi thị giác và thính giác sau một cơn bạo bệnh từ khi mới 19 tháng tuổi, nhờ sự đồng hành tận tụy của cô giáo Anne Sullivan, bà đã học đọc chữ nổi, nói chuyện và viết nên cuốn tự truyện truyền cảm hứng bất hủ 'Câu chuyện đời tôi' (The Story of My Life). Bà dành trọn cuộc đời đấu tranh cho quyền của người khuyết tật, quyền bầu cử của phụ nữ và phong trào hòa bình thế giới.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Political"
+    ],
+    "nationality": "American",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Helen_Keller_(circa_1904).jpg",
+    "relations": [
+      "Alexander Graham Bell",
+      "Franklin D. Roosevelt",
+      "Mark Twain"
+    ],
+    "themes": []
   },
   {
     "born": 1881,
@@ -15841,6 +16895,27 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1882,
+    "died": 1941,
+    "title": "James Joyce",
+    "fullName": "James Augustine Aloysius Joyce",
+    "desc": "Nhà văn và nhà thơ người Ireland, được coi là một trong những tác giả có tầm ảnh hưởng lớn nhất của thế kỷ 20. Ông là người tiên phong của chủ nghĩa hiện đại với kỹ thuật dòng ý thức, nổi tiếng với kiệt tác 'Ulysses' và 'Dubliners'.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Irish",
+    "image": "",
+    "relations": [
+      "Franz Kafka",
+      "Marcel Proust",
+      "Virginia Woolf"
+    ],
+    "themes": []
+  },
+  {
     "born": 1883,
     "died": 1946,
     "title": "John Maynard Keynes",
@@ -15925,6 +17000,7 @@ const RAW_DATA = [
     "relations": [
       "Adolf Hitler",
       "Franz von Papen",
+      "Nguyễn Văn Tố",
       "Nikolai II"
     ],
     "themes": []
@@ -16018,6 +17094,32 @@ const RAW_DATA = [
       "Phan Kế Bính"
     ],
     "themes": []
+  },
+  {
+    "born": 1883,
+    "died": 1969,
+    "title": "Karl Jaspers",
+    "fullName": "Karl Jaspers (Karl Theodor Jaspers, Triết học hiện sinh)",
+    "desc": "Triết gia và bác sĩ tâm thần lỗi lạc người Đức - Thụy Sĩ, một trong những đại diện tiên phong và xuất sắc nhất của Chủ nghĩa Hiện sinh thế kỷ 20. Khởi đầu từ nghiên cứu bệnh học tâm thần, ông phát triển hệ thống triết học sâu sắc xoay quanh khái niệm 'Tình huống giới hạn' (Grenzsituationen) - nơi con người đối diện với đau khổ, cái chết và tội lỗi để thức tỉnh sự tồn tại đích thực. Ông còn nổi tiếng toàn cầu với công trình lịch sử - triết học đề xuất khái niệm 'Thời đại Trục' (Axial Age, khoảng 800–200 TCN), giai đoạn bùng nổ tư tưởng đồng thời tại Hy Lạp, Ấn Độ, Trung Hoa và Ba Tư đã định hình toàn bộ nền văn minh nhân loại.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy",
+      "Science"
+    ],
+    "nationality": "German",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Jaspers_1946.jpg",
+    "relations": [
+      "Friedrich Nietzsche",
+      "Hannah Arendt",
+      "Jean-Paul Sartre",
+      "Martin Heidegger",
+      "Søren Kierkegaard"
+    ],
+    "themes": [
+      "Existentialism"
+    ]
   },
   {
     "born": 1884,
@@ -16490,7 +17592,8 @@ const RAW_DATA = [
     "relations": [
       "Arthur Eddington",
       "Dorothy Maud Wrinch",
-      "Werner Heisenberg"
+      "Werner Heisenberg",
+      "Vương Hồng"
     ],
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg/500px-Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg"
@@ -16534,6 +17637,7 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/vi/b/b1/Chan_dung_Phan_Khoi.jpg",
     "relations": [
+      "Cao Xuân Huy",
       "Federico García Lorca",
       "J.R.R. Tolkien",
       "Nguyễn Hưng Quốc",
@@ -16704,6 +17808,7 @@ const RAW_DATA = [
       "Hans-Georg Gadamer",
       "Henri Bergson",
       "Jürgen Habermas",
+      "Karl Jaspers",
       "Søren Kierkegaard"
     ],
     "themes": [
@@ -16726,7 +17831,7 @@ const RAW_DATA = [
     "fullName": "Adolf Hitler",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Hitler_portrait_crop_%28cropped%29%282%29.jpg/500px-Hitler_portrait_crop_%28cropped%29%282%29.jpg",
     "relations": [
-      "Franz von Papen",
+      "Bertolt Brecht",
       "Joseph Stalin",
       "Khorloogiin Choibalsan",
       "Kurt von Schleicher",
@@ -16820,6 +17925,7 @@ const RAW_DATA = [
     "relations": [
       "Huỳnh Thúc Kháng",
       "Nguyễn Hy",
+      "Nguyễn Văn Tố",
       "Ngô Tử Hạ",
       "Phan Thanh Giản"
     ]
@@ -16842,6 +17948,28 @@ const RAW_DATA = [
       "Mao Trạch Đông",
       "Tống Khánh Linh",
       "Tống Mỹ Linh"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1889,
+    "died": 1947,
+    "title": "Nguyễn Văn Tố",
+    "fullName": "Nguyễn Văn Tố",
+    "desc": "Nguyễn Văn Tố (1889 – 1947) là học giả, nhà văn hóa lỗi lạc và Trưởng ban Thường trực Quốc hội đầu tiên của nước Việt Nam Dân chủ Cộng hòa. Ông có đóng góp to lớn trong phong trào Truyền bá Quốc ngữ trước khi hy sinh oanh liệt tại chiến khu Việt Bắc.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mr._Nguyen_Van_To.jpg",
+    "relations": [
+      "Bùi Bằng Đoàn",
+      "Huỳnh Thúc Kháng",
+      "Trần Trọng Kim"
     ],
     "themes": []
   },
@@ -16906,10 +18034,10 @@ const RAW_DATA = [
     "fullName": "Hồ Chí Minh (Nguyễn Sinh Cung, Nguyễn Tất Thành, Nguyễn Ái Quốc, Văn Ba, Lý Thụy, Hồ Quang, Tống Văn Sơ, Thầu Chín, Trần Lực, Bác Hồ, Cụ Hồ, Ho Chi Minh)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ho_Chi_Minh_1946.jpg",
     "relations": [
-      "Hồng y Phạm Minh Mẫn",
       "Kim Đồng",
       "Lê Đình Dương",
       "Nguyễn Hải Thần",
+      "Trần Dụ Châu",
       "Xavier Le Pichon"
     ],
     "themes": [
@@ -16921,7 +18049,7 @@ const RAW_DATA = [
     "born": 1890,
     "died": 1969,
     "title": "Dwight D. Eisenhower",
-    "desc": "Tổng thống thứ 34 của Hoa Kỳ, được biết đến với vai trò lãnh đạo trong Thế chiến II và Chiến tranh Lạnh.",
+    "desc": "Biệt danh 'Ike', Thống tướng 5 sao của Lục quân Hoa Kỳ và là Tổng thống thứ 34 của nước Mỹ (1953–1961). Trong Thế chiến II, ông đảm nhiệm vị trí Tư lệnh Tối cao Lực lượng Đồng minh tại Châu Âu, chỉ huy chiến dịch đổ bộ lịch sử D-Day tại Normandy (1944) giải phóng Tây Âu khỏi phát xít Đức. Trên cương vị Tổng thống, ông chấm dứt Chiến tranh Triều Tiên, thành lập NASA, khởi xướng Hệ thống Đường cao tốc Liên bang (Interstate Highway System), và đưa ra bài phát biểu nổi tiếng cảnh báo quốc gia về nguy cơ từ 'Phức hợp Quân sự - Công nghiệp'.",
     "color": "#5b1a99",
     "position": "bottom",
     "primary_tag": "Political",
@@ -16930,7 +18058,7 @@ const RAW_DATA = [
     ],
     "nationality": "American",
     "fullName": "Dwight D. Eisenhower",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959_%28cropped%29%283%29.jpg/500px-Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959_%28cropped%29%283%29.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959_%28cropped%29%283%29.jpg",
     "relations": [
       "Charles de Gaulle",
       "Franklin D. Roosevelt",
@@ -16964,7 +18092,7 @@ const RAW_DATA = [
       "Dwight D. Eisenhower",
       "Francisco Franco",
       "Khorloogiin Choibalsan",
-      "Sukarno",
+      "Suzanne Lenglen",
       "Tomas Masaryk"
     ]
   },
@@ -17059,6 +18187,29 @@ const RAW_DATA = [
     "themes": [
       "World War II"
     ]
+  },
+  {
+    "born": 1891,
+    "died": 1962,
+    "title": "Hồ Thích",
+    "fullName": "Hồ Thích (Hu Shi)",
+    "desc": "Hồ Thích (1891 – 1962) là nhà triết học, học giả và nhà ngoại giao lỗi lạc người Trung Quốc. Ông là một trong những nhà lãnh đạo tiên phong của Phong trào Tân Văn hóa, cổ súy mạnh mẽ việc sử dụng bạch thoại văn trong văn học thay cho văn ngôn cổ.",
+    "color": "#f26419",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Philosophy"
+    ],
+    "nationality": "Chinese",
+    "image": "",
+    "relations": [
+      "Tào Tuyết Cần",
+      "Chu Nhữ Xương",
+      "Tôn Trung Sơn",
+      "Ngô Kiện Hùng"
+    ],
+    "themes": []
   },
   {
     "born": 1892,
@@ -17357,6 +18508,27 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1893,
+    "died": 1954,
+    "title": "Ngô Tất Tố",
+    "fullName": "Ngô Tất Tố",
+    "desc": "Nhà văn, nhà báo hiện thực xuất sắc trước Cách mạng tháng Tám, tác giả tiểu thuyết 'Tắt đèn' với nhân vật chị Dậu biểu tượng cho số phận đau khổ của người nông dân Việt Nam dưới chế độ thực dân phong kiến.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Portrait_of_writer_Ng%C3%B4_T%E1%BA%A5t_T%E1%BB%91.jpg",
+    "relations": [
+      "Nam Cao",
+      "Nguyễn Khải",
+      "Nhất Linh"
+    ],
+    "themes": []
+  },
+  {
     "born": 1894,
     "died": 1987,
     "title": "Rudolf Hess",
@@ -17577,7 +18749,8 @@ const RAW_DATA = [
     "relations": [
       "José Mourinho",
       "Michael Laudrup",
-      "Paulino Alcantara"
+      "Paulino Alcantara",
+      "Sergio Busquets"
     ],
     "themes": [
       "Football"
@@ -17811,6 +18984,29 @@ const RAW_DATA = [
     "themes": [
       "Football"
     ]
+  },
+  {
+    "born": 1896,
+    "died": 1980,
+    "title": "Jean Piaget",
+    "fullName": "Jean Piaget (Jean William Fritz Piaget, Nhận thức luận di truyền)",
+    "desc": "Nhà tâm lý học và nhận thức luận kiệt xuất người Thụy Sĩ, cha đẻ của lý thuyết 'Phát triển nhận thức' ở trẻ em (Cognitive Development) và trường phái nhận thức luận di truyền (Genetic Epistemology). Công trình nghiên cứu mang tính cách mạng của ông đã chứng minh rằng trẻ em không phải là những 'người lớn thu nhỏ' tiếp thu thụ động, mà là những 'nhà khoa học nhỏ tuổi' tích cực tự xây dựng hiểu biết về thế giới qua 4 giai đoạn phát triển tư duy riêng biệt, làm thay đổi vĩnh viễn nền giáo dục và tâm lý học phát triển hiện đại.",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science",
+      "Philosophy"
+    ],
+    "nationality": "Swiss",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Piaget_in_Ann_Arbor_(cropped).png",
+    "relations": [
+      "Albert Einstein",
+      "Carl Jung",
+      "Lev Vygotsky",
+      "Sigmund Freud"
+    ],
+    "themes": []
   },
   {
     "born": 1897,
@@ -18133,6 +19329,29 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1898,
+    "died": 1956,
+    "title": "Bertolt Brecht",
+    "fullName": "Eugen Berthold Friedrich Brecht",
+    "desc": "Bertolt Brecht (1898 – 1956) là nhà viết kịch, nhà thơ và lý luận sân khấu vĩ đại người Đức thế kỷ 20. Ông là người sáng lập kịch tự sự (epic theatre) với thủ pháp \"lạ lẫm hóa\" (V-effekt), làm thay đổi sâu sắc nghệ thuật sân khấu hiện đại.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art",
+      "Literature"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bertolt-Brecht.jpg",
+    "relations": [
+      "Adolf Hitler",
+      "Jean-Paul Sartre",
+      "Karl Marx",
+      "Thomas Mann"
+    ],
+    "themes": []
+  },
+  {
     "born": 1899,
     "died": 1947,
     "title": "Al Capone",
@@ -18249,6 +19468,51 @@ const RAW_DATA = [
       "Louis Aragon"
     ],
     "themes": []
+  },
+  {
+    "born": 1899,
+    "died": 1986,
+    "title": "Jorge Luis Borges",
+    "fullName": "Jorge Luis Borges",
+    "desc": "Nhà văn, nhà thơ và dịch giả kiệt xuất người Argentina, nhân vật then chốt của văn học tiếng Tây Ban Nha thế kỷ 20. Ông nổi tiếng với các tập truyện ngắn mang tính giả tưởng, siêu thực và mê cung triết học như 'Ficciones' và 'The Aleph'.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Argentine",
+    "image": "",
+    "relations": [
+      "Franz Kafka",
+      "Gabriel García Márquez",
+      "Jean-Paul Sartre"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1899,
+    "died": 1938,
+    "title": "Suzanne Lenglen",
+    "fullName": "Suzanne Rachel Flore Lenglen",
+    "desc": "Suzanne Lenglen (1899 – 1938) là nữ vận động viên quần vợt huyền thoại người Pháp, người thống trị tuyệt đối môn thể thao này giai đoạn 1919-1926 với 31 danh hiệu Grand Slam. Bà cũng là một biểu tượng thời trang và phong trào giải phóng phụ nữ.",
+    "color": "#55a630",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "French",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Suzanne_Lenglen_1922.jpg",
+    "relations": [
+      "Charles de Gaulle",
+      "Maria Sharapova",
+      "Serena Williams",
+      "Steffi Graf"
+    ],
+    "themes": [
+      "Tennis"
+    ]
   },
   {
     "born": 1900,
@@ -18393,6 +19657,29 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1900,
+    "died": 1983,
+    "title": "Cao Xuân Huy",
+    "fullName": "Cao Xuân Huy (Giáo sư triết học phương Đông)",
+    "desc": "Giáo sư, nhà giáo mẫu mực và học giả triết học phương Đông lỗi lạc của Việt Nam thế kỷ 20. Xuất thân trong dòng dõi khoa bảng danh giá đất Nghệ An, ông uyên thâm cả Hán học, Tây học và là người thầy kính yêu của nhiều thế hệ trí thức lớn tại Việt Nam. Công trình tiêu biểu 'Tư tưởng phương Đông gợi những điểm nhìn tham chiếu' của ông đã đúc kết những luận điểm triết học sâu sắc về sự khác biệt cốt lõi giữa tư duy triết học phương Đông (chủ toàn) và phương Tây (chủ biệt).",
+    "color": "#5e239d",
+    "position": "top",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/vi/0/0c/Cxhuy.jpg",
+    "relations": [
+      "Hồ Chí Minh",
+      "Khổng Tử",
+      "Lão Tử",
+      "Phan Khôi",
+      "Trần Đức Thảo"
+    ],
+    "themes": []
+  },
+  {
     "born": 1901,
     "died": 1981,
     "title": "Jacques Lacan",
@@ -18529,7 +19816,6 @@ const RAW_DATA = [
     "fullName": "Sukarno (Kusno Sosrodihardjo)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Presiden_Sukarno_%28retouched%29.jpg/500px-Presiden_Sukarno_%28retouched%29.jpg",
     "relations": [
-      "Charles de Gaulle",
       "Chế Bồng Nga",
       "Juan José Arévalo",
       "Ngô Đình Diệm"
@@ -18782,9 +20068,9 @@ const RAW_DATA = [
     ],
     "nationality": "French",
     "relations": [
+      "Charles Martel",
       "Henri Navarre",
-      "Phan Đình Giót",
-      "Võ Nguyên Giáp"
+      "Phan Đình Giót"
     ],
     "themes": [
       "Khang chien chong Phap"
@@ -19226,8 +20512,9 @@ const RAW_DATA = [
     "fullName": "Jean-Paul Sartre (Jean-Paul Charles Aymard Sartre, Existentialism)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jean_Paul_Sartre_1965.jpg/500px-Jean_Paul_Sartre_1965.jpg",
     "relations": [
+      "Bertolt Brecht",
       "Blaise Pascal",
-      "Han Byung-chul",
+      "Byung-Chul Han",
       "Hubert Dreyfus",
       "Jorge Luis Borges"
     ],
@@ -19531,7 +20818,8 @@ const RAW_DATA = [
     "relations": [
       "Huỳnh Tấn Phát",
       "Lê Duẩn",
-      "Phạm Hùng"
+      "Phạm Hùng",
+      "Tạ Quang Bửu"
     ],
     "themes": [
       "Khang chien chong Phap",
@@ -19608,6 +20896,28 @@ const RAW_DATA = [
       "Linus Pauling",
       "Pavel Alekseyevich Cherenkov"
     ]
+  },
+  {
+    "born": 1906,
+    "died": 1950,
+    "title": "Trần Dụ Châu",
+    "fullName": "Trần Dụ Châu",
+    "desc": "Trần Dụ Châu (1906 – 1950) là cựu Đại tá Quân đội Nhân dân Việt Nam và Cục trưởng Cục Quân nhu. Ông bị tuyên án tử hình vào năm 1950 vì tội tham ô tài sản công quỹ nghiêm trọng giữa lúc đất nước đang dốc lòng kháng chiến chống thực dân Pháp.",
+    "color": "#555555",
+    "position": "top",
+    "primary_tag": "Criminal",
+    "tags": [
+      "Criminal",
+      "Military"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Hồ Chí Minh",
+      "Năm Cam",
+      "Trịnh Xuân Thanh"
+    ],
+    "themes": []
   },
   {
     "born": 1907,
@@ -20109,6 +21419,31 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1909,
+    "died": 1982,
+    "title": "Hoài Thanh",
+    "fullName": "Hoài Thanh (Nguyễn Đức Nguyên)",
+    "desc": "Nhà phê bình văn học lỗi lạc của Việt Nam thế kỷ 20, nổi tiếng nhất với cuốn thi thoại kinh điển 'Thi nhân Việt Nam' (đồng tác giả với Hoài Chân), đặt nền móng và định danh cho phong trào Thơ Mới.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Cao Xuân Hạo",
+      "Chế Lan Viên",
+      "Huy Cận",
+      "Tố Hữu",
+      "Xuân Diệu"
+    ],
+    "themes": [
+      "Tho Moi"
+    ]
+  },
+  {
     "born": 1910,
     "died": 1998,
     "title": "Akira Kurosawa",
@@ -20337,6 +21672,73 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1910,
+    "died": 1942,
+    "title": "Thạch Lam",
+    "fullName": "Thạch Lam (Nguyễn Tường Vinh)",
+    "desc": "Nhà văn lãng mạn xuất sắc, thành viên cốt cán của nhóm Tự Lực Văn Đoàn. Văn phong của ông trong trẻo, giàu chất thơ và thấm đượm tình người, tập trung vào số phận con người nghèo khổ qua các tác phẩm tiêu biểu như 'Hai đứa trẻ', 'Gió lạnh đầu mùa' và bút ký 'Hà Nội băm sáu phố phường'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Portrait_of_writer_Th%E1%BA%A1ch_Lam.jpg",
+    "relations": [
+      "Nguyễn Ngọc Tư",
+      "Thế Lữ",
+      "Xuân Diệu"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1910,
+    "died": 1986,
+    "title": "Tạ Quang Bửu",
+    "fullName": "Tạ Quang Bửu",
+    "desc": "Tạ Quang Bửu (1910 – 1986) là giáo sư, nhà khoa học, nhà giáo dục và chính khách kiệt xuất người Việt Nam. Ông từng là Bộ trưởng Quốc phòng, Bộ trưởng Đại học và Trung học chuyên nghiệp, và là Hiệu trưởng đầu tiên của Đại học Bách khoa Hà Nội.",
+    "color": "#247ba0",
+    "position": "top",
+    "primary_tag": "Science",
+    "tags": [
+      "Science",
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ta_Quang_Buu.jpg",
+    "relations": [
+      "Hồ Ngọc Đại",
+      "Phạm Văn Đồng",
+      "Võ Nguyên Giáp"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1910,
+    "died": 1980,
+    "title": "Vương Thừa Vũ",
+    "fullName": "Vương Thừa Vũ (Nguyễn Văn Đánh)",
+    "desc": "Trung tướng Quân đội nhân dân Việt Nam, danh tướng tài ba và là Tư lệnh đầu tiên của Đại đoàn 308 (Đại đoàn Quân Tiên phong) – đại đoàn chủ lực đầu tiên của Quân đội Việt Nam. Trong Toàn quốc Kháng chiến 1946, ông chỉ huy Trận Hà Nội 60 ngày đêm giam chân quân Pháp. Sau Chiến thắng Điện Biên Phủ năm 1954, ông đảm nhiệm vị trí Chủ tịch Ủy ban Quân chính Hà Nội, trực tiếp chỉ huy các đại đoàn quân tiến về tiếp quản Thủ đô. Ông từng giữ chức Phó Tổng Tham mưu trưởng Quân đội nhân dân Việt Nam và Giám đốc Học viện Quân sự.",
+    "color": "#780606",
+    "position": "top",
+    "primary_tag": "Military",
+    "tags": [
+      "Military",
+      "Political"
+    ],
+    "subThemes": [
+      "Khang chien chong Phap",
+      "Khang chien chong My"
+    ],
+    "nationality": "Vietnamese",
+    "relations": [
+      "Võ Nguyên Giáp",
+      "Hồ Chí Minh"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vuong-Thua-Vu.jpg"
+  },
+  {
     "born": 1911,
     "died": 2004,
     "title": "Władysław Szpilman",
@@ -20397,11 +21799,12 @@ const RAW_DATA = [
     "fullName": "Võ Nguyên Giáp (Vo Nguyen Giap, General Giap, tướng huyền thoại Điện Biên Phủ)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mr._Vo_Nguyen_Giap_%28cropped%29.jpg",
     "relations": [
-      "Christian de Castries",
       "Dương Văn Minh",
       "Nguyễn Trung Trực",
       "Philippe Leclerc",
-      "Rigault de Genouilly"
+      "Rigault de Genouilly",
+      "Tạ Quang Bửu",
+      "Vương Thừa Vũ"
     ],
     "themes": [
       "Khang chien chong Phap",
@@ -20619,7 +22022,9 @@ const RAW_DATA = [
     "relations": [
       "Edward Teller",
       "Hans Bethe",
-      "J. Robert Oppenheimer"
+      "J. Robert Oppenheimer",
+      "Vương Hồng",
+      "Hồ Thích"
     ]
   },
   {
@@ -20723,6 +22128,27 @@ const RAW_DATA = [
       "Khang chien chong My",
       "VN Modern Communism"
     ]
+  },
+  {
+    "born": 1912,
+    "died": 1960,
+    "title": "Nguyễn Huy Tưởng",
+    "fullName": "Nguyễn Huy Tưởng",
+    "desc": "Nhà văn, nhà viết kịch cách mạng nổi tiếng của Việt Nam, thành viên sáng lập Hội Nhà văn Việt Nam. Ông nổi tiếng với các tác phẩm đậm tính lịch sử và tinh thần yêu nước như vở kịch 'Vũ Như Tô', 'Bắc Sơn' và tiểu thuyết 'Sống mãi với thủ đô'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nam Cao",
+      "Thế Lữ",
+      "Tô Hoài"
+    ],
+    "themes": []
   },
   {
     "born": 1913,
@@ -21258,6 +22684,51 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1915,
+    "died": 1993,
+    "title": "Đỗ Đức Dục",
+    "fullName": "Đỗ Đức Dục (Nhà báo, Luật gia, Thứ trưởng)",
+    "desc": "Nhà báo, luật gia và nhà hoạt động chính trị - văn hóa tiến bộ của Việt Nam. Ông tốt nghiệp Cử nhân Luật tại Đại học Đông Dương, là một trong những thành viên sáng lập và giữ cương vị Phó Tổng Thư ký Đảng Dân chủ Việt Nam kiêm Tổng biên tập Báo Độc Lập trong nhiều thập kỷ. Sau Cách mạng Tháng Tám, ông cống hiến hết mình cho nền giáo dục và văn hóa cách mạng trên cương vị Thứ trưởng Bộ Giáo dục và Thứ trưởng Bộ Văn hóa nước Việt Nam Dân chủ Cộng hòa.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Hồ Chí Minh",
+      "Phan Khôi",
+      "Phạm Văn Đồng",
+      "Trường Chinh"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1915,
+    "died": 1951,
+    "title": "Nam Cao",
+    "fullName": "Nam Cao (Trần Hữu Tri)",
+    "desc": "Nhà văn hiện thực phê phán kiệt xuất của văn học Việt Nam trước năm 1945, tác giả truyện ngắn 'Chí Phèo' và tiểu thuyết 'Sống mòn'. Tác phẩm của ông đi sâu khám phá bi kịch tinh thần và phẩm giá của người nông dân cùng trí thức nghèo.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Portrait_of_Nam_Cao.jpg",
+    "relations": [
+      "Kim Lân",
+      "Nguyễn Huy Tưởng",
+      "Ngô Tất Tố",
+      "Tô Hoài"
+    ],
+    "themes": []
+  },
+  {
     "born": 1916,
     "died": 1985,
     "title": "Xuân Diệu",
@@ -21784,6 +23255,27 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1918,
+    "died": 2012,
+    "title": "Chu Nhữ Xương",
+    "fullName": "Chu Nhữ Xương (Zhou Ruchang)",
+    "desc": "Chu Nhữ Xương (1918 – 2012) là nhà khảo cứu văn học, dịch giả và nhà thư pháp kiệt xuất người Trung Quốc. Ông được coi là một trong những học giả Hồng học (Redology - nghiên cứu Hồng Lâu Mộng) vĩ đại nhất của thế kỷ 20 với các công trình khảo cứu sâu sắc.",
+    "color": "#f26419",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Chinese",
+    "image": "",
+    "relations": [
+      "Tào Tuyết Cần",
+      "Hồ Thích",
+      "Kim Dung"
+    ],
+    "themes": []
+  },
+  {
     "born": 1919,
     "died": 1965,
     "title": "Nat King Cole",
@@ -22219,6 +23711,93 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1920,
+    "died": 2007,
+    "title": "Kim Lân",
+    "fullName": "Kim Lân (Nguyễn Văn Tài)",
+    "desc": "Nhà văn chuyên viết truyện ngắn xuất sắc về làng quê và người nông dân Việt Nam trước và sau Cách mạng tháng Tám, với các tác phẩm tiêu biểu như 'Vợ nhặt', 'Làng'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Bảo Ninh",
+      "Nam Cao",
+      "Tô Hoài",
+      "Vũ Tú Nam"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1920,
+    "died": 2014,
+    "title": "Tô Hoài",
+    "fullName": "Tô Hoài (Nguyễn Sen)",
+    "desc": "Cây đại thụ của văn học hiện đại Việt Nam với số lượng tác phẩm khổng lồ, tác giả của truyện dài thiếu nhi kinh điển 'Dế Mèn phiêu lưu ký' và tập truyện vùng cao xuất sắc 'Truyện Tây Bắc' (trong đó có tác phẩm 'Vợ chồng A Phủ').",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/To_Hoai_by_Tran_Van_Luu.jpg",
+    "relations": [
+      "Kim Lân",
+      "Nam Cao",
+      "Nguyễn Huy Tưởng",
+      "Nguyễn Khải"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1920,
+    "died": 2002,
+    "title": "Tố Hữu",
+    "fullName": "Tố Hữu (Nguyễn Kim Thành)",
+    "desc": "Nhà thơ lớn của thơ ca cách mạng Việt Nam thế kỷ 20, đồng thời là chính khách cấp cao giữ chức Phó Chủ tịch Hội đồng Bộ trưởng. Thơ ông gắn liền với các chặng đường lịch sử của dân tộc qua các tập thơ tiêu biểu như 'Từ ấy', 'Việt Bắc', 'Gió lộng'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/vi/1/18/To_Huu.jpg",
+    "relations": [
+      "Chế Lan Viên",
+      "Hoài Thanh",
+      "Lưu Quang Vũ",
+      "Trần Đăng Khoa"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1920,
+    "died": 2012,
+    "title": "Ray Bradbury",
+    "fullName": "Ray Douglas Bradbury",
+    "desc": "Nhà văn Mỹ xuất sắc thuộc thể loại khoa học viễn tưởng, kỳ ảo và kinh dị, tác giả của cuốn tiểu thuyết phản địa đàng kinh điển 'Fahrenheit 451' cùng tập truyện ngắn nổi tiếng 'The Martian Chronicles'.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "American",
+    "image": "",
+    "relations": [
+      "Edgar Allan Poe",
+      "Ernest Hemingway",
+      "Stephen King"
+    ],
+    "themes": []
+  },
+  {
     "born": 1921,
     "died": 2013,
     "title": "Phạm Duy",
@@ -22513,7 +24092,8 @@ const RAW_DATA = [
       "Abdus Salam",
       "Lý Chính Đạo",
       "Roger Penrose",
-      "Rosalind Franklin"
+      "Rosalind Franklin",
+      "Vương Hồng"
     ],
     "themes": [
       "Giai Nobel"
@@ -22545,7 +24125,7 @@ const RAW_DATA = [
     "born": 1923,
     "died": 2007,
     "title": "Nguyễn Chánh Thi",
-    "desc": "Tướng Việt Nam có vai trò quan trọng trong Quân Đội Việt Nam Cộng Hòa và chính trị trong thập niên 1960.",
+    "desc": "Tướng lĩnh Quân lực Việt Nam Cộng hòa (QLVNCH), từng là Trung tướng, Tư lệnh Quân đoàn I & Vùng I Chiến thuật. Ông là nhân vật quân sự - chính trị nổi tiếng với cá tính mạnh mẽ, từng cầm đầu cuộc đảo chính thất bại chống Tổng thống Ngô Đình Diệm năm 1960 rồi sống lưu vong tại Campuchia. Khi trở lại sau năm 1963, ông thuộc nhóm 'Các tướng trẻ' (Young Turks) chi phối chính trường miền Nam. Năm 1966, việc ông bị Thiệu - Kỳ bãi chức Tư lệnh Quân đoàn I đã châm ngòi cho Biến cố Phật giáo 1966 rúng động miền Nam, dẫn đến việc ông phải đi lưu vong vĩnh viễn sang Hoa Kỳ.",
     "color": "#780606",
     "position": "top",
     "primary_tag": "Military",
@@ -22822,6 +24402,28 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1924,
+    "died": 2018,
+    "title": "Kim Dung",
+    "fullName": "Kim Dung (Tra Lương Dung, Louis Cha)",
+    "desc": "Nhà văn và nhà báo huyền thoại người Trung Quốc/Hồng Kông, được coi là đại thụ của thể loại tiểu thuyết võ hiệp. Tác phẩm của ông như 'Anh hùng xạ điêu', 'Thần điêu hiệp lữ', 'Tiếu ngạo giang hồ' và 'Lộc Đỉnh ký' có sức ảnh hưởng sâu rộng trong văn hóa đại chúng Á Đông.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Chinese",
+    "image": "",
+    "relations": [
+      "Lưu Từ Hân",
+      "Lương Triều Vỹ",
+      "Mạc Ngôn",
+      "Chu Nhữ Xương"
+    ],
+    "themes": []
+  },
+  {
     "born": 1925,
     "died": 1970,
     "title": "Yukio Mishima",
@@ -22882,7 +24484,7 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Adam Smith",
-      "Han Byung-chul",
+      "Byung-Chul Han",
       "Muhammad ibn Mūsā al-Khwārizmī",
       "René Descartes",
       "René Girard"
@@ -23177,8 +24779,7 @@ const RAW_DATA = [
       "Camilo Cienfuegos",
       "Che Guevara",
       "Indira Gandhi",
-      "Pol Pot",
-      "Saddam Hussein"
+      "Pol Pot"
     ],
     "themes": []
   },
@@ -23291,7 +24892,8 @@ const RAW_DATA = [
       "Abdus Salam",
       "Dương Chấn Ninh",
       "John Nash",
-      "Werner Israel"
+      "Werner Israel",
+      "Vương Hồng"
     ],
     "themes": [
       "Giai Nobel"
@@ -23895,6 +25497,28 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1929,
+    "died": 2020,
+    "title": "Vũ Tú Nam",
+    "fullName": "Vũ Tú Nam",
+    "desc": "Nhà văn Việt Nam, cựu Tổng thư ký Hội Nhà văn Việt Nam. Ông nổi tiếng với các tác phẩm viết cho thiếu nhi, đặc biệt là truyện 'Cuộc phiêu lưu của Văn Nhan' và truyện dài 'Quê hương'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Cao Xuân Hạo",
+      "Hồ Ngọc Đại",
+      "Kim Lân",
+      "Nguyên Hồng"
+    ],
+    "themes": []
+  },
+  {
     "born": 1930,
     "died": 2022,
     "title": "Jean-Luc Godard",
@@ -24123,10 +25747,74 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1930,
+    "died": 2008,
+    "title": "Nguyễn Khải",
+    "fullName": "Nguyễn Khải (Nguyễn Mạnh Khải)",
+    "desc": "Nhà văn quân đội nổi tiếng với tư duy sắc sảo, tác giả tiêu biểu của văn học cách mạng và thời kỳ đầu đổi mới, nổi tiếng với các tiểu thuyết 'Xung đột', 'Gặp gỡ cuối năm' và tập truyện ngắn 'Một người Hà Nội'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nguyễn Minh Châu",
+      "Ngô Tất Tố",
+      "Tô Hoài"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1930,
+    "died": 1989,
+    "title": "Nguyễn Minh Châu",
+    "fullName": "Nguyễn Minh Châu",
+    "desc": "Nhà văn mở đường, 'người tiền trạm tinh anh và tài năng nhất' của văn học Việt Nam thời kỳ Đổi mới. Tác phẩm của ông chuyển dịch sâu sắc từ đề tài chiến tranh sang thế sự và triết lý nhân sinh như 'Bến quê', 'Chiếc thuyền ngoài xa'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Bảo Ninh",
+      "Ma Văn Kháng",
+      "Nguyễn Khải"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1930,
+    "died": 2007,
+    "title": "Cao Xuân Hạo",
+    "fullName": "Cao Xuân Hạo",
+    "desc": "Nhà ngôn ngữ học và dịch giả nổi tiếng của Việt Nam. Ông có những đóng góp to lớn cho ngành ngôn ngữ học Việt Nam với các công trình nghiên cứu hệ thống âm vị và ngữ pháp tiếng Việt, đồng thời là dịch giả của nhiều tác phẩm văn học kinh điển như 'Chiến tranh và Hòa bình'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/vi/4/4c/Caoxuanhao.jpg",
+    "relations": [
+      "Hoài Thanh",
+      "Hồ Ngọc Đại",
+      "Vũ Tú Nam",
+      "Đặng Thai Mai"
+    ],
+    "themes": []
+  },
+  {
     "born": 1931,
     "died": 1932,
     "title": "Roger Penrose",
-    "desc": "Nhà toán học và vật lý học người Anh đã được trao Giải Nobel Vật lý năm 2020 cho công trình nghiên cứu về lỗ đen và những đóng góp cho toán học vật lý.",
+    "desc": "Nhà toán học, vật lý lý thuyết và triết học tự nhiên xuất sắc người Anh, Giáo sư Đại học Oxford, người đoạt Giải Nobel Vật lý năm 2020. Ông nổi tiếng với các định lý về điểm kỳ dị (Singularity Theorems) hợp tác cùng Stephen Hawking, chứng minh rằng lỗ đen là hệ quả tất yếu của Thuyết Tương đối Tổng quát của Einstein. Bên cạnh đó, ông còn phát minh ra hình học gạch lát Penrose (Penrose Tiling), lý thuyết Mạng Spin (Spin Networks), và cùng Stuart Hameroff đề xuất mô hình ý thức Orchestrated Objective Reduction (Orch-OR).",
     "color": "#247ba0",
     "position": "bottom",
     "primary_tag": "Science",
@@ -24135,7 +25823,7 @@ const RAW_DATA = [
     ],
     "nationality": "British",
     "fullName": "Roger Penrose",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Roger_Penrose_at_Festival_della_Scienza_Oct_29_2011.jpg/500px-Roger_Penrose_at_Festival_della_Scienza_Oct_29_2011.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Penrose_at_Festival_della_Scienza_Oct_29_2011.jpg",
     "relations": [
       "Dương Chấn Ninh",
       "Jane Goodall",
@@ -24404,7 +26092,7 @@ const RAW_DATA = [
     "title": "Phùng Quán",
     "born": 1932,
     "died": 1995,
-    "desc": "Nhà văn và nhà thơ Việt Nam, chiến sĩ trinh sát Vệ quốc quân, nổi tiếng với các tác phẩm 'Vượt Côn Đảo' và 'Tuổi thơ dữ dội'. Ông bị treo bút 30 năm vì tham gia phong trào Nhân Văn – Giai Phẩm.",
+    "desc": "Phùng Quán (1932 – 1995) là nhà văn, nhà thơ cách mạng kiên trung người Việt Nam, nổi tiếng với các tác phẩm \"Vượt Côn Đảo\" và cuốn tiểu thuyết viết về thiếu nhi \"Tuổi thơ dữ dội\". Ông vinh dự được nhận Giải thưởng Nhà nước về Văn học Nghệ thuật năm 2007.",
     "nationality": "Vietnamese",
     "primary_tag": "Literature",
     "tags": [
@@ -24444,6 +26132,48 @@ const RAW_DATA = [
       "Châu Văn Tiếp",
       "Fidel Castro"
     ]
+  },
+  {
+    "born": 1932,
+    "died": 2014,
+    "title": "Nguyễn Quang Sáng",
+    "fullName": "Nguyễn Quang Sáng (Nguyễn Sáng)",
+    "desc": "Nhà văn, nhà biên kịch nổi tiếng quê An Giang, chuyên viết về cuộc chiến đấu gian khổ và tình nghĩa của con người Nam Bộ qua các tác phẩm tiêu biểu như truyện ngắn 'Chiếc lược ngà' và kịch bản phim 'Cánh đồng hoang'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nguyễn Ngọc Thuần",
+      "Nguyễn Ngọc Tư",
+      "Trịnh Công Sơn"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1932,
+    "died": 1963,
+    "title": "Sylvia Plath",
+    "fullName": "Sylvia Plath",
+    "desc": "Nữ nhà thơ và nhà văn người Mỹ nổi bật của dòng thơ xưng tội. Tác phẩm của bà, bao gồm tiểu thuyết bán tự truyện 'The Bell Jar' và tập thơ 'Ariel', phản ánh sâu sắc nỗi đau nội tâm, căn bệnh trầm cảm và vị thế người phụ nữ.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "American",
+    "image": "",
+    "relations": [
+      "Simone de Beauvoir",
+      "Toni Morrison",
+      "Virginia Woolf"
+    ],
+    "themes": []
   },
   {
     "born": 1933,
@@ -24714,9 +26444,9 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/%C4%90%E1%BB%A9c_H%E1%BB%93ng_Y_Gioan_Baotixita_Ph%E1%BA%A1m_Minh_M%E1%BA%ABn.jpg/500px-%C4%90%E1%BB%A9c_H%E1%BB%93ng_Y_Gioan_Baotixita_Ph%E1%BA%A1m_Minh_M%E1%BA%ABn.jpg",
     "relations": [
-      "Hồ Chí Minh",
       "Hồng y Trịnh Như Khuê",
-      "Hồng y Trịnh Văn Căn"
+      "Hồng y Trịnh Văn Căn",
+      "Sư Vạn Hạnh"
     ],
     "themes": []
   },
@@ -24738,6 +26468,28 @@ const RAW_DATA = [
       "Freeman Dyson",
       "Roger Penrose",
       "Rosalind Franklin"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1934,
+    "died": 1996,
+    "title": "Carl Sagan",
+    "fullName": "Carl Edward Sagan",
+    "desc": "Nhà vật lý thiên văn, nhà văn và nhà phổ biến khoa học vĩ đại người Mỹ. Ông nổi tiếng toàn cầu với loạt phim tài liệu truyền hình 'Cosmos: A Personal Voyage' và cuốn sách đồng hành cùng tên, truyền cảm hứng mạnh mẽ cho hàng triệu người về tình yêu vũ trụ.",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science",
+      "Literature"
+    ],
+    "nationality": "American",
+    "image": "",
+    "relations": [
+      "Albert Einstein",
+      "Richard Feynman",
+      "Stephen Hawking"
     ],
     "themes": []
   },
@@ -24851,6 +26603,28 @@ const RAW_DATA = [
       "Al Gore",
       "Isabel Perón",
       "Simón Bolívar"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1935,
+    "died": 2023,
+    "title": "Jean-Michel Cazes",
+    "fullName": "Jean-Michel Cazes",
+    "desc": "Doanh nhân và nhà sản xuất rượu vang lừng danh người Pháp, chủ sở hữu của Château Lynch-Bages ở Bordeaux. Ông được vinh danh vì những đóng góp to lớn trong việc hiện đại hóa quy trình sản xuất và quảng bá thương hiệu rượu vang Bordeaux ra toàn cầu.",
+    "color": "#ff9f1c",
+    "position": "bottom",
+    "primary_tag": "Business",
+    "tags": [
+      "Business"
+    ],
+    "nationality": "French",
+    "image": "",
+    "relations": [
+      "Ariane de Rothschild",
+      "Bill Gates",
+      "Warren Buffett",
+      "Yves Saint-Laurent"
     ],
     "themes": []
   },
@@ -25008,6 +26782,50 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1936,
+    "died": null,
+    "title": "Ma Văn Kháng",
+    "fullName": "Ma Văn Kháng (Đinh Trọng Đoàn)",
+    "desc": "Nhà văn hiện đại gạo cội của văn học Việt Nam nửa cuối thế kỷ 20, nổi tiếng với các tiểu thuyết và truyện ngắn về đời sống xã hội miền núi phía Bắc và đô thị thời kỳ đổi mới như 'Mưa mùa hạ', 'Côi cút giữa cảnh đời'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Lưu Quang Vũ",
+      "Nguyễn Huy Thiệp",
+      "Nguyễn Minh Châu"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1936,
+    "died": null,
+    "title": "Hồ Ngọc Đại",
+    "fullName": "Hồ Ngọc Đại",
+    "desc": "Giáo sư khoa học giáo dục người Việt Nam, người sáng lập mô hình thực nghiệm và chương trình 'Công nghệ giáo dục' gây nhiều tiếng vang. Ông có nhiều đóng góp quan trọng trong việc cải cách phương pháp dạy học cho học sinh tiểu học.",
+    "color": "#247ba0",
+    "position": "top",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Cao Xuân Hạo",
+      "Lưu Quang Vũ",
+      "Nguyễn Huy Thiệp",
+      "Tạ Quang Bửu",
+      "Vũ Tú Nam"
+    ],
+    "themes": []
+  },
+  {
     "born": 1937,
     "died": 1984,
     "title": "Yilmaz Güney",
@@ -25088,7 +26906,7 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Saddam_Hussein_in_1998.png/500px-Saddam_Hussein_in_1998.png",
     "relations": [
       "Alberto Fujimori",
-      "Fidel Castro",
+      "Bashar al-Assad",
       "Hossein Mousavi",
       "Jaime Roldós Aguilera",
       "Jorge Rafael Videla"
@@ -25160,6 +26978,29 @@ const RAW_DATA = [
       "E. M. Forster",
       "Nguyễn Khoa Điềm",
       "Đặng Thùy Trâm"
+    ]
+  },
+  {
+    "born": 1937,
+    "died": 2023,
+    "title": "Robert Lucas, Jr.",
+    "fullName": "Robert Lucas, Jr. (Robert Emerson Lucas Jr., Nobel Kinh tế 1995)",
+    "desc": "Nhà kinh tế học kiệt xuất người Mỹ thuộc trường phái Chicago, được trao giải Nobel Kinh tế năm 1995 nhờ những đóng góp mang tính cách mạng trong việc phát triển và ứng dụng giả thuyết 'Kỳ vọng hợp lý' (Rational Expectations). Luận điểm nổi tiếng mang tên 'Phê phán Lucas' (Lucas Critique) của ông đã chứng minh rằng các dự báo chính sách kinh tế truyền thống sẽ sai lệch nếu không tính đến sự thay đổi hành vi có tính toán của người dân, qua đó làm thay đổi hoàn toàn nền tảng nghiên cứu kinh tế vĩ mô hiện đại.",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/La_Revoluci%C3%B3n_Industrial_Pasado_y_Futuro%2C_Robert_E._Lucas_Jr._screenshot_%28cropped%29.jpg",
+    "relations": [
+      "Adam Smith",
+      "John Maynard Keynes",
+      "Milton Friedman"
+    ],
+    "themes": [
+      "Giai Nobel"
     ]
   },
   {
@@ -25599,7 +27440,7 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Julia_Kristeva_%C3%A0_Paris_en_2008.jpg",
     "relations": [
       "Adam Smith",
-      "Han Byung-chul",
+      "Byung-Chul Han",
       "Jacques Derrida",
       "Kimberle Crenshaw",
       "Mary Wollstonecraft"
@@ -25671,7 +27512,8 @@ const RAW_DATA = [
       "Ali Khamenei",
       "Bạc Hy Lai",
       "Ngụy Trung Hiền",
-      "Từ Tài Hậu"
+      "Từ Tài Hậu",
+      "Lệnh Kế Hoạch"
     ],
     "themes": [
       "Chinese Communism"
@@ -25696,7 +27538,8 @@ const RAW_DATA = [
       "Kim Jong-un",
       "Rudolf Kjellén",
       "Triệu Tử Dương",
-      "Tập Cận Bình"
+      "Tập Cận Bình",
+      "Lệnh Kế Hoạch"
     ],
     "themes": [
       "Chinese Communism"
@@ -25825,6 +27668,7 @@ const RAW_DATA = [
     "nationality": "African",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Moamer_el_Gadafi_%28cropped%29.jpg",
     "relations": [
+      "Bashar al-Assad",
       "Che Guevara",
       "Hugo Chávez",
       "Raul Castro"
@@ -25849,7 +27693,9 @@ const RAW_DATA = [
     "relations": [
       "George Harrison",
       "John Lennon",
-      "Ringo Starr"
+      "Ringo Starr",
+      "Liam Gallagher",
+      "Noel Gallagher"
     ],
     "themes": [
       "Rocker"
@@ -25925,6 +27771,49 @@ const RAW_DATA = [
       "Ted Kennedy",
       "Thái Anh Văn"
     ]
+  },
+  {
+    "born": 1942,
+    "died": 2019,
+    "title": "Vladimir Bukovsky",
+    "fullName": "Vladimir Bukovsky (Vladimir Konstantinovich Bukovsky)",
+    "desc": "Nhà hoạt động nhân quyền, nhà văn và người bất đồng chính kiến kiên cường người Nga thời Liên Xô. Ông đã dành tổng cộng 12 năm thanh xuân trong các nhà tù, trại lao động Gulag và bệnh viện tâm thần cưỡng bức của Liên Xô vì kiên quyết đấu tranh cho quyền tự do ngôn luận và vạch trần việc lạm dụng tâm thần học phục vụ mục đích đàn áp chính trị. Năm 1976, ông được trao đổi sang phương Tây trong một thỏa thuận ngoại giao lịch sử và tiếp tục viết nhiều tác phẩm tư liệu quý giá về lịch sử chính trị Liên Xô.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Literature"
+    ],
+    "nationality": "Russian",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladimir_Bukovsky_1987.jpg",
+    "relations": [
+      "Anna Politkovskaya",
+      "Mikhail Gorbachev",
+      "Nikita Khrushchev"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1942,
+    "died": 1988,
+    "title": "Xuân Quỳnh",
+    "fullName": "Xuân Quỳnh (Nguyễn Thị Xuân Quỳnh)",
+    "desc": "Nữ nhà thơ tình xuất sắc bậc nhất của văn học Việt Nam hiện đại, tác giả của những bài thơ tình kinh điển đi cùng năm tháng như 'Sóng', 'Thuyền và biển', 'Tự hát'. Bà là vợ của nhà viết kịch Lưu Quang Vũ.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/vi/8/80/Xuan_Quynh.jpg",
+    "relations": [
+      "Hàn Thuyên",
+      "Lưu Quang Vũ",
+      "Trần Đăng Khoa"
+    ],
+    "themes": []
   },
   {
     "born": 1943,
@@ -26197,7 +28086,8 @@ const RAW_DATA = [
     "relations": [
       "Lê Khả Phiêu",
       "Nông Đức Mạnh",
-      "Tô Lâm"
+      "Tô Lâm",
+      "Võ Văn Thưởng"
     ],
     "themes": [
       "VN Modern Communism"
@@ -26311,7 +28201,8 @@ const RAW_DATA = [
     "relations": [
       "Johann Pachelbel",
       "Martin Luther",
-      "Werner Herzog"
+      "Werner Herzog",
+      "Gaspar Noé"
     ],
     "themes": []
   },
@@ -26546,6 +28437,31 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1946,
+    "died": null,
+    "title": "Nguyễn Sinh Hùng",
+    "fullName": "Nguyễn Sinh Hùng",
+    "desc": "Tiến sĩ Kinh tế, nguyên Ủy viên Bộ Chính trị, Chủ tịch Quốc hội nước Cộng hòa Xã hội Chủ nghĩa Việt Nam khóa XIII và nguyên Phó Thủ tướng Thường trực Chính phủ kiêm Bộ trưởng Bộ Tài chính. Ông có công lớn trong việc điều hành chính sách tài chính vĩ mô thời kỳ mở cửa và chủ trì quá trình soạn thảo, thông qua bản Hiến pháp năm 2013.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nguyễn Phú Trọng",
+      "Nguyễn Thị Kim Ngân",
+      "Nguyễn Thiện Nhân",
+      "Nguyễn Xuân Phúc",
+      "Trương Tấn Sang"
+    ],
+    "themes": [
+      "VN Modern Communism"
+    ]
+  },
+  {
     "born": 1947,
     "died": 1948,
     "title": "Elton John",
@@ -26672,6 +28588,7 @@ const RAW_DATA = [
       "Dung Hà",
       "Jeffrey Epstein",
       "Pablo Escobar",
+      "Trần Dụ Châu",
       "Đinh La Thăng"
     ],
     "themes": []
@@ -26809,6 +28726,27 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1947,
+    "died": 1948,
+    "title": "Stephen King",
+    "fullName": "Stephen Edwin King",
+    "desc": "Nhà văn Mỹ mệnh danh là 'Ông hoàng kinh dị', tác giả của hơn 60 cuốn tiểu thuyết bán chạy nhất thế giới bao gồm 'The Shining', 'It', 'Carrie' và loạt truyện 'The Dark Tower'. Các tác phẩm của ông thường khắc họa tâm lý con người trong những nghịch cảnh siêu nhiên.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "American",
+    "image": "",
+    "relations": [
+      "Edgar Allan Poe",
+      "Mario Puzo",
+      "Ray Bradbury"
+    ],
+    "themes": []
+  },
+  {
     "born": 1948,
     "died": 1949,
     "title": "Al Gore",
@@ -26832,6 +28770,53 @@ const RAW_DATA = [
       "Malala Yousafzai",
       "Nelson Mandela"
     ]
+  },
+  {
+    "born": 1948,
+    "died": null,
+    "title": "Vương Kỳ Sơn",
+    "fullName": "Vương Kỳ Sơn (Wang Qishan, 王岐山)",
+    "desc": "Chính trị gia lão luyện và nhà kinh tế hàng đầu Trung Quốc, nguyên Ủy viên Thường vụ Bộ Chính trị, nguyên Phó Chủ tịch nước CHND Trung Hoa và nguyên Bí thư Ủy ban Kiểm tra Kỷ luật Trung ương. Từng nổi tiếng với năng lực giải quyết khủng hoảng tài chính và dịch SARS khi làm Thị trưởng Bắc Kinh và Phó Thủ tướng, ông được xem là nhân vật quyền lực số hai và là 'tổng chỉ huy' chiến dịch chống tham nhũng 'Đả hổ diệt ruồi' quy mô lịch sử dưới thời Tổng Bí thư Tập Cận Bình.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Qishan_at_the_Enthronement_of_Naruhito_(1)_(cropped).jpg",
+    "relations": [
+      "Giang Trạch Dân",
+      "Hàn Chính",
+      "Hồ Cẩm Đào",
+      "Quách Thanh Côn",
+      "Tập Cận Bình"
+    ],
+    "themes": [
+      "Chinese Communism"
+    ]
+  },
+  {
+    "born": 1948,
+    "died": 1988,
+    "title": "Lưu Quang Vũ",
+    "fullName": "Lưu Quang Vũ",
+    "desc": "Nhà viết kịch lỗi lạc nhất của sân khấu kịch nghệ Việt Nam thời kỳ đổi mới, tác giả của hàng loạt vở kịch nổi tiếng đầy tính thời sự và tính nhân văn như 'Hồn Trương Ba, da hàng thịt', 'Tôi và chúng ta'. Ông cũng là một nhà thơ tài hoa và là chồng của nhà thơ Xuân Quỳnh.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/vi/9/9c/Luu_Quang_Vu.jpg",
+    "relations": [
+      "Hồ Ngọc Đại",
+      "Ma Văn Kháng",
+      "Tố Hữu",
+      "Xuân Quỳnh"
+    ],
+    "themes": []
   },
   {
     "born": 1949,
@@ -26873,7 +28858,8 @@ const RAW_DATA = [
       "Chu Vĩnh Khang",
       "Hứa Gia Ấn",
       "Tập Cận Bình",
-      "Từ Tài Hậu"
+      "Từ Tài Hậu",
+      "Lệnh Kế Hoạch"
     ],
     "themes": [
       "Chinese Communism"
@@ -27057,6 +29043,28 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1949,
+    "died": null,
+    "title": "Slavoj Žižek",
+    "fullName": "Slavoj Žižek (Elvis của lý thuyết văn hóa, Triết gia Slovenia)",
+    "desc": "Triết gia, nhà phân tâm học và nhà phê bình văn hóa lừng danh người Slovenia, được mệnh danh là 'Elvis của lý thuyết văn hóa'. Ông nổi tiếng thế giới nhờ sự kết hợp độc đáo giữa phép biện chứng Hegel, phân tâm học Jacques Lacan và chủ nghĩa Marx để phân tích sâu sắc các hiện tượng văn hóa đại chúng, điện ảnh ảnh hưởng đến ý thức hệ chính trị đương đại. Với phong cách diễn thuyết bùng nổ, hài hước và tư duy sắc bén, ông là tác giả của hàng chục cuốn sách triết học có tầm ảnh hưởng toàn cầu như 'The Sublime Object of Ideology'.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy"
+    ],
+    "nationality": "European",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Slavoj_%C5%BDi%C5%BEek_in_2015_(cropped).jpg",
+    "relations": [
+      "Byung-Chul Han",
+      "Jacques Lacan",
+      "Karl Marx",
+      "Michel Foucault"
+    ],
+    "themes": []
+  },
+  {
     "born": 1950,
     "died": 2015,
     "title": "Chantal Akerman",
@@ -27209,6 +29217,31 @@ const RAW_DATA = [
       "Trương Mạn Ngọc"
     ],
     "themes": []
+  },
+  {
+    "born": 1950,
+    "died": null,
+    "title": "Lê Thanh Hải",
+    "fullName": "Lê Thanh Hải",
+    "desc": "Nguyên Ủy viên Bộ Chính trị, nguyên Bí thư Thành ủy kiêm Chủ tịch UBND Thành phố Hồ Chí Minh. Ông có thời gian dài lãnh đạo TP.HCM qua các giai đoạn phát triển kinh tế trọng điểm, trước khi bị Bộ Chính trị thi hành kỷ luật cách tất cả chức vụ trong Đảng do các vi phạm nghiêm trọng liên quan đến dự án Khu đô thị mới Thủ Thiêm.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/vi/3/3f/Le_Thanh_Hai_14032013.jpg",
+    "relations": [
+      "Nguyễn Phú Trọng",
+      "Nguyễn Thiện Nhân",
+      "Trương Tấn Sang",
+      "Tất Thành Cang",
+      "Đinh La Thăng"
+    ],
+    "themes": [
+      "VN Modern Communism"
+    ]
   },
   {
     "born": 1951,
@@ -27430,6 +29463,50 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1952,
+    "died": null,
+    "title": "Orhan Pamuk",
+    "fullName": "Orhan Pamuk (Ferit Orhan Pamuk, Nobel Văn học 2006)",
+    "desc": "Đại văn hào người Thổ Nhĩ Kỳ, người đoạt giải Nobel Văn học năm 2006, tác giả của những kiệt tác văn chương kết nối tinh tế giữa phương Đông huyền bí và phương Tây hiện đại. Các tác phẩm nổi tiếng toàn cầu của ông như 'Tên tôi là Đỏ', 'Tuyết', 'Bảo tàng Ngây Thơ' và 'Lâu đài trắng' đã khắc họa sâu sắc xung đột văn hóa, sự hoài niệm lịch sử của thành phố Istanbul và bản sắc mong manh của con người giữa truyền thống Hồi giáo và hiện đại hóa.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Others",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orhan_Pamuk_2009_Shankbone.jpg",
+    "relations": [
+      "Franz Kafka",
+      "Gabriel García Márquez",
+      "Virginia Woolf"
+    ],
+    "themes": [
+      "Giai Nobel"
+    ]
+  },
+  {
+    "born": 1952,
+    "died": null,
+    "title": "Bảo Ninh",
+    "fullName": "Bảo Ninh (Hoàng Ấu Phương)",
+    "desc": "Nhà văn quân đội nổi tiếng, tác giả tiểu thuyết kiệt tác 'Nỗi buồn chiến tranh' (được dịch ra nhiều thứ tiếng và đạt nhiều giải thưởng quốc tế lớn), phản ánh chân thực về số phận con người trong chiến tranh Việt Nam.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Kim Lân",
+      "Nguyễn Huy Thiệp",
+      "Nguyễn Minh Châu"
+    ],
+    "themes": []
+  },
+  {
     "born": 1953,
     "died": 1954,
     "title": "Isabelle Huppert",
@@ -27555,7 +29632,9 @@ const RAW_DATA = [
       "Bạc Hy Lai",
       "Giang Trạch Dân",
       "Hồ Cẩm Đào",
-      "Vương Hỗ Ninh"
+      "Vương Hỗ Ninh",
+      "Vương Kỳ Sơn",
+      "Lệnh Kế Hoạch"
     ],
     "themes": [
       "Chinese Communism"
@@ -27655,6 +29734,31 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ]
+  },
+  {
+    "born": 1953,
+    "died": null,
+    "title": "Nguyễn Thiện Nhân",
+    "fullName": "Nguyễn Thiện Nhân",
+    "desc": "Giáo sư, Tiến sĩ và chính trị gia lỗi lạc, nguyên Ủy viên Bộ Chính trị, Bí thư Thành ủy Thành phố Hồ Chí Minh, Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và Phó Thủ tướng Chính phủ kiêm Bộ trưởng Bộ Giáo dục và Đào tạo. Ông nổi tiếng với phong trào cải cách giáo dục \"Nói không với tiêu cực trong thi cử và bệnh thành tích\".",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mr._Nguyen_Thien_Nhan.jpg",
+    "relations": [
+      "Lê Thanh Hải",
+      "Nguyễn Phú Trọng",
+      "Nguyễn Sinh Hùng",
+      "Nguyễn Xuân Phúc",
+      "Đinh La Thăng"
+    ],
+    "themes": [
+      "VN Modern Communism"
     ]
   },
   {
@@ -27883,6 +29987,53 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1954,
+    "died": null,
+    "title": "Hàn Chính",
+    "fullName": "Hàn Chính (Han Zheng, 韩正)",
+    "desc": "Chính trị gia cấp cao của Trung Quốc, đương kim Phó Chủ tịch nước CHND Trung Hoa, nguyên Ủy viên Thường vụ Bộ Chính trị và nguyên Phó Thủ tướng Thường trực Quốc vụ viện. Ông có gần 40 năm công tác và tạo dựng dấu ấn sâu đậm tại trung tâm kinh tế Thượng Hải, từng đảm nhiệm các chức vụ Thị trưởng và Bí thư Thành ủy Thượng Hải trước khi chuyển giao lên cơ quan lãnh đạo cao nhất tại trung ương.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Han_Zheng_(55309839831)_(cropped).jpg",
+    "relations": [
+      "Giang Trạch Dân",
+      "Quách Thanh Côn",
+      "Tập Cận Bình",
+      "Vương Kỳ Sơn"
+    ],
+    "themes": [
+      "Chinese Communism"
+    ]
+  },
+  {
+    "born": 1954,
+    "died": null,
+    "title": "Quách Thanh Côn",
+    "fullName": "Quách Thanh Côn (Guo Shengkun, 郭声琨)",
+    "desc": "Chính trị gia kỳ cựu của Trung Quốc, nguyên Ủy viên Bộ Chính trị, nguyên Bí thư Ủy ban Chính trị Pháp luật Trung ương và nguyên Bộ trưởng Bộ Công an nước CHND Trung Hoa. Xuất thân từ ngành công nghiệp luyện kim và nhôm, ông từng lãnh đạo tỉnh Quảng Tây trước khi trở thành người đứng đầu toàn bộ khối cơ quan tư pháp, công an, kiểm sát và an ninh quốc gia của Trung Quốc giai đoạn 2017–2022.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guo_Shengkun_2015.jpg",
+    "relations": [
+      "Hàn Chính",
+      "Tập Cận Bình",
+      "Vương Kỳ Sơn"
+    ],
+    "themes": [
+      "Chinese Communism"
+    ]
+  },
+  {
     "born": 1955,
     "died": 1956,
     "title": "Béla Tarr",
@@ -27965,6 +30116,7 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/MoYan_Hamburg_2008.jpg",
     "relations": [
       "Bắc Đảo",
+      "Diêm Liên Khoa",
       "Hân Nhiên",
       "Kim Dung",
       "László Krasznahorkai",
@@ -28128,7 +30280,9 @@ const RAW_DATA = [
     "relations": [
       "Hầu Hiếu Hiền",
       "Sally Potter",
-      "Spike Jonze"
+      "Spike Jonze",
+      "Cristian Mungiu",
+      "Gaspar Noé"
     ],
     "themes": []
   },
@@ -28173,6 +30327,52 @@ const RAW_DATA = [
       "Trần Thủy Biển"
     ],
     "themes": []
+  },
+  {
+    "born": 1956,
+    "died": null,
+    "title": "Michel Houellebecq",
+    "fullName": "Michel Houellebecq (Michel Thomas, Prix Goncourt 2010)",
+    "desc": "Nhà văn, nhà thơ và nhà phê bình văn hóa đương đại nổi tiếng hàng đầu của nước Pháp, người đoạt giải thưởng văn học danh giá Prix Goncourt năm 2010. Văn phong của ông mang tính khiêu khích, sắc lạnh và châm biếm sâu cay, phản ánh nỗi cô đơn, sự suy tàn đạo đức và khủng hoảng hiện sinh của con người phương Tây thời hậu hiện đại qua các kiệt tác gây chấn động văn đàn quốc tế như 'Mở rộng phạm vi đấu tranh', 'Các hạt cơ bản', 'Bản đồ và lãnh thổ' và 'Hàng phục'.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "French",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michel_Houellebecq_no_crop.jpg",
+    "relations": [
+      "Albert Camus",
+      "Jean-Paul Sartre",
+      "Milan Kundera"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1956,
+    "died": 2026,
+    "title": "Lệnh Kế Hoạch",
+    "fullName": "Lệnh Kế Hoạch (Ling Jihua, 令计划)",
+    "desc": "Chính trị gia Trung Quốc, từng giữ chức Chánh Văn phòng Trung ương Đảng Cộng sản Trung Quốc kiêm Trưởng Ban Dân vận Trung ương dưới thời Tổng Bí thư Hồ Cẩm Đào. Lệnh Kế Hoạch từng được xem là nhân vật đầy quyền lực trong hàng ngũ lãnh đạo Trung Quốc. Tuy nhiên, năm 2014, ông bị điều tra trong chiến dịch 'đả hổ diệt ruồi' do Tập Cận Bình khởi xướng và sau đó bị tuyên án tù chung thân năm 2016 vì các tội danh nhận hối lộ, lạm dụng chức vụ và chiếm đoạt bí mật nhà nước.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Criminal"
+    ],
+    "subThemes": [
+      "Chinese Communism"
+    ],
+    "nationality": "Chinese",
+    "relations": [
+      "Hồ Cẩm Đào",
+      "Tập Cận Bình",
+      "Bạc Hy Lai",
+      "Chu Vĩnh Khang"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ling_Jihua_in_2009.jpg"
   },
   {
     "born": 1957,
@@ -28284,7 +30484,8 @@ const RAW_DATA = [
       "Lê Minh Hưng",
       "Nguyễn Phú Trọng",
       "Nguyễn Văn Linh",
-      "Nguyễn Xuân Phúc"
+      "Nguyễn Xuân Phúc",
+      "Vương Đình Huệ"
     ],
     "themes": [
       "VN Modern Communism"
@@ -28354,6 +30555,55 @@ const RAW_DATA = [
       "Éric-Emmanuel Schmitt"
     ],
     "themes": []
+  },
+  {
+    "born": 1957,
+    "died": null,
+    "title": "Vương Đình Huệ",
+    "fullName": "Vương Đình Huệ (Giáo sư, Tiến sĩ, Chủ tịch Quốc hội)",
+    "desc": "Giáo sư, Tiến sĩ Kinh tế và chính trị gia cao cấp của Việt Nam, nguyên Ủy viên Bộ Chính trị, Chủ tịch Quốc hội nước CHXHCN Việt Nam khóa XIV, XV và nguyên Bí thư Thành ủy Hà Nội, Phó Thủ tướng Chính phủ, Trưởng Ban Kinh tế Trung ương, Bộ trưởng Bộ Tài chính, Tổng Kiểm toán Nhà nước. Với bề dày chuyên môn sâu sắc trong lĩnh vực tài chính - ngân sách, ông có nhiều đóng góp lớn trong việc hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa, cơ cấu lại nền kinh tế và đổi mới hoạt động lập pháp, giám sát tối cao của Quốc hội trước khi được Trung ương Đảng đồng ý cho thôi giữ các chức vụ lãnh đạo vào tháng 4 năm 2024.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C6%B0%C6%A1ng_%C4%90%C3%ACnh_Hu%E1%BB%87_20230911.jpg",
+    "relations": [
+      "Nguyễn Phú Trọng",
+      "Nguyễn Thị Kim Ngân",
+      "Nguyễn Xuân Phúc",
+      "Phạm Minh Chính",
+      "Tô Lâm",
+      "Võ Văn Thưởng"
+    ],
+    "themes": [
+      "VN Modern Communism"
+    ]
+  },
+  {
+    "born": 1957,
+    "died": null,
+    "title": "Nguyễn Hưng Quốc",
+    "fullName": "Nguyễn Hưng Quốc (Nguyễn Ngọc Tuấn)",
+    "desc": "Nhà phê bình văn học, nhà nghiên cứu văn hóa và bình luận chính trị nổi tiếng người Việt định cư tại Úc. Ông là cây bút sắc sảo đóng góp cho nhiều diễn đàn văn học và chính trị ngoài nước, đặc biệt với góc nhìn phê bình độc lập.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Huy Đức",
+      "Phan Khôi",
+      "Thích Tuệ Sỹ"
+    ],
+    "themes": [
+      "Bat dong chinh kien VN"
+    ]
   },
   {
     "born": 1958,
@@ -28447,6 +30697,70 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1958,
+    "died": null,
+    "title": "Diêm Liên Khoa",
+    "fullName": "Diêm Liên Khoa (Yan Lianke, 阎连科, Franz Kafka Prize 2014)",
+    "desc": "Nhà văn đương đại lỗi lạc của Trung Quốc, một trong những đại diện tiêu biểu của chủ nghĩa hiện thực huyền ảo và châm biếm xã hội. Ông từng đoạt giải thưởng văn học danh giá Franz Kafka năm 2014 và hai lần lọt vào danh sách chung khảo giải Man Booker International. Các tác phẩm kinh điển của ông như 'Người tình phu nhân sư trưởng', 'Đinh trang mộng', 'Kiên ngạnh như thủy' và 'Phong nhã tụng' dũng cảm đào sâu vào những bi kịch lịch sử, sự tha hóa đạo đức và thân phận con người dưới góc nhìn ẩn dụ đầy táo bạo.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Chinese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yan_Lianke%2C_2024_%28cropped%29.jpg",
+    "relations": [
+      "Kim Dung",
+      "Lỗ Tấn",
+      "Mạc Ngôn"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1958,
+    "died": null,
+    "title": "Trần Đăng Khoa",
+    "fullName": "Trần Đăng Khoa",
+    "desc": "'Thần đồng thơ' nổi tiếng của Việt Nam từ thuở nhỏ, tác giả tập thơ thiếu nhi kinh điển 'Góc sân và khoảng trời'. Sau này ông trở thành nhà thơ, nhà báo quân đội và nhà phê bình văn học sắc sảo.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nguyễn Siêu",
+      "Tố Hữu",
+      "Xuân Quỳnh"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1958,
+    "died": null,
+    "title": "Hứa Gia Ấn",
+    "fullName": "Hứa Gia Ấn (Hui Ka Yan / Xu Jiayin)",
+    "desc": "Tỷ phú người Trung Quốc, người sáng lập và cựu chủ tịch tập đoàn bất động sản lớn thứ hai Trung Quốc Evergrande Group. Tập đoàn này sau đó lâm vào khủng hoảng nợ nghiêm trọng, gây ảnh hưởng lớn đến nền kinh tế Trung Quốc.",
+    "color": "#ff9f1c",
+    "position": "bottom",
+    "primary_tag": "Business",
+    "tags": [
+      "Business"
+    ],
+    "nationality": "Chinese",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Xu_Jiayin_in_Aug%2C_2026.jpg",
+    "relations": [
+      "Bạc Hy Lai",
+      "Jack Ma",
+      "Lôi Quân",
+      "Trương Nhất Minh"
+    ],
+    "themes": []
+  },
+  {
     "born": 1959,
     "died": 1960,
     "title": "Nuri Bilge Ceylan",
@@ -28491,8 +30805,8 @@ const RAW_DATA = [
   {
     "born": 1959,
     "died": 2026,
-    "title": "Han Byung-chul",
-    "fullName": "Han Byung-chul",
+    "title": "Byung-Chul Han",
+    "fullName": "Byung-Chul Han (Han Byung-chul, 한병철, The Burnout Society)",
     "desc": "Triết gia và nhà lý luận văn hóa đương đại kiệt xuất người Đức gốc Hàn Quốc. Ông nổi tiếng toàn cầu với những chẩn đoán triết học sắc sảo về một 'xã hội mỏi mệt' (Burnout Society) và 'xã hội minh bạch', bóc trần những áp lực vô hình của chủ nghĩa tư bản tân tự do đang bóc lột và làm suy kiệt nội tâm của con người hiện đại.",
     "color": "#8b5cf6",
     "position": "bottom",
@@ -28501,7 +30815,7 @@ const RAW_DATA = [
       "Philosophy"
     ],
     "nationality": "Korean",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/2015_Byung-Chul_Han_%283x4_cropped%29.jpg/500px-2015_Byung-Chul_Han_%283x4_cropped%29.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2015_Byung-Chul_Han_(3x4_cropped).jpg",
     "themes": [
       "Psychoanalysis"
     ],
@@ -28579,6 +30893,27 @@ const RAW_DATA = [
     "themes": [
       "Feminism Movement"
     ]
+  },
+  {
+    "born": 1959,
+    "died": 1960,
+    "title": "Amy Yamada",
+    "fullName": "Amy Yamada (Yamada Eimi, 山田 詠美)",
+    "desc": "Nữ nhà văn nổi tiếng người Nhật Bản, nổi bật với các tác phẩm khai thác táo bạo về tình dục, tình cảm chủng tộc và tâm lý giới trẻ đô thị. Bà từng giành nhiều giải thưởng văn học danh giá của Nhật như giải Naoki, giải Tanizaki.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Japanese",
+    "image": "",
+    "relations": [
+      "Kawabata Yasunari",
+      "Tàn Tuyết",
+      "Yukio Mishima"
+    ],
+    "themes": []
   },
   {
     "born": 1960,
@@ -28708,6 +31043,7 @@ const RAW_DATA = [
     "relations": [
       "Anna Politkovskaya",
       "Lê Minh Hưng",
+      "Lê Thanh Hải",
       "Năm Cam",
       "Phan Văn Giang"
     ],
@@ -28822,6 +31158,7 @@ const RAW_DATA = [
     "relations": [
       "Al Gore",
       "Anwar Al-Sadad",
+      "Bashar al-Assad",
       "Joe Biden",
       "Woodrow Wilson"
     ],
@@ -29022,7 +31359,8 @@ const RAW_DATA = [
     "relations": [
       "David Beckham",
       "Son Heung-min",
-      "Todd Boehly"
+      "Todd Boehly",
+      "Harry Kane"
     ],
     "themes": [
       "Football"
@@ -29370,6 +31708,51 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1963,
+    "died": 1964,
+    "title": "Vũ Đức Đam",
+    "fullName": "Vũ Đức Đam",
+    "desc": "Chính trị gia Việt Nam, nguyên Ủy viên Trung ương Đảng, Phó Thủ tướng Chính phủ. Ông được người dân ghi nhận rộng rãi qua nỗ lực chỉ đạo quyết liệt công tác phòng chống đại dịch COVID-19, phát triển khoa học công nghệ, giáo dục và chấn hưng văn hóa nước nhà.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Lê Hải An",
+      "Nguyễn Thị Kim Tiến",
+      "Trương Hòa Bình",
+      "Trần Thanh Mẫn"
+    ],
+    "themes": [
+      "VN Modern Communism"
+    ]
+  },
+  {
+    "born": 1963,
+    "died": null,
+    "title": "Gaspar Noé",
+    "fullName": "Gaspar Noé",
+    "desc": "Gaspar Noé (sinh năm 1963) là nhà đạo diễn và biên kịch điện ảnh nổi tiếng người Pháp gốc Argentina. Ông được biết đến với phong cách điện ảnh khiêu khích, táo bạo và thị giác cực mạnh qua các tác phẩm gây tiếng vang như 'Irreversible' và 'Enter the Void'.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "French",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Gaspar_No%C3%A9_(2021).jpg",
+    "relations": [
+      "Cristian Mungiu",
+      "Lars von Trier",
+      "Wim Wenders"
+    ],
+    "themes": []
+  },
+  {
     "born": 1964,
     "died": 1965,
     "title": "Jack Ma",
@@ -29456,6 +31839,27 @@ const RAW_DATA = [
       "Elon Musk",
       "Neil Armstrong",
       "Phạm Nhật Vượng"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1964,
+    "died": null,
+    "title": "Lee Jae-myung",
+    "fullName": "Lee Jae-myung (이재명, Lãnh đạo Đảng Dân chủ Hàn Quốc)",
+    "desc": "Chính trị gia và luật sư nhân quyền nổi tiếng của Hàn Quốc, đương kim lãnh đạo Đảng Dân chủ Hàn Quốc (DPK), nguyên Thống đốc tỉnh Gyeonggi và nguyên Thị trưởng thành phố Seongnam. Xuất thân từ tầng lớp lao động nghèo khó và từng là công nhân nhà máy thời niên thiếu, ông vươn lên trở thành một trong những gương mặt chính trị có tầm ảnh hưởng lớn nhất trên chính trường Hàn Quốc hiện đại với các chính sách dân sinh tiến bộ, ủng hộ thu nhập cơ bản phổ quát và cải cách phúc lợi xã hội mạnh mẽ.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "South Korean",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Lee_Jae_Myung_20260306.jpg",
+    "relations": [
+      "Kim Dae-jung",
+      "Moon Jae-in",
+      "Roh Moo-hyun"
     ],
     "themes": []
   },
@@ -29595,6 +31999,28 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1965,
+    "died": null,
+    "title": "Bashar al-Assad",
+    "fullName": "Bashar Hafez al-Assad",
+    "desc": "Bashar al-Assad (sinh năm 1965) là Tổng thống đương nhiệm của Syria từ năm 2000. Từng học chuyên ngành nhãn khoa tại London, ông trở về kế vị cha mình và lãnh đạo đất nước trải qua cuộc nội chiến khốc liệt kéo dài từ năm 2011 đến nay.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Medical"
+    ],
+    "nationality": "Syrian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bashar_al-Assad_%28cropped%29.jpg",
+    "relations": [
+      "Barack Obama",
+      "Muammar Gaddafi",
+      "Saddam Hussein"
+    ],
+    "themes": []
+  },
+  {
     "born": 1966,
     "died": 2026,
     "title": "Nemesio Oseguera Cervantes",
@@ -29658,6 +32084,7 @@ const RAW_DATA = [
       "Diddy",
       "Lê Thanh Nghị",
       "Osama bin Laden",
+      "Trần Dụ Châu",
       "Xuân Thủy"
     ],
     "themes": [
@@ -29800,6 +32227,30 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1967,
+    "died": null,
+    "title": "Noel Gallagher",
+    "fullName": "Noel Gallagher (Noel Thomas David Gallagher, Oasis)",
+    "desc": "Noel Gallagher (sinh năm 1967) là nhạc sĩ, ca sĩ kiêm nghệ sĩ guitar người Anh, cựu thủ lĩnh và là người sáng tác chính của ban nhạc rock Oasis. Ông là tác giả của những ca khúc bất hủ như \"Wonderwall\" và \"Don't Look Back in Anger\", định hình âm nhạc thế kỷ 20.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment",
+      "Art"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Noel_Gallagher_2019.jpg",
+    "relations": [
+      "Liam Gallagher",
+      "Paul McCartney",
+      "Thom Yorke"
+    ],
+    "themes": [
+      "Rocker"
+    ]
+  },
+  {
     "born": 1968,
     "died": 2026,
     "title": "Thom Yorke",
@@ -29817,7 +32268,9 @@ const RAW_DATA = [
     "relations": [
       "Chester Bennington",
       "Ringo Starr",
-      "Trần Lập"
+      "Trần Lập",
+      "Liam Gallagher",
+      "Noel Gallagher"
     ],
     "themes": [
       "Rocker"
@@ -29845,6 +32298,27 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Phamnhatvuong2024.jpg/500px-Phamnhatvuong2024.jpg"
   },
   {
+    "born": 1968,
+    "died": null,
+    "title": "Cristian Mungiu",
+    "fullName": "Cristian Mungiu",
+    "desc": "Cristian Mungiu (sinh năm 1968) là nhà đạo diễn, biên kịch điện ảnh vĩ đại người Romania. Ông là nhân vật tiên phong của làn sóng mới điện ảnh Romania, từng giành giải Cành cọ Vàng tại Liên hoan phim Cannes 2007 với kiệt tác '4 tháng, 3 tuần và 2 ngày'.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "European",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Cristian_Mungiu_Cannes_2012.jpg",
+    "relations": [
+      "Gaspar Noé",
+      "Lars von Trier",
+      "Bong Joon-ho"
+    ],
+    "themes": []
+  },
+  {
     "born": 1969,
     "died": 1970,
     "title": "Bong Joon-ho",
@@ -29863,7 +32337,8 @@ const RAW_DATA = [
       "Charlie Chaplin",
       "Kim Ki-duk",
       "Kim Min-hee",
-      "Nawapol Thamrongrattanarit"
+      "Nawapol Thamrongrattanarit",
+      "Cristian Mungiu"
     ],
     "themes": []
   },
@@ -29915,7 +32390,7 @@ const RAW_DATA = [
     "born": 1969,
     "died": 1970,
     "title": "Michael Schumacher",
-    "desc": "Tay đua Công thức 1 người Đức được coi là một trong những tay đua vĩ đại nhất trong lịch sử, nổi tiếng về kỹ thuật thành thạo, tính nhất quán và lập kỷ lục.",
+    "desc": "Huyền thoại đua xe Công thức 1 (F1) người Đức, giành 7 chức vô địch thế giới F1 (1994, 1995 với Benetton; 2000–2004 liên tiếp cùng Scuderia Ferrari) – kỷ lục vô tiền khoáng hậu đưa Ferrari trở lại thời kỳ hoàng kim rực rỡ. Với 91 chiến thắng chặng Grand Prix và phong cách lái xe quyết liệt, chính xác tuyệt đối ngay cả trong điều kiện mưa bão (được mệnh danh 'Regenkönig' - Vua đường mưa), ông được tôn vinh là một trong những tay đua kiệt xuất nhất lịch sử thể thao tốc độ.",
     "color": "#f46036",
     "position": "bottom",
     "primary_tag": "Sport",
@@ -29924,7 +32399,7 @@ const RAW_DATA = [
     ],
     "nationality": "German",
     "fullName": "Michael Schumacher",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/A%C3%A9cio_Neves%2C_Michael_Schumacher_e_Didi_%28Cropped%29.jpg/500px-A%C3%A9cio_Neves%2C_Michael_Schumacher_e_Didi_%28Cropped%29.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Schumacher%2C_September_2005.jpg",
     "relations": [
       "Jari Litmanen",
       "José Mourinho",
@@ -30037,6 +32512,7 @@ const RAW_DATA = [
     "relations": [
       "John McEnroe",
       "Serena Williams",
+      "Suzanne Lenglen",
       "Venus Williams"
     ]
   },
@@ -30085,6 +32561,28 @@ const RAW_DATA = [
       "Ryusuke Hamaguchi",
       "Sofia Coppola"
     ]
+  },
+  {
+    "born": 1969,
+    "died": 1970,
+    "title": "Matthew McConaughey",
+    "fullName": "Matthew David McConaughey",
+    "desc": "Nam diễn viên và nhà sản xuất phim người Mỹ giành giải Oscar. Ông nổi danh qua các vai diễn xuất sắc trong các bộ phim như 'Dallas Buyers Club', 'Interstellar', 'True Detective', nổi tiếng với phong thái lôi cuốn và triết lý sống tự do.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment",
+      "Art"
+    ],
+    "nationality": "American",
+    "image": "",
+    "relations": [
+      "Christopher Nolan",
+      "Leonardo DiCaprio",
+      "Trương Minh Quý"
+    ],
+    "themes": []
   },
   {
     "born": 1970,
@@ -30218,6 +32716,31 @@ const RAW_DATA = [
       "Tô Lâm",
       "Đinh La Thăng",
       "Đỗ Văn Chiến"
+    ],
+    "themes": [
+      "VN Modern Communism"
+    ]
+  },
+  {
+    "born": 1970,
+    "died": null,
+    "title": "Võ Văn Thưởng",
+    "fullName": "Võ Văn Thưởng",
+    "desc": "Chính trị gia Việt Nam, nguyên Ủy viên Bộ Chính trị, Thường trực Ban Bí thư và là Chủ tịch nước trẻ nhất trong lịch sử Việt Nam hiện đại khi nhậm chức ở tuổi 53 (tháng 3/2023). Ông từng có quá trình công tác nổi bật từ phong trào Đoàn thanh niên, Bí thư Tỉnh ủy Quảng Ngãi và Trưởng Ban Tuyên giáo Trung ương trước khi xin thôi giữ các chức vụ lãnh đạo vào tháng 3/2024.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/V%C3%B5_V%C4%83n_Th%C6%B0%E1%BB%9Fng_%282023%29_%28cropped%29.jpg/500px-V%C3%B5_V%C4%83n_Th%C6%B0%E1%BB%9Fng_%282023%29_%28cropped%29.jpg",
+    "relations": [
+      "Nguyễn Phú Trọng",
+      "Nguyễn Xuân Phúc",
+      "Phạm Minh Chính",
+      "Tô Lâm",
+      "Tất Thành Cang"
     ],
     "themes": [
       "VN Modern Communism"
@@ -30424,6 +32947,55 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1971,
+    "died": null,
+    "title": "Tất Thành Cang",
+    "fullName": "Tất Thành Cang",
+    "desc": "Cựu chính khách người Việt, nguyên Ủy viên Trung ương Đảng, Phó Bí thư Thường trực Thành ủy Thành phố Hồ Chí Minh. Từng là cán bộ Đoàn tiêu biểu và lãnh đạo trẻ triển vọng, ông sau đó bị cách chức và kết án tù do các sai phạm nghiêm trọng trong việc chuyển nhượng đất công và quản lý tài sản nhà nước tại TP.HCM.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Criminal"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Lê Thanh Hải",
+      "Nguyễn Thiện Nhân",
+      "Võ Văn Thưởng",
+      "Đinh La Thăng"
+    ],
+    "themes": [
+      "VN Modern Communism"
+    ]
+  },
+  {
+    "born": 1971,
+    "died": 2019,
+    "title": "Lê Hải An",
+    "fullName": "Lê Hải An",
+    "desc": "Phó Giáo sư, Tiến sĩ và nhà quản lý giáo dục Việt Nam, nguyên Thứ trưởng Bộ Giáo dục và Đào tạo kiêm Hiệu trưởng Trường Đại học Mỏ - Địa chất. Ông được đồng nghiệp và sinh viên kính trọng vì chuyên môn sâu trong lĩnh vực địa chất - dầu khí cùng tâm huyết đổi mới tự chủ đại học, trước khi đột ngột qua đời do tai nạn tại trụ sở Bộ năm 2019.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Science"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nguyễn Thiện Nhân",
+      "Võ Văn Thưởng",
+      "Vũ Đức Đam"
+    ],
+    "themes": [
+      "VN Modern Communism"
+    ]
+  },
+  {
     "born": 1972,
     "died": 1973,
     "title": "Asghar Farhadi",
@@ -30553,6 +33125,51 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ]
+  },
+  {
+    "born": 1972,
+    "died": null,
+    "title": "Nguyễn Ngọc Thuần",
+    "fullName": "Nguyễn Ngọc Thuần",
+    "desc": "Nhà văn, họa sĩ hiện đại nổi tiếng với các tác phẩm văn học thiếu nhi đậm chất thơ, trong sáng và mang triết lý nhẹ nhàng, tiêu biểu nhất là truyện dài đoạt giải thưởng 'Vừa nhắm mắt vừa mở cửa sổ'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nguyễn Ngọc Tư",
+      "Nguyễn Quang Sáng",
+      "Nguyễn Siêu"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1972,
+    "died": null,
+    "title": "Liam Gallagher",
+    "fullName": "Liam Gallagher (William John Paul Gallagher, Oasis)",
+    "desc": "Liam Gallagher (sinh năm 1972) là ca sĩ kiêm nhạc sĩ người Anh, nổi tiếng với vai trò giọng ca chính của ban nhạc rock huyền thoại Oasis. Với giọng hát đặc trưng và cá tính ngổ ngáo, ông là một trong những biểu tượng âm nhạc hàng đầu của kỷ nguyên Britpop thập niên 1990.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment",
+      "Art"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Liam_Gallagher.jpg",
+    "relations": [
+      "Noel Gallagher",
+      "Paul McCartney",
+      "Thom Yorke"
+    ],
+    "themes": [
+      "Rocker"
     ]
   },
   {
@@ -31054,6 +33671,49 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1976,
+    "died": null,
+    "title": "Mieko Kawakami",
+    "fullName": "Mieko Kawakami (Kawakami Mieko, 川上未映子)",
+    "desc": "Nữ nhà văn, nhà thơ và nghệ sĩ xuất sắc của văn học Nhật Bản đương đại. Khởi đầu sự nghiệp với tư cách là nhạc sĩ và blogger, bà nhanh chóng khẳng định tài năng văn chương vượt trội khi đoạt giải thưởng danh giá Akutagawa năm 2008 cho tác phẩm 'Chichi to Ran' (về sau được phát triển thành tiểu thuyết quốc tế nổi tiếng 'Breasts and Eggs'). Tác phẩm của bà gây tiếng vang toàn cầu nhờ lối viết sắc sảo, dũng cảm khám phá những góc khuất tâm lý của người phụ nữ hiện đại, sự tự chủ thân thể, áp lực xã hội và những chấn thương học đường qua các tác phẩm tiêu biểu như 'Heaven' và 'All the Lovers in the Night'. Bà được đại văn hào Haruki Murakami ca ngợi là một trong những cây bút nữ quan trọng nhất của Nhật Bản thế kỷ 21.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Japanese",
+    "image": "",
+    "relations": [
+      "Kawabata Yasunari",
+      "Yoko Ogawa",
+      "Yukio Mishima"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1976,
+    "died": null,
+    "title": "Nguyễn Ngọc Tư",
+    "fullName": "Nguyễn Ngọc Tư",
+    "desc": "Nữ nhà văn Nam Bộ nổi tiếng với giọng văn mộc mạc, thấm đẫm tình đất tình người phương Nam, tác giả của tập truyện ngắn kiệt tác 'Cánh đồng bất tận' gặt hái nhiều giải thưởng lớn trong nước và quốc tế.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Cửu Bả Đao",
+      "Nguyễn Ngọc Thuần",
+      "Nguyễn Quang Sáng",
+      "Thạch Lam"
+    ],
+    "themes": []
+  },
+  {
     "born": 1977,
     "died": 1978,
     "title": "Đặng Hoàng Giang",
@@ -31093,6 +33753,53 @@ const RAW_DATA = [
       "Donald Trump",
       "Lê Minh Hưng",
       "Tô Ân Xô"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1977,
+    "died": null,
+    "title": "Thierry Henry",
+    "fullName": "Thierry Henry",
+    "desc": "Cựu danh thủ bóng đá người Pháp, một trong những tiền đạo vĩ đại nhất lịch sử Ngoại hạng Anh và câu lạc bộ Arsenal. Ông là nhà vô địch World Cup 1998, Euro 2000 cùng tuyển Pháp và giành cú ăn ba lịch sử cùng Barcelona năm 2009.",
+    "color": "#55a630",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "French",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Thierry_Henry_de_l%27Equipe_de_France_de_football_en_2006.jpg/500px-Thierry_Henry_de_l%27Equipe_de_France_de_football_en_2006.jpg",
+    "relations": [
+      "Kylian Mbappé",
+      "Ronaldinho",
+      "Zinedine Zidane",
+      "Xavi Hernandez",
+      "Andres Iniesta"
+    ],
+    "themes": [
+      "Football"
+    ]
+  },
+  {
+    "born": 1977,
+    "died": null,
+    "title": "Tom Brady",
+    "fullName": "Tom Brady (Thomas Edward Patrick Brady Jr.)",
+    "desc": "Huyền thoại bóng bầu dục Mỹ (NFL), được coi là tiền vệ kiến thiết (quarterback) vĩ đại nhất mọi thời đại. Ông đã giành kỷ lục 7 chức vô địch Siêu cúp bóng bầu dục (Super Bowl) trong sự nghiệp lẫy lừng kéo dài hơn hai thập kỷ.",
+    "color": "#55a630",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Tom_Brady_2021.jpg/500px-Tom_Brady_2021.jpg",
+    "relations": [
+      "Kobe Bryant",
+      "LeBron James",
+      "Michael Jordan",
+      "Serena Williams"
     ],
     "themes": []
   },
@@ -31206,6 +33913,28 @@ const RAW_DATA = [
     "themes": [
       "Football"
     ]
+  },
+  {
+    "born": 1978,
+    "died": 1979,
+    "title": "Cửu Bả Đao",
+    "fullName": "Cửu Bả Đao (Kha Cảnh Đằng, Giddens Ko)",
+    "desc": "Nhà văn, nhà biên kịch và đạo diễn người Đài Loan nổi tiếng thế giới với tiểu thuyết tình cảm học trò và bộ phim chuyển thể đình đám 'Cô gái năm ấy chúng ta cùng theo đuổi' (You Are the Apple of My Eye).",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Art"
+    ],
+    "nationality": "Taiwanese",
+    "image": "",
+    "relations": [
+      "Lâm Tâm Như",
+      "Nguyễn Ngọc Tư",
+      "Trương Nghệ Mưu"
+    ],
+    "themes": []
   },
   {
     "born": 1979,
@@ -31455,6 +34184,31 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1980,
+    "died": null,
+    "title": "Xavi Hernandez",
+    "fullName": "Xavi Hernandez (Xavier Hernández Creus)",
+    "desc": "Xavi Hernandez (sinh năm 1980) là cựu cầu thủ và huấn luyện viên bóng đá người Tây Ban Nha. Được coi là một trong những tiền vệ kiến thiết vĩ đại nhất lịch sử, ông là bộ não trong lối chơi tiki-taka huyền thoại của Barcelona và đội tuyển Tây Ban Nha.",
+    "color": "#f46036",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "Spanish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Xavi_Hern%C3%A1ndez_-_002_%28cropped%29.jpg",
+    "relations": [
+      "Andres Iniesta",
+      "Sergio Busquets",
+      "Rodri",
+      "Cristiano Ronaldo",
+      "Thierry Henry"
+    ],
+    "themes": [
+      "Football"
+    ]
+  },
+  {
     "born": 1981,
     "died": 1982,
     "title": "Roger Federer",
@@ -31494,6 +34248,7 @@ const RAW_DATA = [
     "relations": [
       "Andy Murray",
       "Steffi Graf",
+      "Suzanne Lenglen",
       "Tom Brady",
       "Venus Williams"
     ],
@@ -31860,6 +34615,31 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1984,
+    "died": null,
+    "title": "Andres Iniesta",
+    "fullName": "Andres Iniesta (Andrés Iniesta Luján)",
+    "desc": "Andres Iniesta (sinh năm 1984) là cựu cầu thủ bóng đá huyền thoại người Tây Ban Nha. Với kỹ thuật cá nhân điêu luyện và khả năng rê bóng siêu hạng, anh là người hùng ghi bàn quyết định giúp Tây Ban Nha vô địch World Cup 2010 và giành vô số danh hiệu cùng Barcelona.",
+    "color": "#f46036",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "Spanish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Spain_-_Chile_-_10-09-2013_-_Geneva_-_Andres_Iniesta_4.jpg",
+    "relations": [
+      "Xavi Hernandez",
+      "Sergio Busquets",
+      "Rodri",
+      "Cristiano Ronaldo",
+      "Thierry Henry"
+    ],
+    "themes": [
+      "Football"
+    ]
+  },
+  {
     "born": 1985,
     "died": 1986,
     "title": "Cristiano Ronaldo",
@@ -31876,7 +34656,9 @@ const RAW_DATA = [
     "relations": [
       "José Mourinho",
       "Stephen Curry",
-      "Tim Cahill"
+      "Tim Cahill",
+      "Xavi Hernandez",
+      "Andres Iniesta"
     ],
     "themes": [
       "Football"
@@ -32067,7 +34849,7 @@ const RAW_DATA = [
     "died": 1987,
     "title": "Vozinha",
     "fullName": "Josimar José Évora Dias",
-    "desc": "Thủ môn bóng đá chuyên nghiệp người Cape Verde, người gác đền kỳ cựu và biểu tượng của đội tuyển quốc gia nước này với hơn 70 lần ra sân. Anh đã đại diện Cape Verde tham dự nhiều kỳ Cúp bóng đá châu Phi (AFCON) và vòng loại World Cup.",
+    "desc": "Vozinha (Josimar José Évora Dias, sinh năm 1986) là thủ môn bóng đá người Cape Verde. Anh đã tham gia World Cup 2026 và bất ngờ trở thành một hiện tượng, người hùng của giải đấu, giúp anh thu hút hơn 10 triệu lượt theo dõi trên mạng xã hội Instagram.",
     "color": "#55a630",
     "position": "bottom",
     "primary_tag": "Sport",
@@ -32198,7 +34980,8 @@ const RAW_DATA = [
       "Carlos Alcaraz",
       "Lewis Hamilton",
       "Simona Halep",
-      "Stephen Bunting"
+      "Stephen Bunting",
+      "Suzanne Lenglen"
     ],
     "themes": [
       "Tennis"
@@ -32334,6 +35117,30 @@ const RAW_DATA = [
       "Xuân Bắc"
     ],
     "themes": []
+  },
+  {
+    "born": 1988,
+    "died": null,
+    "title": "Sergio Busquets",
+    "fullName": "Sergio Busquets (Sergio Busquets Burgos)",
+    "desc": "Sergio Busquets (sinh năm 1988) là cầu thủ bóng đá chuyên nghiệp người Tây Ban Nha chơi ở vị trí tiền vệ phòng ngự. Anh là trụ cột trong kỷ nguyên vàng của Barcelona và tuyển Tây Ban Nha, nổi tiếng với nhãn quan chiến thuật đỉnh cao và khả năng thoát pressing thượng thừa.",
+    "color": "#f46036",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "Spanish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sergio_Busquets_2018_%28cropped%29.jpg",
+    "relations": [
+      "Xavi Hernandez",
+      "Andres Iniesta",
+      "Rodri",
+      "Santiago Bernabéu"
+    ],
+    "themes": [
+      "Football"
+    ]
   },
   {
     "born": 1989,
@@ -32831,6 +35638,28 @@ const RAW_DATA = [
     ]
   },
   {
+    "born": 1991,
+    "died": null,
+    "title": "Vương Hồng",
+    "fullName": "Vương Hồng (Hong Wang)",
+    "desc": "Vương Hồng (Hong Wang, sinh năm 1991) là nữ nhà toán học kiệt xuất người Trung Quốc. Cô được trao Huy chương Fields danh giá vào năm 2026 nhờ những đóng góp đột phá trong giải tích Fourier, lý thuyết đo hình học và giải quyết giả thuyết Kakeya.",
+    "color": "#00b4d8",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "Chinese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hong_Wang%2C_2025_%28cropped%29.jpg",
+    "relations": [
+      "Dương Chấn Ninh",
+      "Lý Chính Đạo",
+      "Ngô Kiện Hùng",
+      "Srinivasa Ramanujan"
+    ],
+    "themes": []
+  },
+  {
     "born": 1992,
     "died": 1993,
     "title": "Đinh Lập Nhân",
@@ -32872,7 +35701,8 @@ const RAW_DATA = [
     "relations": [
       "Erling Haaland",
       "Kylian Mbappé",
-      "Sadio Mané"
+      "Sadio Mané",
+      "Harry Kane"
     ],
     "themes": [
       "Football"
@@ -32921,6 +35751,29 @@ const RAW_DATA = [
       "Mohamed Salah",
       "Son Heung-min",
       "Vozinha"
+    ],
+    "themes": [
+      "Football"
+    ]
+  },
+  {
+    "born": 1993,
+    "died": null,
+    "title": "Harry Kane",
+    "fullName": "Harry Kane (Harry Edward Kane)",
+    "desc": "Harry Kane (sinh năm 1993) là cầu thủ bóng đá chuyên nghiệp người Anh, tiền đạo cắm xuất sắc và là thủ quân đội tuyển quốc gia Anh. Anh là chân sút vĩ đại nhất lịch sử câu lạc bộ Tottenham Hotspur trước khi chuyển sang khoác áo câu lạc bộ hàng đầu nước Đức Bayern Munich.",
+    "color": "#f46036",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Harry_Kane_2023.jpg",
+    "relations": [
+      "Daniel Levy",
+      "Rodri",
+      "Mohamed Salah"
     ],
     "themes": [
       "Football"
@@ -33252,6 +36105,31 @@ const RAW_DATA = [
       "Stephen Curry"
     ],
     "themes": []
+  },
+  {
+    "born": 1996,
+    "died": null,
+    "title": "Rodri",
+    "fullName": "Rodri (Rodrigo Hernández Cascante)",
+    "desc": "Rodri (Rodrigo Hernández Cascante, sinh năm 1996) là cầu thủ bóng đá chuyên nghiệp người Tây Ban Nha chơi ở vị trí tiền vệ phòng ngự cho Manchester City và đội tuyển quốc gia Tây Ban Nha. Anh được đánh giá là tiền vệ mỏ neo xuất sắc nhất thế giới thế hệ của mình.",
+    "color": "#f46036",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "Spanish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/RODRI_-_SWE_vs_ESP_-_UEFA_EURO_2020_QUALIFIERS_-_2019.10.15_%28cropped%29.jpg",
+    "relations": [
+      "Sergio Busquets",
+      "Xavi Hernandez",
+      "Andres Iniesta",
+      "Erling Haaland",
+      "Harry Kane"
+    ],
+    "themes": [
+      "Football"
+    ]
   },
   {
     "born": 1997,
@@ -33587,7 +36465,8 @@ const RAW_DATA = [
       "Kylian Mbappé",
       "Lamine Yamal",
       "Luka Doncic",
-      "Mohamed Salah"
+      "Mohamed Salah",
+      "Rodri"
     ],
     "themes": [
       "Football"
@@ -33817,7 +36696,7 @@ const RAW_DATA = [
     "born": 2005,
     "died": 2006,
     "title": "IShowSpeed",
-    "desc": "Nhân vật YouTube và người truyền phát trực tuyến người Mỹ nổi tiếng với các chương trình phát sóng trực tiếp năng lượng cao, bình luận trò chơi và các thử thách lan truyền trên internet.",
+    "desc": "Tên thật Darren Jason Watkins Jr., streamer, YouTuber và rapper người Mỹ, trở thành một hiện tượng văn hóa internet toàn cầu từ đầu những năm 2020. Nổi tiếng với phong cách livestream tràn đầy năng lượng bùng nổ, biểu cảm cuồng nhiệt, hành vi bộc phát hài hước và niềm đam mê mãnh liệt dành cho bóng đá cùng thần tượng Cristiano Ronaldo. Sự bứt phá của Speed trên nền tảng số với hàng chục triệu người theo dõi cùng những chuyến du đấu thực tế rầm rộ khắp châu Á, châu Âu và Nam Mỹ đã biến anh thành biểu tượng sáng tạo nội dung tiêu biểu nhất cho thế hệ Gen Z.",
     "color": "#ff006e",
     "position": "bottom",
     "primary_tag": "Entertainment",
@@ -33826,7 +36705,7 @@ const RAW_DATA = [
     ],
     "nationality": "American",
     "fullName": "IShowSpeed (Darren Jason Watkins Jr., Speed, YouTuber)",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg/500px-IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/IShowSpeed_at_Chinatown_(Portrait)_04.jpg",
     "relations": [
       "Erich Fromm",
       "Phạm Tuân",
@@ -33945,1156 +36824,6 @@ const RAW_DATA = [
       "Giuseppe Peano",
       "Johannes Kepler",
       "Karen Horney"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1952,
-    "died": null,
-    "title": "Bảo Ninh",
-    "fullName": "Bảo Ninh (Hoàng Ấu Phương)",
-    "desc": "Nhà văn quân đội nổi tiếng, tác giả tiểu thuyết kiệt tác 'Nỗi buồn chiến tranh' (được dịch ra nhiều thứ tiếng và đạt nhiều giải thưởng quốc tế lớn), phản ánh chân thực về số phận con người trong chiến tranh Việt Nam.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Kim Lân",
-      "Nguyễn Huy Thiệp",
-      "Nguyễn Minh Châu"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1909,
-    "died": 1982,
-    "title": "Hoài Thanh",
-    "fullName": "Hoài Thanh (Nguyễn Đức Nguyên)",
-    "desc": "Nhà phê bình văn học lỗi lạc của Việt Nam thế kỷ 20, nổi tiếng nhất với cuốn thi thoại kinh điển 'Thi nhân Việt Nam' (đồng tác giả với Hoài Chân), đặt nền móng và định danh cho phong trào Thơ Mới.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Cao Xuân Hạo",
-      "Chế Lan Viên",
-      "Huy Cận",
-      "Tố Hữu",
-      "Xuân Diệu"
-    ],
-    "themes": [
-      "Tho Moi"
-    ]
-  },
-  {
-    "born": 1920,
-    "died": 2007,
-    "title": "Kim Lân",
-    "fullName": "Kim Lân (Nguyễn Văn Tài)",
-    "desc": "Nhà văn chuyên viết truyện ngắn xuất sắc về làng quê và người nông dân Việt Nam trước và sau Cách mạng tháng Tám, với các tác phẩm tiêu biểu như 'Vợ nhặt', 'Làng'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Bảo Ninh",
-      "Nam Cao",
-      "Tô Hoài",
-      "Vũ Tú Nam"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1948,
-    "died": 1988,
-    "title": "Lưu Quang Vũ",
-    "fullName": "Lưu Quang Vũ",
-    "desc": "Nhà viết kịch lỗi lạc nhất của sân khấu kịch nghệ Việt Nam thời kỳ đổi mới, tác giả của hàng loạt vở kịch nổi tiếng đầy tính thời sự và tính nhân văn như 'Hồn Trương Ba, da hàng thịt', 'Tôi và chúng ta'. Ông cũng là một nhà thơ tài hoa và là chồng của nhà thơ Xuân Quỳnh.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "https://upload.wikimedia.org/wikipedia/vi/9/9c/Luu_Quang_Vu.jpg",
-    "relations": [
-      "Hồ Ngọc Đại",
-      "Ma Văn Kháng",
-      "Tố Hữu",
-      "Xuân Quỳnh"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1936,
-    "died": null,
-    "title": "Ma Văn Kháng",
-    "fullName": "Ma Văn Kháng (Đinh Trọng Đoàn)",
-    "desc": "Nhà văn hiện đại gạo cội của văn học Việt Nam nửa cuối thế kỷ 20, nổi tiếng với các tiểu thuyết và truyện ngắn về đời sống xã hội miền núi phía Bắc và đô thị thời kỳ đổi mới như 'Mưa mùa hạ', 'Côi cút giữa cảnh đời'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Lưu Quang Vũ",
-      "Nguyễn Huy Thiệp",
-      "Nguyễn Minh Châu"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1915,
-    "died": 1951,
-    "title": "Nam Cao",
-    "fullName": "Nam Cao (Trần Hữu Tri)",
-    "desc": "Nhà văn hiện thực phê phán kiệt xuất của văn học Việt Nam trước năm 1945, tác giả truyện ngắn 'Chí Phèo' và tiểu thuyết 'Sống mòn'. Tác phẩm của ông đi sâu khám phá bi kịch tinh thần và phẩm giá của người nông dân cùng trí thức nghèo.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Portrait_of_Nam_Cao.jpg",
-    "relations": [
-      "Kim Lân",
-      "Nguyễn Huy Tưởng",
-      "Ngô Tất Tố",
-      "Tô Hoài"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1893,
-    "died": 1954,
-    "title": "Ngô Tất Tố",
-    "fullName": "Ngô Tất Tố",
-    "desc": "Nhà văn, nhà báo hiện thực xuất sắc trước Cách mạng tháng Tám, tác giả tiểu thuyết 'Tắt đèn' với nhân vật chị Dậu biểu tượng cho số phận đau khổ của người nông dân Việt Nam dưới chế độ thực dân phong kiến.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Portrait_of_writer_Ng%C3%B4_T%E1%BA%A5t_T%E1%BB%91.jpg",
-    "relations": [
-      "Nam Cao",
-      "Nguyễn Khải",
-      "Nhất Linh"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1930,
-    "died": 2008,
-    "title": "Nguyễn Khải",
-    "fullName": "Nguyễn Khải (Nguyễn Mạnh Khải)",
-    "desc": "Nhà văn quân đội nổi tiếng với tư duy sắc sảo, tác giả tiêu biểu của văn học cách mạng và thời kỳ đầu đổi mới, nổi tiếng với các tiểu thuyết 'Xung đột', 'Gặp gỡ cuối năm' và tập truyện ngắn 'Một người Hà Nội'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Nguyễn Minh Châu",
-      "Ngô Tất Tố",
-      "Tô Hoài"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1930,
-    "died": 1989,
-    "title": "Nguyễn Minh Châu",
-    "fullName": "Nguyễn Minh Châu",
-    "desc": "Nhà văn mở đường, 'người tiền trạm tinh anh và tài năng nhất' của văn học Việt Nam thời kỳ Đổi mới. Tác phẩm của ông chuyển dịch sâu sắc từ đề tài chiến tranh sang thế sự và triết lý nhân sinh như 'Bến quê', 'Chiếc thuyền ngoài xa'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Bảo Ninh",
-      "Ma Văn Kháng",
-      "Nguyễn Khải"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1972,
-    "died": null,
-    "title": "Nguyễn Ngọc Thuần",
-    "fullName": "Nguyễn Ngọc Thuần",
-    "desc": "Nhà văn, họa sĩ hiện đại nổi tiếng với các tác phẩm văn học thiếu nhi đậm chất thơ, trong sáng và mang triết lý nhẹ nhàng, tiêu biểu nhất là truyện dài đoạt giải thưởng 'Vừa nhắm mắt vừa mở cửa sổ'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Nguyễn Ngọc Tư",
-      "Nguyễn Quang Sáng",
-      "Nguyễn Siêu"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1976,
-    "died": null,
-    "title": "Nguyễn Ngọc Tư",
-    "fullName": "Nguyễn Ngọc Tư",
-    "desc": "Nữ nhà văn Nam Bộ nổi tiếng với giọng văn mộc mạc, thấm đẫm tình đất tình người phương Nam, tác giả của tập truyện ngắn kiệt tác 'Cánh đồng bất tận' gặt hái nhiều giải thưởng lớn trong nước và quốc tế.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Cửu Bả Đao",
-      "Nguyễn Ngọc Thuần",
-      "Nguyễn Quang Sáng",
-      "Thạch Lam"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1932,
-    "died": 2014,
-    "title": "Nguyễn Quang Sáng",
-    "fullName": "Nguyễn Quang Sáng (Nguyễn Sáng)",
-    "desc": "Nhà văn, nhà biên kịch nổi tiếng quê An Giang, chuyên viết về cuộc chiến đấu gian khổ và tình nghĩa của con người Nam Bộ qua các tác phẩm tiêu biểu như truyện ngắn 'Chiếc lược ngà' và kịch bản phim 'Cánh đồng hoang'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Nguyễn Ngọc Thuần",
-      "Nguyễn Ngọc Tư",
-      "Trịnh Công Sơn"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1910,
-    "died": 1942,
-    "title": "Thạch Lam",
-    "fullName": "Thạch Lam (Nguyễn Tường Vinh)",
-    "desc": "Nhà văn lãng mạn xuất sắc, thành viên cốt cán của nhóm Tự Lực Văn Đoàn. Văn phong của ông trong trẻo, giàu chất thơ và thấm đượm tình người, tập trung vào số phận con người nghèo khổ qua các tác phẩm tiêu biểu như 'Hai đứa trẻ', 'Gió lạnh đầu mùa' và bút ký 'Hà Nội băm sáu phố phường'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Portrait_of_writer_Th%E1%BA%A1ch_Lam.jpg",
-    "relations": [
-      "Nguyễn Ngọc Tư",
-      "Thế Lữ",
-      "Xuân Diệu"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1920,
-    "died": 2014,
-    "title": "Tô Hoài",
-    "fullName": "Tô Hoài (Nguyễn Sen)",
-    "desc": "Cây đại thụ của văn học hiện đại Việt Nam với số lượng tác phẩm khổng lồ, tác giả của truyện dài thiếu nhi kinh điển 'Dế Mèn phiêu lưu ký' và tập truyện vùng cao xuất sắc 'Truyện Tây Bắc' (trong đó có tác phẩm 'Vợ chồng A Phủ').",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/To_Hoai_by_Tran_Van_Luu.jpg",
-    "relations": [
-      "Kim Lân",
-      "Nam Cao",
-      "Nguyễn Huy Tưởng",
-      "Nguyễn Khải"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1920,
-    "died": 2002,
-    "title": "Tố Hữu",
-    "fullName": "Tố Hữu (Nguyễn Kim Thành)",
-    "desc": "Nhà thơ lớn của thơ ca cách mạng Việt Nam thế kỷ 20, đồng thời là chính khách cấp cao giữ chức Phó Chủ tịch Hội đồng Bộ trưởng. Thơ ông gắn liền với các chặng đường lịch sử của dân tộc qua các tập thơ tiêu biểu như 'Từ ấy', 'Việt Bắc', 'Gió lộng'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "https://upload.wikimedia.org/wikipedia/vi/1/18/To_Huu.jpg",
-    "relations": [
-      "Chế Lan Viên",
-      "Hoài Thanh",
-      "Lưu Quang Vũ",
-      "Trần Đăng Khoa"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1958,
-    "died": null,
-    "title": "Trần Đăng Khoa",
-    "fullName": "Trần Đăng Khoa",
-    "desc": "'Thần đồng thơ' nổi tiếng của Việt Nam từ thuở nhỏ, tác giả tập thơ thiếu nhi kinh điển 'Góc sân và khoảng trời'. Sau này ông trở thành nhà thơ, nhà báo quân đội và nhà phê bình văn học sắc sảo.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Nguyễn Siêu",
-      "Tố Hữu",
-      "Xuân Quỳnh"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1942,
-    "died": 1988,
-    "title": "Xuân Quỳnh",
-    "fullName": "Xuân Quỳnh (Nguyễn Thị Xuân Quỳnh)",
-    "desc": "Nữ nhà thơ tình xuất sắc bậc nhất của văn học Việt Nam hiện đại, tác giả của những bài thơ tình kinh điển đi cùng năm tháng như 'Sóng', 'Thuyền và biển', 'Tự hát'. Bà là vợ của nhà viết kịch Lưu Quang Vũ.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "https://upload.wikimedia.org/wikipedia/vi/8/80/Xuan_Quynh.jpg",
-    "relations": [
-      "Hàn Thuyên",
-      "Lưu Quang Vũ",
-      "Trần Đăng Khoa"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1254,
-    "died": 1329,
-    "title": "Trần Ích Tắc",
-    "fullName": "Trần Ích Tắc",
-    "desc": "Hoàng tử nhà Trần, con trai của vua Trần Thái Tông và là em trai của vua Trần Thánh Tông. Trong cuộc kháng chiến chống quân Nguyên lần thứ hai (1285), ông đầu hàng nhà Nguyên và được phong làm An Nam Quốc vương. Sau đó, ông sống lưu vong tại Trung Quốc cho đến cuối đời.",
-    "color": "#5b1a99",
-    "position": "top",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Trần Hưng Đạo",
-      "Trần Nhật Duật",
-      "Trần Quang Khải",
-      "Trần Thánh Tông"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1240,
-    "died": 1290,
-    "title": "Trần Thánh Tông",
-    "fullName": "Trần Thánh Tông (Trần Hoảng)",
-    "desc": "Vị hoàng đế thứ hai của triều đại nhà Trần, trị vì từ năm 1258 đến 1278 trước khi làm Thái thượng hoàng. Ông cùng với cha (Trần Thái Tông) và con trai (Trần Nhân Tông) đã lãnh đạo Đại Việt chiến thắng hai cuộc xâm lược của quân Nguyên-Mông năm 1285 và 1287.",
-    "color": "#5b1a99",
-    "position": "top",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Trần Hưng Đạo",
-      "Trần Nhân Tông",
-      "Trần Quang Khải",
-      "Trần Ích Tắc"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1194,
-    "died": 1226,
-    "title": "Lý Huệ Tông",
-    "fullName": "Lý Huệ Tông (Lý Sảm)",
-    "desc": "Vị hoàng đế thứ tám của nhà Lý, trị vì trong giai đoạn triều đại này suy vong nghiêm trọng và quyền lực chuyển dần sang họ Trần. Ông truyền ngôi cho con gái Lý Chiêu Hoàng (nữ hoàng duy nhất trong lịch sử Việt Nam) rồi đi tu, sau đó bị Trần Thủ Độ ép tự tử.",
-    "color": "#5b1a99",
-    "position": "top",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Lê Văn Hưu",
-      "Trần Hưng Đạo",
-      "Tô Hiến Thành"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1957,
-    "died": null,
-    "title": "Nguyễn Hưng Quốc",
-    "fullName": "Nguyễn Hưng Quốc (Nguyễn Ngọc Tuấn)",
-    "desc": "Nhà phê bình văn học, nhà nghiên cứu văn hóa và bình luận chính trị nổi tiếng người Việt định cư tại Úc. Ông là cây bút sắc sảo đóng góp cho nhiều diễn đàn văn học và chính trị ngoài nước, đặc biệt với góc nhìn phê bình độc lập.",
-    "color": "#5b1a99",
-    "position": "top",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Huy Đức",
-      "Phan Khôi",
-      "Thích Tuệ Sỹ"
-    ],
-    "themes": [
-      "Bat dong chinh kien VN"
-    ]
-  },
-  {
-    "born": 1963,
-    "died": 1964,
-    "title": "Vũ Đức Đam",
-    "fullName": "Vũ Đức Đam",
-    "desc": "Chính trị gia Việt Nam, nguyên Ủy viên Trung ương Đảng, Phó Thủ tướng Chính phủ. Ông được người dân ghi nhận rộng rãi qua nỗ lực chỉ đạo quyết liệt công tác phòng chống đại dịch COVID-19, phát triển khoa học công nghệ, giáo dục và chấn hưng văn hóa nước nhà.",
-    "color": "#5b1a99",
-    "position": "top",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Nguyễn Thị Kim Tiến",
-      "Trương Hòa Bình",
-      "Trần Thanh Mẫn"
-    ],
-    "themes": [
-      "VN Modern Communism"
-    ]
-  },
-  {
-    "born": 1912,
-    "died": 1960,
-    "title": "Nguyễn Huy Tưởng",
-    "fullName": "Nguyễn Huy Tưởng",
-    "desc": "Nhà văn, nhà viết kịch cách mạng nổi tiếng của Việt Nam, thành viên sáng lập Hội Nhà văn Việt Nam. Ông nổi tiếng với các tác phẩm đậm tính lịch sử và tinh thần yêu nước như vở kịch 'Vũ Như Tô', 'Bắc Sơn' và tiểu thuyết 'Sống mãi với thủ đô'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Nam Cao",
-      "Thế Lữ",
-      "Tô Hoài"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1959,
-    "died": 1960,
-    "title": "Amy Yamada",
-    "fullName": "Amy Yamada (Yamada Eimi, 山田 詠美)",
-    "desc": "Nữ nhà văn nổi tiếng người Nhật Bản, nổi bật với các tác phẩm khai thác táo bạo về tình dục, tình cảm chủng tộc và tâm lý giới trẻ đô thị. Bà từng giành nhiều giải thưởng văn học danh giá của Nhật như giải Naoki, giải Tanizaki.",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Japanese",
-    "image": "",
-    "relations": [
-      "Kawabata Yasunari",
-      "Tàn Tuyết",
-      "Yukio Mishima"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1920,
-    "died": 2012,
-    "title": "Ray Bradbury",
-    "fullName": "Ray Douglas Bradbury",
-    "desc": "Nhà văn Mỹ xuất sắc thuộc thể loại khoa học viễn tưởng, kỳ ảo và kinh dị, tác giả của cuốn tiểu thuyết phản địa đàng kinh điển 'Fahrenheit 451' cùng tập truyện ngắn nổi tiếng 'The Martian Chronicles'.",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "American",
-    "image": "",
-    "relations": [
-      "Edgar Allan Poe",
-      "Ernest Hemingway",
-      "Stephen King"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1932,
-    "died": 1963,
-    "title": "Sylvia Plath",
-    "fullName": "Sylvia Plath",
-    "desc": "Nữ nhà thơ và nhà văn người Mỹ nổi bật của dòng thơ xưng tội. Tác phẩm của bà, bao gồm tiểu thuyết bán tự truyện 'The Bell Jar' và tập thơ 'Ariel', phản ánh sâu sắc nỗi đau nội tâm, căn bệnh trầm cảm và vị thế người phụ nữ.",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "American",
-    "image": "",
-    "relations": [
-      "Simone de Beauvoir",
-      "Toni Morrison",
-      "Virginia Woolf"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1947,
-    "died": 1948,
-    "title": "Stephen King",
-    "fullName": "Stephen Edwin King",
-    "desc": "Nhà văn Mỹ mệnh danh là 'Ông hoàng kinh dị', tác giả của hơn 60 cuốn tiểu thuyết bán chạy nhất thế giới bao gồm 'The Shining', 'It', 'Carrie' và loạt truyện 'The Dark Tower'. Các tác phẩm của ông thường khắc họa tâm lý con người trong những nghịch cảnh siêu nhiên.",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "American",
-    "image": "",
-    "relations": [
-      "Edgar Allan Poe",
-      "Mario Puzo",
-      "Ray Bradbury"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1924,
-    "died": 2018,
-    "title": "Kim Dung",
-    "fullName": "Kim Dung (Tra Lương Dung, Louis Cha)",
-    "desc": "Nhà văn và nhà báo huyền thoại người Trung Quốc/Hồng Kông, được coi là đại thụ của thể loại tiểu thuyết võ hiệp. Tác phẩm của ông như 'Anh hùng xạ điêu', 'Thần điêu hiệp lữ', 'Tiếu ngạo giang hồ' và 'Lộc Đỉnh ký' có sức ảnh hưởng sâu rộng trong văn hóa đại chúng Á Đông.",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Chinese",
-    "image": "",
-    "relations": [
-      "Lưu Từ Hân",
-      "Lương Triều Vỹ",
-      "Mạc Ngôn"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1882,
-    "died": 1941,
-    "title": "James Joyce",
-    "fullName": "James Augustine Aloysius Joyce",
-    "desc": "Nhà văn và nhà thơ người Ireland, được coi là một trong những tác giả có tầm ảnh hưởng lớn nhất của thế kỷ 20. Ông là người tiên phong của chủ nghĩa hiện đại với kỹ thuật dòng ý thức, nổi tiếng với kiệt tác 'Ulysses' và 'Dubliners'.",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Irish",
-    "image": "",
-    "relations": [
-      "Franz Kafka",
-      "Marcel Proust",
-      "Virginia Woolf"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1805,
-    "died": 1875,
-    "title": "Hans Christian Andersen",
-    "fullName": "Hans Christian Andersen",
-    "desc": "Nhà văn người Đan Mạch nổi tiếng thế giới với những câu chuyện cổ tích kinh điển dành cho trẻ em. Các tác phẩm của ông như 'Nàng tiên cá', 'Vịt con xấu xí', 'Bà chúa Tuyết' và 'Cô bé bán diêm' đã trở thành một phần di sản văn hóa nhân loại.",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Danish",
-    "image": "",
-    "relations": [
-      "Charles Perrault",
-      "Søren Kierkegaard",
-      "Victor Hugo"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1899,
-    "died": 1986,
-    "title": "Jorge Luis Borges",
-    "fullName": "Jorge Luis Borges",
-    "desc": "Nhà văn, nhà thơ và dịch giả kiệt xuất người Argentina, nhân vật then chốt của văn học tiếng Tây Ban Nha thế kỷ 20. Ông nổi tiếng với các tập truyện ngắn mang tính giả tưởng, siêu thực và mê cung triết học như 'Ficciones' và 'The Aleph'.",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Argentine",
-    "image": "",
-    "relations": [
-      "Franz Kafka",
-      "Gabriel García Márquez",
-      "Jean-Paul Sartre"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1840,
-    "died": 1928,
-    "title": "Thomas Hardy",
-    "fullName": "Thomas Hardy",
-    "desc": "Nhà văn và nhà thơ người Anh thuộc thời kỳ Victoria. Bị ảnh hưởng bởi chủ nghĩa lãng mạn và sự suy tàn của nông thôn truyền thống, các tiểu thuyết nổi tiếng của ông như 'Tess of the d'Urbervilles' và 'Jude the Obscure' chứa đựng sự bi quan sâu sắc về số phận con người.",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "British",
-    "image": "",
-    "relations": [
-      "Lev Tolstoy",
-      "Marcel Proust",
-      "Virginia Woolf"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1870,
-    "died": 1952,
-    "title": "Maria Montessori",
-    "fullName": "Maria Tecla Artemisia Montessori",
-    "desc": "Bác sĩ, nhà giáo dục và nhà nhân đạo người Ý, nổi tiếng với phương pháp giáo dục Montessori mang tên bà. Đây là phương pháp giáo dục tiên phong dựa trên sự tự lập, tự do trong khuôn khổ cho phép và tôn trọng sự phát triển tự nhiên của trẻ.",
-    "color": "#2ec4b6",
-    "position": "bottom",
-    "primary_tag": "Medical",
-    "tags": [
-      "Medical",
-      "Science"
-    ],
-    "nationality": "Italian",
-    "image": "",
-    "relations": [
-      "Florence Nightingale",
-      "Marie Curie",
-      "Sigmund Freud"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1858,
-    "died": 1917,
-    "title": "Émile Durkheim",
-    "fullName": "David Émile Durkheim",
-    "desc": "Nhà xã hội học người Pháp lỗi lạc, được coi là một trong những người đặt nền móng cho ngành xã hội học hiện đại. Ông nổi tiếng với nghiên cứu kinh điển về các sự kiện xã hội, hiện tượng tự tử và khái niệm 'anomie' (vô chuẩn mực).",
-    "color": "#247ba0",
-    "position": "bottom",
-    "primary_tag": "Science",
-    "tags": [
-      "Science"
-    ],
-    "nationality": "French",
-    "image": "",
-    "relations": [
-      "Henri Bergson",
-      "Karl Marx",
-      "Sigmund Freud"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1934,
-    "died": 1996,
-    "title": "Carl Sagan",
-    "fullName": "Carl Edward Sagan",
-    "desc": "Nhà vật lý thiên văn, nhà văn và nhà phổ biến khoa học vĩ đại người Mỹ. Ông nổi tiếng toàn cầu với loạt phim tài liệu truyền hình 'Cosmos: A Personal Voyage' và cuốn sách đồng hành cùng tên, truyền cảm hứng mạnh mẽ cho hàng triệu người về tình yêu vũ trụ.",
-    "color": "#247ba0",
-    "position": "bottom",
-    "primary_tag": "Science",
-    "tags": [
-      "Science",
-      "Literature"
-    ],
-    "nationality": "American",
-    "image": "",
-    "relations": [
-      "Albert Einstein",
-      "Richard Feynman",
-      "Stephen Hawking"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1978,
-    "died": 1979,
-    "title": "Cửu Bả Đao",
-    "fullName": "Cửu Bả Đao (Kha Cảnh Đằng, Giddens Ko)",
-    "desc": "Nhà văn, nhà biên kịch và đạo diễn người Đài Loan nổi tiếng thế giới với tiểu thuyết tình cảm học trò và bộ phim chuyển thể đình đám 'Cô gái năm ấy chúng ta cùng theo đuổi' (You Are the Apple of My Eye).",
-    "color": "#4a7c5a",
-    "position": "bottom",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature",
-      "Art"
-    ],
-    "nationality": "Taiwanese",
-    "image": "",
-    "relations": [
-      "Lâm Tâm Như",
-      "Nguyễn Ngọc Tư",
-      "Trương Nghệ Mưu"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1969,
-    "died": 1970,
-    "title": "Matthew McConaughey",
-    "fullName": "Matthew David McConaughey",
-    "desc": "Nam diễn viên và nhà sản xuất phim người Mỹ giành giải Oscar. Ông nổi danh qua các vai diễn xuất sắc trong các bộ phim như 'Dallas Buyers Club', 'Interstellar', 'True Detective', nổi tiếng với phong thái lôi cuốn và triết lý sống tự do.",
-    "color": "#ff006e",
-    "position": "bottom",
-    "primary_tag": "Entertainment",
-    "tags": [
-      "Entertainment",
-      "Art"
-    ],
-    "nationality": "American",
-    "image": "",
-    "relations": [
-      "Christopher Nolan",
-      "Leonardo DiCaprio",
-      "Trương Minh Quý"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1930,
-    "died": 2007,
-    "title": "Cao Xuân Hạo",
-    "fullName": "Cao Xuân Hạo",
-    "desc": "Nhà ngôn ngữ học và dịch giả nổi tiếng của Việt Nam. Ông có những đóng góp to lớn cho ngành ngôn ngữ học Việt Nam với các công trình nghiên cứu hệ thống âm vị và ngữ pháp tiếng Việt, đồng thời là dịch giả của nhiều tác phẩm văn học kinh điển như 'Chiến tranh và Hòa bình'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "https://upload.wikimedia.org/wikipedia/vi/4/4c/Caoxuanhao.jpg",
-    "relations": [
-      "Hoài Thanh",
-      "Hồ Ngọc Đại",
-      "Vũ Tú Nam",
-      "Đặng Thai Mai"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1929,
-    "died": 2020,
-    "title": "Vũ Tú Nam",
-    "fullName": "Vũ Tú Nam",
-    "desc": "Nhà văn Việt Nam, cựu Tổng thư ký Hội Nhà văn Việt Nam. Ông nổi tiếng với các tác phẩm viết cho thiếu nhi, đặc biệt là truyện 'Cuộc phiêu lưu của Văn Nhan' và truyện dài 'Quê hương'.",
-    "color": "#4a7c5a",
-    "position": "top",
-    "primary_tag": "Literature",
-    "tags": [
-      "Literature"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Cao Xuân Hạo",
-      "Hồ Ngọc Đại",
-      "Kim Lân",
-      "Nguyên Hồng"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1936,
-    "died": null,
-    "title": "Hồ Ngọc Đại",
-    "fullName": "Hồ Ngọc Đại",
-    "desc": "Giáo sư khoa học giáo dục người Việt Nam, người sáng lập mô hình thực nghiệm và chương trình 'Công nghệ giáo dục' gây nhiều tiếng vang. Ông có nhiều đóng góp quan trọng trong việc cải cách phương pháp dạy học cho học sinh tiểu học.",
-    "color": "#247ba0",
-    "position": "top",
-    "primary_tag": "Science",
-    "tags": [
-      "Science"
-    ],
-    "nationality": "Vietnamese",
-    "image": "",
-    "relations": [
-      "Cao Xuân Hạo",
-      "Lưu Quang Vũ",
-      "Nguyễn Huy Thiệp",
-      "Vũ Tú Nam"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1665,
-    "died": 1714,
-    "title": "Anne, Nữ vương Đại Anh",
-    "fullName": "Anne, Nữ vương Đại Anh (Queen Anne)",
-    "desc": "Nữ vương đầu tiên của Vương quốc Đại Anh sau Đạo luật Liên hợp năm 1707 thống nhất Anh và Scotland. Triều đại của bà gắn liền với sự trỗi dậy của chế độ nội các và sự tham gia của Anh trong Chiến tranh Kế vị Tây Ban Nha.",
-    "color": "#5b1a99",
-    "position": "bottom",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "British",
-    "image": "",
-    "relations": [
-      "Daniel Defoe",
-      "Eugène de Savoie-Carignan",
-      "Georg Friedrich Händel",
-      "Louis XIV"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1663,
-    "died": 1736,
-    "title": "Eugène de Savoie-Carignan",
-    "fullName": "Eugène de Savoie-Carignan (Prince Eugene of Savoy)",
-    "desc": "Mãnh tướng và nhà ngoại giao xuất chúng của Thánh chế La Mã và hoàng triều Habsburg (Áo). Ông là một trong những nhà quân sự vĩ đại nhất lịch sử châu Âu, nổi danh qua các chiến thắng trước Đế quốc Ottoman và liên minh với Anh trong Chiến tranh Kế vị Tây Ban Nha.",
-    "color": "#990000",
-    "position": "bottom",
-    "primary_tag": "Military",
-    "tags": [
-      "Military"
-    ],
-    "nationality": "Austrian",
-    "image": "",
-    "relations": [
-      "Anne, Nữ vương Đại Anh",
-      "Henry V",
-      "Karl XII của Thụy Điển",
-      "Pyotr Đại đế"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1386,
-    "died": 1422,
-    "title": "Henry V",
-    "fullName": "Henry V (King of England)",
-    "desc": "Một trong những vị vua quân sự xuất chúng nhất của nước Anh thời Trung cổ. Ông đã dẫn dắt quân Anh giành chiến thắng lẫy lừng trước quân Pháp tại trận Agincourt trong Chiến tranh Trăm năm, suýt chút nữa đã thống nhất vương quyền hai nước.",
-    "color": "#5b1a99",
-    "position": "bottom",
-    "primary_tag": "Political",
-    "tags": [
-      "Political",
-      "Military"
-    ],
-    "nationality": "British",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/King_Henry_V_from_NPG.jpg/500px-King_Henry_V_from_NPG.jpg",
-    "relations": [
-      "Eugène de Savoie-Carignan",
-      "Jeanne d'Arc",
-      "Louis XI",
-      "Minh Thành Tổ"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1977,
-    "died": null,
-    "title": "Thierry Henry",
-    "fullName": "Thierry Henry",
-    "desc": "Cựu danh thủ bóng đá người Pháp, một trong những tiền đạo vĩ đại nhất lịch sử Ngoại hạng Anh và câu lạc bộ Arsenal. Ông là nhà vô địch World Cup 1998, Euro 2000 cùng tuyển Pháp và giành cú ăn ba lịch sử cùng Barcelona năm 2009.",
-    "color": "#55a630",
-    "position": "bottom",
-    "primary_tag": "Sport",
-    "tags": [
-      "Sport"
-    ],
-    "nationality": "French",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Thierry_Henry_de_l%27Equipe_de_France_de_football_en_2006.jpg/500px-Thierry_Henry_de_l%27Equipe_de_France_de_football_en_2006.jpg",
-    "relations": [
-      "Kylian Mbappé",
-      "Ronaldinho",
-      "Zinedine Zidane"
-    ],
-    "themes": [
-      "Football"
-    ]
-  },
-  {
-    "born": 1977,
-    "died": null,
-    "title": "Tom Brady",
-    "fullName": "Tom Brady (Thomas Edward Patrick Brady Jr.)",
-    "desc": "Huyền thoại bóng bầu dục Mỹ (NFL), được coi là tiền vệ kiến thiết (quarterback) vĩ đại nhất mọi thời đại. Ông đã giành kỷ lục 7 chức vô địch Siêu cúp bóng bầu dục (Super Bowl) trong sự nghiệp lẫy lừng kéo dài hơn hai thập kỷ.",
-    "color": "#55a630",
-    "position": "bottom",
-    "primary_tag": "Sport",
-    "tags": [
-      "Sport"
-    ],
-    "nationality": "American",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Tom_Brady_2021.jpg/500px-Tom_Brady_2021.jpg",
-    "relations": [
-      "Kobe Bryant",
-      "LeBron James",
-      "Michael Jordan",
-      "Serena Williams"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1958,
-    "died": null,
-    "title": "Hứa Gia Ấn",
-    "fullName": "Hứa Gia Ấn (Hui Ka Yan / Xu Jiayin)",
-    "desc": "Tỷ phú người Trung Quốc, người sáng lập và cựu chủ tịch tập đoàn bất động sản lớn thứ hai Trung Quốc Evergrande Group. Tập đoàn này sau đó lâm vào khủng hoảng nợ nghiêm trọng, gây ảnh hưởng lớn đến nền kinh tế Trung Quốc.",
-    "color": "#ff9f1c",
-    "position": "bottom",
-    "primary_tag": "Business",
-    "tags": [
-      "Business"
-    ],
-    "nationality": "Chinese",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Hui_Ka_Yan_2018.jpg/500px-Hui_Ka_Yan_2018.jpg",
-    "relations": [
-      "Bạc Hy Lai",
-      "Jack Ma",
-      "Lôi Quân",
-      "Trương Nhất Minh"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1772,
-    "died": 1823,
-    "title": "David Ricardo",
-    "fullName": "David Ricardo",
-    "desc": "Nhà kinh tế học cổ điển xuất chúng người Anh, người đã xây dựng các lý thuyết nền tảng về lợi thế so sánh trong thương mại quốc tế, lý thuyết phân phối và giá trị lao động, có ảnh hưởng sâu sắc đến cả kinh tế học tân cổ điển và Marx.",
-    "color": "#ff9f1c",
-    "position": "bottom",
-    "primary_tag": "Business",
-    "tags": [
-      "Business"
-    ],
-    "nationality": "British",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/David_Ricardo_by_Thomas_Phillips_clean.jpg/500px-David_Ricardo_by_Thomas_Phillips_clean.jpg",
-    "relations": [
-      "Adam Smith",
-      "Charles Babbage",
-      "James Watt",
-      "John Stuart Mill"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1935,
-    "died": 2023,
-    "title": "Jean-Michel Cazes",
-    "fullName": "Jean-Michel Cazes",
-    "desc": "Doanh nhân và nhà sản xuất rượu vang lừng danh người Pháp, chủ sở hữu của Château Lynch-Bages ở Bordeaux. Ông được vinh danh vì những đóng góp to lớn trong việc hiện đại hóa quy trình sản xuất và quảng bá thương hiệu rượu vang Bordeaux ra toàn cầu.",
-    "color": "#ff9f1c",
-    "position": "bottom",
-    "primary_tag": "Business",
-    "tags": [
-      "Business"
-    ],
-    "nationality": "French",
-    "image": "",
-    "relations": [
-      "Ariane de Rothschild",
-      "Bill Gates",
-      "Warren Buffett",
-      "Yves Saint-Laurent"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1734,
-    "died": 1782,
-    "title": "Taksin",
-    "fullName": "Taksin (Vua Taksin Đại đế của Thonburi)",
-    "desc": "Vị vua duy nhất của vương quốc Thonburi (Thái Lan). Ông là anh hùng dân tộc có công giải phóng Xiêm khỏi ách thống trị của người Miến Điện sau sự sụp đổ của Ayutthaya năm 1767, thống nhất đất nước trước khi bị phế truất.",
-    "color": "#5b1a99",
-    "position": "bottom",
-    "primary_tag": "Political",
-    "tags": [
-      "Political",
-      "Military"
-    ],
-    "nationality": "Thai",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/King_Taksin_monument.jpg/500px-King_Taksin_monument.jpg",
-    "relations": [
-      "Lê Văn Duyệt",
-      "Rama I",
-      "Rama II"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1737,
-    "died": 1809,
-    "title": "Rama I",
-    "fullName": "Rama I (Phra Phutthayotfa Chulalok)",
-    "desc": "Vị hoàng đế sáng lập vương triều Chakri trị vì Thái Lan cho đến ngày nay. Ông đã dời đô về Bangkok, xây dựng Hoàng cung và tái thiết luật pháp, văn hóa Xiêm sau thời kỳ chiến tranh loạn lạc.",
-    "color": "#5b1a99",
-    "position": "bottom",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "Thai",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/King_Rama_I_of_Thailand.jpg/500px-King_Rama_I_of_Thailand.jpg",
-    "relations": [
-      "Gia Long",
-      "Rama II",
-      "Rama III",
-      "Taksin"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1767,
-    "died": 1824,
-    "title": "Rama II",
-    "fullName": "Rama II (Phra Phutthaloetla Naphalai)",
-    "desc": "Vua thứ hai của vương triều Chakri. Triều đại của ông được coi là thời kỳ hoàng kim của nghệ thuật và văn học Xiêm, bản thân nhà vua cũng là một nhà thơ lớn và đã cho xây dựng đền Wat Arun nổi tiếng.",
-    "color": "#5b1a99",
-    "position": "bottom",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "Thai",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Rama_II.jpg/500px-Rama_II.jpg",
-    "relations": [
-      "Rama I",
-      "Rama III",
-      "Rama IV",
-      "Taksin"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1787,
-    "died": 1851,
-    "title": "Rama III",
-    "fullName": "Rama III (Nangklao)",
-    "desc": "Vua thứ ba của vương triều Chakri. Ông nổi tiếng với các hoạt động phát triển kinh tế thương mại mạnh mẽ với Trung Quốc và củng cố hệ thống phòng thủ của Xiêm chống lại các mối đe dọa bên ngoài.",
-    "color": "#5b1a99",
-    "position": "bottom",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "Thai",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Portrait_of_Rama_III.jpg/500px-Portrait_of_Rama_III.jpg",
-    "relations": [
-      "Rama I",
-      "Rama II",
-      "Rama IV",
-      "Thiệu Trị"
-    ],
-    "themes": []
-  },
-  {
-    "born": 1804,
-    "died": 1868,
-    "title": "Rama IV",
-    "fullName": "Rama IV (Mongkut)",
-    "desc": "Vua thứ tư của vương triều Chakri. Ông là người đã mở cửa Xiêm với phương Tây, khởi xướng các cải cách hiện đại hóa khoa học và giáo dục quốc gia, truyền cảm hứng cho tác phẩm 'Anna và đức vua'.",
-    "color": "#5b1a99",
-    "position": "bottom",
-    "primary_tag": "Political",
-    "tags": [
-      "Political"
-    ],
-    "nationality": "Thai",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Mongkut.JPG/500px-Mongkut.JPG",
-    "relations": [
-      "Rama II",
-      "Rama III",
-      "Rama V"
     ],
     "themes": []
   }
