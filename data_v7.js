@@ -29019,7 +29019,7 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "fullName": "Trịnh Công Sơn (Trich Cong Son, nhạc sĩ thiên tài Việt Nam)",
-    "image": "",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmcVvNIAbmcHey3-JQvJdH6N-aYBKMcGlSMPzVnYnX9FTwb7ehTMBwnMfNuNd5-3Uj1JREXZN5sHBwMJfJG5N6zb-F7_C1rmpyeaTsGw&s=10",
     "relations": [
       "Văn Cao",
       "Phạm Duy",
@@ -36776,6 +36776,26 @@ const RAW_DATA = [
     "themes": []
   },
   {
+    "born": 1975,
+    "died": null,
+    "title": "Mỹ Linh",
+    "fullName": "Đỗ Mỹ Linh (Mỹ Linh)",
+    "desc": "Nữ ca sĩ hàng đầu của nhạc nhẹ Việt Nam, một trong bốn 'Diva nhạc Việt' thập niên 1990–2000. Nổi tiếng với giọng hát mezzo-soprano kỹ thuật và truyền cảm, bà ghi dấu ấn sâu đậm qua các album như Tóc ngắn, Chat với Mozart và góp phần định hình phong cách R&B, soul hiện đại tại Việt Nam.",
+    "color": "#ff006e",
+    "position": "top",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/M%E1%BB%B9_Linh_GMTQ.jpg/500px-M%E1%BB%B9_Linh_GMTQ.jpg",
+    "relations": [
+      "Trịnh Công Sơn",
+      "Mỹ Tâm"
+    ],
+    "themes": []
+  },
+  {
     "born": 1976,
     "died": 2017,
     "title": "Chester Bennington",
@@ -37825,6 +37845,26 @@ const RAW_DATA = [
       "Lee Kwang-soo",
       "Yoo Jae-suk",
       "Taeyeon"
+    ],
+    "themes": []
+  },
+  {
+    "born": 1981,
+    "died": null,
+    "title": "Mỹ Tâm",
+    "fullName": "Phan Thị Mỹ Tâm (Họa mi tóc nâu)",
+    "desc": "Nữ ca sĩ, nhạc sĩ và diễn viên nổi tiếng hàng đầu của V-pop, được mệnh danh là 'Họa mi tóc nâu'. Với hàng loạt bản hit và album ăn khách như Cây đàn sinh viên, Ước gì, Tâm 9 cùng sức ảnh hưởng bền bỉ suốt hơn hai thập kỷ, cô là một trong những nghệ sĩ có lượng người hâm mộ lớn nhất Việt Nam.",
+    "color": "#ff006e",
+    "position": "top",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/MY_TAM_-_LIGHT_%26_SHADOW_LIVE_-_INAX_VIETNAM.jpg/500px-MY_TAM_-_LIGHT_%26_SHADOW_LIVE_-_INAX_VIETNAM.jpg",
+    "relations": [
+      "Mỹ Linh",
+      "Trịnh Công Sơn"
     ],
     "themes": []
   },
