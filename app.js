@@ -48,7 +48,9 @@
       'Julius Caesar', 'Thiên hoàng Minh Trị', 'Yuri Gagarin',
       'Kawabata Yasunari', 'Milan Kundera', 'Trần Hưng Đạo', 'Galileo Galilei',
       'Simone de Beauvoir', 'Michel Foucault', 'Trần Đức Thảo', 'Friedrich Nietzsche',
-      'Jean-Paul Sartre', 'Magnus Carlsen'
+      'Jean-Paul Sartre', 'Magnus Carlsen', 'Patrice Lumumba', 'Vladimir Lenin',
+      'Leonardo da Vinci', 'Nikola Tesla', 'Thành Cát Tư Hãn', 'Alexander Đại Đế',
+      'Trịnh Công Sơn', 'Marie Curie', 'Nelson Mandela'
     ]);
     let searchQuery = '';
     let currentThemeFilter = null;
@@ -150,28 +152,74 @@
       return p.tags.some(t => activeCategories.has(t));
     }
 
+    // ─── NATIONALITY GROUPS (Auto-categorize any specific country into its regional filter) ───
+    const NATIONALITY_GROUPS = {
+      'African': new Set([
+        'African', 'Algerian', 'Angolan', 'Beninese', 'Batswana', 'Botswanan', 'Burkinabe', 'Burkinabé',
+        'Burundian', 'Cabo Verdean', 'Cape Verdean', 'Cameroonian', 'Central African', 'Chadian',
+        'Comorian', 'Congolese', 'Djiboutian', 'Egyptian', 'Equatorial Guinean', 'Eritrean',
+        'Eswatini', 'Swazi', 'Ethiopian', 'Gabonese', 'Gambian', 'Ghanaian', 'Guinean',
+        'Bissau-Guinean', 'Ivorian', 'Kenyan', 'Mosotho', 'Lesotho', 'Liberian', 'Libyan',
+        'Malagasy', 'Madagascan', 'Malawian', 'Malian', 'Mauritanian', 'Mauritian', 'Moroccan',
+        'Mozambican', 'Namibian', 'Nigerien', 'Nigerian', 'Rwandan', 'Sahrawi', 'Sao Tomean',
+        'São Toméan', 'Senegalese', 'Seychellois', 'Sierra Leonean', 'Somali', 'South African',
+        'South Sudanese', 'Sudanese', 'Tanzanian', 'Togolese', 'Tunisian', 'Ugandan', 'Zambian',
+        'Zimbabwean', 'Carthaginian', 'Nubian', 'Zulu'
+      ]),
+      'Latin American': new Set([
+        'Latin American', 'Argentine', 'Argentinian', 'Bolivian', 'Brazilian', 'Chilean',
+        'Colombian', 'Costa Rican', 'Cuban', 'Dominican', 'Ecuadorian', 'Salvadoran', 'Salvadorean',
+        'Guatemalan', 'Haitian', 'Honduran', 'Mexican', 'Nicaraguan', 'Panamanian', 'Paraguayan',
+        'Peruvian', 'Puerto Rican', 'Uruguayan', 'Venezuelan', 'Aztec', 'Maya', 'Inca', 'Nahua'
+      ]),
+      'ASEAN': new Set([
+        'ASEAN', 'Vietnamese', 'Thai', 'Malaysian', 'Indonesian', 'Filipino', 'Philippine',
+        'Singaporean', 'Cambodian', 'Khmer', 'Lao', 'Laotian', 'Burmese', 'Myanmar',
+        'Bruneian', 'Timorese', 'East Timorese', 'ASEAN/Taiwanese'
+      ]),
+      'Scandinavian': new Set([
+        'Scandinavian', 'Norwegian', 'Swedish', 'Danish', 'Finnish', 'Icelandic', 'Faroese'
+      ]),
+      'British': new Set([
+        'British', 'English', 'Scottish', 'Welsh', 'Northern Irish'
+      ]),
+      'Greek/Roman': new Set([
+        'Greek', 'Roman', 'Greek/Roman', 'Byzantine', 'Ancient Greek'
+      ]),
+      'Korean': new Set([
+        'Korean', 'North Korean', 'South Korean'
+      ]),
+      'Chinese': new Set([
+        'Chinese', 'Chinese/Taiwanese', 'Hongkonger', 'Hong Kong', 'Macanese'
+      ]),
+      'Taiwanese': new Set([
+        'Taiwanese', 'Chinese/Taiwanese', 'ASEAN/Taiwanese'
+      ]),
+      'Russian': new Set([
+        'Russian', 'Soviet', 'Russian-German'
+      ]),
+      'Iranian': new Set([
+        'Iranian', 'Persian'
+      ])
+    };
+
+    const KNOWN_NATS = new Set([
+      'Vietnamese','American','British','French','German','Italian','Spanish','Russian',
+      'Chinese','Taiwanese','Japanese','Korean','Iranian','Australian','Greek/Roman',
+      'Scandinavian','ASEAN','Latin American','African','Pakistani'
+    ]);
+    Object.values(NATIONALITY_GROUPS).forEach(s => s.forEach(n => KNOWN_NATS.add(n)));
+
     function matchesNationality(p) {
       if (activeNationalities.size === 0) return true; // none selected = show all
-      let nat = p.nationality || '';
-      // Check if this person belongs to any defined nationality group
-      const KNOWN_NATS = new Set([
-        'Vietnamese','American','British','French','German','Italian','Spanish','Russian',
-        'Chinese','Chinese/Taiwanese','Taiwanese','ASEAN/Taiwanese',
-        'North Korean','South Korean','Korean',
-        'Iranian','Australian','Greek','Roman','Greek/Roman',
-        'Scandinavian','Norwegian','Swedish','Danish','Finnish',
-        'Thai','Malaysian','Indonesian','Filipino','Singaporean','Cambodian','Lao','Burmese','Bruneian','ASEAN',
-        'Latin American','African','Pakistani'
-      ]);
+      const nat = p.nationality || '';
       const isKnown = KNOWN_NATS.has(nat);
       if (activeNationalities.has('Others') && !isKnown) return true;
-      if (activeNationalities.has('Korean') && (nat === 'North Korean' || nat === 'South Korean' || nat === 'Korean')) return true;
-      if (activeNationalities.has('ASEAN') && (nat === 'Vietnamese' || nat === 'ASEAN' || nat === 'Thai' || nat === 'Malaysian' || nat === 'Indonesian' || nat === 'Filipino' || nat === 'Singaporean' || nat === 'Cambodian' || nat === 'Lao' || nat === 'Burmese' || nat === 'Bruneian' || nat === 'ASEAN/Taiwanese')) return true;
-      if (activeNationalities.has('Greek/Roman') && (nat === 'Greek' || nat === 'Roman' || nat === 'Greek/Roman')) return true;
-      if (activeNationalities.has('Chinese') && (nat === 'Chinese' || nat === 'Chinese/Taiwanese')) return true;
-      if (activeNationalities.has('Taiwanese') && (nat === 'Taiwanese' || nat === 'Chinese/Taiwanese' || nat === 'ASEAN/Taiwanese')) return true;
-      if (activeNationalities.has('Scandinavian') && (nat === 'Scandinavian' || nat === 'Norwegian' || nat === 'Swedish' || nat === 'Danish' || nat === 'Finnish')) return true;
-      return activeNationalities.has(nat);
+      for (const sel of activeNationalities) {
+        if (sel === nat) return true;
+        if (NATIONALITY_GROUPS[sel] && NATIONALITY_GROUPS[sel].has(nat)) return true;
+      }
+      return false;
     }
 
 
@@ -1052,6 +1100,7 @@
       modalEl.style.background = 'var(--surface)';
       modalEl.style.borderColor = 'var(--border)';
       modalEl.style.boxShadow = '0 20px 60px rgba(0, 0, 0, 0.7)';
+      modalEl.style.paddingBottom = '';
       
       titleEl.style.color = 'var(--text)';
       titleEl.style.fontFamily = "'Playfair Display', serif";
@@ -1070,296 +1119,464 @@
       const oldDecor = document.getElementById('modal-bg-decor');
       if (oldDecor) oldDecor.remove();
 
-      // Apply custom background styling if special
-      if (title === 'Hồ Chí Minh') {
-        modalEl.style.background = 'linear-gradient(135deg, #2d0a0b 0%, #1e1107 100%)';
-        modalEl.style.borderColor = '#ffd54f';
-        modalEl.style.boxShadow = '0 0 40px rgba(218, 165, 32, 0.3), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        
-        titleEl.style.color = '#ffe082';
-        titleEl.style.textShadow = '0 2px 4px rgba(0,0,0,0.5)';
-        
-        portraitEl.style.borderColor = '#ffd54f';
-        portraitEl.style.boxShadow = '0 0 15px rgba(253, 216, 53, 0.4)';
-      } else if (title === 'Mao Trạch Đông') {
-        // Simplified title font & shadow per user request
-        modalEl.style.background = 'linear-gradient(135deg, #420606 0%, #1c0202 70%, #0d0d0d 100%)';
-        modalEl.style.borderColor = '#ff1744';
-        modalEl.style.boxShadow = '0 0 40px rgba(255, 23, 68, 0.35), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        
-        titleEl.style.color = '#ffea00';
+      // Apply custom background styling if special (Data-driven theme map for redesigned profiles)
+      const SPECIAL_PROFILE_THEMES = {
+        'Hồ Chí Minh': {
+          // Lacquered Son-Mai Crimson, Dong Son Bronze & Lotus Gold
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(234, 179, 8, 0.22) 0%, transparent 55%), linear-gradient(135deg, #2b090a 0%, #1c0d06 60%, #100704 100%)',
+          borderColor: '#e6b84a',
+          boxShadow: '0 0 45px rgba(230, 184, 74, 0.28), 0 0 15px rgba(220, 38, 38, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fde68a',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 18px rgba(234, 179, 8, 0.35)',
+          portraitBorder: '#e6b84a',
+          portraitShadow: '0 0 16px rgba(234, 179, 8, 0.45), 0 0 0 2px rgba(220, 38, 38, 0.5)',
+          accentBg: 'linear-gradient(90deg, #dc2626 0%, #facc15 45%, #f472b6 80%, #facc15 100%)'
+        },
+        'Mao Trạch Đông': {
+          // Tiananmen Imperial Vermilion, Revolutionary Gold & Ink Charcoal
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(239, 68, 68, 0.26) 0%, transparent 55%), linear-gradient(135deg, #380507 0%, #1a0304 65%, #0a0a0a 100%)',
+          borderColor: '#dc2626',
+          boxShadow: '0 0 45px rgba(220, 38, 38, 0.35), 0 0 14px rgba(250, 204, 21, 0.2), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fde047',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.9)',
+          portraitBorder: '#dc2626',
+          portraitShadow: '0 0 16px rgba(220, 38, 38, 0.5), 0 0 0 2px rgba(250, 204, 21, 0.45)',
+          accentBg: 'linear-gradient(90deg, #dc2626 0%, #facc15 35%, #b91c1c 75%, #facc15 100%)'
+        },
+        'Sigmund Freud': {
+          // Viennese Study at Berggasse 19: Mahogany, Persian Couch Burgundy, Antique Brass & Dream Indigo
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(212, 163, 89, 0.18) 0%, transparent 55%), linear-gradient(135deg, #1d110e 0%, #2a1217 55%, #0f131d 100%)',
+          borderColor: '#c99b52',
+          boxShadow: '0 0 45px rgba(201, 155, 82, 0.25), 0 0 20px rgba(108, 142, 191, 0.15), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#f3e5ab',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 15px rgba(201, 155, 82, 0.3)',
+          portraitBorder: '#c99b52',
+          portraitShadow: '0 0 16px rgba(201, 155, 82, 0.4), 0 0 0 2px rgba(127, 29, 29, 0.6)',
+          accentBg: 'linear-gradient(90deg, #7f1d1d 0%, #c99b52 45%, #4f6d9a 85%, #c99b52 100%)'
+        },
+        'Magnus Carlsen': {
+          // Nordic Grandmaster: Norwegian Fjord Navy, Arctic Ice & World Champion Gold
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(56, 189, 248, 0.2) 0%, transparent 55%), linear-gradient(135deg, #070e1c 0%, #111e36 55%, #090c12 100%)',
+          borderColor: '#38bdf8',
+          boxShadow: '0 0 45px rgba(56, 189, 248, 0.25), 0 0 15px rgba(245, 158, 11, 0.18), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#f1f5f9',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 16px rgba(56, 189, 248, 0.4)',
+          portraitBorder: '#38bdf8',
+          portraitShadow: '0 0 16px rgba(56, 189, 248, 0.45), 0 0 0 2px rgba(245, 158, 11, 0.45)',
+          accentBg: 'linear-gradient(90deg, #0284c7 0%, #38bdf8 40%, #f59e0b 75%, #38bdf8 100%)'
+        },
+        'Chu Nguyên Chương': {
+          // Ming Dynasty Imperial Crimson Lacquer, Royal Gold & Obsidian Ink
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(245, 158, 11, 0.22) 0%, transparent 55%), linear-gradient(135deg, #2d0707 0%, #1c0505 60%, #0d0404 100%)',
+          borderColor: '#eab308',
+          boxShadow: '0 0 45px rgba(234, 179, 8, 0.26), 0 0 16px rgba(185, 28, 28, 0.3), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fde047',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 16px rgba(234, 179, 8, 0.35)',
+          portraitBorder: '#eab308',
+          portraitShadow: '0 0 16px rgba(234, 179, 8, 0.45), 0 0 0 2px rgba(185, 28, 28, 0.55)',
+          accentBg: 'linear-gradient(90deg, #b91c1c 0%, #facc15 45%, #dc2626 80%, #facc15 100%)'
+        },
+        'Võ Nguyên Giáp': {
+          // Dien Bien Phu Campaign: Tactical Olive Charcoal, Victory Crimson & Star Gold
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(220, 38, 38, 0.22) 0%, transparent 55%), linear-gradient(135deg, #1b0a0c 0%, #161812 58%, #0a0c09 100%)',
+          borderColor: '#dc2626',
+          boxShadow: '0 0 45px rgba(220, 38, 38, 0.28), 0 0 14px rgba(234, 179, 8, 0.18), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fde68a',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 16px rgba(220, 38, 38, 0.4)',
+          portraitBorder: '#dc2626',
+          portraitShadow: '0 0 16px rgba(220, 38, 38, 0.45), 0 0 0 2px rgba(234, 179, 8, 0.45)',
+          accentBg: 'linear-gradient(90deg, #991b1b 0%, #eab308 45%, #4d7c0f 85%, #eab308 100%)'
+        },
+        'Kawabata Yasunari': {
+          // Japanese Wabi-Sabi: Matcha Moss, Raku Ceramic Charcoal & Snow-Sakura Ivory
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(244, 114, 182, 0.14) 0%, transparent 55%), linear-gradient(135deg, #0d1610 0%, #142118 55%, #090d0a 100%)',
+          borderColor: '#6b9071',
+          boxShadow: '0 0 45px rgba(107, 144, 113, 0.25), 0 0 15px rgba(249, 168, 212, 0.12), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#f1f5f0',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 14px rgba(163, 177, 138, 0.35)',
+          portraitBorder: '#6b9071',
+          portraitShadow: '0 0 16px rgba(107, 144, 113, 0.4), 0 0 0 2px rgba(249, 168, 212, 0.35)',
+          accentBg: 'linear-gradient(90deg, #3a5a40 0%, #a3b18a 45%, #f9a8d4 80%, #a3b18a 100%)'
+        },
+        'Friedrich Nietzsche': {
+          // Sils-Maria Alpine Dawn: Zarathustra Solar Amber, Copper & Obsidian Abyss
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(245, 158, 11, 0.24) 0%, transparent 55%), linear-gradient(135deg, #1b0c05 0%, #2a1207 55%, #0c0603 100%)',
+          borderColor: '#f59e0b',
+          boxShadow: '0 0 45px rgba(245, 158, 11, 0.28), 0 0 15px rgba(234, 88, 12, 0.2), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fef3c7',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 18px rgba(245, 158, 11, 0.4)',
+          portraitBorder: '#f59e0b',
+          portraitShadow: '0 0 16px rgba(245, 158, 11, 0.45), 0 0 0 2px rgba(234, 88, 12, 0.45)',
+          accentBg: 'linear-gradient(90deg, #b45309 0%, #fbbf24 45%, #ea580c 80%, #fbbf24 100%)'
+        },
+        'Joseph Stalin': {
+          // Soviet Imperial Theme (Crimson Red, Soviet Gold, Iron Grey)
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(211, 47, 47, 0.28) 0%, transparent 60%), linear-gradient(135deg, #241313 0%, #1a1414 50%, #101010 100%)',
+          borderColor: '#d32f2f',
+          boxShadow: '0 0 40px rgba(211, 47, 47, 0.4), 0 0 10px rgba(255, 215, 0, 0.2), 0 20px 60px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ff4d4d',
+          titleShadow: '0 1px 4px rgba(0,0,0,0.9), 0 0 20px rgba(211, 47, 47, 0.5)',
+          portraitBorder: '#d32f2f',
+          portraitShadow: '0 0 16px rgba(211, 47, 47, 0.5), 0 0 0 2px rgba(255, 215, 0, 0.4)',
+          accentBg: 'linear-gradient(90deg, #d32f2f 0%, #ffd700 40%, #b71c1c 80%, #ffd700 100%)'
+        },
+        'Vladimir Lenin': {
+          // Russian Constructivist & Bolshevik Flag Theme (Bolshevik Vermilion, Gold & Industrial Slate)
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(230, 57, 70, 0.25) 0%, transparent 55%), linear-gradient(145deg, #1c1313 0%, #161a1d 50%, #0e1012 100%)',
+          borderColor: '#e63946',
+          boxShadow: '0 0 45px rgba(230, 57, 70, 0.35), 0 0 12px rgba(255, 215, 0, 0.2), 0 20px 60px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ff4d5a',
+          titleShadow: '0 1px 4px rgba(0,0,0,0.9), 0 0 25px rgba(230, 57, 70, 0.4)',
+          portraitBorder: '#e63946',
+          portraitShadow: '0 0 18px rgba(230, 57, 70, 0.45), 0 0 0 2px rgba(255, 215, 0, 0.4)',
+          accentBg: 'linear-gradient(90deg, #e63946 0%, #ffd700 40%, #d90429 80%, #ffd700 100%)'
+        },
+        'Patrice Lumumba': {
+          // DR Congo Flag Theme (Sky Blue, Scarlet Red & Gold)
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(220, 38, 38, 0.22) 0%, transparent 55%), linear-gradient(135deg, #07192f 0%, #1a080e 48%, #0b0f15 100%)',
+          borderColor: '#fbbf24',
+          boxShadow: '0 0 50px rgba(220, 38, 38, 0.3), 0 0 25px rgba(2, 132, 199, 0.2), 0 25px 70px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fef08a',
+          titleShadow: '0 0 20px rgba(251, 191, 36, 0.5), 0 2px 4px rgba(0, 0, 0, 0.9)',
+          portraitBorder: '#dc2626',
+          portraitShadow: '0 0 16px rgba(220, 38, 38, 0.5), 0 0 0 2px rgba(251, 191, 36, 0.5)',
+          accentBg: 'linear-gradient(90deg, #0284c7 0%, #fbbf24 30%, #dc2626 70%, #fbbf24 100%)'
+        },
+        'Lionel Messi': {
+          // Albiceleste & La Pulga Gold: Deep Argentine Sky Blue, Silver & Ballon d'Or Gold
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(56, 189, 248, 0.22) 0%, transparent 55%), linear-gradient(135deg, #071b33 0%, #0e294b 58%, #081220 100%)',
+          borderColor: '#facc15',
+          boxShadow: '0 0 45px rgba(250, 204, 21, 0.26), 0 0 18px rgba(56, 189, 248, 0.22), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fef08a',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 18px rgba(250, 204, 21, 0.35)',
+          portraitBorder: '#facc15',
+          portraitShadow: '0 0 16px rgba(250, 204, 21, 0.45), 0 0 0 2px rgba(56, 189, 248, 0.5)',
+          accentBg: 'linear-gradient(90deg, #38bdf8 0%, #f8fafc 35%, #facc15 70%, #38bdf8 100%)'
+        },
+        'Trần Đức Thảo': {
+          // Paris-Viet Bac Phenomenology: Deep Emerald Slate, Ivory Paper & Antique Brass
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(45, 212, 191, 0.16) 0%, transparent 55%), linear-gradient(135deg, #071917 0%, #0e2421 58%, #060f0e 100%)',
+          borderColor: '#2dd4bf',
+          boxShadow: '0 0 45px rgba(45, 212, 191, 0.22), 0 0 14px rgba(212, 163, 115, 0.16), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#e2e8f0',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 15px rgba(45, 212, 191, 0.35)',
+          portraitBorder: '#2dd4bf',
+          portraitShadow: '0 0 16px rgba(45, 212, 191, 0.4), 0 0 0 2px rgba(212, 163, 115, 0.4)',
+          accentBg: 'linear-gradient(90deg, #0f766e 0%, #2dd4bf 45%, #d4a373 80%, #2dd4bf 100%)'
+        },
+        'Phan Châu Trinh': {
+          // Duy Tan Enlightenment: Mahogany Wood, Jade Teal & Calligraphic Gold
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(234, 179, 8, 0.18) 0%, transparent 55%), linear-gradient(135deg, #19120b 0%, #14221f 58%, #0b0e0d 100%)',
+          borderColor: '#14b8a6',
+          boxShadow: '0 0 45px rgba(20, 184, 166, 0.22), 0 0 15px rgba(234, 179, 8, 0.18), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fef3c7',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 16px rgba(20, 184, 166, 0.35)',
+          portraitBorder: '#14b8a6',
+          portraitShadow: '0 0 16px rgba(20, 184, 166, 0.4), 0 0 0 2px rgba(234, 179, 8, 0.45)',
+          accentBg: 'linear-gradient(90deg, #0d9488 0%, #eab308 50%, #14b8a6 100%)'
+        },
+        // ─── NHÓM 1: KHOA HỌC / VŨ TRỤ ───
+        'Albert Einstein': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(189, 147, 249, 0.22) 0%, transparent 55%), linear-gradient(135deg, #000411 0%, #001233 45%, #002855 100%)',
+          borderColor: '#bd93f9',
+          boxShadow: '0 0 40px rgba(189, 147, 249, 0.3), 0 0 14px rgba(0, 229, 255, 0.18), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#e8eaed',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 14px rgba(189, 147, 249, 0.65)',
+          portraitBorder: '#bd93f9',
+          portraitShadow: '0 0 16px rgba(189, 147, 249, 0.45), 0 0 0 2px rgba(0, 229, 255, 0.35)',
+          accentBg: 'linear-gradient(90deg, #6272a4 0%, #bd93f9 45%, #00e5ff 85%, #bd93f9 100%)'
+        },
+        'Isaac Newton': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(102, 204, 255, 0.18) 0%, transparent 55%), linear-gradient(135deg, #0a0b12 0%, #151926 60%, #05060a 100%)',
+          borderColor: '#66ccff',
+          boxShadow: '0 0 45px rgba(102, 204, 255, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#cceeff',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 14px rgba(102, 204, 255, 0.45)',
+          portraitBorder: '#66ccff',
+          portraitShadow: '0 0 16px rgba(102, 204, 255, 0.35)',
+          accentBg: 'linear-gradient(90deg, #ef4444 0%, #f59e0b 25%, #10b981 55%, #3b82f6 80%, #a855f7 100%)'
+        },
+        'Galileo Galilei': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(102, 204, 255, 0.18) 0%, transparent 55%), linear-gradient(135deg, #09121a 0%, #112233 60%, #04090d 100%)',
+          borderColor: '#66ccff',
+          boxShadow: '0 0 45px rgba(102, 204, 255, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#cceeff',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 14px rgba(102, 204, 255, 0.45)',
+          portraitBorder: '#66ccff',
+          portraitShadow: '0 0 16px rgba(102, 204, 255, 0.35), 0 0 0 2px rgba(250, 204, 21, 0.3)',
+          accentBg: 'linear-gradient(90deg, #0284c7 0%, #66ccff 45%, #facc15 80%, #66ccff 100%)'
+        },
+        'J. Robert Oppenheimer': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(255, 119, 0, 0.22) 0%, transparent 55%), linear-gradient(135deg, #120d0a 0%, #1c1512 60%, #0d0d0d 100%)',
+          borderColor: '#ff7700',
+          boxShadow: '0 0 45px rgba(255, 119, 0, 0.28), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ffb366',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 14px rgba(255, 119, 0, 0.45)',
+          portraitBorder: '#ff7700',
+          portraitShadow: '0 0 16px rgba(255, 119, 0, 0.38)',
+          accentBg: 'linear-gradient(90deg, #9a3412 0%, #ff7700 45%, #fde047 85%, #ff7700 100%)'
+        },
+        'Yuri Gagarin': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(41, 121, 255, 0.22) 0%, transparent 55%), linear-gradient(135deg, #090e1a 0%, #111a30 60%, #04070d 100%)',
+          borderColor: '#2979ff',
+          boxShadow: '0 0 45px rgba(41, 121, 255, 0.28), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#d8e6ff',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 14px rgba(41, 121, 255, 0.5)',
+          portraitBorder: '#ff1744',
+          portraitShadow: '0 0 16px rgba(255, 23, 68, 0.35), 0 0 0 2px rgba(41, 121, 255, 0.4)',
+          accentBg: 'linear-gradient(90deg, #2979ff 0%, #60a5fa 45%, #ff1744 85%, #2979ff 100%)'
+        },
+        // ─── NHÓM 2: TRIẾT HỌC / VĂN HỌC ───
+        'Immanuel Kant': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(212, 175, 55, 0.18) 0%, transparent 55%), linear-gradient(135deg, #090a0f 0%, #151821 70%, #050505 100%)',
+          borderColor: '#d4af37',
+          boxShadow: '0 0 45px rgba(212, 175, 55, 0.22), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#f5e6c8',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 12px rgba(212, 175, 55, 0.3)',
+          portraitBorder: '#d4af37',
+          portraitShadow: '0 0 16px rgba(212, 175, 55, 0.3)',
+          accentBg: 'linear-gradient(90deg, #475569 0%, #d4af37 50%, #94a3b8 100%)'
+        },
+        'Aristotle': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(201, 169, 110, 0.18) 0%, transparent 55%), linear-gradient(135deg, #171512 0%, #2b251d 60%, #0d0d0d 100%)',
+          borderColor: '#c9a96e',
+          boxShadow: '0 0 45px rgba(201, 169, 110, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ebd8b7',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85)',
+          portraitBorder: '#c9a96e',
+          portraitShadow: '0 0 16px rgba(201, 169, 110, 0.35)',
+          accentBg: 'linear-gradient(90deg, #785a3a 0%, #c9a96e 50%, #f5ebd6 100%)'
+        },
+        'Jean-Paul Sartre': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(184, 151, 66, 0.18) 0%, transparent 55%), linear-gradient(135deg, #1c1511 0%, #0f0b09 100%)',
+          borderColor: '#b89742',
+          boxShadow: '0 0 45px rgba(184, 151, 66, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ebdcb9',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 12px rgba(184, 151, 66, 0.38)',
+          portraitBorder: '#b89742',
+          portraitShadow: '0 0 16px rgba(184, 151, 66, 0.35)',
+          accentBg: 'linear-gradient(90deg, #78350f 0%, #b89742 50%, #d6d3d1 100%)'
+        },
+        'Simone de Beauvoir': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(216, 112, 173, 0.2) 0%, transparent 55%), linear-gradient(135deg, #18091a 0%, #2e1030 60%, #0c040d 100%)',
+          borderColor: '#d870ad',
+          boxShadow: '0 0 45px rgba(216, 112, 173, 0.26), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fce4ec',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 14px rgba(216, 112, 173, 0.42)',
+          portraitBorder: '#d870ad',
+          portraitShadow: '0 0 16px rgba(216, 112, 173, 0.35)',
+          accentBg: 'linear-gradient(90deg, #9d174d 0%, #d870ad 50%, #f9a8d4 100%)'
+        },
+        'Michel Foucault': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(155, 93, 229, 0.2) 0%, transparent 55%), linear-gradient(135deg, #100a1c 0%, #1e1430 60%, #08050e 100%)',
+          borderColor: '#9b5de5',
+          boxShadow: '0 0 45px rgba(155, 93, 229, 0.26), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#f3e8ff',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 14px rgba(155, 93, 229, 0.45)',
+          portraitBorder: '#9b5de5',
+          portraitShadow: '0 0 16px rgba(155, 93, 229, 0.35)',
+          accentBg: 'linear-gradient(90deg, #5b21b6 0%, #9b5de5 50%, #c084fc 100%)'
+        },
+        'Milan Kundera': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(129, 199, 132, 0.16) 0%, transparent 55%), linear-gradient(135deg, #101511 0%, #19241b 60%, #0b0e0c 100%)',
+          borderColor: '#81c784',
+          boxShadow: '0 0 45px rgba(129, 199, 132, 0.22), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#e8f5e9',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 10px rgba(129, 199, 132, 0.3)',
+          portraitBorder: '#81c784',
+          portraitShadow: '0 0 16px rgba(129, 199, 132, 0.3)',
+          accentBg: 'linear-gradient(90deg, #388e3c 0%, #81c784 50%, #e2e8f0 100%)'
+        },
+        'Khổng Tử': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(181, 138, 62, 0.2) 0%, transparent 55%), linear-gradient(135deg, #16120e 0%, #2b1f16 60%, #0d0d0d 100%)',
+          borderColor: '#b58a3e',
+          boxShadow: '0 0 45px rgba(181, 138, 62, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#e6d5bc',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85)',
+          portraitBorder: '#b58a3e',
+          portraitShadow: '0 0 16px rgba(181, 138, 62, 0.35)',
+          accentBg: 'linear-gradient(90deg, #785a3a 0%, #b58a3e 50%, #fde68a 100%)'
+        },
+        'Thích-ca Mâu-ni': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(255, 179, 0, 0.22) 0%, transparent 55%), linear-gradient(135deg, #1c0e00 0%, #301a02 60%, #0d0600 100%)',
+          borderColor: '#ffb300',
+          boxShadow: '0 0 50px rgba(255, 179, 0, 0.32), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ffe082',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 14px rgba(255, 179, 0, 0.45)',
+          portraitBorder: '#ffb300',
+          portraitShadow: '0 0 18px rgba(255, 179, 0, 0.4)',
+          accentBg: 'linear-gradient(90deg, #b45309 0%, #ffb300 50%, #fef08a 100%)'
+        },
+        'Zarathustra': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(212, 163, 115, 0.2) 0%, transparent 55%), linear-gradient(135deg, #1b120c 0%, #2e1d13 60%, #0d0906 100%)',
+          borderColor: '#d4a373',
+          boxShadow: '0 0 45px rgba(212, 163, 115, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#f5ebd6',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 12px rgba(212, 163, 115, 0.4)',
+          portraitBorder: '#d4a373',
+          portraitShadow: '0 0 16px rgba(212, 163, 115, 0.35)',
+          accentBg: 'linear-gradient(90deg, #9a3412 0%, #d4a373 50%, #f97316 100%)'
+        },
+        // ─── NHÓM 3: LỊCH SỬ / QUÂN SỰ ───
+        'Napoleon Bonaparte': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(212, 175, 55, 0.2) 0%, transparent 55%), linear-gradient(135deg, #091326 0%, #152647 60%, #080d1a 100%)',
+          borderColor: '#d4af37',
+          boxShadow: '0 0 45px rgba(212, 175, 55, 0.28), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ffd700',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85)',
+          portraitBorder: '#d4af37',
+          portraitShadow: '0 0 16px rgba(212, 175, 55, 0.35)',
+          accentBg: 'linear-gradient(90deg, #1d4ed8 0%, #f8fafc 35%, #dc2626 65%, #d4af37 100%)'
+        },
+        'Julius Caesar': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(212, 175, 55, 0.2) 0%, transparent 55%), linear-gradient(135deg, #14081c 0%, #230d30 60%, #08030b 100%)',
+          borderColor: '#d4af37',
+          boxShadow: '0 0 45px rgba(212, 175, 55, 0.28), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#f3e3b3',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85)',
+          portraitBorder: '#d4af37',
+          portraitShadow: '0 0 16px rgba(212, 175, 55, 0.35)',
+          accentBg: 'linear-gradient(90deg, #6b21a8 0%, #d4af37 50%, #b91c1c 100%)'
+        },
+        'Thiên hoàng Minh Trị': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(188, 0, 45, 0.22) 0%, transparent 55%), linear-gradient(135deg, #1c0307 0%, #2e050c 60%, #0d0103 100%)',
+          borderColor: '#bc002d',
+          boxShadow: '0 0 45px rgba(188, 0, 45, 0.28), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ffccd2',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85)',
+          portraitBorder: '#bc002d',
+          portraitShadow: '0 0 16px rgba(188, 0, 45, 0.35), 0 0 0 2px rgba(212, 175, 55, 0.3)',
+          accentBg: 'linear-gradient(90deg, #bc002d 0%, #f8fafc 50%, #d4af37 100%)'
+        },
+        'Trần Hưng Đạo': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(212, 175, 55, 0.2) 0%, transparent 55%), linear-gradient(135deg, #24070a 0%, #3a0d12 60%, #100204 100%)',
+          borderColor: '#d4af37',
+          boxShadow: '0 0 45px rgba(212, 175, 55, 0.28), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ffd700',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85)',
+          portraitBorder: '#d4af37',
+          portraitShadow: '0 0 16px rgba(212, 175, 55, 0.35)',
+          accentBg: 'linear-gradient(90deg, #991b1b 0%, #d4af37 50%, #7f1d1d 100%)'
+        },
+        'Lê Thái Tổ': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(212, 175, 55, 0.22) 0%, transparent 55%), linear-gradient(135deg, #1c1505 0%, #2e2107 60%, #0f0b02 100%)',
+          borderColor: '#d4af37',
+          boxShadow: '0 0 45px rgba(212, 175, 55, 0.28), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ffd700',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85)',
+          portraitBorder: '#d4af37',
+          portraitShadow: '0 0 16px rgba(212, 175, 55, 0.35)',
+          accentBg: 'linear-gradient(90deg, #92400e 0%, #facc15 50%, #10b981 100%)'
+        },
+        'Tư Mã Thiên': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(201, 169, 110, 0.18) 0%, transparent 55%), linear-gradient(135deg, #16120e 0%, #2b1f16 60%, #0d0d0d 100%)',
+          borderColor: '#c9a96e',
+          boxShadow: '0 0 45px rgba(201, 169, 110, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#e6d5bc',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85)',
+          portraitBorder: '#c9a96e',
+          portraitShadow: '0 0 16px rgba(201, 169, 110, 0.35)',
+          accentBg: 'linear-gradient(90deg, #785a3a 0%, #c9a96e 50%, #d6d3d1 100%)'
+        },
+        'Adolf Hitler': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(191, 29, 29, 0.22) 0%, transparent 55%), linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 60%, #050505 100%)',
+          borderColor: '#bf1d1d',
+          boxShadow: '0 0 38px rgba(191, 29, 29, 0.3), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#f5f5f5',
+          titleShadow: '0 2px 6px rgba(0,0,0,0.85), 0 0 10px rgba(191, 29, 29, 0.5)',
+          portraitBorder: '#bf1d1d',
+          portraitShadow: '0 0 16px rgba(191, 29, 29, 0.4)',
+          accentBg: 'linear-gradient(90deg, #333333 0%, #bf1d1d 50%, #111111 100%)'
+        },
+        'Leonardo da Vinci': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(212, 163, 115, 0.2) 0%, transparent 55%), linear-gradient(135deg, #1c150d 0%, #2a1f14 55%, #0f0b07 100%)',
+          borderColor: '#d4a373',
+          boxShadow: '0 0 42px rgba(212, 163, 115, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fef3c7',
+          titleShadow: '0 2px 8px rgba(0,0,0,0.85), 0 0 12px rgba(245, 158, 11, 0.35)',
+          portraitBorder: '#d4a373',
+          portraitShadow: '0 0 16px rgba(212, 163, 115, 0.4)',
+          accentBg: 'linear-gradient(90deg, #78350f 0%, #d4a373 50%, #f59e0b 100%)'
+        },
+        'Nikola Tesla': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(56, 189, 248, 0.22) 0%, transparent 55%), linear-gradient(135deg, #090d1f 0%, #111936 55%, #060914 100%)',
+          borderColor: '#38bdf8',
+          boxShadow: '0 0 44px rgba(56, 189, 248, 0.28), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#e0f2fe',
+          titleShadow: '0 2px 8px rgba(0,0,0,0.85), 0 0 14px rgba(56, 189, 248, 0.5)',
+          portraitBorder: '#38bdf8',
+          portraitShadow: '0 0 18px rgba(56, 189, 248, 0.45)',
+          accentBg: 'linear-gradient(90deg, #1e3a8a 0%, #38bdf8 50%, #a78bfa 100%)'
+        },
+        'Thành Cát Tư Hãn': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(217, 119, 6, 0.2) 0%, transparent 55%), linear-gradient(135deg, #09141c 0%, #132634 55%, #070e14 100%)',
+          borderColor: '#d97706',
+          boxShadow: '0 0 42px rgba(217, 119, 6, 0.25), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fef3c7',
+          titleShadow: '0 2px 8px rgba(0,0,0,0.85), 0 0 12px rgba(56, 189, 248, 0.35)',
+          portraitBorder: '#d97706',
+          portraitShadow: '0 0 16px rgba(217, 119, 6, 0.4)',
+          accentBg: 'linear-gradient(90deg, #92400e 0%, #d97706 50%, #38bdf8 100%)'
+        },
+        'Alexander Đại Đế': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(234, 179, 8, 0.2) 0%, transparent 55%), linear-gradient(135deg, #081524 0%, #15243b 55%, #0a0f18 100%)',
+          borderColor: '#eab308',
+          boxShadow: '0 0 44px rgba(234, 179, 8, 0.26), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fef9c3',
+          titleShadow: '0 2px 8px rgba(0,0,0,0.85), 0 0 12px rgba(234, 179, 8, 0.4)',
+          portraitBorder: '#eab308',
+          portraitShadow: '0 0 16px rgba(234, 179, 8, 0.42)',
+          accentBg: 'linear-gradient(90deg, #991b1b 0%, #eab308 50%, #1e3a8a 100%)'
+        },
+        'Trịnh Công Sơn': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(212, 163, 115, 0.18) 0%, transparent 55%), linear-gradient(135deg, #1b120c 0%, #2b1d14 55%, #100b08 100%)',
+          borderColor: '#d4a373',
+          boxShadow: '0 0 40px rgba(212, 163, 115, 0.24), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#f5ebd6',
+          titleShadow: '0 2px 8px rgba(0,0,0,0.85), 0 0 10px rgba(212, 163, 115, 0.35)',
+          portraitBorder: '#d4a373',
+          portraitShadow: '0 0 15px rgba(212, 163, 115, 0.38)',
+          accentBg: 'linear-gradient(90deg, #78350f 0%, #d4a373 50%, #f5ebd6 100%)'
+        },
+        'Marie Curie': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(52, 211, 153, 0.22) 0%, transparent 55%), linear-gradient(135deg, #061412 0%, #0d2621 55%, #040b0a 100%)',
+          borderColor: '#34d399',
+          boxShadow: '0 0 44px rgba(52, 211, 153, 0.28), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#ecfdf5',
+          titleShadow: '0 2px 8px rgba(0,0,0,0.85), 0 0 14px rgba(52, 211, 153, 0.5)',
+          portraitBorder: '#34d399',
+          portraitShadow: '0 0 18px rgba(52, 211, 153, 0.45)',
+          accentBg: 'linear-gradient(90deg, #065f46 0%, #34d399 50%, #e2e8f0 100%)'
+        },
+        'Nelson Mandela': {
+          background: 'radial-gradient(ellipse at 85% 15%, rgba(250, 204, 21, 0.18) 0%, transparent 55%), linear-gradient(135deg, #081a12 0%, #102a1e 55%, #06100b 100%)',
+          borderColor: '#facc15',
+          boxShadow: '0 0 42px rgba(250, 204, 21, 0.24), 0 25px 65px rgba(0, 0, 0, 0.95)',
+          titleColor: '#fef9c3',
+          titleShadow: '0 2px 8px rgba(0,0,0,0.85), 0 0 12px rgba(250, 204, 21, 0.38)',
+          portraitBorder: '#facc15',
+          portraitShadow: '0 0 16px rgba(250, 204, 21, 0.4)',
+          accentBg: 'linear-gradient(90deg, #dc2626 0%, #facc15 50%, #0284c7 100%)'
+        }
+      };
+
+      if (SPECIAL_PROFILE_THEMES[title]) {
+        const th = SPECIAL_PROFILE_THEMES[title];
+        modalEl.style.background = th.background;
+        modalEl.style.borderColor = th.borderColor;
+        modalEl.style.boxShadow = th.boxShadow;
+        titleEl.style.color = th.titleColor;
         titleEl.style.fontFamily = "'Playfair Display', serif";
-        titleEl.style.textShadow = 'none';
-        
-        portraitEl.style.borderColor = '#ff1744';
-        portraitEl.style.boxShadow = '0 0 15px rgba(255, 23, 68, 0.4)';
-      } else if (title === 'Adolf Hitler') {
-        modalEl.style.background = 'linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 60%, #050505 100%)';
-        modalEl.style.borderColor = '#bf1d1d';
-        modalEl.style.boxShadow = '0 0 35px rgba(191, 29, 29, 0.3), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        
-        titleEl.style.color = '#f5f5f5';
-        titleEl.style.textShadow = '0 0 8px rgba(191, 29, 29, 0.5)';
-        
-        portraitEl.style.borderColor = '#bf1d1d';
-        portraitEl.style.boxShadow = '0 0 15px rgba(191, 29, 29, 0.4)';
-      } else if (title === 'Sigmund Freud') {
-        modalEl.style.background = 'linear-gradient(135deg, #0e051d 0%, #20063b 60%, #4a0d4c 100%)';
-        modalEl.style.borderColor = '#00e5ff';
-        modalEl.style.boxShadow = '0 0 50px rgba(0, 229, 255, 0.35), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        
-        titleEl.style.color = '#e1f5fe';
-        titleEl.style.textShadow = '0 0 10px #00e5ff, 0 0 20px #d500f9';
-        
-        portraitEl.style.borderColor = '#d500f9';
-        portraitEl.style.boxShadow = '0 0 15px rgba(213, 0, 249, 0.5)';
-      } else if (title === 'Albert Einstein') {
-        modalEl.style.background = 'linear-gradient(135deg, #000411 0%, #001233 40%, #002855 100%)';
-        modalEl.style.borderColor = '#bd93f9';
-        modalEl.style.boxShadow = '0 0 40px rgba(189, 147, 249, 0.35), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        
-        titleEl.style.color = '#e8eaed';
-        titleEl.style.textShadow = '0 0 8px rgba(189, 147, 249, 0.8)';
-        
-        portraitEl.style.borderColor = '#bd93f9';
-        portraitEl.style.boxShadow = '0 0 15px rgba(189, 147, 249, 0.4)';
-      } else if (title === 'Lionel Messi') {
-        // Messi: Football & Golden theme
-        modalEl.style.background = 'linear-gradient(135deg, #0c1a2f 0%, #172a45 60%, #0d1a2d 100%)';
-        modalEl.style.borderColor = '#ffd700';
-        modalEl.style.boxShadow = '0 0 40px rgba(255, 215, 0, 0.25), 0 20px 60px rgba(0, 0, 0, 0.8)';
-        
-        titleEl.style.color = '#ffd700';
-        titleEl.style.textShadow = '0 0 10px rgba(255, 215, 0, 0.3)';
-        
-        portraitEl.style.borderColor = '#ffd700';
-        portraitEl.style.boxShadow = '0 0 15px rgba(255, 215, 0, 0.3)';
-      } else if (title === 'Chu Nguyên Chương') {
-        // Chu Nguyen Chuong: Imperial Chinese Dynasty style
-        modalEl.style.background = 'linear-gradient(135deg, #2c0808 0%, #4a1212 50%, #1f0505 100%)';
-        modalEl.style.borderColor = '#ffd700';
-        modalEl.style.boxShadow = '0 0 35px rgba(255, 215, 0, 0.3), 0 20px 60px rgba(0, 0, 0, 0.8)';
-        
-        titleEl.style.color = '#ffb300';
-        titleEl.style.textShadow = '0 2px 4px rgba(0,0,0,0.6)';
-        
-        portraitEl.style.borderColor = '#ffd700';
-        portraitEl.style.boxShadow = '0 0 15px rgba(255, 215, 0, 0.4)';
-      } else if (title === 'Joseph Stalin') {
-        // Stalin: Brutalist Soviet theme
-        modalEl.style.background = 'linear-gradient(135deg, #2b2b2b 0%, #1e1111 60%, #141414 100%)';
-        modalEl.style.borderColor = '#d32f2f';
-        modalEl.style.boxShadow = '0 0 35px rgba(211, 47, 47, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        
-        titleEl.style.color = '#ff5252';
-        titleEl.style.textShadow = '0 1px 3px rgba(0,0,0,0.8)';
-        
-        portraitEl.style.borderColor = '#d32f2f';
-        portraitEl.style.boxShadow = '0 0 15px rgba(211, 47, 47, 0.3)';
-      } else if (title === 'J. Robert Oppenheimer') {
-        modalEl.style.background = 'linear-gradient(135deg, #120d0a 0%, #1c1512 60%, #0d0d0d 100%)';
-        modalEl.style.borderColor = '#ff7700';
-        modalEl.style.boxShadow = '0 0 45px rgba(255, 119, 0, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#ffb366';
-        titleEl.style.textShadow = '0 0 8px rgba(255, 119, 0, 0.4)';
-        portraitEl.style.borderColor = '#ff7700';
-        portraitEl.style.boxShadow = '0 0 15px rgba(255, 119, 0, 0.3)';
-      } else if (title === 'Immanuel Kant') {
-        modalEl.style.background = 'linear-gradient(135deg, #090a0f 0%, #151821 70%, #050505 100%)';
-        modalEl.style.borderColor = '#d4af37';
-        modalEl.style.boxShadow = '0 0 45px rgba(212, 175, 55, 0.2), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#f5e6c8';
-        titleEl.style.textShadow = '0 0 10px rgba(212, 175, 55, 0.25)';
-        portraitEl.style.borderColor = '#d4af37';
-        portraitEl.style.boxShadow = '0 0 15px rgba(212, 175, 55, 0.25)';
-      } else if (title === 'Aristotle') {
-        modalEl.style.background = 'linear-gradient(135deg, #171512 0%, #2b251d 60%, #0d0d0d 100%)';
-        modalEl.style.borderColor = '#c9a96e';
-        modalEl.style.boxShadow = '0 0 45px rgba(201, 169, 110, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#c9a96e';
-        titleEl.style.textShadow = '0 2px 4px rgba(0,0,0,0.5)';
-        portraitEl.style.borderColor = '#c9a96e';
-        portraitEl.style.boxShadow = '0 0 15px rgba(201, 169, 110, 0.3)';
-      } else if (title === 'Napoleon Bonaparte') {
-        modalEl.style.background = 'linear-gradient(135deg, #091326 0%, #152647 60%, #080d1a 100%)';
-        modalEl.style.borderColor = '#d4af37';
-        modalEl.style.boxShadow = '0 0 45px rgba(212, 175, 55, 0.3), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#ffd700';
-        titleEl.style.textShadow = '0 2px 4px rgba(0,0,0,0.5)';
-        portraitEl.style.borderColor = '#d4af37';
-        portraitEl.style.boxShadow = '0 0 15px rgba(212, 175, 55, 0.3)';
-      } else if (title === 'Phan Châu Trinh') {
-        modalEl.style.background = 'linear-gradient(135deg, #101615 0%, #1a2422 60%, #0d1211 100%)';
-        modalEl.style.borderColor = '#00bfa5';
-        modalEl.style.boxShadow = '0 0 45px rgba(0, 191, 165, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#e0f2f1';
-        titleEl.style.textShadow = '0 0 8px rgba(0, 191, 165, 0.4)';
-        portraitEl.style.borderColor = '#00bfa5';
-        portraitEl.style.boxShadow = '0 0 15px rgba(0, 191, 165, 0.3)';
-      } else if (title === 'Lê Thái Tổ') {
-        modalEl.style.background = 'linear-gradient(135deg, #1c1505 0%, #2e2107 60%, #0f0b02 100%)';
-        modalEl.style.borderColor = '#d4af37';
-        modalEl.style.boxShadow = '0 0 45px rgba(212, 175, 55, 0.3), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#ffd700';
-        titleEl.style.textShadow = '0 2px 4px rgba(0,0,0,0.6)';
-        portraitEl.style.borderColor = '#d4af37';
-        portraitEl.style.boxShadow = '0 0 15px rgba(212, 175, 55, 0.35)';
-      } else if (title === 'Khổng Tử') {
-        modalEl.style.background = 'linear-gradient(135deg, #16120e 0%, #2b1f16 60%, #0d0d0d 100%)';
-        modalEl.style.borderColor = '#b58a3e';
-        modalEl.style.boxShadow = '0 0 45px rgba(181, 138, 62, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#e6d5bc';
-        titleEl.style.textShadow = '0 2px 4px rgba(0,0,0,0.5)';
-        portraitEl.style.borderColor = '#b58a3e';
-        portraitEl.style.boxShadow = '0 0 15px rgba(181, 138, 62, 0.3)';
-      } else if (title === 'Thích-ca Mâu-ni') {
-        modalEl.style.background = 'linear-gradient(135deg, #1c0e00 0%, #301a02 60%, #0d0600 100%)';
-        modalEl.style.borderColor = '#ffb300';
-        modalEl.style.boxShadow = '0 0 50px rgba(255, 179, 0, 0.35), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#ffe082';
-        titleEl.style.textShadow = '0 0 12px rgba(255, 179, 0, 0.5)';
-        portraitEl.style.borderColor = '#ffb300';
-        portraitEl.style.boxShadow = '0 0 20px rgba(255, 179, 0, 0.4)';
-      } else if (title === 'Isaac Newton') {
-        modalEl.style.background = 'linear-gradient(135deg, #0a0b12 0%, #151926 60%, #05060a 100%)';
-        modalEl.style.borderColor = '#66ccff';
-        modalEl.style.boxShadow = '0 0 45px rgba(102, 204, 255, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#cceeff';
-        titleEl.style.textShadow = '0 0 10px rgba(102, 204, 255, 0.4)';
-        portraitEl.style.borderColor = '#66ccff';
-        portraitEl.style.boxShadow = '0 0 15px rgba(102, 204, 255, 0.3)';
-      } else if (title === 'Tư Mã Thiên') {
-        modalEl.style.background = 'linear-gradient(135deg, #16120e 0%, #2b1f16 60%, #0d0d0d 100%)';
-        modalEl.style.borderColor = '#c9a96e';
-        modalEl.style.boxShadow = '0 0 45px rgba(201, 169, 110, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#e6d5bc';
-        titleEl.style.textShadow = '0 2px 4px rgba(0,0,0,0.5)';
-        portraitEl.style.borderColor = '#c9a96e';
-        portraitEl.style.boxShadow = '0 0 15px rgba(201, 169, 110, 0.3)';
-      } else if (title === 'Zarathustra') {
-        modalEl.style.background = 'linear-gradient(135deg, #1b120c 0%, #2e1d13 60%, #0d0906 100%)';
-        modalEl.style.borderColor = '#d4a373';
-        modalEl.style.boxShadow = '0 0 45px rgba(212, 163, 115, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#f5ebd6';
-        titleEl.style.textShadow = '0 0 8px rgba(212, 163, 115, 0.4)';
-        portraitEl.style.borderColor = '#d4a373';
-        portraitEl.style.boxShadow = '0 0 15px rgba(212, 163, 115, 0.3)';
-      } else if (title === 'Võ Nguyên Giáp') {
-        modalEl.style.background = 'linear-gradient(135deg, #1f0b0d 0%, #301114 60%, #0d0304 100%)';
-        modalEl.style.borderColor = '#990000';
-        modalEl.style.boxShadow = '0 0 45px rgba(215, 38, 61, 0.3), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#ffccd2';
-        titleEl.style.textShadow = '0 0 10px rgba(215, 38, 61, 0.4)';
-        portraitEl.style.borderColor = '#990000';
-        portraitEl.style.boxShadow = '0 0 15px rgba(215, 38, 61, 0.35)';
-      } else if (title === 'Julius Caesar') {
-        modalEl.style.background = 'linear-gradient(135deg, #14081c 0%, #230d30 60%, #08030b 100%)';
-        modalEl.style.borderColor = '#d4af37';
-        modalEl.style.boxShadow = '0 0 45px rgba(212, 175, 55, 0.3), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#f3e3b3';
-        titleEl.style.textShadow = '0 2px 4px rgba(0,0,0,0.6)';
-        portraitEl.style.borderColor = '#d4af37';
-        portraitEl.style.boxShadow = '0 0 15px rgba(212, 175, 55, 0.35)';
-      } else if (title === 'Thiên hoàng Minh Trị') {
-        modalEl.style.background = 'linear-gradient(135deg, #1c0307 0%, #2e050c 60%, #0d0103 100%)';
-        modalEl.style.borderColor = '#bc002d';
-        modalEl.style.boxShadow = '0 0 45px rgba(188, 0, 45, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#ffccd2';
-        titleEl.style.textShadow = '0 2px 4px rgba(0,0,0,0.5)';
-        portraitEl.style.borderColor = '#bc002d';
-        portraitEl.style.boxShadow = '0 0 15px rgba(188, 0, 45, 0.3)';
-      } else if (title === 'Yuri Gagarin') {
-        modalEl.style.background = 'linear-gradient(135deg, #090e1a 0%, #111a30 60%, #04070d 100%)';
-        modalEl.style.borderColor = '#2979ff';
-        modalEl.style.boxShadow = '0 0 45px rgba(41, 121, 255, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#d8e6ff';
-        titleEl.style.textShadow = '0 0 10px rgba(41, 121, 255, 0.5)';
-        portraitEl.style.borderColor = '#ff1744';
-        portraitEl.style.boxShadow = '0 0 15px rgba(255, 23, 68, 0.3)';
-      } else if (title === 'Kawabata Yasunari') {
-        modalEl.style.background = 'linear-gradient(135deg, #0d1a0f 0%, #152618 60%, #060d07 100%)';
-        modalEl.style.borderColor = '#2f5233';
-        modalEl.style.boxShadow = '0 0 45px rgba(47, 82, 51, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#dcebdc';
-        titleEl.style.textShadow = '0 0 8px rgba(47, 82, 51, 0.4)';
-        portraitEl.style.borderColor = '#2f5233';
-        portraitEl.style.boxShadow = '0 0 15px rgba(47, 82, 51, 0.3)';
-      } else if (title === 'Milan Kundera') {
-        modalEl.style.background = 'linear-gradient(135deg, #101511 0%, #19241b 60%, #0b0e0c 100%)';
-        modalEl.style.borderColor = '#81c784';
-        modalEl.style.boxShadow = '0 0 45px rgba(129, 199, 132, 0.2), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#e8f5e9';
-        titleEl.style.textShadow = '0 0 8px rgba(129, 199, 132, 0.3)';
-        portraitEl.style.borderColor = '#81c784';
-        portraitEl.style.boxShadow = '0 0 15px rgba(129, 199, 132, 0.25)';
-      } else if (title === 'Trần Hưng Đạo') {
-        modalEl.style.background = 'linear-gradient(135deg, #24070a 0%, #3a0d12 60%, #100204 100%)';
-        modalEl.style.borderColor = '#d4af37';
-        modalEl.style.boxShadow = '0 0 45px rgba(212, 175, 55, 0.3), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#ffd700';
-        titleEl.style.textShadow = '0 2px 5px rgba(0, 0, 0, 0.6)';
-        portraitEl.style.borderColor = '#d4af37';
-        portraitEl.style.boxShadow = '0 0 15px rgba(212, 175, 55, 0.35)';
-      } else if (title === 'Galileo Galilei') {
-        modalEl.style.background = 'linear-gradient(135deg, #09121a 0%, #112233 60%, #04090d 100%)';
-        modalEl.style.borderColor = '#66ccff';
-        modalEl.style.boxShadow = '0 0 45px rgba(102, 204, 255, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#cceeff';
-        titleEl.style.textShadow = '0 0 10px rgba(102, 204, 255, 0.4)';
-        portraitEl.style.borderColor = '#66ccff';
-        portraitEl.style.boxShadow = '0 0 15px rgba(102, 204, 255, 0.3)';
-      } else if (title === 'Simone de Beauvoir') {
-        modalEl.style.background = 'linear-gradient(135deg, #18091a 0%, #2e1030 60%, #0c040d 100%)';
-        modalEl.style.borderColor = '#d870ad';
-        modalEl.style.boxShadow = '0 0 45px rgba(216, 112, 173, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#fce4ec';
-        titleEl.style.textShadow = '0 0 10px rgba(216, 112, 173, 0.4)';
-        portraitEl.style.borderColor = '#d870ad';
-        portraitEl.style.boxShadow = '0 0 15px rgba(216, 112, 173, 0.3)';
-      } else if (title === 'Michel Foucault') {
-        modalEl.style.background = 'linear-gradient(135deg, #100a1c 0%, #1e1430 60%, #08050e 100%)';
-        modalEl.style.borderColor = '#9b5de5';
-        modalEl.style.boxShadow = '0 0 45px rgba(155, 93, 229, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#f3e8ff';
-        titleEl.style.textShadow = '0 0 10px rgba(155, 93, 229, 0.4)';
-        portraitEl.style.borderColor = '#9b5de5';
-        portraitEl.style.boxShadow = '0 0 15px rgba(155, 93, 229, 0.3)';
-      } else if (title === 'Trần Đức Thảo') {
-        modalEl.style.background = 'linear-gradient(135deg, #091715 0%, #122c28 60%, #050d0c 100%)';
-        modalEl.style.borderColor = '#2ec4b6';
-        modalEl.style.boxShadow = '0 0 45px rgba(46, 196, 182, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#cbf3f0';
-        titleEl.style.textShadow = '0 0 10px rgba(46, 196, 182, 0.4)';
-        portraitEl.style.borderColor = '#2ec4b6';
-        portraitEl.style.boxShadow = '0 0 15px rgba(46, 196, 182, 0.3)';
-      } else if (title === 'Friedrich Nietzsche') {
-        modalEl.style.background = 'linear-gradient(135deg, #1e0d07 0%, #30170b 60%, #0f0502 100%)';
-        modalEl.style.borderColor = '#ff9f1c';
-        modalEl.style.boxShadow = '0 0 45px rgba(255, 159, 28, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#ffe6cc';
-        titleEl.style.textShadow = '0 0 10px rgba(255, 159, 28, 0.4)';
-        portraitEl.style.borderColor = '#ff9f1c';
-        portraitEl.style.boxShadow = '0 0 15px rgba(255, 159, 28, 0.3)';
-      } else if (title === 'Jean-Paul Sartre') {
-        modalEl.style.background = 'linear-gradient(135deg, #1c1511 0%, #0f0b09 100%)';
-        modalEl.style.borderColor = '#b89742';
-        modalEl.style.boxShadow = '0 0 45px rgba(184, 151, 66, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#ebdcb9';
-        titleEl.style.textShadow = '0 0 10px rgba(184, 151, 66, 0.4)';
-        portraitEl.style.borderColor = '#b89742';
-        portraitEl.style.boxShadow = '0 0 15px rgba(184, 151, 66, 0.3)';
-      } else if (title === 'Magnus Carlsen') {
-        modalEl.style.background = 'linear-gradient(135deg, #0b132b 0%, #1c2541 60%, #0b0c10 100%)';
-        modalEl.style.borderColor = '#00b4d8';
-        modalEl.style.boxShadow = '0 0 45px rgba(0, 180, 216, 0.25), 0 20px 60px rgba(0, 0, 0, 0.9)';
-        titleEl.style.color = '#edf2f4';
-        titleEl.style.textShadow = '0 0 10px rgba(0, 180, 216, 0.4)';
-        portraitEl.style.borderColor = '#00b4d8';
-        portraitEl.style.boxShadow = '0 0 15px rgba(0, 180, 216, 0.3)';
+        titleEl.style.textShadow = th.titleShadow;
+        portraitEl.style.borderColor = th.portraitBorder;
+        portraitEl.style.boxShadow = th.portraitShadow;
+        accentEl.style.background = th.accentBg;
+        accentEl.style.height = '3px';
+        accentEl.style.borderRadius = '2px';
       }
 
       // Inject background decor elements if special
-      if (['Hồ Chí Minh', 'Adolf Hitler', 'Mao Trạch Đông', 'Sigmund Freud', 'Albert Einstein', 'Lionel Messi', 'Chu Nguyên Chương', 'Joseph Stalin', 'J. Robert Oppenheimer', 'Immanuel Kant', 'Aristotle', 'Napoleon Bonaparte', 'Phan Châu Trinh', 'Lê Thái Tổ', 'Khổng Tử', 'Thích-ca Mâu-ni', 'Isaac Newton', 'Tư Mã Thiên', 'Zarathustra', 'Võ Nguyên Giáp', 'Julius Caesar', 'Thiên hoàng Minh Trị', 'Yuri Gagarin', 'Kawabata Yasunari', 'Milan Kundera', 'Trần Hưng Đạo', 'Galileo Galilei', 'Simone de Beauvoir', 'Michel Foucault', 'Trần Đức Thảo', 'Friedrich Nietzsche', 'Jean-Paul Sartre', 'Magnus Carlsen'].includes(title)) {
+      if (FEATURED_TITLES.has(title)) {
         const decor = document.createElement('div');
         decor.id = 'modal-bg-decor';
         decor.style.position = 'absolute';
@@ -1372,883 +1589,1296 @@
         decor.style.borderRadius = '12px';
         decor.style.overflow = 'hidden';
 
+        const appendSplitSvgDecor = (topInner, bottomInner, bottomHeight = 36) => {
+          const topSvg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          topSvg.setAttribute('viewBox', '0 0 580 110');
+          topSvg.setAttribute('preserveAspectRatio', 'xMidYMin meet');
+          topSvg.style.cssText = 'position:absolute;top:0;left:0;width:100%;height:auto;max-height:110px;';
+          topSvg.innerHTML = topInner;
+          decor.appendChild(topSvg);
+
+          if (bottomInner) {
+            const botSvg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            botSvg.setAttribute('viewBox', `0 0 580 ${bottomHeight}`);
+            botSvg.setAttribute('preserveAspectRatio', 'xMidYMax meet');
+            botSvg.style.cssText = `position:absolute;bottom:8px;left:0;width:100%;height:auto;max-height:${bottomHeight}px;`;
+            botSvg.innerHTML = bottomInner;
+            decor.appendChild(botSvg);
+          }
+        };
+
         if (title === 'Albert Einstein') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Glowing atom and E=mc2 -->
-            <g transform="translate(460, 80)">
-              <ellipse cx="0" cy="0" rx="35" ry="12" stroke="rgba(189, 147, 249, 0.25)" fill="none" stroke-width="1.2" transform="rotate(30)" />
-              <ellipse cx="0" cy="0" rx="35" ry="12" stroke="rgba(0, 229, 255, 0.25)" fill="none" stroke-width="1.2" transform="rotate(-30)" />
-              <ellipse cx="0" cy="0" rx="35" ry="12" stroke="rgba(255, 255, 255, 0.2)" fill="none" stroke-width="1.2" transform="rotate(90)" />
-              <circle cx="0" cy="0" r="5" fill="#00e5ff" filter="drop-shadow(0 0 4px #00e5ff)" />
-              <circle cx="30" cy="-17" r="2.5" fill="#bd93f9" />
-              <circle cx="-30" cy="17" r="2" fill="#fff" />
-              <text x="0" y="45" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="bold" fill="rgba(0, 229, 255, 0.4)" text-anchor="middle" letter-spacing="1">E=mc²</text>
+          appendSplitSvgDecor(`
+            <!-- Top Left: Space-Time Coordinate Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#bd93f9" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#00e5ff" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2.2" fill="#00e5ff" />
             </g>
-            
-            <!-- Background space-time grid curving at the center -->
-            <g opacity="0.04" stroke="#bd93f9" stroke-width="0.8" fill="none">
-              <path d="M 30,150 Q 290,190 550,150" />
-              <path d="M 30,180 Q 290,230 550,180" />
-              <path d="M 30,210 Q 290,260 550,210" />
-              <path d="M 100,140 Q 150,210 100,260" />
-              <path d="M 200,140 Q 250,210 200,260" />
-              <path d="M 300,140 Q 270,210 300,260" />
-              <path d="M 400,140 Q 370,210 400,260" />
-              <path d="M 500,140 Q 450,210 500,260" />
+            <!-- Top Right Sector: Glowing Atom Orbitals & E=mc² -->
+            <g transform="translate(466, 52)">
+              <ellipse cx="0" cy="0" rx="34" ry="12" stroke="rgba(189, 147, 249, 0.45)" fill="none" stroke-width="1.2" transform="rotate(30)" />
+              <ellipse cx="0" cy="0" rx="34" ry="12" stroke="rgba(0, 229, 255, 0.45)" fill="none" stroke-width="1.2" transform="rotate(-30)" />
+              <ellipse cx="0" cy="0" rx="34" ry="12" stroke="rgba(255, 255, 255, 0.25)" fill="none" stroke-width="1.1" transform="rotate(90)" />
+              <circle cx="0" cy="0" r="4.5" fill="#00e5ff" />
+              <circle cx="29" cy="-16" r="2.3" fill="#bd93f9" />
+              <circle cx="-29" cy="16" r="2" fill="#ffffff" />
+              <text x="0" y="42" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" fill="rgba(0, 229, 255, 0.65)" text-anchor="middle" letter-spacing="1">E=mc²</text>
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Curved Space-Time Gravity Well & Annus Mirabilis -->
+            <g transform="translate(36, 4)" opacity="0.52">
+              <path d="M 0,18 Q 254,30 508,18" fill="none" stroke="#bd93f9" stroke-width="1.1" stroke-dasharray="4 3" />
+              <line x1="0" y1="14" x2="508" y2="14" stroke="#00e5ff" stroke-width="1" />
+              <text x="2" y="9" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#e8eaed" letter-spacing="2">ANNUS MIRABILIS 1905 · E=mc² · GENERAL RELATIVITY</text>
+              <circle cx="504" cy="14" r="2.4" fill="#bd93f9" />
+            </g>
+          `, 32);
         } else if (title === 'Sigmund Freud') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Glowing Psychology Symbol Ψ (Psi) inside a dream circle -->
-            <g transform="translate(460, 80)">
-              <circle cx="0" cy="0" r="30" stroke="rgba(213, 0, 249, 0.15)" fill="none" stroke-width="1.5" stroke-dasharray="3,3" />
-              <circle cx="0" cy="0" r="38" stroke="rgba(0, 229, 255, 0.08)" fill="none" stroke-width="1" />
-              <path d="M -12,-15 L -12,0 C -12,8 12,8 12,0 L 12,-15 M 0,-20 L 0,15 M -6,15 L 6,15" 
-                    stroke="rgba(0, 229, 255, 0.5)" 
-                    fill="none" 
-                    stroke-width="2.5" 
-                    stroke-linecap="round" 
-                    stroke-linejoin="round"
-                    filter="drop-shadow(0 0 6px rgba(0, 229, 255, 0.6))" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Viennese Study Antique Brass Frame Bracket -->
+            <g transform="translate(16, 16)" opacity="0.7">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#c99b52" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#7f1d1d" stroke-width="1.4" />
+              <circle cx="5" cy="5" r="2" fill="#c99b52" />
             </g>
-            
-            <!-- Bottom background: Stylized Iceberg lines (Conscious vs Unconscious) -->
-            <g opacity="0.05" stroke="#d500f9" stroke-width="1.2" fill="none">
-              <line x1="30" y1="180" x2="550" y2="180" stroke-dasharray="10,5" stroke="#00e5ff" stroke-width="1.5" />
-              <path d="M 240,180 L 270,140 L 300,180" />
-              <path d="M 230,180 L 200,240 L 320,245 L 310,180" stroke-width="2" />
-              <text x="320" y="172" font-family="sans-serif" font-size="8" fill="#00e5ff" letter-spacing="1">CONSCIOUS</text>
-              <text x="330" y="200" font-family="sans-serif" font-size="8" fill="#d500f9" letter-spacing="1">UNCONSCIOUS</text>
+            <!-- Top Right Sector: Tripartite Psyche Astrolabe (Id - Ego - Superego) & Classical Brass Psi -->
+            <g transform="translate(468, 52)">
+              <circle cx="0" cy="0" r="38" fill="none" stroke="rgba(108, 142, 191, 0.22)" stroke-width="1" stroke-dasharray="2 4" />
+              <circle cx="-4" cy="3" r="28" fill="rgba(127, 29, 29, 0.14)" stroke="rgba(201, 155, 82, 0.35)" stroke-width="1.2" />
+              <circle cx="4" cy="-3" r="24" fill="none" stroke="rgba(108, 142, 191, 0.35)" stroke-width="1.2" stroke-dasharray="5 3" />
+              <circle cx="0" cy="0" r="18" fill="rgba(29, 17, 14, 0.55)" stroke="rgba(201, 155, 82, 0.55)" stroke-width="1.4" />
+              <line x1="0" y1="-34" x2="0" y2="-29" stroke="#c99b52" stroke-width="1.2" />
+              <line x1="0" y1="29" x2="0" y2="34" stroke="#c99b52" stroke-width="1.2" />
+              <line x1="-34" y1="0" x2="-29" y2="0" stroke="#c99b52" stroke-width="1.2" />
+              <line x1="29" y1="0" x2="34" y2="0" stroke="#c99b52" stroke-width="1.2" />
+              <path d="M -8,-9 L -8,-1 C -8,4.5 8,4.5 8,-1 L 8,-9 M 0,-11 L 0,10 M -4,10 L 4,10 M -10,-9 L -6,-9 M 6,-9 L 10,-9"
+                    stroke="#f3e5ab" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Topological Depth Strata & Berggasse 19 Brass Plaque -->
+            <g transform="translate(36, 4)" opacity="0.52">
+              <path d="M 0,6 Q 65,1 130,6 T 260,6 T 390,6 T 508,6" fill="none" stroke="#6c8ebf" stroke-width="1" stroke-dasharray="4 3" />
+              <line x1="0" y1="14" x2="508" y2="14" stroke="#c99b52" stroke-width="1.2" />
+              <text x="2" y="25" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#f3e5ab" letter-spacing="2">WIEN · BERGGASSE 19 · DIE TRAUMDEUTUNG (1900) · ES · ICH · ÜBER-ICH</text>
+              <circle cx="505" cy="14" r="2.5" fill="#c99b52" />
+            </g>
+          `, 34);
         } else if (title === 'Hồ Chí Minh') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Dong Son drum concentric rings -->
-            <circle cx="330" cy="120" r="140" stroke="rgba(253,216,53,0.06)" fill="none" stroke-width="1" />
-            <circle cx="330" cy="120" r="130" stroke="rgba(253,216,53,0.08)" fill="none" stroke-width="2" stroke-dasharray="4,6" />
-            <circle cx="330" cy="120" r="115" stroke="rgba(253,216,53,0.05)" fill="none" stroke-width="3" />
-            <circle cx="330" cy="120" r="95" stroke="rgba(253,216,53,0.06)" fill="none" stroke-width="1" />
-            
-            <!-- Majestic Vietnamese Golden Star -->
-            <polygon points="330,40 339,68 368,68 345,85 354,113 330,96 306,113 315,85 292,68 321,68" fill="rgba(253,216,53,0.25)" filter="drop-shadow(0 0 12px rgba(253,216,53,0.4))"/>
-            
-            <!-- Subtle sun rays radiating from the center -->
-            <line x1="330" y1="25" x2="330" y2="0" stroke="rgba(253,216,53,0.12)" stroke-width="2" />
-            <line x1="330" y1="215" x2="330" y2="240" stroke="rgba(253,216,53,0.12)" stroke-width="2" />
-            <line x1="235" y1="120" x2="210" y2="120" stroke="rgba(253,216,53,0.12)" stroke-width="2" />
-            <line x1="425" y1="120" x2="450" y2="120" stroke="rgba(253,216,53,0.12)" stroke-width="2" />
-            <line x1="265" y1="55" x2="245" y2="35" stroke="rgba(253,216,53,0.1)" stroke-width="1.5" />
-            <line x1="395" y1="185" x2="415" y2="205" stroke="rgba(253,216,53,0.1)" stroke-width="1.5" />
-            <line x1="395" y1="55" x2="415" y2="35" stroke="rgba(253,216,53,0.1)" stroke-width="1.5" />
-            <line x1="265" y1="185" x2="245" y2="205" stroke="rgba(253,216,53,0.1)" stroke-width="1.5" />
-          `;
-          decor.appendChild(svg);
+          appendSplitSvgDecor(`
+            <!-- Top Left: Traditional Son-Mai & Dong Son Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#e6b84a" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#dc2626" stroke-width="1.5" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#facc15" />
+            </g>
+            <!-- Top Right Sector: Dong Son Bronze Drum Medallion & Faceted Golden Star -->
+            <g transform="translate(468, 52)">
+              <circle cx="0" cy="0" r="38" fill="none" stroke="rgba(230, 184, 74, 0.25)" stroke-width="1.2" />
+              <circle cx="0" cy="0" r="33" fill="none" stroke="rgba(230, 184, 74, 0.4)" stroke-width="3" stroke-dasharray="1.5 3.5" />
+              <circle cx="0" cy="0" r="27" fill="rgba(220, 38, 38, 0.22)" stroke="rgba(250, 204, 21, 0.45)" stroke-width="1.2" />
+              <path d="M -22,22 Q -34,8 -28,-10 M 22,22 Q 34,8 28,-10" fill="none" stroke="rgba(244, 114, 182, 0.35)" stroke-width="1.4" stroke-linecap="round" />
+              <polygon points="0,-19 5.5,-6 19,-6 8,2.5 12,16 0,8 -12,16 -8,2.5 -19,-6 -5.5,-6"
+                       fill="rgba(250, 204, 21, 0.55)" stroke="#fef08a" stroke-width="1.3" stroke-linejoin="round" />
+              <line x1="0" y1="-19" x2="0" y2="8" stroke="rgba(254, 240, 138, 0.4)" stroke-width="0.8" />
+              <line x1="-19" y1="-6" x2="8" y2="2.5" stroke="rgba(254, 240, 138, 0.35)" stroke-width="0.8" />
+              <line x1="19" y1="-6" x2="-8" y2="2.5" stroke="rgba(254, 240, 138, 0.35)" stroke-width="0.8" />
+            </g>
+          `, `
+            <!-- Bottom Margin: Dong Son Frieze & Independence Motto -->
+            <g transform="translate(36, 6)" opacity="0.55">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#e6b84a" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="508" y2="16" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Playfair Display', Georgia, serif" font-size="8.5" font-weight="bold" fill="#fde68a" letter-spacing="2.2">VIỆT NAM DÂN CHỦ CỘNG HÒA · ĐỘC LẬP · TỰ DO · HẠNH PHÚC (02·09·1945)</text>
+              <polygon points="504,7 508,12 504,17 500,12" fill="#facc15" />
+            </g>
+          `, 28);
         } else if (title === 'Mao Trạch Đông') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- 5 Stars of the Chinese Flag -->
-            <g transform="translate(240, 20)">
-              <!-- Big Star -->
-              <polygon points="40,0 49,28 78,28 55,45 64,73 40,56 16,73 25,45 2,28 31,28" fill="rgba(255,234,0,0.25)" filter="drop-shadow(0 0 10px rgba(255,234,0,0.3))"/>
-              
-              <!-- 4 Small Stars arranged in an arc facing the big star -->
-              <polygon points="100,5 103,14 113,14 105,20 108,29 100,23 92,29 95,20 87,14 97,14" fill="rgba(255,234,0,0.22)" transform="rotate(30 100 15)"/>
-              <polygon points="120,25 123,34 133,34 125,40 128,49 120,43 112,49 115,40 107,34 117,34" fill="rgba(255,234,0,0.22)" transform="rotate(45 120 35)"/>
-              <polygon points="120,55 123,64 133,64 125,70 128,79 120,73 112,79 115,70 107,64 117,64" fill="rgba(255,234,0,0.22)" transform="rotate(15 120 65)"/>
-              <polygon points="100,75 103,84 113,84 105,90 108,99 100,93 92,99 95,90 87,84 97,84" fill="rgba(255,234,0,0.22)" transform="rotate(-15 100 85)"/>
+          appendSplitSvgDecor(`
+            <!-- Top Left: Imperial Vermilion & Gold Seal Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#dc2626" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#facc15" stroke-width="1.3" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#facc15" />
             </g>
-            
-            <!-- Silhouette of Tiananmen Square / Gate of Heavenly Peace at the bottom -->
-            <g transform="translate(0, 180)" fill="rgba(180,0,0,0.15)">
-              <rect x="0" y="50" width="400" height="30" />
-              <path d="M120,50 L280,50 L270,30 L130,30 Z" fill="rgba(180,0,0,0.18)"/>
-              <path d="M140,30 L260,30 L250,15 L150,15 Z" fill="rgba(180,0,0,0.22)"/>
-              <!-- Portrait box -->
-              <rect x="188" y="35" width="24" height="15" fill="rgba(120,0,0,0.3)"/>
-              <!-- Pillars / archways -->
-              <rect x="135" y="60" width="15" height="20" fill="rgba(0,0,0,0.15)"/>
-              <rect x="165" y="60" width="15" height="20" fill="rgba(0,0,0,0.15)"/>
-              <rect x="190" y="55" width="20" height="25" fill="rgba(0,0,0,0.2)"/>
-              <rect x="220" y="60" width="15" height="20" fill="rgba(0,0,0,0.15)"/>
-              <rect x="250" y="60" width="15" height="20" fill="rgba(0,0,0,0.15)"/>
+            <!-- Top Right Sector: Five Stars of the PRC Flag -->
+            <g transform="translate(422, 16)">
+              <path d="M 0,4 Q 44,0 88,8 L 88,66 Q 44,58 0,64 Z" fill="rgba(220, 38, 38, 0.24)" stroke="rgba(250, 204, 21, 0.4)" stroke-width="1.2" />
+              <polygon points="26,14 30,26 43,26 32.5,33.5 36.5,46 26,38.5 15.5,46 19.5,33.5 9,26 22,26"
+                       fill="rgba(250, 204, 21, 0.65)" stroke="#fef08a" stroke-width="1" />
+              <polygon points="54,8 55.5,12.5 60,12.5 56.5,15 58,19.5 54,17 50,19.5 51.5,15 48,12.5 52.5,12.5"
+                       fill="rgba(250, 204, 21, 0.6)" transform="rotate(-25 54 14)" />
+              <polygon points="66,18 67.5,22.5 72,22.5 68.5,25 70,29.5 66,27 62,29.5 63.5,25 60,22.5 64.5,22.5"
+                       fill="rgba(250, 204, 21, 0.6)" transform="rotate(-45 66 24)" />
+              <polygon points="66,34 67.5,38.5 72,38.5 68.5,41 70,45.5 66,43 62,45.5 63.5,41 60,38.5 64.5,38.5"
+                       fill="rgba(250, 204, 21, 0.6)" transform="rotate(15 66 40)" />
+              <polygon points="54,46 55.5,50.5 60,50.5 56.5,53 58,57.5 54,55 50,57.5 51.5,53 48,50.5 52.5,50.5"
+                       fill="rgba(250, 204, 21, 0.6)" transform="rotate(35 54 52)" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Symmetrical Tiananmen Rostrum Silhouette & Inscription -->
+            <g transform="translate(36, 2)" opacity="0.5">
+              <line x1="0" y1="26" x2="508" y2="26" stroke="#dc2626" stroke-width="1.5" />
+              <line x1="0" y1="30" x2="508" y2="30" stroke="#facc15" stroke-width="0.9" />
+              <path d="M 184,26 L 324,26 L 316,14 L 192,14 Z" fill="rgba(220, 38, 38, 0.35)" stroke="#facc15" stroke-width="0.9" />
+              <path d="M 200,14 L 308,14 L 300,5 L 208,5 Z" fill="rgba(220, 38, 38, 0.45)" stroke="#facc15" stroke-width="0.9" />
+              <circle cx="224" cy="24" r="2.5" fill="#facc15" />
+              <circle cx="239" cy="24" r="2.5" fill="#facc15" />
+              <circle cx="254" cy="23" r="3.5" fill="#facc15" />
+              <circle cx="269" cy="24" r="2.5" fill="#facc15" />
+              <circle cx="284" cy="24" r="2.5" fill="#facc15" />
+              <line x1="168" y1="6" x2="168" y2="26" stroke="#facc15" stroke-width="1.5" />
+              <line x1="164" y1="9" x2="172" y2="9" stroke="#facc15" stroke-width="1.2" />
+              <line x1="340" y1="6" x2="340" y2="26" stroke="#facc15" stroke-width="1.5" />
+              <line x1="336" y1="9" x2="344" y2="9" stroke="#facc15" stroke-width="1.2" />
+              <text x="2" y="21" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#fde047" letter-spacing="2">TIANANMEN · 01·10·1949</text>
+              <text x="506" y="21" text-anchor="end" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#fde047" letter-spacing="2">中華人民共和國</text>
+            </g>
+          `, 36);
         } else if (title === 'Adolf Hitler') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Geometric Iron Cross watermark -->
-            <g transform="translate(460, 80) scale(0.95)">
-              <path d="M -6,-6 L -20,-25 Q 0,-32 20,-25 L 6,-6 L 25,-20 Q 32,0 25,20 L 6,6 L 20,25 Q 0,32 -20,25 L -6,6 L -25,20 Q -32,0 -25,-20 Z" fill="rgba(255, 255, 255, 0.03)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1.2"/>
-              <circle cx="0" cy="0" r="4" fill="none" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1"/>
+          appendSplitSvgDecor(`
+            <!-- Top Left: Stark Geometric Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#bf1d1d" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#888888" stroke-width="1.2" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#bf1d1d" />
             </g>
-            <!-- Stark geometrical rays -->
-            <line x1="0" y1="0" x2="400" y2="260" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
-            <line x1="60" y1="0" x2="400" y2="226" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
-            <line x1="0" y1="50" x2="400" y2="310" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
-            <path d="M280,10 L370,10 L370,100 L280,100 Z" stroke="rgba(255,255,255,0.03)" fill="none" stroke-width="1"/>
-            <path d="M300,30 L350,30 L350,80 L300,80 Z" stroke="rgba(255,255,255,0.03)" fill="none" stroke-width="1"/>
-            <path d="M315,20 L315,90" stroke="rgba(255,0,0,0.04)" stroke-width="1"/>
-            <path d="M280,55 L370,55" stroke="rgba(255,0,0,0.04)" stroke-width="1"/>`;
-          decor.appendChild(svg);
+            <!-- Top Right Sector: Geometric Iron Cross Watermark -->
+            <g transform="translate(466, 52)">
+              <path d="M -5,-5 L -16,-22 Q 0,-28 16,-22 L 5,-5 L 22,-16 Q 28,0 22,16 L 5,5 L 16,22 Q 0,28 -16,22 L -5,5 L -22,16 Q -28,0 -22,-16 Z"
+                    fill="rgba(255, 255, 255, 0.06)" stroke="rgba(191, 29, 29, 0.55)" stroke-width="1.3" />
+              <circle cx="0" cy="0" r="3.5" fill="none" stroke="rgba(255, 255, 255, 0.35)" stroke-width="1" />
+            </g>
+          `, `
+            <!-- Bottom Margin: Historical Period Registration -->
+            <g transform="translate(36, 6)" opacity="0.52">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#bf1d1d" stroke-width="1.3" />
+              <line x1="0" y1="16" x2="210" y2="16" stroke="#666666" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#e5e5e5" letter-spacing="2">WEIMAR COLLAPSE · THIRD REICH · 1933–1945</text>
+              <rect x="502" y="9" width="6" height="6" fill="#bf1d1d" />
+            </g>
+          `, 28);
         } else if (title === 'Lionel Messi') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Stylized Golden Sun of May & Jersey 10 -->
-            <g transform="translate(460, 80)">
-              <circle cx="0" cy="0" r="45" stroke="rgba(255, 215, 0, 0.04)" fill="none" stroke-width="2"/>
-              <circle cx="0" cy="0" r="35" stroke="rgba(255, 215, 0, 0.08)" fill="none" stroke-width="1" stroke-dasharray="2,4"/>
-              
-              <!-- Faint Sun Rays -->
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(22.5)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(45)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(67.5)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(90)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(112.5)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(135)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(157.5)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(180)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(202.5)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(225)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(247.5)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(270)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(292.5)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(315)" />
-              <line x1="0" y1="0" x2="0" y2="-40" stroke="rgba(255, 215, 0, 0.12)" stroke-width="1.5" transform="rotate(337.5)" />
-              
-              <!-- Sun Center -->
-              <circle cx="0" cy="0" r="15" fill="rgba(255, 215, 0, 0.15)" />
-              <!-- Number 10 at center of the sun -->
-              <text x="0" y="5" font-family="'Inter', sans-serif" font-size="14" font-weight="900" fill="rgba(255, 215, 0, 0.6)" text-anchor="middle">10</text>
+          appendSplitSvgDecor(`
+            <!-- Top Left: Albiceleste Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#38bdf8" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#facc15" stroke-width="1.3" />
+              <circle cx="5" cy="5" r="2.2" fill="#facc15" />
             </g>
-            
-            <!-- Bottom: Soccer field outline -->
-            <g opacity="0.06" stroke="#ffd700" stroke-width="1.5" fill="none">
-              <rect x="30" y="160" width="520" height="90" rx="4" />
-              <path d="M 290,160 L 290,250" />
-              <circle cx="290" cy="205" r="35" />
-              <!-- Penalty Area -->
-              <rect x="30" y="185" width="60" height="40" />
-              <rect x="490" y="185" width="60" height="40" />
+            <!-- Top Right Sector: Sol de Mayo Sunburst, Iconic #10 & 8 Ballon d'Or Stars -->
+            <g transform="translate(466, 52)">
+              <!-- Sol de Mayo Sun Rays (16 alternating straight/wavy rays) -->
+              <g stroke="rgba(250, 204, 21, 0.35)" stroke-width="1.2">
+                <line x1="0" y1="-22" x2="0" y2="-38" />
+                <line x1="0" y1="22" x2="0" y2="38" />
+                <line x1="-22" y1="0" x2="-38" y2="0" />
+                <line x1="22" y1="0" x2="38" y2="0" />
+                <line x1="15.5" y1="-15.5" x2="26.8" y2="-26.8" />
+                <line x1="-15.5" y1="15.5" x2="-26.8" y2="26.8" />
+                <line x1="-15.5" y1="-15.5" x2="-26.8" y2="-26.8" />
+                <line x1="15.5" y1="15.5" x2="26.8" y2="26.8" />
+              </g>
+              <!-- 8 Ballon d'Or Golden Orbs orbiting the Sun Ring -->
+              <circle cx="0" cy="-29" r="2" fill="#fde047" />
+              <circle cx="20.5" cy="-20.5" r="2" fill="#fde047" />
+              <circle cx="29" cy="0" r="2" fill="#fde047" />
+              <circle cx="20.5" cy="20.5" r="2" fill="#fde047" />
+              <circle cx="0" cy="29" r="2" fill="#fde047" />
+              <circle cx="-20.5" cy="20.5" r="2" fill="#fde047" />
+              <circle cx="-29" cy="0" r="2" fill="#fde047" />
+              <circle cx="-20.5" cy="-20.5" r="2" fill="#fde047" />
+              <!-- Albiceleste Crest Ring & #10 -->
+              <circle cx="0" cy="0" r="20" fill="rgba(56, 189, 248, 0.16)" stroke="#38bdf8" stroke-width="1.4" />
+              <circle cx="0" cy="0" r="15" fill="rgba(7, 27, 51, 0.6)" stroke="rgba(250, 204, 21, 0.65)" stroke-width="1.1" />
+              <text x="0" y="5.5" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="16" font-weight="bold" fill="#fef08a">10</text>
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Free-Kick Arc, Pitch Center Line & World Champion Inscription -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <path d="M 380,14 Q 445,-2 504,12" fill="none" stroke="#facc15" stroke-width="1.2" stroke-dasharray="3 2" />
+              <circle cx="505" cy="12" r="2.6" fill="#fef08a" />
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#38bdf8" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="240" y2="16" stroke="#facc15" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#fef08a" letter-spacing="2">LA PULGA · 8× BALLON D'OR · CAMPEÓN DEL MUNDO 2022</text>
+            </g>
+          `, 28);
         } else if (title === 'Chu Nguyên Chương') {
-          decor.style.backgroundImage = 'url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\' fill=\'rgba(255,215,0,0.04)\'%3E%3Ctext x=\'50\' y=\'75\' font-family=\'serif\' font-size=\'64\' font-weight=\'bold\' text-anchor=\'middle\'%3E%E6%98%8E%3C/text%3E%3C/svg%3E")';
-          decor.style.backgroundSize = '160px 160px';
-          decor.style.backgroundRepeat = 'no-repeat';
-          decor.style.backgroundPosition = '95% 95%';
-        } else if (title === 'Joseph Stalin') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Hammer & Sickle & Star watermark -->
-            <g transform="translate(460, 80) scale(1.1)">
-              <!-- Star -->
-              <polygon points="0,-28 8,-11 26,-9 13,3 17,21 0,12 -17,21 -13,3 -26,-9 -8,-11" fill="none" stroke="rgba(255, 82, 82, 0.12)" stroke-width="1.2" />
-              <!-- Hammer -->
-              <path d="M -9,12 L 5,-2 M 3,-5 L 8,0 M 9,-1 L 4,-6 M -9,12 L -12,15" stroke="rgba(255, 82, 82, 0.22)" stroke-width="1.8" fill="none" stroke-linecap="round" />
-              <!-- Sickle -->
-              <path d="M -12,10 C -18,-2 -6,-16 8,-15 C 16,-14 14,-6 8,0 C 2,6 -4,8 -10,8" stroke="rgba(255, 82, 82, 0.22)" stroke-width="1.8" fill="none" stroke-linecap="round" />
-              <path d="M -10,8 L -14,14" stroke="rgba(255, 82, 82, 0.22)" stroke-width="1.8" fill="none" stroke-linecap="round" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Ming Dynasty Crimson & Gold Lacquer Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#eab308" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#b91c1c" stroke-width="1.5" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#facc15" />
             </g>
-            <!-- Bottom: Constructivist gear -->
-            <g transform="translate(540, 220)" opacity="0.04" stroke="#ff5252" fill="none" stroke-width="1.5">
-              <circle cx="0" cy="0" r="40" />
-              <circle cx="0" cy="0" r="28" stroke-dasharray="6,6" />
-              <circle cx="0" cy="0" r="15" />
-              <path d="M -40, -5 L -45, -5 L -45, 5 L -40, 5 
-                       M 40, -5 L 45, -5 L 45, 5 L 40, 5
-                       M -5, -40 L -5, -45 L 5, -45 L 5, -40
-                       M -5, 40 L -5, 45 L 5, 45 L 5, 40" />
-              <g transform="rotate(45)">
-                <path d="M -40, -5 L -45, -5 L -45, 5 L -40, 5 
-                         M 40, -5 L 45, -5 L 45, 5 L 40, 5
-                         M -5, -40 L -5, -45 L 5, -45 L 5, -40
-                         M -5, 40 L -5, 45 L 5, 45 L 5, 40" />
+            <!-- Top Right Sector: Ming Imperial Mian Crown (Bình Thiên Quan) & Vermilion Seal Stamp "明" -->
+            <g transform="translate(466, 50)">
+              <!-- Imperial Crimson Seal Stamp Backdrop -->
+              <rect x="-28" y="-18" width="56" height="52" rx="4" fill="rgba(185, 28, 28, 0.25)" stroke="rgba(234, 179, 8, 0.45)" stroke-width="1.3" />
+              <rect x="-24" y="-14" width="48" height="44" rx="2" fill="none" stroke="rgba(234, 179, 8, 0.25)" stroke-width="0.8" />
+              <!-- Bình Thiên Quan (Flat Imperial Mian Crown Board + 6 Hanging Jade Tassels) -->
+              <line x1="-26" y1="-22" x2="26" y2="-22" stroke="#fde047" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M -14,-22 L -11,-28 L 11,-28 L 14,-22 Z" fill="rgba(234, 179, 8, 0.35)" stroke="#fde047" stroke-width="1" />
+              <line x1="-18" y1="-22" x2="-18" y2="-13" stroke="#facc15" stroke-width="1" stroke-dasharray="1.5 1.5" />
+              <line x1="-9" y1="-22" x2="-9" y2="-13" stroke="#facc15" stroke-width="1" stroke-dasharray="1.5 1.5" />
+              <line x1="0" y1="-22" x2="0" y2="-13" stroke="#facc15" stroke-width="1" stroke-dasharray="1.5 1.5" />
+              <line x1="9" y1="-22" x2="9" y2="-13" stroke="#facc15" stroke-width="1" stroke-dasharray="1.5 1.5" />
+              <line x1="18" y1="-22" x2="18" y2="-13" stroke="#facc15" stroke-width="1" stroke-dasharray="1.5 1.5" />
+              <!-- Seal Script Character "明" (Ming) inside the Vermilion Stamp -->
+              <text x="0" y="18" text-anchor="middle" font-family="'Noto Serif SC', 'PMingLiU', serif" font-size="27" font-weight="bold" fill="rgba(253, 224, 71, 0.65)">明</text>
+            </g>
+          `, `
+            <!-- Bottom Margin: Ming Great Wall Battlements & Hongwu Inscription -->
+            <g transform="translate(36, 4)" opacity="0.52">
+              <!-- Great Wall crenellations spanning full width -->
+              <path d="M 0,24 L 0,16 L 14,16 L 14,20 L 28,20 L 28,16 L 42,16 L 42,20 L 56,20 L 56,16 L 70,16 L 70,24
+                       M 190,24 L 190,14 L 204,14 L 204,19 L 218,19 L 218,14 L 232,14 L 232,19 L 246,19 L 246,14 L 260,14 L 260,19 L 274,19 L 274,14 L 288,14 L 288,19 L 302,19 L 302,14 L 316,14 L 316,24
+                       M 438,24 L 438,16 L 452,16 L 452,20 L 466,20 L 466,16 L 480,16 L 480,20 L 494,20 L 494,16 L 508,16 L 508,24"
+                    fill="none" stroke="rgba(234, 179, 8, 0.45)" stroke-width="1" />
+              <line x1="0" y1="24" x2="508" y2="24" stroke="#eab308" stroke-width="1.2" />
+              <line x1="0" y1="28" x2="508" y2="28" stroke="#b91c1c" stroke-width="1.4" />
+              <text x="2" y="10" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#fde047" letter-spacing="2">MING DYNASTY · 1368</text>
+              <text x="506" y="10" text-anchor="end" font-family="'Noto Serif SC', serif" font-size="9" font-weight="bold" fill="#fde047" letter-spacing="2.5">大明洪武 · 朱元璋</text>
+            </g>
+          `, 34);
+        } else if (title === 'Joseph Stalin') {
+          appendSplitSvgDecor(`
+            <!-- Top Right Sector: State Emblem of the USSR (Golden Wheat Sheaves & Spasskaya Ruby Star) -->
+            <g transform="translate(438, 12)">
+              <circle cx="36" cy="42" r="32" fill="rgba(211, 47, 47, 0.12)" stroke="rgba(255, 215, 0, 0.25)" stroke-width="0.8" stroke-dasharray="3 3" />
+              <path d="M 36,72 C 16,70 8,50 12,30 C 14,24 18,18 24,14" 
+                    fill="none" stroke="#ffd700" stroke-width="1.8" stroke-linecap="round" />
+              <g fill="#ffd700" opacity="0.85">
+                <ellipse cx="12" cy="52" rx="3" ry="1.8" transform="rotate(-40, 12, 52)" />
+                <ellipse cx="9" cy="42" rx="3" ry="1.8" transform="rotate(-20, 9, 42)" />
+                <ellipse cx="10" cy="32" rx="3" ry="1.8" transform="rotate(5, 10, 32)" />
+                <ellipse cx="15" cy="23" rx="3" ry="1.8" transform="rotate(25, 15, 23)" />
+                <ellipse cx="21" cy="16" rx="2.8" ry="1.6" transform="rotate(45, 21, 16)" />
               </g>
-            </g>`;
-          decor.appendChild(svg);
+              <path d="M 36,72 C 56,70 64,50 60,30 C 58,24 54,18 48,14" 
+                    fill="none" stroke="#ffd700" stroke-width="1.8" stroke-linecap="round" />
+              <g fill="#ffd700" opacity="0.85">
+                <ellipse cx="60" cy="52" rx="3" ry="1.8" transform="rotate(40, 60, 52)" />
+                <ellipse cx="63" cy="42" rx="3" ry="1.8" transform="rotate(20, 63, 42)" />
+                <ellipse cx="62" cy="32" rx="3" ry="1.8" transform="rotate(-5, 62, 32)" />
+                <ellipse cx="57" cy="23" rx="3" ry="1.8" transform="rotate(-25, 57, 23)" />
+                <ellipse cx="51" cy="16" rx="2.8" ry="1.6" transform="rotate(-45, 51, 16)" />
+              </g>
+              <path d="M 26,71 Q 36,76 46,71 Q 48,77 36,79 Q 24,77 26,71 Z" fill="#d32f2f" stroke="#ffd700" stroke-width="1" />
+              <polygon points="36,5 38.5,12 46,12 40,16.5 42.5,23.5 36,19 29.5,23.5 32,16.5 26,12 33.5,12" 
+                       fill="#d32f2f" stroke="#ffd700" stroke-width="1.2" />
+              <g transform="translate(36, 44)">
+                <path d="M -10,8 C -15,-4 -5,-14 7,-13 C 14,-12 12,-5 7,0 C 2,4 -3,6 -8,6" 
+                      stroke="#ffd700" stroke-width="2.2" fill="none" stroke-linecap="round" />
+                <path d="M -8,6 L -12,12" stroke="#ffd700" stroke-width="2.4" stroke-linecap="round" />
+                <path d="M -7,11 L 5,-3 M 2,-5 L 7,-1 M 8,-2 L 4,-6 M -7,11 L -10,14" 
+                      stroke="#ffd700" stroke-width="2.2" fill="none" stroke-linecap="round" />
+              </g>
+            </g>
+            <!-- Top Left Corner: Imperial Soviet Golden Star Corner Rivet -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,26 L 0,0 L 26,0" fill="none" stroke="#d32f2f" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#ffd700" stroke-width="1.4" />
+              <polygon points="5,5 6,2 7,5 10,6 7,7 6,10 5,7 2,6" fill="#ffd700" />
+            </g>
+          `, `
+            <!-- Bottom Margin: Monumental CCCP State Ribbon & Border -->
+            <g transform="translate(36, 6)" opacity="0.52">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#d32f2f" stroke-width="1.8" />
+              <line x1="0" y1="16" x2="508" y2="16" stroke="#ffd700" stroke-width="0.8" stroke-dasharray="5 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="9" font-weight="bold" fill="rgba(255, 215, 0, 0.85)" letter-spacing="3">CCCP · СОЮЗ СОВЕТСКИХ СОЦИАЛИСТИЧЕСКИХ РЕСПУБЛИК</text>
+              <circle cx="508" cy="12" r="2.5" fill="#ffd700" />
+            </g>
+          `, 28);
         } else if (title === 'Phan Châu Trinh') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Quill & Scroll watermark -->
-            <g transform="translate(460, 80)">
-              <path d="M-25,-12 C-10,-18 10,-8 25,-12 L25,18 C10,22 -10,12 -25,18 Z" fill="rgba(0, 191, 165, 0.05)" stroke="rgba(0, 191, 165, 0.2)" stroke-width="1.2" />
-              <path d="M-25,-12 C-28,-12 -28,18 -25,18" stroke="rgba(0, 191, 165, 0.3)" stroke-width="2" fill="none" />
-              <path d="M5,-20 C2,-5 -12,12 -22,22" stroke="rgba(0, 191, 165, 0.4)" stroke-width="1.5" fill="none" stroke-linecap="round" />
-              <path d="M-22,22 L-20,18" stroke="rgba(0, 191, 165, 0.4)" stroke-width="1" />
-              <line x1="-15" y1="-5" x2="15" y2="-5" stroke="rgba(0, 191, 165, 0.15)" stroke-width="1" />
-              <line x1="-15" y1="2" x2="15" y2="2" stroke="rgba(0, 191, 165, 0.15)" stroke-width="1" />
-              <line x1="-15" y1="9" x2="5" y2="9" stroke="rgba(0, 191, 165, 0.15)" stroke-width="1" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Duy Tan Classical Seal Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#14b8a6" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#eab308" stroke-width="1.3" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#eab308" />
             </g>
-            <!-- Bottom: Rays of Enlightenment -->
-            <g opacity="0.04" stroke="#00bfa5" fill="none" stroke-width="1">
-              <circle cx="290" cy="220" r="10" />
-              <circle cx="290" cy="220" r="30" stroke-dasharray="3,3" />
-              <line x1="290" y1="180" x2="290" y2="260" />
-              <line x1="250" y1="220" x2="330" y2="220" />
-            </g>`;
-          decor.appendChild(svg);
+            <!-- Top Right Sector: Open Duy Tan Book of Enlightenment & "新" (New / Renewal) Stamp -->
+            <g transform="translate(466, 52)">
+              <!-- Subtle Dawn Rays behind the Book -->
+              <line x1="0" y1="-16" x2="0" y2="-32" stroke="rgba(234, 179, 8, 0.4)" stroke-width="1.3" />
+              <line x1="-18" y1="-12" x2="-28" y2="-24" stroke="rgba(234, 179, 8, 0.35)" stroke-width="1.2" />
+              <line x1="18" y1="-12" x2="28" y2="-24" stroke="rgba(234, 179, 8, 0.35)" stroke-width="1.2" />
+              <!-- Open Book Pages -->
+              <path d="M -30,18 Q -15,12 0,18 Q 15,12 30,18 L 30,-8 Q 15,-14 0,-8 Q -15,-14 -30,-8 Z"
+                    fill="rgba(20, 184, 166, 0.14)" stroke="#14b8a6" stroke-width="1.4" stroke-linejoin="round" />
+              <line x1="0" y1="-8" x2="0" y2="18" stroke="#eab308" stroke-width="1.2" />
+              <!-- Calligraphic "新" (Tân - Duy Tân Renewal) Seal -->
+              <circle cx="0" cy="-16" r="11" fill="rgba(25, 18, 11, 0.7)" stroke="rgba(234, 179, 8, 0.6)" stroke-width="1.1" />
+              <text x="0" y="-12" text-anchor="middle" font-family="'Noto Serif SC', serif" font-size="13" font-weight="bold" fill="#fde047">新</text>
+            </g>
+          `, `
+            <!-- Bottom Margin: Three Pillars of Duy Tan Enlightenment -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#14b8a6" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="250" y2="16" stroke="#eab308" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Playfair Display', Georgia, serif" font-size="8.5" font-weight="bold" fill="#fef3c7" letter-spacing="2">KHAI DÂN TRÍ · CHẤN DÂN KHÍ · HẬU DÂN SINH (DUY TÂN 1906)</text>
+              <circle cx="504" cy="12" r="2.5" fill="#eab308" />
+            </g>
+          `, 28);
         } else if (title === 'Lê Thái Tổ') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Returning Sword and wave/turtle watermark -->
-            <g transform="translate(460, 80)">
-              <path d="M-30,20 Q-15,15 0,20 Q15,25 30,20" stroke="rgba(212, 175, 55, 0.25)" fill="none" stroke-width="1" />
-              <path d="M-25,25 Q-10,22 5,25 Q20,28 30,25" stroke="rgba(212, 175, 55, 0.15)" fill="none" stroke-width="0.8" />
-              <path d="M-15,15 C-20,10 -15,0 0,0 C15,0 20,10 15,15 Z" fill="rgba(212, 175, 55, 0.05)" />
-              <path d="M-2,-25 L2,-25 L3,10 L-3,10 Z" fill="rgba(212, 175, 55, 0.12)" stroke="rgba(212, 175, 55, 0.35)" stroke-width="1" />
-              <line x1="0" y1="-25" x2="0" y2="10" stroke="rgba(212, 175, 55, 0.35)" stroke-width="0.5" />
-              <path d="M-8,10 L8,10 L6,13 L-6,13 Z" fill="rgba(212, 175, 55, 0.4)" />
-              <rect x="-1.5" y="13" width="3" height="8" fill="rgba(212, 175, 55, 0.3)" />
-              <circle cx="0" cy="22" r="2.5" fill="rgba(212, 175, 55, 0.4)" />
-              <path d="M-4,-28 L4,-28 L6,10 L-6,10 Z" fill="none" stroke="rgba(212, 175, 55, 0.08)" stroke-width="3" />
-            </g>`;
-          decor.appendChild(svg);
+          appendSplitSvgDecor(`
+            <!-- Top Left: Lam Son Royal Gold Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d4af37" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#10b981" stroke-width="1.3" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#ffd700" />
+            </g>
+            <!-- Top Right Sector: Thuan Thien Sword & Golden Turtle Crest -->
+            <g transform="translate(466, 52)">
+              <circle cx="0" cy="0" r="32" fill="rgba(16, 185, 129, 0.1)" stroke="rgba(212, 175, 55, 0.35)" stroke-width="1" stroke-dasharray="3 3" />
+              <path d="M 0,-28 L 3.5,-18 L 2.5,10 L -2.5,10 L -3.5,-18 Z" fill="rgba(255, 215, 0, 0.45)" stroke="#ffd700" stroke-width="1.2" />
+              <line x1="-11" y1="10" x2="11" y2="10" stroke="#ffd700" stroke-width="2" stroke-linecap="round" />
+              <line x1="0" y1="10" x2="0" y2="21" stroke="#ffd700" stroke-width="2.2" />
+              <circle cx="0" cy="23" r="2.5" fill="#10b981" stroke="#ffd700" stroke-width="1" />
+            </g>
+          `, `
+            <!-- Bottom Margin: Hoan Kiem Ripples & Thuan Thien 1428 -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#d4af37" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="250" y2="16" stroke="#10b981" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-weight="bold" fill="#ffd700" letter-spacing="2">LAM SƠN KHỞI NGHĨA · THUẬN THIÊN KIẾM 1428</text>
+              <circle cx="504" cy="12" r="2.5" fill="#10b981" />
+            </g>
+          `, 28);
         } else if (title === 'Khổng Tử') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Chinese "Nhân" (仁) Character watermark -->
-            <g transform="translate(460, 80)">
-              <circle cx="0" cy="0" r="32" stroke="rgba(181, 138, 62, 0.15)" fill="none" stroke-width="1.2" />
-              <circle cx="0" cy="0" r="28" stroke="rgba(181, 138, 62, 0.08)" fill="none" stroke-width="0.8" stroke-dasharray="3,3" />
-              <text x="0" y="14" font-family="'Noto Serif TC', 'SimSun', serif, 'Times New Roman'" font-size="38" fill="rgba(181, 138, 62, 0.3)" font-weight="bold" text-anchor="middle">仁</text>
-              <path d="M-35,25 Q-25,10 -25,-15 Q-25,-30 -30,-40" stroke="rgba(181, 138, 62, 0.12)" fill="none" stroke-width="1" />
-              <path d="M-27,-2 Q-20,-5 -15,-2" stroke="rgba(181, 138, 62, 0.1)" fill="none" stroke-width="0.8" />
-              <path d="M-26,-15 Q-15,-20 -8,-15" stroke="rgba(181, 138, 62, 0.1)" fill="none" stroke-width="0.8" />
-            </g>`;
-          decor.appendChild(svg);
+          appendSplitSvgDecor(`
+            <!-- Top Left: Classical Confucian Jade Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#b58a3e" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#fde68a" stroke-width="1.2" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#b58a3e" />
+            </g>
+            <!-- Top Right Sector: Jade Bi Medallion & Calligraphic "仁" (Benevolence) -->
+            <g transform="translate(466, 52)">
+              <circle cx="0" cy="0" r="34" fill="rgba(181, 138, 62, 0.12)" stroke="rgba(181, 138, 62, 0.45)" stroke-width="1.4" />
+              <circle cx="0" cy="0" r="28" fill="none" stroke="rgba(230, 213, 188, 0.25)" stroke-width="0.9" stroke-dasharray="3 3" />
+              <text x="0" y="11" text-anchor="middle" font-family="'Noto Serif SC', 'PMingLiU', serif" font-size="30" font-weight="bold" fill="rgba(230, 213, 188, 0.72)">仁</text>
+            </g>
+          `, `
+            <!-- Bottom Margin: Analects Inscription -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#b58a3e" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="260" y2="16" stroke="#fde68a" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-weight="bold" fill="#e6d5bc" letter-spacing="2">論語 · LUẬN NGỮ · KHẮC KỶ PHỤC LỄ VI NHÂN</text>
+              <circle cx="504" cy="12" r="2.4" fill="#b58a3e" />
+            </g>
+          `, 28);
         } else if (title === 'Thích-ca Mâu-ni') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Dharmachakra & Lotus watermark -->
-            <g transform="translate(460, 80) scale(1.1)">
-              <circle cx="0" cy="-6" r="20" stroke="rgba(255, 179, 0, 0.25)" fill="none" stroke-width="1.5" />
-              <circle cx="0" cy="-6" r="4" stroke="rgba(255, 179, 0, 0.25)" fill="none" stroke-width="1" />
-              <line x1="0" y1="-26" x2="0" y2="14" stroke="rgba(255, 179, 0, 0.25)" stroke-width="1.2" />
-              <line x1="-20" y1="-6" x2="20" y2="-6" stroke="rgba(255, 179, 0, 0.25)" stroke-width="1.2" />
-              <line x1="-14" y1="-20" x2="14" y2="8" stroke="rgba(255, 179, 0, 0.2)" stroke-width="1" />
-              <line x1="-14" y1="8" x2="14" y2="-20" stroke="rgba(255, 179, 0, 0.2)" stroke-width="1" />
-              <path d="M-18,12 C-10,8 10,8 18,12 C10,18 -10,18 -18,12 Z" fill="rgba(255, 179, 0, 0.08)" stroke="rgba(255, 179, 0, 0.25)" stroke-width="1" />
-              <path d="M-12,12 C-6,4 6,4 12,12" fill="none" stroke="rgba(255, 179, 0, 0.25)" stroke-width="1" />
-              <path d="M-5,12 C-2,2 2,2 5,12" fill="none" stroke="rgba(255, 179, 0, 0.35)" stroke-width="1" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Bodhi Dharma Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#ffb300" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#fef08a" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2.2" fill="#ffb300" />
             </g>
-            <!-- Bottom: Halos -->
-            <g opacity="0.04" stroke="#ffb300" fill="none">
-              <circle cx="290" cy="220" r="15" stroke-width="1"/>
-              <circle cx="290" cy="220" r="40" stroke-width="1.2" stroke-dasharray="4,4"/>
-              <circle cx="290" cy="220" r="70" stroke-width="1"/>
-              <circle cx="290" cy="220" r="110" stroke-width="1.5"/>
-            </g>`;
-          decor.appendChild(svg);
+            <!-- Top Right Sector: 8-Spoked Dharmachakra (Wheel of Dharma) & Lotus Pedestal -->
+            <g transform="translate(466, 50)">
+              <circle cx="0" cy="0" r="26" fill="rgba(255, 179, 0, 0.1)" stroke="#ffb300" stroke-width="1.6" />
+              <circle cx="0" cy="0" r="6" fill="rgba(255, 179, 0, 0.35)" stroke="#ffe082" stroke-width="1.2" />
+              <line x1="0" y1="-26" x2="0" y2="26" stroke="#ffb300" stroke-width="1.2" />
+              <line x1="-26" y1="0" x2="26" y2="0" stroke="#ffb300" stroke-width="1.2" />
+              <line x1="-18.4" y1="-18.4" x2="18.4" y2="18.4" stroke="#ffb300" stroke-width="1.2" />
+              <line x1="18.4" y1="-18.4" x2="-18.4" y2="18.4" stroke="#ffb300" stroke-width="1.2" />
+              <path d="M -22,30 Q -12,24 0,30 Q 12,24 22,30" fill="none" stroke="#ffe082" stroke-width="1.3" />
+            </g>
+          `, `
+            <!-- Bottom Margin: Bodh Gaya & Four Noble Truths -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#ffb300" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="260" y2="16" stroke="#fef08a" stroke-width="0.9" stroke-dasharray="5 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-weight="bold" fill="#ffe082" letter-spacing="2">BODH GAYA · TỨ DIỆU ĐẾ · BÁT CHÍNH ĐẠO</text>
+              <circle cx="504" cy="12" r="2.5" fill="#ffb300" />
+            </g>
+          `, 28);
         } else if (title === 'J. Robert Oppenheimer') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Nuclear Fission / Radioactivity -->
-            <g transform="translate(460, 80)">
-              <circle cx="0" cy="0" r="32" stroke="rgba(255, 119, 0, 0.08)" fill="none" stroke-width="1"/>
-              <path d="M-6,-2 C-1.5,-4 1.5,-4 6,-2 L14,-16 C6,-21 -6,-21 -14,-16 Z" fill="rgba(255, 119, 0, 0.25)" />
-              <path d="M-5,4 C-8,1 -9,-2 -11,-6 L-26,-1 C-22,8 -16,14 -9,19 Z" fill="rgba(255, 119, 0, 0.25)" />
-              <path d="M11,-6 C9,-2 8,1 5,4 L13,19 C20,14 26,8 30,-1 Z" fill="rgba(255, 119, 0, 0.25)" />
-              <circle cx="0" cy="0" r="6" fill="#ff7700" />
-              <path d="M -35,0 L -25,0" stroke="rgba(255, 119, 0, 0.3)" stroke-width="1.5" />
-              <path d="M 35,0 L 25,0" stroke="rgba(255, 119, 0, 0.3)" stroke-width="1.5" />
-              <path d="M 0,-35 L 0,-25" stroke="rgba(255, 119, 0, 0.3)" stroke-width="1.5" />
-              <path d="M 0,35 L 0,25" stroke="rgba(255, 119, 0, 0.3)" stroke-width="1.5" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Manhattan Project Los Alamos Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#ff7700" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#fde047" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2.2" fill="#ff7700" />
             </g>
-            <!-- Bottom: Shockwave circles -->
-            <g opacity="0.05" stroke="#ff7700" fill="none">
-              <circle cx="290" cy="220" r="10" stroke-width="1"/>
-              <circle cx="290" cy="220" r="25" stroke-width="1.5" stroke-dasharray="3,3"/>
-              <circle cx="290" cy="220" r="45" stroke-width="1"/>
-              <circle cx="290" cy="220" r="70" stroke-width="2" stroke-dasharray="8,4"/>
-              <circle cx="290" cy="220" r="105" stroke-width="1.5"/>
+            <!-- Top Right Sector: Nuclear Fission Core & Shockwave Rings -->
+            <g transform="translate(466, 52)">
+              <circle cx="0" cy="0" r="36" fill="none" stroke="rgba(255, 119, 0, 0.2)" stroke-width="1" stroke-dasharray="3 3" />
+              <circle cx="0" cy="0" r="26" fill="rgba(255, 119, 0, 0.1)" stroke="rgba(255, 119, 0, 0.4)" stroke-width="1.2" />
+              <path d="M 0,0 L -11,-19 A 22,22 0 0,1 11,-19 Z" fill="rgba(255, 119, 0, 0.45)" />
+              <path d="M 0,0 L 22,0 A 22,22 0 0,1 11,19 Z" fill="rgba(255, 119, 0, 0.45)" />
+              <path d="M 0,0 L -11,19 A 22,22 0 0,1 -22,0 Z" fill="rgba(255, 119, 0, 0.45)" />
+              <circle cx="0" cy="0" r="5" fill="#fde047" stroke="#120d0a" stroke-width="1.5" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Trinity Test Inscription -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#ff7700" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="220" y2="16" stroke="#fde047" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#ffb366" letter-spacing="2">TRINITY TEST · 16·07·1945 · LOS ALAMOS</text>
+              <circle cx="504" cy="12" r="2.5" fill="#ff7700" />
+            </g>
+          `, 28);
         } else if (title === 'Immanuel Kant') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Constellation & moral law -->
-            <g transform="translate(460, 80)">
-              <circle cx="0" cy="0" r="35" stroke="rgba(212, 175, 55, 0.12)" fill="none" stroke-width="1.2" />
-              <circle cx="0" cy="0" r="28" stroke="rgba(255, 255, 255, 0.05)" fill="none" stroke-width="0.8" stroke-dasharray="4,4" />
-              <circle cx="-15" cy="-15" r="1.5" fill="#fff" opacity="0.6" />
-              <circle cx="15" cy="-20" r="2" fill="#d4af37" opacity="0.8" />
-              <circle cx="20" cy="15" r="1" fill="#fff" opacity="0.5" />
-              <circle cx="-25" cy="10" r="1.8" fill="#fff" opacity="0.7" />
-              <line x1="-15" y1="-15" x2="15" y2="-20" stroke="rgba(255, 255, 255, 0.1)" stroke-width="0.5" />
-              <line x1="15" y1="-20" x2="20" y2="15" stroke="rgba(255, 255, 255, 0.1)" stroke-width="0.5" />
-              <line x1="-15" y1="-15" x2="-25" y2="10" stroke="rgba(255, 255, 255, 0.1)" stroke-width="0.5" />
-              <polygon points="0,-8 2,-2 8,0 2,2 0,8 -2,2 -8,0 -2,-2" fill="#d4af37" filter="drop-shadow(0 0 5px rgba(212, 175, 55, 0.8))" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Königsberg Enlightenment Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d4af37" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#94a3b8" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2" fill="#f5e6c8" />
             </g>
-            <!-- Bottom: Universal law -->
-            <g opacity="0.03" stroke="#fff" stroke-width="0.8" fill="none">
-              <line x1="30" y1="210" x2="550" y2="210" />
-              <line x1="30" y1="216" x2="550" y2="216" stroke-width="0.5" />
-              <text x="290" y="200" font-family="'Times New Roman', Times, serif" font-size="9" fill="#fff" font-style="italic" text-anchor="middle" letter-spacing="1.5">SAPERE AUDE (Dare to know)</text>
+            <!-- Top Right Sector: Starry Heavens Above & Moral Law Within -->
+            <g transform="translate(466, 52)">
+              <circle cx="0" cy="0" r="34" fill="none" stroke="rgba(212, 175, 55, 0.25)" stroke-width="1" stroke-dasharray="2 3" />
+              <path d="M -22,-14 L -6,-20 L 10,-12 L 24,-22 M -6,-20 L -2,-4 L 14,2" fill="none" stroke="rgba(212, 175, 55, 0.45)" stroke-width="1" />
+              <circle cx="-22" cy="-14" r="2" fill="#f5e6c8" />
+              <circle cx="-6" cy="-20" r="2.4" fill="#d4af37" />
+              <circle cx="10" cy="-12" r="2" fill="#f5e6c8" />
+              <circle cx="24" cy="-22" r="2.2" fill="#d4af37" />
+              <circle cx="-2" cy="-4" r="1.8" fill="#f5e6c8" />
+              <circle cx="14" cy="2" r="2" fill="#d4af37" />
+              <line x1="-20" y1="18" x2="20" y2="18" stroke="#d4af37" stroke-width="1.4" />
+              <line x1="0" y1="8" x2="0" y2="26" stroke="#d4af37" stroke-width="1.4" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Sapere Aude & Königsberg 1781 -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#d4af37" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="240" y2="16" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="5 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#f5e6c8" letter-spacing="2">SAPERE AUDE · KÖNIGSBERG · KRITIK DER REINEN VERNUNFT (1781)</text>
+              <circle cx="504" cy="12" r="2.4" fill="#d4af37" />
+            </g>
+          `, 28);
         } else if (title === 'Aristotle') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Greek Lyceum Wreath & Column -->
-            <g transform="translate(460, 80)">
-              <path d="M-18,12 C-25,0 -20,-15 0,-25 C-12,-12 -12,2 -5,12" stroke="rgba(201, 169, 110, 0.3)" stroke-width="1.5" fill="none" />
-              <path d="M18,12 C25,0 20,-15 0,-25 C12,-12 12,2 5,12" stroke="rgba(201, 169, 110, 0.3)" stroke-width="1.5" fill="none" />
-              <path d="M-15,-2 C-18,-6 -13,-8 -12,-5 Z" fill="rgba(201, 169, 110, 0.25)" />
-              <path d="M-12,-10 C-15,-14 -9,-15 -9,-11 Z" fill="rgba(201, 169, 110, 0.25)" />
-              <path d="M-6,-17 C-8,-21 -3,-21 -3,-17 Z" fill="rgba(201, 169, 110, 0.25)" />
-              <path d="M15,-2 C18,-6 13,-8 12,-5 Z" fill="rgba(201, 169, 110, 0.25)" />
-              <path d="M12,-10 C15,-14 9,-15 9,-11 Z" fill="rgba(201, 169, 110, 0.25)" />
-              <path d="M6,-17 C8,-21 3,-21 3,-17 Z" fill="rgba(201, 169, 110, 0.25)" />
-              <rect x="-4" y="-12" width="8" height="26" fill="rgba(201, 169, 110, 0.12)" />
-              <line x1="-2" y1="-12" x2="-2" y2="14" stroke="rgba(201, 169, 110, 0.2)" stroke-width="0.5" />
-              <line x1="0" y1="-12" x2="0" y2="14" stroke="rgba(201, 169, 110, 0.2)" stroke-width="0.5" />
-              <line x1="2" y1="-12" x2="2" y2="14" stroke="rgba(201, 169, 110, 0.2)" stroke-width="0.5" />
-              <rect x="-7" y="-15" width="14" height="3" fill="rgba(201, 169, 110, 0.3)" />
-              <rect x="-6" y="14" width="12" height="3" fill="rgba(201, 169, 110, 0.3)" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Hellenic Doric Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#c9a96e" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#785a3a" stroke-width="1.3" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#ebd8b7" />
             </g>
-            <!-- Bottom: Greek Key -->
-            <g opacity="0.05" stroke="#c9a96e" stroke-width="1.5" fill="none">
-              <path d="M 30,220 L 50,220 L 50,205 L 65,205 L 65,215 L 58,215 L 58,210 L 62,210
-                       M 75,220 L 95,220 L 95,205 L 110,205 L 110,215 L 103,215 L 103,210 L 107,210
-                       M 120,220 L 140,220 L 140,205 L 155,205 L 155,215 L 148,215 L 148,210 L 152,210
-                       M 165,220 L 185,220 L 185,205 L 200,205 L 200,215 L 193,215 L 193,210 L 197,210
-                       M 210,220 L 230,220 L 230,205 L 245,205 L 245,215 L 238,215 L 238,210 L 242,210
-                       M 255,220 L 275,220 L 275,205 L 290,205 L 290,215 L 283,215 L 283,210 L 287,210
-                       M 300,220 L 320,220 L 320,205 L 335,205 L 335,215 L 328,215 L 328,210 L 332,210
-                       M 345,220 L 365,220 L 365,205 L 380,205 L 380,215 L 373,215 L 373,210 L 377,210
-                       M 390,220 L 410,220 L 410,205 L 425,205 L 425,215 L 418,215 L 418,210 L 422,210
-                       M 435,220 L 455,220 L 455,205 L 470,205 L 470,215 L 463,215 L 463,210 L 467,210
-                       M 480,220 L 500,220 L 500,205 L 515,205 L 515,215 L 508,215 L 508,210 L 512,210
-                       M 525,220 L 545,220 L 545,205 L 550,205" />
+            <!-- Top Right Sector: Lyceum Doric Column & Laurel Wreath -->
+            <g transform="translate(466, 52)">
+              <path d="M -26,18 Q -34,0 -22,-18 M 26,18 Q 34,0 22,-18" fill="none" stroke="rgba(201, 169, 110, 0.55)" stroke-width="1.8" stroke-linecap="round" />
+              <rect x="-15" y="-16" width="30" height="4" rx="1" fill="rgba(201, 169, 110, 0.35)" stroke="#c9a96e" stroke-width="1" />
+              <rect x="-11" y="-12" width="22" height="30" fill="rgba(201, 169, 110, 0.12)" stroke="#c9a96e" stroke-width="1.2" />
+              <line x1="-5" y1="-12" x2="-5" y2="18" stroke="rgba(201, 169, 110, 0.45)" stroke-width="1" />
+              <line x1="0" y1="-12" x2="0" y2="18" stroke="rgba(201, 169, 110, 0.45)" stroke-width="1" />
+              <line x1="5" y1="-12" x2="5" y2="18" stroke="rgba(201, 169, 110, 0.45)" stroke-width="1" />
+              <rect x="-15" y="18" width="30" height="4" rx="1" fill="rgba(201, 169, 110, 0.35)" stroke="#c9a96e" stroke-width="1" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Greek Meander Key & Lyceum Athens -->
+            <g transform="translate(36, 4)" opacity="0.54">
+              <path d="M 0,20 L 20,20 L 20,12 L 10,12 L 10,16 L 15,16 M 24,20 L 44,20 L 44,12 L 34,12 L 34,16 L 39,16
+                       M 464,20 L 484,20 L 484,12 L 474,12 L 474,16 L 479,16 M 488,20 L 508,20 L 508,12 L 498,12 L 498,16 L 503,16"
+                    fill="none" stroke="rgba(201, 169, 110, 0.5)" stroke-width="1" />
+              <line x1="0" y1="24" x2="508" y2="24" stroke="#c9a96e" stroke-width="1.2" />
+              <text x="254" y="12" text-anchor="middle" font-family="'Georgia', serif" font-size="8.5" font-weight="bold" fill="#ebd8b7" letter-spacing="2.2">ATHENS · LYCEUM · NICOMACHEAN ETHICS</text>
+            </g>
+          `, 32);
         } else if (title === 'Napoleon Bonaparte') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Imperial "N" Monogram with Wreath -->
-            <g transform="translate(460, 80)">
-              <circle cx="0" cy="0" r="32" stroke="rgba(255, 215, 0, 0.1)" stroke-width="0.8" fill="none"/>
-              <path d="M-15,10 C-22,0 -18,-12 0,-20 C-10,-10 -10,0 -4,10" stroke="rgba(255, 215, 0, 0.22)" stroke-width="1.2" fill="none" />
-              <path d="M15,10 C22,0 18,-12 0,-20 C10,-10 10,0 4,10" stroke="rgba(255, 215, 0, 0.22)" stroke-width="1.2" fill="none" />
-              <text x="0" y="8" font-family="'Times New Roman', Times, serif" font-size="24" font-weight="bold" fill="rgba(255, 215, 0, 0.6)" text-anchor="middle" filter="drop-shadow(0 0 5px rgba(255, 215, 0, 0.5))">N</text>
-              <path d="M-8,-14 L-12,-20 L-4,-17 L0,-24 L4,-17 L12,-20 L8,-14 Z" fill="rgba(255, 215, 0, 0.35)" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: French Imperial Tricolor Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d4af37" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#1d4ed8" stroke-width="1.3" />
+              <circle cx="5" cy="5" r="2.2" fill="#dc2626" />
             </g>
-            <!-- Bottom: Bees pattern -->
-            <g opacity="0.04" fill="#ffd700">
-              <g transform="translate(100, 210)">
-                <ellipse cx="0" cy="0" rx="6" ry="3" />
-                <ellipse cx="-4" cy="-5" rx="3" ry="5" transform="rotate(30)" />
-                <ellipse cx="4" cy="-5" rx="3" ry="5" transform="rotate(-30)" />
-                <line x1="-3" y1="2" x2="-6" y2="4" stroke="#ffd700" stroke-width="0.5" />
-                <line x1="3" y1="2" x2="6" y2="4" stroke="#ffd700" stroke-width="0.5" />
-              </g>
-              <g transform="translate(290, 210)">
-                <ellipse cx="0" cy="0" rx="6" ry="3" />
-                <ellipse cx="-4" cy="-5" rx="3" ry="5" transform="rotate(30)" />
-                <ellipse cx="4" cy="-5" rx="3" ry="5" transform="rotate(-30)" />
-              </g>
-              <g transform="translate(480, 210)">
-                <ellipse cx="0" cy="0" rx="6" ry="3" />
-                <ellipse cx="-4" cy="-5" rx="3" ry="5" transform="rotate(30)" />
-                <ellipse cx="4" cy="-5" rx="3" ry="5" transform="rotate(-30)" />
-              </g>
+            <!-- Top Right Sector: Imperial "N" Monogram, Laurel Wreath & Crown -->
+            <g transform="translate(466, 52)">
+              <circle cx="0" cy="0" r="30" fill="rgba(212, 175, 55, 0.1)" stroke="rgba(212, 175, 55, 0.5)" stroke-width="1.4" stroke-dasharray="5 2" />
+              <path d="M -10,-22 L -6,-28 L 0,-23 L 6,-28 L 10,-22 Z" fill="rgba(255, 215, 0, 0.5)" stroke="#ffd700" stroke-width="1" />
+              <text x="0" y="10" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="bold" fill="#ffd700">N</text>
             </g>
-          `;
-          decor.appendChild(svg);
-        } else if (title === 'Joseph Stalin') {
-          decor.style.backgroundImage = 'url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\' fill=\'rgba(211,47,47,0.08)\'%3E%3Cpolygon points=\'12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9\'/%3E%3C/svg%3E")';
-          decor.style.backgroundSize = '130px 130px';
-          decor.style.backgroundRepeat = 'no-repeat';
-          decor.style.backgroundPosition = '95% 95%';
+          `, `
+            <!-- Bottom Margin: Imperial Bees Pattern & Code Napoléon -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#d4af37" stroke-width="1.3" />
+              <line x1="0" y1="16" x2="260" y2="16" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="4 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-weight="bold" fill="#ffd700" letter-spacing="2">CODE NAPOLÉON · AUSTERLITZ 1805 · EMPIRE FRANÇAIS</text>
+              <circle cx="504" cy="12" r="2.5" fill="#d4af37" />
+            </g>
+          `, 28);
         } else if (title === 'Isaac Newton') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Prism refracting light -->
-            <g transform="translate(460, 80) scale(1.1)">
-              <polygon points="-15,10 15,10 0,-16" fill="rgba(255, 255, 255, 0.03)" stroke="rgba(255, 255, 255, 0.3)" stroke-width="1.2" />
-              <line x1="-35" y1="2" x2="-7" y2="-4" stroke="rgba(255, 255, 255, 0.6)" stroke-width="1.5" />
-              <line x1="7" y1="-4" x2="30" y2="-10" stroke="rgba(255, 80, 80, 0.4)" stroke-width="1.5" />
-              <line x1="7" y1="-2" x2="32" y2="-5" stroke="rgba(255, 170, 80, 0.4)" stroke-width="1.5" />
-              <line x1="7" y1="0" x2="33" y2="0" stroke="rgba(255, 255, 80, 0.4)" stroke-width="1.5" />
-              <line x1="7" y1="2" x2="32" y2="5" stroke="rgba(80, 255, 80, 0.4)" stroke-width="1.5" />
-              <line x1="7" y1="4" x2="30" y2="10" stroke="rgba(80, 80, 255, 0.4)" stroke-width="1.5" />
-              <line x1="7" y1="6" x2="27" y2="14" stroke="rgba(170, 80, 255, 0.4)" stroke-width="1.5" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Principia Geometric Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#66ccff" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#facc15" stroke-width="1.2" />
+              <polygon points="5,3 8,8 2,8" fill="#66ccff" />
             </g>
-            <!-- Bottom: Orbit / Gravity lines -->
-            <g opacity="0.04" stroke="#66ccff" fill="none">
-              <circle cx="290" cy="220" r="20" stroke-width="1" />
-              <ellipse cx="290" cy="220" rx="60" ry="30" stroke-width="1" stroke-dasharray="3,3" />
-              <ellipse cx="290" cy="220" rx="110" ry="55" stroke-width="1" />
-              <circle cx="342" cy="205" r="3" fill="#66ccff" />
-              <circle cx="210" cy="180" r="4.5" fill="#66ccff" />
+            <!-- Top Right Sector: Optical Prism Dispersing White Light into Rainbow Spectrum -->
+            <g transform="translate(466, 54)">
+              <line x1="-42" y1="4" x2="-10" y2="-2" stroke="rgba(255, 255, 255, 0.7)" stroke-width="2" />
+              <polygon points="0,-24 -22,16 22,16" fill="rgba(102, 204, 255, 0.14)" stroke="#66ccff" stroke-width="1.5" stroke-linejoin="round" />
+              <line x1="9" y1="-4" x2="40" y2="-11" stroke="#ef4444" stroke-width="1.5" opacity="0.8" />
+              <line x1="11" y1="-1" x2="41" y2="-4" stroke="#f59e0b" stroke-width="1.5" opacity="0.8" />
+              <line x1="12" y1="2" x2="42" y2="3" stroke="#10b981" stroke-width="1.5" opacity="0.8" />
+              <line x1="14" y1="5" x2="41" y2="10" stroke="#3b82f6" stroke-width="1.5" opacity="0.8" />
+              <line x1="15" y1="8" x2="40" y2="17" stroke="#a855f7" stroke-width="1.5" opacity="0.8" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Elliptical Planetary Orbit & Principia 1687 -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#66ccff" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="260" y2="16" stroke="#a855f7" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#cceeff" letter-spacing="2">PHILOSOPHIÆ NATURALIS PRINCIPIA MATHEMATICA · 1687</text>
+              <circle cx="504" cy="12" r="2.4" fill="#66ccff" />
+            </g>
+          `, 28);
         } else if (title === 'Tư Mã Thiên') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Bamboo slips & Calligraphy -->
-            <g transform="translate(460, 80) scale(1.1)">
-              <rect x="-24" y="-20" width="8" height="40" fill="rgba(201, 169, 110, 0.05)" stroke="rgba(201, 169, 110, 0.2)" stroke-width="0.8" />
-              <rect x="-14" y="-20" width="8" height="40" fill="rgba(201, 169, 110, 0.05)" stroke="rgba(201, 169, 110, 0.2)" stroke-width="0.8" />
-              <rect x="-4" y="-20" width="8" height="40" fill="rgba(201, 169, 110, 0.05)" stroke="rgba(201, 169, 110, 0.2)" stroke-width="0.8" />
-              <rect x="6" y="-20" width="8" height="40" fill="rgba(201, 169, 110, 0.05)" stroke="rgba(201, 169, 110, 0.2)" stroke-width="0.8" />
-              <rect x="16" y="-20" width="8" height="40" fill="rgba(201, 169, 110, 0.05)" stroke="rgba(201, 169, 110, 0.2)" stroke-width="0.8" />
-              <line x1="-26" y1="-10" x2="26" y2="-10" stroke="rgba(201, 169, 110, 0.4)" stroke-width="0.8" />
-              <line x1="-26" y1="10" x2="26" y2="10" stroke="rgba(201, 169, 110, 0.4)" stroke-width="0.8" />
-              <text x="-10" y="10" font-family="'Noto Serif TC', 'SimSun', serif" font-size="18" fill="rgba(201, 169, 110, 0.4)" font-weight="bold">史</text>
-              <text x="10" y="10" font-family="'Noto Serif TC', 'SimSun', serif" font-size="18" fill="rgba(201, 169, 110, 0.4)" font-weight="bold">記</text>
+          appendSplitSvgDecor(`
+            <!-- Top Left: Han Dynasty Bamboo Scroll Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#c9a96e" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#785a3a" stroke-width="1.3" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#e6d5bc" />
             </g>
-            <!-- Bottom: Ancient waves / clouds -->
-            <g opacity="0.04" stroke="#c9a96e" fill="none" stroke-width="1.2">
-              <path d="M 50,210 Q 70,195 90,210 T 130,210 T 170,210" />
-              <path d="M 80,215 Q 100,200 120,215 T 160,215" />
-              <path d="M 410,210 Q 430,195 450,210 T 490,210 T 530,210" />
-              <path d="M 440,215 Q 460,200 480,215 T 520,215" />
+            <!-- Top Right Sector: Han Bamboo Slips & Calligraphy "史記" (Shiji) -->
+            <g transform="translate(466, 52)">
+              <rect x="-24" y="-24" width="12" height="48" rx="1.5" fill="rgba(201, 169, 110, 0.14)" stroke="rgba(201, 169, 110, 0.45)" stroke-width="1.1" />
+              <rect x="-6" y="-24" width="12" height="48" rx="1.5" fill="rgba(201, 169, 110, 0.14)" stroke="rgba(201, 169, 110, 0.45)" stroke-width="1.1" />
+              <rect x="12" y="-24" width="12" height="48" rx="1.5" fill="rgba(201, 169, 110, 0.14)" stroke="rgba(201, 169, 110, 0.45)" stroke-width="1.1" />
+              <line x1="-26" y1="-12" x2="26" y2="-12" stroke="rgba(230, 213, 188, 0.4)" stroke-width="1" />
+              <line x1="-26" y1="12" x2="26" y2="12" stroke="rgba(230, 213, 188, 0.4)" stroke-width="1" />
+              <text x="0" y="3" text-anchor="middle" font-family="'Noto Serif SC', serif" font-size="14" font-weight="bold" fill="#e6d5bc">史記</text>
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Records of the Grand Historian -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#c9a96e" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="240" y2="16" stroke="#d6d3d1" stroke-width="0.9" stroke-dasharray="5 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-weight="bold" fill="#e6d5bc" letter-spacing="2">史記 · SHIJÌ · RECORDS OF THE GRAND HISTORIAN</text>
+              <circle cx="504" cy="12" r="2.4" fill="#c9a96e" />
+            </g>
+          `, 28);
         } else if (title === 'Zarathustra') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Faravahar symbol -->
-            <g transform="translate(460, 80) scale(1)">
-              <circle cx="0" cy="5" r="14" stroke="rgba(212, 163, 115, 0.25)" fill="none" stroke-width="1.5" />
-              <circle cx="0" cy="5" r="4" fill="rgba(212, 163, 115, 0.4)" />
-              <path d="M-10,5 C-25,0 -40,-8 -45,-18 C-35,-8 -20,2 -10,5 Z" fill="rgba(212, 163, 115, 0.08)" stroke="rgba(212, 163, 115, 0.3)" stroke-width="1" />
-              <path d="M-10,5 C-22,5 -34,0 -38,-6 C-30,0 -20,4 -10,5 Z" fill="rgba(212, 163, 115, 0.08)" stroke="rgba(212, 163, 115, 0.3)" stroke-width="0.8" />
-              <path d="M10,5 C25,0 40,-8 45,-18 C35,-8 20,2 10,5 Z" fill="rgba(212, 163, 115, 0.08)" stroke="rgba(212, 163, 115, 0.3)" stroke-width="1" />
-              <path d="M10,5 C22,5 34,0 38,-6 C30,0 20,4 10,5 Z" fill="rgba(212, 163, 115, 0.08)" stroke="rgba(212, 163, 115, 0.3)" stroke-width="0.8" />
-              <path d="M-6,18 C-12,28 -8,38 -2,42" fill="none" stroke="rgba(212, 163, 115, 0.25)" stroke-width="1.2" />
-              <path d="M6,18 C12,28 8,38 2,42" fill="none" stroke="rgba(212, 163, 115, 0.25)" stroke-width="1.2" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Ancient Persian Avestan Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d4a373" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#f97316" stroke-width="1.3" />
+              <circle cx="5" cy="5" r="2" fill="#f5ebd6" />
             </g>
-            <!-- Bottom: Holy Fire -->
-            <g opacity="0.04" stroke="#e76f51" stroke-width="1.2" fill="none">
-              <path d="M 270,230 C 265,200 280,180 290,170 C 300,180 315,200 310,230 Z" />
-              <path d="M 280,230 C 275,210 285,195 290,185 C 295,195 305,210 300,230 Z" />
-              <path d="M 260,230 C 250,210 270,190 280,180" />
-              <path d="M 320,230 C 330,210 310,190 300,180" />
+            <!-- Top Right Sector: Faravahar Winged Disk & Sacred Flame -->
+            <g transform="translate(466, 52)">
+              <path d="M -38,-4 Q -20,-12 -6,-2 L -6,8 Q -22,6 -34,12 Z" fill="rgba(212, 163, 115, 0.2)" stroke="#d4a373" stroke-width="1.2" />
+              <path d="M 38,-4 Q 20,-12 6,-2 L 6,8 Q 22,6 34,12 Z" fill="rgba(212, 163, 115, 0.2)" stroke="#d4a373" stroke-width="1.2" />
+              <circle cx="0" cy="3" r="8" fill="rgba(249, 115, 22, 0.22)" stroke="#f5ebd6" stroke-width="1.4" />
+              <path d="M 0,-18 Q 5,-10 0,-5 Q -5,-10 0,-18 Z" fill="rgba(249, 115, 22, 0.65)" stroke="#fde047" stroke-width="1" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Avesta Sacred Motto -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#d4a373" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="250" y2="16" stroke="#f97316" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#f5ebd6" letter-spacing="1.8">AVESTA · GOOD THOUGHTS · GOOD WORDS · GOOD DEEDS</text>
+              <circle cx="504" cy="12" r="2.4" fill="#f97316" />
+            </g>
+          `, 28);
         } else if (title === 'Võ Nguyên Giáp') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Victory Star & Laurel -->
-            <g transform="translate(460, 80)">
-              <polygon points="0,-25 7,-8 25,-8 11,4 16,22 0,12 -16,22 -11,4 -25,-8 -7,-8" fill="rgba(215, 38, 61, 0.15)" stroke="rgba(215, 38, 61, 0.4)" stroke-width="1.2" filter="drop-shadow(0 0 8px rgba(215, 38, 61, 0.4))" />
-              <path d="M -30,0 A 30,30 0 0,1 30,0" fill="none" stroke="rgba(215, 38, 61, 0.1)" stroke-width="1" stroke-dasharray="3,3" />
-              <path d="M -36,0 A 36,36 0 0,1 36,0" fill="none" stroke="rgba(215, 38, 61, 0.08)" stroke-width="1" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Military Tactical Map Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#dc2626" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#eab308" stroke-width="1.3" />
+              <polygon points="5,5 8,2 8,8" fill="#eab308" />
             </g>
-            <!-- Bottom: Bamboo leaves/stalks -->
-            <g opacity="0.04" stroke="#4caf50" stroke-width="1.2" fill="none">
-              <path d="M 50,230 C 60,190 80,160 90,130" />
-              <path d="M 58,230 C 68,195 85,170 95,145" />
-              <path d="M 75,175 Q 85,165 95,170" />
-              <path d="M 80,155 Q 92,148 100,155" />
-              <path d="M 68,190 Q 75,185 85,190" />
-              
-              <path d="M 530,230 C 520,190 500,160 490,130" />
-              <path d="M 522,230 C 512,195 495,170 485,145" />
-              <path d="M 505,175 Q 495,165 485,170" />
-              <path d="M 500,155 Q 488,148 480,155" />
+            <!-- Top Right Sector: Dien Bien Phu Topographic Basin Contours & Victory Star -->
+            <g transform="translate(466, 52)">
+              <!-- Concentric Topographic Contour Rings (Lòng chảo Điện Biên) -->
+              <ellipse cx="0" cy="4" rx="40" ry="26" fill="none" stroke="rgba(163, 230, 53, 0.16)" stroke-width="1" stroke-dasharray="4 3" transform="rotate(-12)" />
+              <ellipse cx="0" cy="3" rx="31" ry="20" fill="none" stroke="rgba(234, 179, 8, 0.25)" stroke-width="1" transform="rotate(-12)" />
+              <ellipse cx="0" cy="2" rx="22" ry="14" fill="rgba(220, 38, 38, 0.16)" stroke="rgba(220, 38, 38, 0.4)" stroke-width="1.1" transform="rotate(-12)" />
+              <!-- Tactical Convergence Arrows (56 ngày đêm khoét núi ngủ hầm) -->
+              <path d="M -36,-16 Q -22,-8 -14,-4" fill="none" stroke="#eab308" stroke-width="1.2" />
+              <path d="M 36,-14 Q 22,-7 14,-4" fill="none" stroke="#eab308" stroke-width="1.2" />
+              <path d="M -32,22 Q -18,14 -12,9" fill="none" stroke="#eab308" stroke-width="1.2" />
+              <!-- Golden-Crimson Victory Star at the Center -->
+              <polygon points="0,-16 4.5,-5 16,-5 6.5,2 10,13 0,6.5 -10,13 -6.5,2 -16,-5 -4.5,-5"
+                       fill="rgba(220, 38, 38, 0.65)" stroke="#fde047" stroke-width="1.3" stroke-linejoin="round" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Northwest Mountain & Muong Thanh Basin Cross-Section -->
+            <g transform="translate(36, 4)" opacity="0.52">
+              <path d="M 0,24 L 45,10 L 88,18 L 135,7 L 190,22 L 318,22 L 372,8 L 420,17 L 465,11 L 508,24"
+                    fill="none" stroke="rgba(163, 230, 53, 0.38)" stroke-width="1.1" />
+              <line x1="0" y1="24" x2="508" y2="24" stroke="#dc2626" stroke-width="1.3" />
+              <line x1="0" y1="28" x2="260" y2="28" stroke="#eab308" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="254" y="17" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#fde68a" letter-spacing="2">ĐIỆN BIÊN PHỦ · 07·05·1954 · QUYẾT CHIẾN QUYẾT THẮNG</text>
+            </g>
+          `, 34);
         } else if (title === 'Julius Caesar') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Laurel Wreath with SPQR -->
-            <g transform="translate(460, 80) scale(1.1)">
-              <path d="M-18,12 C-25,0 -20,-15 0,-22 C-12,-10 -12,2 -5,12" stroke="rgba(212, 175, 55, 0.3)" stroke-width="1.5" fill="none" />
-              <path d="M18,12 C25,0 20,-15 0,-22 C12,-10 12,2 5,12" stroke="rgba(212, 175, 55, 0.3)" stroke-width="1.5" fill="none" />
-              <text x="0" y="5" font-family="'Times New Roman', Times, serif" font-size="11" fill="rgba(212, 175, 55, 0.45)" font-weight="bold" text-anchor="middle" letter-spacing="1">SPQR</text>
+          appendSplitSvgDecor(`
+            <!-- Top Left: Roman Imperial Purple & Gold Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d4af37" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#b91c1c" stroke-width="1.3" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#d4af37" />
             </g>
-            <!-- Bottom: Roman arches -->
-            <g opacity="0.04" stroke="#d4af37" stroke-width="1.2" fill="none">
-              <path d="M 40,220 H 540" />
-              <path d="M 60,220 V 195 A 15,15 0 0,1 90,195 V 220" />
-              <path d="M 100,220 V 195 A 15,15 0 0,1 130,195 V 220" />
-              <path d="M 140,220 V 195 A 15,15 0 0,1 170,195 V 220" />
-              <path d="M 180,220 V 195 A 15,15 0 0,1 210,195 V 220" />
-              <path d="M 220,220 V 195 A 15,15 0 0,1 250,195 V 220" />
-              <path d="M 260,220 V 195 A 15,15 0 0,1 290,195 V 220" />
-              <path d="M 300,220 V 195 A 15,15 0 0,1 330,195 V 220" />
-              <path d="M 340,220 V 195 A 15,15 0 0,1 370,195 V 220" />
-              <path d="M 380,220 V 195 A 15,15 0 0,1 410,195 V 220" />
-              <path d="M 420,220 V 195 A 15,15 0 0,1 450,195 V 220" />
-              <path d="M 460,220 V 195 A 15,15 0 0,1 490,195 V 220" />
-              <path d="M 500,220 V 195 A 15,15 0 0,1 530,195 V 220" />
+            <!-- Top Right Sector: Roman Laurel Wreath & SPQR Standard -->
+            <g transform="translate(466, 52)">
+              <path d="M -28,16 Q -36,-6 -18,-24 M 28,16 Q 36,-6 18,-24" fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" />
+              <circle cx="0" cy="0" r="21" fill="rgba(212, 175, 55, 0.14)" stroke="rgba(212, 175, 55, 0.55)" stroke-width="1.3" />
+              <text x="0" y="4.5" text-anchor="middle" font-family="'Georgia', serif" font-size="12.5" font-weight="bold" fill="#f3e3b3" letter-spacing="1.5">SPQR</text>
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Roman Triumphal Arches & Veni Vidi Vici -->
+            <g transform="translate(36, 4)" opacity="0.54">
+              <path d="M 410,24 L 410,16 A 10,10 0 0,1 430,16 L 430,24 M 442,24 L 442,16 A 10,10 0 0,1 462,16 L 462,24 M 474,24 L 474,16 A 10,10 0 0,1 494,16 L 494,24"
+                    fill="none" stroke="rgba(212, 175, 55, 0.48)" stroke-width="1.1" />
+              <line x1="0" y1="24" x2="508" y2="24" stroke="#d4af37" stroke-width="1.2" />
+              <text x="2" y="13" font-family="'Georgia', serif" font-size="8.5" font-weight="bold" fill="#f3e3b3" letter-spacing="2">VENI · VIDI · VICI · RUBICON 49 BC</text>
+            </g>
+          `, 32);
         } else if (title === 'Thiên hoàng Minh Trị') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Chrysanthemum Seal -->
-            <g transform="translate(460, 80) scale(1.1)">
-              <circle cx="0" cy="0" r="8" fill="rgba(255, 215, 0, 0.15)" stroke="rgba(255, 215, 0, 0.4)" stroke-width="1" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(22.5)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(45)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(67.5)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(90)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(112.5)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(135)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(157.5)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(180)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(202.5)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(225)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(247.5)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(270)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(292.5)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(315)" />
-              <path d="M0,0 Q-4,-18 0,-24 Q4,-18 0,0" fill="rgba(255, 215, 0, 0.08)" stroke="rgba(255, 215, 0, 0.3)" stroke-width="0.8" transform="rotate(337.5)" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Meiji Imperial Crimson Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#bc002d" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#d4af37" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2.2" fill="#d4af37" />
             </g>
-            <!-- Bottom: Seigaiha wave pattern -->
-            <g opacity="0.04" stroke="#bc002d" fill="none" stroke-width="1.2">
-              <path d="M 30,225 A 20,20 0 0,1 70,225 A 15,15 0 0,1 65,225" />
-              <path d="M 60,225 A 20,20 0 0,1 100,225" />
-              <path d="M 90,225 A 20,20 0 0,1 130,225" />
-              <path d="M 120,225 A 20,20 0 0,1 160,225" />
-              <path d="M 150,225 A 20,20 0 0,1 190,225" />
-              <path d="M 180,225 A 20,20 0 0,1 220,225" />
-              <path d="M 210,225 A 20,20 0 0,1 250,225" />
-              <path d="M 240,225 A 20,20 0 0,1 280,225" />
-              <path d="M 270,225 A 20,20 0 0,1 310,225" />
-              <path d="M 300,225 A 20,20 0 0,1 340,225" />
-              <path d="M 330,225 A 20,20 0 0,1 370,225" />
-              <path d="M 360,225 A 20,20 0 0,1 400,225" />
-              <path d="M 390,225 A 20,20 0 0,1 430,225" />
-              <path d="M 420,225 A 20,20 0 0,1 460,225" />
-              <path d="M 450,225 A 20,20 0 0,1 490,225" />
-              <path d="M 480,225 A 20,20 0 0,1 520,225" />
-              <path d="M 510,225 A 20,20 0 0,1 550,225" />
+            <!-- Top Right Sector: 16-Petal Imperial Chrysanthemum Seal (Kikkamon) -->
+            <g transform="translate(466, 52)">
+              <g stroke="rgba(212, 175, 55, 0.55)" fill="rgba(188, 0, 45, 0.25)" stroke-width="1">
+                <ellipse cx="0" cy="-18" rx="4" ry="12" />
+                <ellipse cx="0" cy="-18" rx="4" ry="12" transform="rotate(45)" />
+                <ellipse cx="0" cy="-18" rx="4" ry="12" transform="rotate(90)" />
+                <ellipse cx="0" cy="-18" rx="4" ry="12" transform="rotate(135)" />
+                <ellipse cx="0" cy="-18" rx="4" ry="12" transform="rotate(180)" />
+                <ellipse cx="0" cy="-18" rx="4" ry="12" transform="rotate(225)" />
+                <ellipse cx="0" cy="-18" rx="4" ry="12" transform="rotate(270)" />
+                <ellipse cx="0" cy="-18" rx="4" ry="12" transform="rotate(315)" />
+              </g>
+              <circle cx="0" cy="0" r="8" fill="#bc002d" stroke="#d4af37" stroke-width="1.4" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Traditional Seigaiha Waves & Meiji Restoration -->
+            <g transform="translate(36, 4)" opacity="0.52">
+              <path d="M 380,24 A 16,16 0 0,1 412,24 M 412,24 A 16,16 0 0,1 444,24 M 444,24 A 16,16 0 0,1 476,24 M 476,24 A 16,16 0 0,1 508,24"
+                    fill="none" stroke="rgba(255, 204, 210, 0.4)" stroke-width="1" />
+              <line x1="0" y1="24" x2="508" y2="24" stroke="#bc002d" stroke-width="1.3" />
+              <text x="2" y="13" font-family="'Georgia', serif" font-size="8.5" font-weight="bold" fill="#ffccd2" letter-spacing="2">明治維新 · MEIJI RESTORATION · 1868</text>
+            </g>
+          `, 32);
         } else if (title === 'Yuri Gagarin') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Vostok 1 & Orbit -->
-            <g transform="translate(460, 80) scale(1.1)">
-              <path d="M-40,25 C-10,15 20,15 40,25" fill="none" stroke="rgba(41, 121, 255, 0.3)" stroke-width="1.2" />
-              <path d="M-30,-20 C0,-35 25,-10 15,15" fill="none" stroke="rgba(255, 23, 68, 0.25)" stroke-width="1" stroke-dasharray="3,3" />
-              <circle cx="15" cy="15" r="5" fill="#ff1744" filter="drop-shadow(0 0 4px #ff1744)" />
-              <line x1="15" y1="15" x2="23" y2="7" stroke="#ff1744" stroke-width="0.8" />
-              <line x1="15" y1="15" x2="25" y2="18" stroke="#ff1744" stroke-width="0.8" />
-              <line x1="15" y1="15" x2="10" y2="25" stroke="#ff1744" stroke-width="0.8" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Kosmos Vostok Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#2979ff" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#ff1744" stroke-width="1.3" />
+              <polygon points="5,2 6.2,4.5 9,4.5 6.8,6.2 7.5,8.8 5,7.2 2.5,8.8 3.2,6.2 1,4.5 3.8,4.5" fill="#fde047" />
             </g>
-            <!-- Bottom: Rocket launch trajectory -->
-            <g opacity="0.04" stroke="#ff1744" fill="none" stroke-width="1.2">
-              <path d="M 60,230 Q 200,210 290,140 T 400,60" />
-              <polygon points="400,60 395,65 393,62 398,58" fill="#ff1744" />
-              <circle cx="120" cy="170" r="1.5" fill="#fff" />
-              <circle cx="340" cy="110" r="2" fill="#fff" />
-              <circle cx="480" cy="160" r="1" fill="#fff" />
+            <!-- Top Right Sector: Vostok 1 Orbital Trajectory & Earth Horizon -->
+            <g transform="translate(466, 52)">
+              <circle cx="0" cy="6" r="22" fill="rgba(41, 121, 255, 0.2)" stroke="#2979ff" stroke-width="1.4" />
+              <ellipse cx="0" cy="4" rx="38" ry="13" fill="none" stroke="rgba(255, 255, 255, 0.45)" stroke-width="1.2" transform="rotate(-22)" />
+              <g transform="translate(26, -12) rotate(-22)">
+                <circle cx="0" cy="0" r="4.5" fill="#ff1744" stroke="#ffffff" stroke-width="1" />
+                <line x1="-8" y1="-2" x2="-16" y2="-4" stroke="#60a5fa" stroke-width="1.2" />
+                <line x1="-8" y1="2" x2="-15" y2="4" stroke="#60a5fa" stroke-width="1.2" />
+              </g>
+              <circle cx="-30" cy="-24" r="1.4" fill="#ffffff" />
+              <circle cx="32" cy="22" r="1.2" fill="#fde047" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Vostok 1 Flight Inscription -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#2979ff" stroke-width="1.3" />
+              <line x1="0" y1="16" x2="220" y2="16" stroke="#ff1744" stroke-width="1" stroke-dasharray="8 4" />
+              <text x="2" y="7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#d8e6ff" letter-spacing="2.2">VOSTOK 1 · 12·04·1961 · ПОЕХАЛИ!</text>
+              <polygon points="508,12 502,9 502,15" fill="#ff1744" />
+            </g>
+          `, 28);
         } else if (title === 'Kawabata Yasunari') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Origami Crane -->
-            <g transform="translate(460, 80) scale(1)">
-              <polygon points="0,-20 8,-5 25,-15 10,0 20,20 0,5 -20,20 -10,0 -25,-15 -8,-5" fill="none" stroke="rgba(255, 255, 255, 0.25)" stroke-width="1.2" />
-              <polygon points="0,-20 0,5 10,0" fill="rgba(255, 255, 255, 0.05)" />
-              <polygon points="0,-20 0,5 -10,0" fill="rgba(255, 255, 255, 0.03)" />
-              <path d="M-22,-15 A 15,15 0 0,1 -8,-25 A 13,13 0 0,0 -22,-15" fill="rgba(255, 255, 255, 0.12)" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Wabi-Sabi Shoji Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#6b9071" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#f9a8d4" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2" fill="#f1f5f0" />
             </g>
-            <!-- Bottom: Snow-capped mountains -->
-            <g opacity="0.04" stroke="#ffffff" fill="none" stroke-width="1.2">
-              <path d="M 30,225 L 100,180 L 160,210 L 220,165 L 300,225" />
-              <path d="M 80,193 L 100,180 L 115,190" />
-              <path d="M 195,184 L 220,165 L 245,185" />
-              <circle cx="90" cy="140" r="1.5" fill="#fff" />
-              <circle cx="210" cy="130" r="1" fill="#fff" />
-              <circle cx="340" cy="160" r="1.2" fill="#fff" />
-              <circle cx="450" cy="120" r="1.5" fill="#fff" />
+            <!-- Top Right Sector: Raku Tea Bowl (Chawan), Rising Steam, Crescent Moon & Drifting Sakura/Snow -->
+            <g transform="translate(466, 54)">
+              <!-- Crescent Moon -->
+              <path d="M -28,-22 A 14,14 0 0,1 -14,-32 A 11,11 0 0,0 -28,-22" fill="rgba(241, 245, 240, 0.35)" />
+              <!-- Subtle Rising Tea Steam -->
+              <path d="M -8,-4 Q -12,-14 -6,-22 M 2,-6 Q 6,-16 0,-24 M 11,-4 Q 15,-13 9,-20"
+                    fill="none" stroke="rgba(241, 245, 240, 0.35)" stroke-width="1.2" stroke-linecap="round" />
+              <!-- Raku Ceramic Chawan (Hand-shaped tea bowl) -->
+              <path d="M -22,2 Q -22,22 0,22 Q 22,22 22,2 Z"
+                    fill="rgba(58, 90, 64, 0.38)" stroke="#a3b18a" stroke-width="1.5" stroke-linejoin="round" />
+              <ellipse cx="0" cy="2" rx="22" ry="4" fill="rgba(163, 177, 138, 0.2)" stroke="#e2e8f0" stroke-width="1.2" />
+              <!-- Foot ring (Koudai) -->
+              <path d="M -10,22 L -8,26 L 8,26 L 10,22" fill="none" stroke="#a3b18a" stroke-width="1.3" />
+              <!-- Falling Sakura Petal & Snowflakes (Xứ Tuyết / Ngàn cánh hạc) -->
+              <path d="M 26,-16 Q 33,-14 31,-7 Q 25,-9 26,-16 Z" fill="rgba(249, 168, 212, 0.6)" />
+              <path d="M -32,6 Q -26,8 -28,14 Q -33,12 -32,6 Z" fill="rgba(249, 168, 212, 0.5)" />
+              <circle cx="28" cy="12" r="1.5" fill="rgba(255, 255, 255, 0.65)" />
+              <circle cx="-26" cy="-8" r="1.2" fill="rgba(255, 255, 255, 0.55)" />
+              <circle cx="16" cy="-26" r="1.3" fill="rgba(255, 255, 255, 0.5)" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Yukiguni (Snow Country) Mountain Ridge & Inscription -->
+            <g transform="translate(36, 4)" opacity="0.52">
+              <path d="M 0,24 L 65,13 L 125,20 L 200,8 L 280,22 L 365,11 L 435,19 L 508,24"
+                    fill="none" stroke="rgba(241, 245, 240, 0.38)" stroke-width="1.1" />
+              <path d="M 176,12 L 200,8 L 222,12" fill="none" stroke="#f9a8d4" stroke-width="1.1" />
+              <line x1="0" y1="24" x2="508" y2="24" stroke="#6b9071" stroke-width="1.2" />
+              <text x="2" y="12" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#e2e8f0" letter-spacing="2">雪国 · YUKIGUNI · NOBEL LITERATURE 1968</text>
+              <circle cx="504" cy="24" r="2.2" fill="#f9a8d4" />
+            </g>
+          `, 32);
         } else if (title === 'Milan Kundera') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Falling feather -->
-            <g transform="translate(460, 80) scale(1)">
-              <path d="M -25,20 C -20,10 -10,2 10,-10 C 25,-18 30,-22 30,-22 C 30,-22 25,-12 10,2 C -5,12 -15,18 -25,20" fill="none" stroke="rgba(255, 255, 255, 0.35)" stroke-width="1.2" />
-              <path d="M 5,-7 L 12,-15" stroke="rgba(255, 255, 255, 0.25)" stroke-width="0.8" />
-              <path d="M -2,-2 L 5,-10" stroke="rgba(255, 255, 255, 0.25)" stroke-width="0.8" />
-              <path d="M -9,3 L -2,-5" stroke="rgba(255, 255, 255, 0.25)" stroke-width="0.8" />
-              <path d="M -16,8 L -9,0" stroke="rgba(255, 255, 255, 0.25)" stroke-width="0.8" />
-              <path d="M -22,14 L -16,6" stroke="rgba(255, 255, 255, 0.25)" stroke-width="0.8" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Prague Literary Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#81c784" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#e2e8f0" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2" fill="#81c784" />
             </g>
-            <!-- Bottom: Eternal Return (abstract spiral) -->
-            <g opacity="0.04" stroke="#ffffff" fill="none" stroke-width="1.2">
-              <path d="M 290,160 C 320,160 320,230 290,230 C 260,230 260,160 290,160 Z" stroke-dasharray="3,3" />
-              <path d="M 290,150 C 330,150 330,240 290,240 C 250,240 250,150 290,150 Z" />
+            <!-- Top Right Sector: Falling Feather (Unbearable Lightness) & Spiral -->
+            <g transform="translate(466, 52)">
+              <circle cx="0" cy="0" r="32" fill="none" stroke="rgba(129, 199, 132, 0.22)" stroke-width="1" stroke-dasharray="3 3" />
+              <path d="M -22,18 C -16,8 -6,-1 12,-14 C 24,-22 28,-24 28,-24 C 28,-24 22,-13 8,1 C -6,12 -14,17 -22,18 Z"
+                    fill="rgba(232, 245, 233, 0.14)" stroke="#e8f5e9" stroke-width="1.3" />
+              <line x1="-18" y1="15" x2="24" y2="-20" stroke="#81c784" stroke-width="1" />
+              <line x1="2" y1="-5" x2="10" y2="-14" stroke="rgba(232, 245, 233, 0.45)" stroke-width="0.9" />
+              <line x1="-6" y1="1" x2="2" y2="-8" stroke="rgba(232, 245, 233, 0.45)" stroke-width="0.9" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Unbearable Lightness of Being 1984 -->
+            <g transform="translate(36, 6)" opacity="0.52">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#81c784" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="240" y2="16" stroke="#e2e8f0" stroke-width="0.9" stroke-dasharray="5 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#e8f5e9" letter-spacing="1.8">L'INSOUTENABLE LÉGÈRETÉ DE L'ÊTRE · PRAHA 1984</text>
+              <circle cx="504" cy="12" r="2.4" fill="#81c784" />
+            </g>
+          `, 28);
         } else if (title === 'Trần Hưng Đạo') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Shield & Crossed Swords -->
-            <g transform="translate(460, 80) scale(1)">
-              <circle cx="0" cy="0" r="22" stroke="rgba(212, 175, 55, 0.35)" fill="rgba(212, 175, 55, 0.05)" stroke-width="1.5" />
-              <circle cx="0" cy="0" r="14" stroke="rgba(212, 175, 55, 0.25)" fill="none" stroke-width="1" stroke-dasharray="2,2" />
-              <polygon points="0,-8 2,-2 8,0 2,2 0,8 -2,2 -8,0 -2,-2" fill="rgba(212, 175, 55, 0.4)" />
-              <line x1="-28" y1="-28" x2="28" y2="28" stroke="rgba(212, 175, 55, 0.25)" stroke-width="1.5" />
-              <line x1="28" y1="-28" x2="-28" y2="28" stroke="rgba(212, 175, 55, 0.25)" stroke-width="1.5" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Tran Dynasty Crimson-Gold Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d4af37" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#991b1b" stroke-width="1.4" />
+              <polygon points="5,3 8,8 2,8" fill="#ffd700" />
             </g>
-            <!-- Bottom: Bach Dang river waves and spikes -->
-            <g opacity="0.04" stroke="#990000" fill="none" stroke-width="1.2">
-              <path d="M 40,225 C 90,210 140,240 190,225 S 290,210 340,225 S 440,240 490,225 H 540" />
-              <path d="M 20,230 C 70,215 120,245 170,230 S 270,215 320,230 S 420,245 470,230" />
-              <polygon points="100,230 110,180 120,230" fill="none" stroke="#990000" stroke-width="1.2" />
-              <polygon points="250,230 258,170 266,230" fill="none" stroke="#990000" stroke-width="1.2" />
-              <polygon points="420,230 428,185 436,230" fill="none" stroke="#990000" stroke-width="1.2" />
+            <!-- Top Right Sector: War Shield & Crossed Swords -->
+            <g transform="translate(466, 52)">
+              <line x1="-26" y1="-22" x2="26" y2="22" stroke="#ffd700" stroke-width="2" stroke-linecap="round" />
+              <line x1="26" y1="-22" x2="-26" y2="22" stroke="#ffd700" stroke-width="2" stroke-linecap="round" />
+              <path d="M -16,-16 L 16,-16 L 16,4 Q 16,18 0,24 Q -16,18 -16,4 Z"
+                    fill="rgba(153, 27, 27, 0.55)" stroke="#d4af37" stroke-width="1.6" />
+              <polygon points="0,-9 2.5,-2 9.5,-2 4,2.5 6,9.5 0,5 -6,9.5 -4,2.5 -9.5,-2 -2.5,-2" fill="#ffd700" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Bach Dang River Waves & Stakes -->
+            <g transform="translate(36, 4)" opacity="0.54">
+              <path d="M 0,22 Q 30,17 60,22 T 120,22 T 180,22 T 240,22 T 300,22 T 360,22 T 420,22 T 480,22 L 508,22"
+                    fill="none" stroke="rgba(212, 175, 55, 0.45)" stroke-width="1.1" />
+              <path d="M 410,24 L 415,12 L 420,24 M 445,24 L 450,10 L 455,24 M 480,24 L 485,13 L 490,24"
+                    fill="rgba(212, 175, 55, 0.5)" />
+              <line x1="0" y1="24" x2="508" y2="24" stroke="#d4af37" stroke-width="1.2" />
+              <text x="2" y="12" font-family="'Georgia', serif" font-size="8.5" font-weight="bold" fill="#ffd700" letter-spacing="2">HỊCH TƯỚNG SĨ · BẠCH ĐẰNG GIANG 1288</text>
+            </g>
+          `, 32);
         } else if (title === 'Galileo Galilei') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Telescope & Constellation -->
-            <g transform="translate(460, 80) scale(1)">
-              <line x1="20" y1="20" x2="-20" y2="-20" stroke="rgba(102, 204, 255, 0.35)" stroke-width="2.5" stroke-linecap="round" />
-              <line x1="22" y1="22" x2="16" y2="28" stroke="rgba(102, 204, 255, 0.35)" stroke-width="1.5" />
-              <circle cx="-30" cy="-10" r="1.5" fill="#fff" filter="drop-shadow(0 0 2px #fff)" />
-              <circle cx="-22" cy="-5" r="1" fill="#fff" />
-              <circle cx="-15" cy="-7" r="1" fill="#fff" />
-              <circle cx="-10" cy="-18" r="1.2" fill="#fff" />
-              <circle cx="-3" cy="-25" r="1.5" fill="#fff" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Florentine Starry Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#66ccff" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#facc15" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2.2" fill="#facc15" />
             </g>
-            <!-- Bottom: Heliocentric Orbit diagram -->
-            <g opacity="0.04" stroke="#66ccff" fill="none" stroke-width="1.2">
-              <circle cx="290" cy="220" r="12" stroke-width="1" />
-              <line x1="290" y1="202" x2="290" y2="206" />
-              <line x1="290" y1="234" x2="290" y2="238" />
-              <line x1="272" y1="220" x2="276" y2="220" />
-              <line x1="304" y1="220" x2="308" y2="220" />
-              <ellipse cx="290" cy="220" rx="45" ry="22" stroke-width="1" />
-              <ellipse cx="290" cy="220" rx="90" ry="40" stroke-width="1" stroke-dasharray="3,3" />
-              <ellipse cx="290" cy="220" rx="140" ry="60" stroke-width="1" />
-              <circle cx="380" cy="220" r="4.5" fill="#66ccff" />
+            <!-- Top Right Sector: Refractor Telescope & Jovian Moons -->
+            <g transform="translate(466, 52)">
+              <circle cx="-22" cy="-22" r="1.5" fill="#facc15" />
+              <circle cx="28" cy="-18" r="1.3" fill="#cceeff" />
+              <circle cx="32" cy="14" r="1.5" fill="#facc15" />
+              <g transform="rotate(-28)">
+                <rect x="-24" y="-4" width="44" height="8" rx="1.5" fill="rgba(102, 204, 255, 0.2)" stroke="#66ccff" stroke-width="1.4" />
+                <rect x="16" y="-5.5" width="7" height="11" rx="1" fill="rgba(250, 204, 21, 0.3)" stroke="#facc15" stroke-width="1.2" />
+                <line x1="-24" y1="0" x2="-30" y2="0" stroke="#66ccff" stroke-width="2" />
+              </g>
+              <line x1="-2" y1="4" x2="-14" y2="26" stroke="rgba(102, 204, 255, 0.5)" stroke-width="1.3" />
+              <line x1="-2" y1="4" x2="10" y2="26" stroke="rgba(102, 204, 255, 0.5)" stroke-width="1.3" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Heliocentric Orbit & Eppur Si Muove -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#66ccff" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="230" y2="16" stroke="#facc15" stroke-width="0.9" stroke-dasharray="4 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#cceeff" letter-spacing="2">EPPUR SI MUOVE · SIDEREUS NUNCIUS · 1610</text>
+              <circle cx="504" cy="12" r="2.6" fill="#facc15" />
+            </g>
+          `, 28);
         } else if (title === 'Simone de Beauvoir') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Venus symbol & Book -->
-            <g transform="translate(460, 80) scale(1.1)">
-              <circle cx="0" cy="-8" r="14" stroke="rgba(216, 112, 173, 0.35)" fill="rgba(216, 112, 173, 0.05)" stroke-width="1.5" />
-              <line x1="0" y1="6" x2="0" y2="20" stroke="rgba(216, 112, 173, 0.35)" stroke-width="1.5" />
-              <line x1="-7" y1="13" x2="7" y2="13" stroke="rgba(216, 112, 173, 0.35)" stroke-width="1.5" />
-              <rect x="-12" y="-14" width="24" height="12" fill="none" stroke="rgba(216, 112, 173, 0.2)" stroke-width="1" />
-              <line x1="-8" y1="-10" x2="8" y2="-10" stroke="rgba(216, 112, 173, 0.25)" stroke-width="0.8" />
-              <line x1="-8" y1="-6" x2="4" y2="-6" stroke="rgba(216, 112, 173, 0.25)" stroke-width="0.8" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Parisian Feminist Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d870ad" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#9d174d" stroke-width="1.3" />
+              <circle cx="5" cy="5" r="2" fill="#fce4ec" />
             </g>
-            <!-- Bottom: Abstract liberated waves/lines -->
-            <g opacity="0.05" stroke="#d870ad" fill="none" stroke-width="1.2">
-              <path d="M 40,225 C 120,185 200,245 280,205 S 420,165 500,205 H 540" />
-              <path d="M 20,230 C 100,190 180,250 260,210 S 400,170 480,210" />
+            <!-- Top Right Sector: Open Book & Venus Liberation Symbol (♀) -->
+            <g transform="translate(466, 52)">
+              <path d="M -28,16 Q -14,10 0,16 Q 14,10 28,16 L 28,-8 Q 14,-14 0,-8 Q -14,-14 -28,-8 Z"
+                    fill="rgba(216, 112, 173, 0.14)" stroke="rgba(216, 112, 173, 0.5)" stroke-width="1.3" />
+              <circle cx="0" cy="-12" r="11" fill="rgba(24, 9, 26, 0.65)" stroke="#f9a8d4" stroke-width="1.8" />
+              <line x1="0" y1="-1" x2="0" y2="14" stroke="#f9a8d4" stroke-width="1.8" />
+              <line x1="-6" y1="7" x2="6" y2="7" stroke="#f9a8d4" stroke-width="1.8" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Le Deuxième Sexe 1949 -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#d870ad" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="230" y2="16" stroke="#f9a8d4" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#fce4ec" letter-spacing="2">LE DEUXIÈME SEXE · PARIS 1949 · FEMINISM</text>
+              <circle cx="504" cy="12" r="2.4" fill="#d870ad" />
+            </g>
+          `, 28);
         } else if (title === 'Michel Foucault') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Concentric Panopticon structure -->
-            <g transform="translate(460, 80) scale(1.1)" stroke="rgba(155, 93, 229, 0.12)" stroke-width="1.2" fill="none">
-              <circle cx="0" cy="0" r="10" />
-              <circle cx="0" cy="0" r="22" />
-              <circle cx="0" cy="0" r="34" />
-              <line x1="-38" y1="0" x2="38" y2="0" />
-              <line x1="0" y1="-38" x2="0" y2="38" />
-              <line x1="-27" y1="-27" x2="27" y2="27" />
-              <line x1="-27" y1="27" x2="27" y2="-27" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Panopticon Blueprint Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#9b5de5" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#c084fc" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2" fill="#f3e8ff" />
             </g>
-            <!-- Bottom: Network pattern representing power grid -->
-            <g opacity="0.06" stroke="#9b5de5" fill="none" stroke-width="1">
-              <circle cx="100" cy="210" r="4" fill="rgba(155, 93, 229, 0.2)" />
-              <circle cx="250" cy="190" r="4" fill="rgba(155, 93, 229, 0.2)" />
-              <circle cx="400" cy="225" r="4" fill="rgba(155, 93, 229, 0.2)" />
-              <line x1="100" y1="210" x2="250" y2="190" />
-              <line x1="250" y1="190" x2="400" y2="225" />
-              <line x1="250" y1="190" x2="290" y2="230" />
+            <!-- Top Right Sector: Concentric Panopticon Surveillance Architecture -->
+            <g transform="translate(466, 52)">
+              <circle cx="0" cy="0" r="34" fill="none" stroke="rgba(155, 93, 229, 0.35)" stroke-width="1.3" stroke-dasharray="6 3" />
+              <circle cx="0" cy="0" r="24" fill="none" stroke="rgba(192, 132, 252, 0.45)" stroke-width="1.2" />
+              <circle cx="0" cy="0" r="10" fill="rgba(155, 93, 229, 0.25)" stroke="#c084fc" stroke-width="1.4" />
+              <circle cx="0" cy="0" r="3" fill="#f3e8ff" />
+              <line x1="0" y1="-34" x2="0" y2="-10" stroke="rgba(155, 93, 229, 0.35)" stroke-width="1" />
+              <line x1="0" y1="10" x2="0" y2="34" stroke="rgba(155, 93, 229, 0.35)" stroke-width="1" />
+              <line x1="-34" y1="0" x2="-10" y2="0" stroke="rgba(155, 93, 229, 0.35)" stroke-width="1" />
+              <line x1="10" y1="0" x2="34" y2="0" stroke="rgba(155, 93, 229, 0.35)" stroke-width="1" />
+              <line x1="-24" y1="-24" x2="-7" y2="-7" stroke="rgba(155, 93, 229, 0.25)" stroke-width="1" />
+              <line x1="24" y1="24" x2="7" y2="7" stroke="rgba(155, 93, 229, 0.25)" stroke-width="1" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Surveiller et Punir 1975 -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#9b5de5" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="250" y2="16" stroke="#c084fc" stroke-width="0.9" stroke-dasharray="4 4" />
+              <text x="2" y="7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#f3e8ff" letter-spacing="2">SURVEILLER ET PUNIR · PANOPTICON · 1975</text>
+              <circle cx="504" cy="12" r="2.4" fill="#9b5de5" />
+            </g>
+          `, 28);
         } else if (title === 'Trần Đức Thảo') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Abstract Dialectical wave -->
-            <g transform="translate(460, 80) scale(1.2)" stroke="rgba(46, 196, 182, 0.12)" stroke-width="1.2" fill="none">
-              <path d="M-30,0 C-15,-20 15,20 30,0" />
-              <path d="M-30,-10 C-15,-30 15,10 30,-10" />
-              <path d="M-30,10 C-15,-10 15,30 30,10" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Philosophical Monograph Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#2dd4bf" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#d4a373" stroke-width="1.3" />
+              <circle cx="5" cy="5" r="2" fill="#e2e8f0" />
             </g>
-            <!-- Bottom: Interlocking geometric lines (Dialectics) -->
-            <g opacity="0.05" stroke="#2ec4b6" fill="none" stroke-width="1.2">
-              <line x1="50" y1="230" x2="200" y2="180" />
-              <line x1="200" y1="180" x2="350" y2="240" />
-              <line x1="350" y1="240" x2="500" y2="190" />
-              <line x1="100" y1="190" x2="250" y2="240" />
-              <line x1="250" y1="240" x2="400" y2="180" />
+            <!-- Top Right Sector: Phenomenology & Dialectical Materialism Intersecting Lenses -->
+            <g transform="translate(466, 52)">
+              <!-- Outer Horizon Ring (Lebenswelt / Lifeworld) -->
+              <circle cx="0" cy="0" r="36" fill="none" stroke="rgba(212, 163, 115, 0.28)" stroke-width="1" stroke-dasharray="3 3" />
+              <!-- Left Sphere: Consciousness / Phenomenology -->
+              <circle cx="-11" cy="0" r="21" fill="rgba(45, 212, 191, 0.12)" stroke="#2dd4bf" stroke-width="1.3" />
+              <!-- Right Sphere: Praxis / Dialectical Materialism -->
+              <circle cx="11" cy="0" r="21" fill="rgba(212, 163, 115, 0.12)" stroke="#d4a373" stroke-width="1.3" />
+              <!-- Central Synthesis Focal Point -->
+              <path d="M 0,-18 Q 10,0 0,18 Q -10,0 0,-18 Z" fill="rgba(226, 232, 240, 0.18)" stroke="#e2e8f0" stroke-width="1" />
+              <circle cx="0" cy="0" r="2.8" fill="#fef08a" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Paris 1951 Monograph Inscription -->
+            <g transform="translate(36, 6)" opacity="0.52">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#2dd4bf" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="260" y2="16" stroke="#d4a373" stroke-width="0.9" stroke-dasharray="5 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#e2e8f0" letter-spacing="1.6">PHÉNOMÉNOLOGIE ET MATÉRIALISME DIALECTIQUE · PARIS 1951</text>
+              <circle cx="504" cy="12" r="2.4" fill="#d4a373" />
+            </g>
+          `, 28);
         } else if (title === 'Friedrich Nietzsche') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Mountain and Sunburst -->
-            <g transform="translate(460, 80) scale(1.1)" stroke="rgba(255, 159, 28, 0.15)" stroke-width="1.2" fill="none">
-              <circle cx="0" cy="-5" r="15" stroke-dasharray="2,2" />
-              <path d="M-30,25 L0,-15 L30,25" />
-              <path d="M-15,25 L5,5 L20,25" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Zarathustra Dawn Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#f59e0b" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#ea580c" stroke-width="1.3" />
+              <circle cx="5" cy="5" r="2.2" fill="#fef3c7" />
             </g>
-            <!-- Bottom: Will to Power rays -->
-            <g opacity="0.04" stroke="#ff9f1c" fill="none" stroke-width="1">
-              <line x1="270" y1="250" x2="100" y2="170" />
-              <line x1="270" y1="250" x2="200" y2="170" />
-              <line x1="270" y1="250" x2="300" y2="170" />
-              <line x1="270" y1="250" x2="400" y2="170" />
-              <line x1="270" y1="250" x2="450" y2="170" />
+            <!-- Top Right Sector: Zarathustra Dawn Sun & Eternal Recurrence (Ewige Wiederkunft) Ring -->
+            <g transform="translate(466, 52)">
+              <!-- Eternal Recurrence Twin-Arc Ring with Cycle Arrows -->
+              <path d="M -32,0 A 32,32 0 0,1 32,0" fill="none" stroke="rgba(251, 191, 36, 0.55)" stroke-width="1.5" />
+              <polygon points="32,2 28,-5 36,-4" fill="#fbbf24" />
+              <path d="M 32,0 A 32,32 0 0,1 -32,0" fill="none" stroke="rgba(234, 88, 12, 0.55)" stroke-width="1.5" stroke-dasharray="5 3" />
+              <polygon points="-32,-2 -28,5 -36,4" fill="#ea580c" />
+              <!-- Radiant Dawn Sun Rays -->
+              <line x1="0" y1="-26" x2="0" y2="-19" stroke="#fde68a" stroke-width="1.4" />
+              <line x1="18" y1="-18" x2="13" y2="-13" stroke="#fde68a" stroke-width="1.2" />
+              <line x1="-18" y1="-18" x2="-13" y2="-13" stroke="#fde68a" stroke-width="1.2" />
+              <line x1="25" y1="-3" x2="18" y2="-3" stroke="#fde68a" stroke-width="1.2" />
+              <line x1="-25" y1="-3" x2="-18" y2="-3" stroke="#fde68a" stroke-width="1.2" />
+              <!-- Rising Dawn Sun above Alpine Horizon -->
+              <path d="M -14,3 A 14,14 0 0,1 14,3 Z" fill="rgba(251, 191, 36, 0.55)" stroke="#fef3c7" stroke-width="1.3" />
+              <!-- Engadin Alpine Peaks Silhouette -->
+              <path d="M -24,14 L -9,2 L 1,10 L 12,-1 L 24,14 Z" fill="rgba(27, 12, 5, 0.75)" stroke="#f59e0b" stroke-width="1.1" stroke-linejoin="round" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Eternal Recurrence Wave & Amor Fati Inscription -->
+            <g transform="translate(36, 6)" opacity="0.55">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#f59e0b" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="260" y2="16" stroke="#ea580c" stroke-width="0.9" stroke-dasharray="6 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#fef3c7" letter-spacing="2">AMOR FATI · EWIGE WIEDERKUNFT · ALSO SPRACH ZARATHUSTRA</text>
+              <circle cx="504" cy="12" r="2.5" fill="#fbbf24" />
+            </g>
+          `, 28);
         } else if (title === 'Jean-Paul Sartre') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Stylized Café de Flore coffee cup with steam -->
-            <g transform="translate(460, 80) scale(1)">
-              <!-- Coffee Cup outline -->
-              <path d="M-15,-5 H15 V5 C15,12 8,18 0,18 C-8,18 -15,12 -15,5 Z" fill="none" stroke="rgba(184, 151, 66, 0.35)" stroke-width="1.5" />
-              <!-- Handle -->
-              <path d="M15,-2 C20,-2 22,2 22,4 C22,6 20,10 15,10" fill="none" stroke="rgba(184, 151, 66, 0.35)" stroke-width="1.5" />
-              <!-- Saucer -->
-              <path d="M-22,21 H22" stroke="rgba(184, 151, 66, 0.3)" stroke-width="1.5" />
-              <!-- Rising Steam waves (Choice/Existential Freedom) -->
-              <path d="M-5,-10 C-7,-15 -2,-18 -4,-24 C-6,-30 -1,-33 -3,-38" fill="none" stroke="rgba(184, 151, 66, 0.25)" stroke-width="1" />
-              <path d="M2,-10 C0,-16 5,-19 3,-25 C1,-31 6,-34 4,-40" fill="none" stroke="rgba(184, 151, 66, 0.25)" stroke-width="1" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Saint-Germain-des-Prés Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#b89742" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#78350f" stroke-width="1.3" />
+              <circle cx="5" cy="5" r="2" fill="#ebdcb9" />
             </g>
-            <!-- Bottom: Abstract swirl of Existential path (freedom/existence) -->
-            <g opacity="0.05" stroke="#b89742" fill="none" stroke-width="1.2">
-              <path d="M 50,230 C 150,170 200,260 300,200 S 450,170 500,220" />
-              <path d="M 70,235 C 170,175 220,265 320,205 S 470,175 520,225" stroke-dasharray="2,2" />
+            <!-- Top Right Sector: Café de Flore Coffee Cup with Rising Existential Steam -->
+            <g transform="translate(466, 54)">
+              <path d="M -8,-4 Q -12,-14 -6,-22 M 2,-6 Q 6,-16 0,-24 M 11,-4 Q 15,-13 9,-20"
+                    fill="none" stroke="rgba(235, 220, 185, 0.42)" stroke-width="1.3" stroke-linecap="round" />
+              <path d="M -18,2 L -14,22 Q 0,26 14,22 L 18,2 Z"
+                    fill="rgba(184, 151, 66, 0.16)" stroke="#b89742" stroke-width="1.5" stroke-linejoin="round" />
+              <path d="M 16,6 Q 26,6 25,13 Q 24,18 14,17" fill="none" stroke="#b89742" stroke-width="1.4" />
+              <ellipse cx="0" cy="25" rx="22" ry="3.5" fill="none" stroke="rgba(184, 151, 66, 0.55)" stroke-width="1.2" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: Café de Flore & Existentialism -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#b89742" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="250" y2="16" stroke="#d6d3d1" stroke-width="0.9" stroke-dasharray="5 4" />
+              <text x="2" y="7" font-family="'Georgia', serif" font-size="8.5" font-style="italic" fill="#ebdcb9" letter-spacing="2">CAFÉ DE FLORE · L'EXISTENTIALISME EST UN HUMANISME</text>
+              <circle cx="504" cy="12" r="2.4" fill="#b89742" />
+            </g>
+          `, 28);
         } else if (title === 'Magnus Carlsen') {
-          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
-          svg.setAttribute('width','100%'); svg.setAttribute('height','100%');
-          svg.style.cssText='position:absolute;top:0;left:0;';
-          svg.innerHTML = `
-            <!-- Top Right: Modern King Chess Crown -->
-            <g transform="translate(460, 80) scale(1)">
-              <!-- Crown shape -->
-              <path d="M-15,12 L-20,-8 L-8,-1 L0,-12 L8,-1 L20,-8 L15,12 Z" fill="none" stroke="rgba(0, 180, 216, 0.4)" stroke-width="1.5" />
-              <!-- Cross on top of the crown -->
-              <line x1="0" y1="-12" x2="0" y2="-18" stroke="rgba(0, 180, 216, 0.4)" stroke-width="1.5" />
-              <line x1="-3" y1="-15" x2="3" y2="-15" stroke="rgba(0, 180, 216, 0.4)" stroke-width="1.5" />
-              <!-- Base band -->
-              <rect x="-15" y="12" width="30" height="3" fill="rgba(0, 180, 216, 0.15)" stroke="rgba(0, 180, 216, 0.4)" stroke-width="1" />
+          appendSplitSvgDecor(`
+            <!-- Top Left: Chessboard Coordinate Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#38bdf8" stroke-width="2" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#f59e0b" stroke-width="1.3" />
+              <rect x="3" y="3" width="3.5" height="3.5" fill="#f59e0b" />
             </g>
-            <!-- Bottom: Fading perspective chessboard grid -->
-            <g opacity="0.05" stroke="#00b4d8" fill="none" stroke-width="1">
-              <!-- Perspective lines radiating from a point -->
-              <line x1="270" y1="150" x2="40" y2="245" />
-              <line x1="270" y1="150" x2="120" y2="245" />
-              <line x1="270" y1="150" x2="200" y2="245" />
-              <line x1="270" y1="150" x2="270" y2="245" />
-              <line x1="270" y1="150" x2="340" y2="245" />
-              <line x1="270" y1="150" x2="420" y2="245" />
-              <line x1="270" y1="150" x2="500" y2="245" />
-              <!-- Horizontal grid lines fading as they go back -->
-              <line x1="60" y1="235" x2="480" y2="235" stroke-width="1.2" />
-              <line x1="100" y1="215" x2="440" y2="215" stroke-width="1" />
-              <line x1="140" y1="195" x2="400" y2="195" stroke-width="0.8" />
-              <line x1="180" y1="175" x2="360" y2="175" stroke-width="0.6" />
+            <!-- Top Right Sector: Isometric Chessboard Quartet, Tactical Arrow & Staunton King Crown -->
+            <g transform="translate(466, 52)">
+              <polygon points="0,4 28,16 0,28 -28,16" fill="rgba(56, 189, 248, 0.14)" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1" />
+              <polygon points="28,16 44,23 16,35 0,28" fill="rgba(15, 23, 42, 0.55)" stroke="rgba(56, 189, 248, 0.35)" stroke-width="1" />
+              <polygon points="-28,16 0,28 -16,35 -44,23" fill="rgba(15, 23, 42, 0.55)" stroke="rgba(56, 189, 248, 0.35)" stroke-width="1" />
+              <polygon points="0,28 16,35 -12,47 -28,40" fill="rgba(245, 158, 11, 0.18)" stroke="rgba(245, 158, 11, 0.45)" stroke-width="1" />
+              <path d="M -14,14 L -18,-5 L -7,1 L 0,-11 L 7,1 L 18,-5 L 14,14 Z"
+                    fill="rgba(56, 189, 248, 0.28)" stroke="#e2e8f0" stroke-width="1.5" stroke-linejoin="round" />
+              <line x1="0" y1="-11" x2="0" y2="-21" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+              <line x1="-4.5" y1="-16.5" x2="4.5" y2="-16.5" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+              <rect x="-14" y="14" width="28" height="3.5" rx="1" fill="rgba(245, 158, 11, 0.45)" stroke="#f59e0b" stroke-width="1" />
+              <path d="M -22,22 Q -32,-12 -6,-18" fill="none" stroke="#f59e0b" stroke-width="1.3" stroke-dasharray="3 2" />
+              <polygon points="-4,-18 -9,-21 -8,-15" fill="#f59e0b" />
             </g>
-          `;
-          decor.appendChild(svg);
+          `, `
+            <!-- Bottom Margin: FIDE Algebraic Notation Bar & Elo Record -->
+            <g transform="translate(36, 6)" opacity="0.52">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#38bdf8" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="220" y2="16" stroke="#f59e0b" stroke-width="1" stroke-dasharray="8 4" />
+              <text x="2" y="7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#e2e8f0" letter-spacing="2.2">GM MAGNUS CARLSEN · PEAK ELO 2882 · 5× WORLD CHESS CHAMPION</text>
+              <rect x="502" y="9" width="6" height="6" fill="#38bdf8" />
+            </g>
+          `, 28);
+        } else if (title === 'Patrice Lumumba') {
+          appendSplitSvgDecor(`
+            <!-- Top Right: DR Congo Flag Diagonal Sashes & Iconic Golden Star -->
+            <g transform="translate(430, 0)">
+              <polygon points="150,0 150,110 55,0" fill="rgba(2, 132, 199, 0.22)" />
+              <polygon points="150,22 150,68 62,0 18,0" fill="rgba(220, 38, 38, 0.35)" />
+              <line x1="18" y1="0" x2="150" y2="22" stroke="#facc15" stroke-width="1.8" />
+              <line x1="62" y1="0" x2="150" y2="68" stroke="#facc15" stroke-width="1.8" />
+              <g transform="translate(68, 52)">
+                <circle cx="0" cy="0" r="26" fill="none" stroke="rgba(250, 204, 21, 0.2)" stroke-dasharray="3 3" />
+                <polygon points="0,-17 5,-5 17,-5 7,3 11,15 0,7 -11,15 -7,3 -17,-5 -5,-5" 
+                         fill="rgba(250, 204, 21, 0.45)" stroke="#fde047" stroke-width="1.5" />
+                <line x1="0" y1="-20" x2="0" y2="-26" stroke="#fde047" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="15" y1="-15" x2="20" y2="-20" stroke="rgba(250, 204, 21, 0.7)" stroke-width="1.2" stroke-linecap="round" />
+                <line x1="20" y1="0" x2="26" y2="0" stroke="#fde047" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="-20" y1="0" x2="-26" y2="0" stroke="#fde047" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="-15" y1="-15" x2="-20" y2="-20" stroke="rgba(250, 204, 21, 0.7)" stroke-width="1.2" stroke-linecap="round" />
+              </g>
+            </g>
+            <!-- Top Left Corner: Tricolor Framing Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,32 L 0,0 L 32,0" fill="none" stroke="#0284c7" stroke-width="2" />
+              <path d="M 4,24 L 4,4 L 24,4" fill="none" stroke="#facc15" stroke-width="1.5" />
+              <circle cx="4" cy="4" r="2.5" fill="#dc2626" />
+            </g>
+          `, `
+            <!-- Bottom Margin: DR Congo Tricolor Finish & Independence Inscription -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#facc15" stroke-width="1.4" />
+              <line x1="0" y1="16" x2="260" y2="16" stroke="#dc2626" stroke-width="1.2" />
+              <line x1="260" y1="16" x2="508" y2="16" stroke="#0284c7" stroke-width="1.2" />
+              <text x="2" y="7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#fef08a" letter-spacing="2">RÉPUBLIQUE DU CONGO · 30·06·1960 · INDÉPENDANCE</text>
+              <circle cx="505" cy="12" r="2.5" fill="#facc15" />
+            </g>
+          `, 28);
+        } else if (title === 'Vladimir Lenin') {
+          appendSplitSvgDecor(`
+            <!-- Top Right Sector: Waving Revolutionary Bolshevik Red Banner -->
+            <g transform="translate(420, 10)">
+              <polygon points="90,8 90,65 20,78 12,68" fill="rgba(230, 57, 70, 0.08)" />
+              <line x1="12" y1="6" x2="12" y2="82" stroke="#ffd700" stroke-width="2.2" stroke-linecap="round" />
+              <polygon points="12,1 8,7 16,7" fill="#ffd700" />
+              <circle cx="12" cy="7" r="1.5" fill="#b45309" />
+              <path d="M 12,9 Q 34,1 56,10 T 92,6 L 92,50 Q 70,44 48,53 T 12,47 Z" 
+                    fill="rgba(218, 32, 32, 0.52)" stroke="rgba(255, 215, 0, 0.65)" stroke-width="1.4" stroke-linejoin="round" />
+              <path d="M 54,10 Q 56,30 52,52" fill="none" stroke="rgba(255, 255, 255, 0.18)" stroke-width="1.2" />
+              <polygon points="32,16 33.5,20.5 38,20.5 34.5,23 36,27.5 32,25 28,27.5 29.5,23 26,20.5 30.5,20.5" 
+                       fill="#d90429" stroke="#ffd700" stroke-width="1" />
+              <g transform="translate(32, 36)">
+                <path d="M -8,7 C -12,-3 -4,-12 6,-11 C 12,-10 10,-4 5,0 C 1,4 -3,5 -7,5" 
+                      stroke="#ffd700" stroke-width="1.8" fill="none" stroke-linecap="round" />
+                <path d="M -7,5 L -10,10" stroke="#ffd700" stroke-width="2" stroke-linecap="round" />
+                <path d="M -5,9 L 5,-3 M 2,-5 L 7,-1 M 8,-2 L 4,-6 M -5,9 L -8,12" 
+                      stroke="#ffd700" stroke-width="1.8" fill="none" stroke-linecap="round" />
+              </g>
+            </g>
+            <!-- Top Left: Minimal Constructivist Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,24 L 0,0 L 24,0" fill="none" stroke="#e63946" stroke-width="2" />
+              <path d="M 4,16 L 4,4 L 16,4" fill="none" stroke="#f5eedc" stroke-width="1.2" />
+              <rect x="2" y="2" width="3" height="3" fill="#ffd700" />
+            </g>
+          `, `
+            <!-- Bottom Margin: October 1917 RSFSR Constructivist Registration Border -->
+            <g transform="translate(36, 6)" opacity="0.52">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="#e63946" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="180" y2="16" stroke="#ffd700" stroke-width="0.8" stroke-dasharray="4 3" />
+              <text x="2" y="7" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="rgba(245, 238, 220, 0.85)" letter-spacing="2.5">RSFSR · OCTOBER 1917 · ВСЯ ВЛАСТЬ СОВЕТАМ!</text>
+              <polygon points="508,12 503,9 503,15" fill="#e63946" />
+            </g>
+          `, 28);
+        } else if (title === 'Leonardo da Vinci') {
+          appendSplitSvgDecor(`
+            <!-- Top Left: Renaissance Codex Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d4a373" stroke-width="1.8" />
+              <path d="M 5,20 L 5,5 L 20,5" fill="none" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3 2" />
+              <circle cx="5" cy="5" r="2" fill="#f59e0b" />
+            </g>
+            <!-- Top Right Sector: Vitruvian Man Geometry -->
+            <g transform="translate(466, 52)" opacity="0.65">
+              <circle cx="0" cy="0" r="32" fill="none" stroke="#d4a373" stroke-width="1.3" />
+              <rect x="-26" y="-22" width="52" height="52" fill="none" stroke="rgba(245, 158, 11, 0.55)" stroke-width="1.1" />
+              <circle cx="0" cy="-14" r="5" fill="none" stroke="#fef3c7" stroke-width="1.3" />
+              <line x1="0" y1="-9" x2="0" y2="10" stroke="#fef3c7" stroke-width="1.4" />
+              <line x1="-26" y1="-4" x2="26" y2="-4" stroke="#fef3c7" stroke-width="1.2" />
+              <line x1="-22" y1="-15" x2="22" y2="-15" stroke="rgba(254, 243, 199, 0.6)" stroke-width="1" />
+              <line x1="0" y1="10" x2="-12" y2="30" stroke="#fef3c7" stroke-width="1.3" />
+              <line x1="0" y1="10" x2="12" y2="30" stroke="#fef3c7" stroke-width="1.3" />
+              <line x1="0" y1="10" x2="-20" y2="25" stroke="rgba(254, 243, 199, 0.55)" stroke-width="1" />
+              <line x1="0" y1="10" x2="20" y2="25" stroke="rgba(254, 243, 199, 0.55)" stroke-width="1" />
+            </g>
+          `, `
+            <!-- Bottom Margin: Codex Atlanticus Inscription -->
+            <g transform="translate(36, 6)" opacity="0.54">
+              <line x1="0" y1="13" x2="508" y2="13" stroke="#d4a373" stroke-width="1.2" />
+              <line x1="0" y1="16" x2="508" y2="16" stroke="rgba(245, 158, 11, 0.5)" stroke-width="0.7" stroke-dasharray="6 3" />
+              <text x="2" y="8" font-family="'Courier New', monospace" font-size="8.2" font-weight="bold" fill="#fef3c7" letter-spacing="2">FIRENZE · 1452–1519 · UOMO UNIVERSALE · CODEX ATLANTICUS</text>
+              <circle cx="505" cy="13" r="2" fill="#f59e0b" />
+            </g>
+          `, 28);
+        } else if (title === 'Nikola Tesla') {
+          appendSplitSvgDecor(`
+            <!-- Top Left: High-Voltage Circuit Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#38bdf8" stroke-width="2" />
+              <path d="M 5,18 L 5,5 L 18,5" fill="none" stroke="#a78bfa" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2.2" fill="#38bdf8" />
+            </g>
+            <!-- Top Right Sector: Wardenclyffe Tower / Tesla Coil & Electric Arcs -->
+            <g transform="translate(466, 54)" opacity="0.72">
+              <ellipse cx="0" cy="-22" rx="18" ry="6" fill="rgba(56, 189, 248, 0.18)" stroke="#38bdf8" stroke-width="1.4" />
+              <line x1="-10" y1="26" x2="-4" y2="-16" stroke="#a78bfa" stroke-width="1.3" />
+              <line x1="10" y1="26" x2="4" y2="-16" stroke="#a78bfa" stroke-width="1.3" />
+              <line x1="-8" y1="14" x2="8" y2="14" stroke="#38bdf8" stroke-width="1.1" />
+              <line x1="-6" y1="2" x2="6" y2="2" stroke="#38bdf8" stroke-width="1.1" />
+              <line x1="-5" y1="-8" x2="5" y2="-8" stroke="#38bdf8" stroke-width="1.1" />
+              <path d="M -18,-22 L -28,-28 L -24,-18 L -36,-23" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M 18,-22 L 28,-28 L 24,-18 L 36,-23" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M 0,-28 L -4,-38 L 4,-36 L 0,-45" fill="none" stroke="#e0f2fe" stroke-width="1.3" stroke-linecap="round" />
+            </g>
+          `, `
+            <!-- Bottom Margin: AC Sine Wave & Wardenclyffe Inscription -->
+            <g transform="translate(36, 4)" opacity="0.56">
+              <path d="M 0,18 Q 20,8 40,18 T 80,18 T 120,18 T 160,18 T 200,18 T 240,18 T 280,18 T 320,18 T 360,18 T 400,18 T 440,18 T 480,18 L 508,18" fill="none" stroke="#38bdf8" stroke-width="1.2" />
+              <text x="2" y="9" font-family="'Courier New', monospace" font-size="8.2" font-weight="bold" fill="#e0f2fe" letter-spacing="2">WARDENCLYFFE · ALTERNATING CURRENT · 3 · 6 · 9</text>
+              <circle cx="505" cy="18" r="2.2" fill="#a78bfa" />
+            </g>
+          `, 30);
+        } else if (title === 'Thành Cát Tư Hãn') {
+          appendSplitSvgDecor(`
+            <!-- Top Left: Steppe Bronze Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d97706" stroke-width="2" />
+              <path d="M 5,18 L 5,5 L 18,5" fill="none" stroke="#38bdf8" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2.2" fill="#d97706" />
+            </g>
+            <!-- Top Right Sector: Mongol Recurve Bow & Soyombo Sun/Crescent -->
+            <g transform="translate(466, 52)" opacity="0.72">
+              <path d="M -14,-28 C -2,-20 -2,-8 -14,0 C -2,8 -2,20 -14,28" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" />
+              <line x1="-14" y1="-28" x2="-14" y2="28" stroke="rgba(254, 243, 199, 0.55)" stroke-width="1" />
+              <line x1="-22" y1="0" x2="22" y2="0" stroke="#fef3c7" stroke-width="1.4" />
+              <polygon points="26,0 19,-3.5 19,3.5" fill="#d97706" />
+              <circle cx="10" cy="-18" r="5" fill="none" stroke="#38bdf8" stroke-width="1.3" />
+              <path d="M 3,-12 A 8,8 0 0,0 17,-12" fill="none" stroke="#d97706" stroke-width="1.4" stroke-linecap="round" />
+            </g>
+          `, `
+            <!-- Bottom Margin: Steppe Horizon & Mongol Empire Inscription -->
+            <g transform="translate(36, 6)" opacity="0.55">
+              <path d="M 0,15 L 140,15 L 155,10 L 170,15 L 340,15 L 352,11 L 364,15 L 508,15" fill="none" stroke="#d97706" stroke-width="1.3" />
+              <text x="2" y="8" font-family="'Courier New', monospace" font-size="8.2" font-weight="bold" fill="#fef3c7" letter-spacing="2">MONGOL EMPIRE · 1206 · ETERNAL BLUE SKY</text>
+              <circle cx="505" cy="15" r="2" fill="#38bdf8" />
+            </g>
+          `, 28);
+        } else if (title === 'Alexander Đại Đế') {
+          appendSplitSvgDecor(`
+            <!-- Top Left: Macedonian Gold Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#eab308" stroke-width="2" />
+              <path d="M 5,18 L 5,5 L 18,5" fill="none" stroke="#991b1b" stroke-width="1.4" />
+              <circle cx="5" cy="5" r="2.2" fill="#eab308" />
+            </g>
+            <!-- Top Right Sector: 16-Ray Vergina Sun -->
+            <g transform="translate(466, 52)" opacity="0.7">
+              <circle cx="0" cy="0" r="7" fill="#eab308" opacity="0.8" />
+              <circle cx="0" cy="0" r="11" fill="none" stroke="#fef9c3" stroke-width="1" />
+              <g stroke="#eab308" stroke-linecap="round">
+                <line x1="0" y1="-13" x2="0" y2="-32" stroke-width="1.8" />
+                <line x1="0" y1="13" x2="0" y2="32" stroke-width="1.8" />
+                <line x1="-13" y1="0" x2="-32" y2="0" stroke-width="1.8" />
+                <line x1="13" y1="0" x2="32" y2="0" stroke-width="1.8" />
+                <line x1="-9" y1="-9" x2="-23" y2="-23" stroke-width="1.6" />
+                <line x1="9" y1="9" x2="23" y2="23" stroke-width="1.6" />
+                <line x1="9" y1="-9" x2="23" y2="-23" stroke-width="1.6" />
+                <line x1="-9" y1="9" x2="-23" y2="23" stroke-width="1.6" />
+                <line x1="-5" y1="-12" x2="-11" y2="-26" stroke-width="1" />
+                <line x1="5" y1="-12" x2="11" y2="-26" stroke-width="1" />
+                <line x1="-5" y1="12" x2="-11" y2="26" stroke-width="1" />
+                <line x1="5" y1="12" x2="11" y2="26" stroke-width="1" />
+                <line x1="-12" y1="-5" x2="-26" y2="-11" stroke-width="1" />
+                <line x1="-12" y1="5" x2="-26" y2="11" stroke-width="1" />
+                <line x1="12" y1="-5" x2="26" y2="-11" stroke-width="1" />
+                <line x1="12" y1="5" x2="26" y2="11" stroke-width="1" />
+              </g>
+            </g>
+          `, `
+            <!-- Bottom Margin: Greek Meander Line & Macedon Inscription -->
+            <g transform="translate(36, 6)" opacity="0.56">
+              <path d="M 0,14 L 460,14 L 460,10 L 470,10 L 470,17 L 480,17 L 480,10 L 490,10 L 490,14 L 508,14" fill="none" stroke="#eab308" stroke-width="1.3" />
+              <text x="2" y="8" font-family="'Courier New', monospace" font-size="8.2" font-weight="bold" fill="#fef9c3" letter-spacing="2">MACEDON · 336–323 BC · BASILEUS ALEXANDROS</text>
+              <circle cx="505" cy="14" r="2" fill="#dc2626" />
+            </g>
+          `, 28);
+        } else if (title === 'Trịnh Công Sơn') {
+          appendSplitSvgDecor(`
+            <!-- Top Left: Poetic Autumn Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.72">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#d4a373" stroke-width="1.8" />
+              <path d="M 5,18 L 5,5 L 18,5" fill="none" stroke="#f5ebd6" stroke-width="1" opacity="0.7" />
+              <circle cx="5" cy="5" r="2" fill="#d4a373" />
+            </g>
+            <!-- Top Right Sector: Acoustic Guitar Soundhole & Flying Crane -->
+            <g transform="translate(466, 52)" opacity="0.7">
+              <circle cx="0" cy="4" r="22" fill="none" stroke="#d4a373" stroke-width="1.6" />
+              <circle cx="0" cy="4" r="18" fill="none" stroke="rgba(245, 235, 214, 0.45)" stroke-width="1" stroke-dasharray="3 2" />
+              <line x1="-10" y1="-26" x2="-10" y2="32" stroke="rgba(245, 235, 214, 0.35)" stroke-width="0.9" />
+              <line x1="-5" y1="-26" x2="-5" y2="32" stroke="rgba(245, 235, 214, 0.35)" stroke-width="0.9" />
+              <line x1="0" y1="-26" x2="0" y2="32" stroke="rgba(245, 235, 214, 0.45)" stroke-width="0.9" />
+              <line x1="5" y1="-26" x2="5" y2="32" stroke="rgba(245, 235, 214, 0.35)" stroke-width="0.9" />
+              <line x1="10" y1="-26" x2="10" y2="32" stroke="rgba(245, 235, 214, 0.35)" stroke-width="0.9" />
+              <path d="M -28,-18 Q -20,-26 -14,-18 Q -8,-26 0,-18" fill="none" stroke="#f5ebd6" stroke-width="1.4" stroke-linecap="round" />
+            </g>
+          `, `
+            <!-- Bottom Margin: 5-Line Musical Staff & Huế Sài Gòn Inscription -->
+            <g transform="translate(36, 4)" opacity="0.54">
+              <line x1="0" y1="12" x2="508" y2="12" stroke="rgba(212, 163, 115, 0.55)" stroke-width="0.8" />
+              <line x1="0" y1="15" x2="508" y2="15" stroke="rgba(212, 163, 115, 0.55)" stroke-width="0.8" />
+              <line x1="0" y1="18" x2="508" y2="18" stroke="rgba(212, 163, 115, 0.55)" stroke-width="0.8" />
+              <line x1="0" y1="21" x2="508" y2="21" stroke="rgba(212, 163, 115, 0.55)" stroke-width="0.8" />
+              <text x="2" y="8" font-family="'Courier New', monospace" font-size="8.2" font-weight="bold" fill="#f5ebd6" letter-spacing="2">HUẾ · SÀI GÒN · DIỄM XƯA · NỐI VÒNG TAY LỚN</text>
+              <circle cx="496" cy="16" r="2.3" fill="#d4a373" />
+            </g>
+          `, 28);
+        } else if (title === 'Marie Curie') {
+          appendSplitSvgDecor(`
+            <!-- Top Left: Laboratory Emerald Bracket -->
+            <g transform="translate(16, 16)" opacity="0.75">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#34d399" stroke-width="2" />
+              <path d="M 5,18 L 5,5 L 18,5" fill="none" stroke="#e2e8f0" stroke-width="1.2" />
+              <circle cx="5" cy="5" r="2.2" fill="#34d399" />
+            </g>
+            <!-- Top Right Sector: Radium Atom (Ra · 88) & Electron Orbits -->
+            <g transform="translate(466, 52)" opacity="0.74">
+              <ellipse cx="0" cy="0" rx="34" ry="12" fill="none" stroke="#34d399" stroke-width="1.3" transform="rotate(30)" />
+              <ellipse cx="0" cy="0" rx="34" ry="12" fill="none" stroke="#a7f3d0" stroke-width="1.2" transform="rotate(-30)" />
+              <ellipse cx="0" cy="0" rx="34" ry="12" fill="none" stroke="rgba(226, 232, 240, 0.4)" stroke-width="1" transform="rotate(90)" />
+              <circle cx="0" cy="0" r="11" fill="rgba(52, 211, 153, 0.2)" stroke="#34d399" stroke-width="1.2" />
+              <text x="0" y="3" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" font-weight="bold" fill="#ecfdf5">Ra 88</text>
+              <circle cx="29" cy="17" r="2.2" fill="#34d399" />
+              <circle cx="-29" cy="17" r="2.2" fill="#e2e8f0" />
+            </g>
+          `, `
+            <!-- Bottom Margin: Radioactive Spectrum & Nobel Laureate Inscription -->
+            <g transform="translate(36, 6)" opacity="0.56">
+              <line x1="0" y1="14" x2="508" y2="14" stroke="#34d399" stroke-width="1.2" />
+              <line x1="420" y1="10" x2="420" y2="18" stroke="#34d399" stroke-width="1.2" />
+              <line x1="440" y1="11" x2="440" y2="17" stroke="#a7f3d0" stroke-width="1" />
+              <line x1="460" y1="9" x2="460" y2="19" stroke="#34d399" stroke-width="1.4" />
+              <line x1="480" y1="11" x2="480" y2="17" stroke="#e2e8f0" stroke-width="1" />
+              <text x="2" y="8" font-family="'Courier New', monospace" font-size="8.2" font-weight="bold" fill="#ecfdf5" letter-spacing="2">PARIS · 2× NOBEL LAUREATE · RADIUM &amp; POLONIUM</text>
+              <circle cx="505" cy="14" r="2.2" fill="#34d399" />
+            </g>
+          `, 28);
+        } else if (title === 'Nelson Mandela') {
+          appendSplitSvgDecor(`
+            <!-- Top Left: Rainbow Nation Corner Bracket -->
+            <g transform="translate(16, 16)" opacity="0.76">
+              <path d="M 0,28 L 0,0 L 28,0" fill="none" stroke="#facc15" stroke-width="2" />
+              <path d="M 5,18 L 5,5 L 18,5" fill="none" stroke="#0284c7" stroke-width="1.4" />
+              <circle cx="5" cy="5" r="2.4" fill="#dc2626" />
+            </g>
+            <!-- Top Right Sector: Freedom Sun Rising Behind 3 Robben Island Bars -->
+            <g transform="translate(466, 52)" opacity="0.72">
+              <circle cx="0" cy="0" r="14" fill="rgba(250, 204, 21, 0.25)" stroke="#facc15" stroke-width="1.4" />
+              <line x1="0" y1="-20" x2="0" y2="-30" stroke="#facc15" stroke-width="1.5" stroke-linecap="round" />
+              <line x1="14" y1="-14" x2="22" y2="-22" stroke="#facc15" stroke-width="1.4" stroke-linecap="round" />
+              <line x1="-14" y1="-14" x2="-22" y2="-22" stroke="#facc15" stroke-width="1.4" stroke-linecap="round" />
+              <line x1="20" y1="0" x2="30" y2="0" stroke="#facc15" stroke-width="1.5" stroke-linecap="round" />
+              <line x1="-20" y1="0" x2="-30" y2="0" stroke="#facc15" stroke-width="1.5" stroke-linecap="round" />
+              <line x1="-12" y1="-26" x2="-12" y2="26" stroke="#e2e8f0" stroke-width="2.2" opacity="0.65" />
+              <line x1="0" y1="-26" x2="0" y2="26" stroke="#e2e8f0" stroke-width="2.2" opacity="0.65" />
+              <line x1="12" y1="-26" x2="12" y2="26" stroke="#e2e8f0" stroke-width="2.2" opacity="0.65" />
+            </g>
+          `, `
+            <!-- Bottom Margin: Rainbow Nation Tricolor Line & 1994 Inscription -->
+            <g transform="translate(36, 6)" opacity="0.56">
+              <line x1="0" y1="12" x2="170" y2="12" stroke="#dc2626" stroke-width="1.5" />
+              <line x1="170" y1="12" x2="340" y2="12" stroke="#facc15" stroke-width="1.5" />
+              <line x1="340" y1="12" x2="508" y2="12" stroke="#0284c7" stroke-width="1.5" />
+              <text x="2" y="7" font-family="'Courier New', monospace" font-size="8.2" font-weight="bold" fill="#fef9c3" letter-spacing="2">ROBBEN ISLAND · LONG WALK TO FREEDOM · 1994</text>
+              <circle cx="505" cy="12" r="2.2" fill="#facc15" />
+            </g>
+          `, 28);
         }
 
+        modalEl.style.paddingBottom = '50px';
         modalEl.insertBefore(decor, modalEl.firstChild);
       }
 
@@ -2473,20 +3103,21 @@
       secDiv.appendChild(layoutHeader);
 
       const layoutRow = document.createElement('div');
-      layoutRow.style.cssText = 'display:flex;gap:6px;padding:0 6px 8px;';
+      layoutRow.style.cssText = 'display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:2px 4px 8px;width:100%;box-sizing:border-box;';
 
-      const baseBtnStyle = 'flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border-radius:6px;padding:6px 2px;font-size:10px;font-weight:600;font-family:Inter,sans-serif;letter-spacing:0.02em;cursor:pointer;transition:all 0.2s cubic-bezier(0.4, 0, 0.2, 1);outline:none;';
+      const baseBtnStyle = 'min-width:0;width:100%;box-sizing:border-box;overflow:hidden;display:flex;align-items:center;justify-content:flex-start;gap:5px;border-radius:6px;padding:6px 6px;font-size:10px;font-weight:600;font-family:Inter,sans-serif;letter-spacing:0;cursor:pointer;transition:all 0.2s cubic-bezier(0.4, 0, 0.2, 1);outline:none;white-space:nowrap;';
+      const iconWrapStyle = 'width:16px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;line-height:1;';
 
       function updateBtnAppearance(btn, isActive, activeRgb) {
         if (isActive) {
-          btn.style.background = `linear-gradient(180deg, rgba(${activeRgb}, 0.15) 0%, rgba(${activeRgb}, 0.04) 100%)`;
-          btn.style.border = `1px solid rgba(${activeRgb}, 0.45)`;
+          btn.style.background = `linear-gradient(135deg, rgba(${activeRgb}, 0.16) 0%, rgba(${activeRgb}, 0.05) 100%)`;
+          btn.style.border = `1px solid rgba(${activeRgb}, 0.48)`;
           btn.style.color = `rgb(${activeRgb})`;
-          btn.style.boxShadow = `0 2px 10px rgba(${activeRgb}, 0.12)`;
+          btn.style.boxShadow = `0 2px 8px rgba(${activeRgb}, 0.12), inset 0 1px 0 rgba(255,255,255,0.06)`;
         } else {
-          btn.style.background = 'rgba(255, 255, 255, 0.02)';
-          btn.style.border = '1px solid rgba(255, 255, 255, 0.05)';
-          btn.style.color = 'rgba(255, 255, 255, 0.3)';
+          btn.style.background = 'rgba(255, 255, 255, 0.025)';
+          btn.style.border = '1px solid rgba(255, 255, 255, 0.06)';
+          btn.style.color = 'rgba(255, 255, 255, 0.38)';
           btn.style.boxShadow = 'none';
         }
       }
@@ -2494,13 +3125,13 @@
       function wireHover(btn, activeRgb, stateGetter) {
         btn.addEventListener('mouseenter', () => {
           if (!stateGetter()) {
-            btn.style.background = 'rgba(255, 255, 255, 0.05)';
-            btn.style.border = '1px solid rgba(255, 255, 255, 0.15)';
-            btn.style.color = 'rgba(255, 255, 255, 0.6)';
+            btn.style.background = 'rgba(255, 255, 255, 0.06)';
+            btn.style.border = '1px solid rgba(255, 255, 255, 0.16)';
+            btn.style.color = 'rgba(255, 255, 255, 0.72)';
           } else {
-            btn.style.background = `linear-gradient(180deg, rgba(${activeRgb}, 0.22) 0%, rgba(${activeRgb}, 0.08) 100%)`;
-            btn.style.border = `1px solid rgba(${activeRgb}, 0.65)`;
-            btn.style.boxShadow = `0 3px 12px rgba(${activeRgb}, 0.22)`;
+            btn.style.background = `linear-gradient(135deg, rgba(${activeRgb}, 0.24) 0%, rgba(${activeRgb}, 0.09) 100%)`;
+            btn.style.border = `1px solid rgba(${activeRgb}, 0.68)`;
+            btn.style.boxShadow = `0 3px 10px rgba(${activeRgb}, 0.22)`;
           }
         });
         btn.addEventListener('mouseleave', () => {
@@ -2511,10 +3142,10 @@
       const vietBtn = document.createElement('button');
       vietBtn.style.cssText = baseBtnStyle;
       // High quality inline SVG of Vietnam Flag with rounded corners and border shadow
-      vietBtn.innerHTML = `<svg id="vn-flag-svg" viewBox="0 0 30 20" width="18" height="12" style="border-radius: 1.5px; box-shadow: 0 1px 3px rgba(0,0,0,0.3); transition: filter 0.2s ease;">
+      vietBtn.innerHTML = `<span style="${iconWrapStyle}"><svg id="vn-flag-svg" viewBox="0 0 30 20" width="14" height="9.5" style="border-radius:1.5px;box-shadow:0 1px 2px rgba(0,0,0,0.3);transition:filter 0.2s ease;">
         <rect width="30" height="20" fill="#da251d"/>
         <polygon points="15,4 16.18,7.62 19.8,7.62 16.88,9.76 18,13.38 15,11.2 12,13.38 13.12,9.76 10.2,7.62 13.82,7.62" fill="#ffff00"/>
-      </svg><span>VN</span>`;
+      </svg></span><span>Việt Nam</span>`;
       vietBtn.title = 'Toggle Vietnamese section';
       
       // Override updateBtnAppearance slightly for VN flag desaturation
@@ -2523,7 +3154,7 @@
         originalUpdate(btn, isActive, activeRgb);
         const flag = btn.querySelector('#vn-flag-svg');
         if (flag) {
-          flag.style.filter = isActive ? 'none' : 'grayscale(0.8) opacity(0.3)';
+          flag.style.filter = isActive ? 'none' : 'grayscale(0.8) opacity(0.35)';
         }
       };
 
@@ -2535,7 +3166,7 @@
         const flag = vietBtn.querySelector('#vn-flag-svg');
         if (flag) {
           if (!showVietnamese) {
-            flag.style.filter = 'grayscale(0.3) opacity(0.7)';
+            flag.style.filter = 'grayscale(0.3) opacity(0.75)';
           } else {
             flag.style.filter = 'none';
           }
@@ -2544,7 +3175,7 @@
       vietBtn.addEventListener('mouseleave', () => {
         const flag = vietBtn.querySelector('#vn-flag-svg');
         if (flag) {
-          flag.style.filter = showVietnamese ? 'none' : 'grayscale(0.8) opacity(0.3)';
+          flag.style.filter = showVietnamese ? 'none' : 'grayscale(0.8) opacity(0.35)';
         }
       });
 
@@ -2556,7 +3187,7 @@
 
       const worldBtn = document.createElement('button');
       worldBtn.style.cssText = baseBtnStyle;
-      worldBtn.innerHTML = '<span style="font-size:12px;">🌍</span><span>World</span>';
+      worldBtn.innerHTML = `<span style="${iconWrapStyle}">🌍</span><span>World</span>`;
       worldBtn.title = 'Toggle World section';
       updateBtnAppearance(worldBtn, showWorld, '74, 143, 160');
       wireHover(worldBtn, '74, 143, 160', () => showWorld);
@@ -2568,7 +3199,7 @@
 
       const imgBtn = document.createElement('button');
       imgBtn.style.cssText = baseBtnStyle;
-      imgBtn.innerHTML = '<span style="font-size:12px;">🖼️</span><span>Img</span>';
+      imgBtn.innerHTML = `<span style="${iconWrapStyle}">🖼️</span><span>Images</span>`;
       imgBtn.title = 'Show only people with images';
       updateBtnAppearance(imgBtn, showImagesOnly, '200, 200, 200');
       wireHover(imgBtn, '200, 200, 200', () => showImagesOnly);
@@ -2587,7 +3218,7 @@
 
       const featBtn = document.createElement('button');
       featBtn.style.cssText = baseBtnStyle;
-      featBtn.innerHTML = '<span style="font-size:12px;">⭐</span><span>Feat</span>';
+      featBtn.innerHTML = `<span style="${iconWrapStyle}">⭐</span><span>Featured</span>`;
       featBtn.title = 'Show only featured (specially decorated) profiles';
       updateBtnAppearance(featBtn, showFeaturedOnly, '255, 215, 0');
       wireHover(featBtn, '255, 215, 0', () => showFeaturedOnly);
@@ -2635,28 +3266,17 @@
       ];
 
       // Count per nationality from raw data, taking grouping logic into account
-      const KNOWN_NATS_FOR_COUNT = new Set([
-        'Vietnamese','American','British','French','German','Italian','Spanish','Russian',
-        'Chinese','Chinese/Taiwanese','Taiwanese','ASEAN/Taiwanese',
-        'North Korean','South Korean','Korean',
-        'Iranian','Australian','Greek','Roman','Greek/Roman',
-        'Scandinavian','Norwegian','Swedish','Danish','Finnish',
-        'Thai','Malaysian','Indonesian','Filipino','Singaporean','Cambodian','Lao','Burmese','Bruneian','ASEAN',
-        'Latin American','African','Pakistani'
-      ]);
       const natCounts = {};
       [...vietnameseRaw, ...worldRaw].forEach(p => {
         const n = p.nationality || '';
+        const isKnown = KNOWN_NATS.has(n);
         NATION_DEFS.forEach(nd => {
           let matches = false;
-          if (nd.id === 'Korean' && (n === 'North Korean' || n === 'South Korean' || n === 'Korean')) matches = true;
-          else if (nd.id === 'Greek/Roman' && (n === 'Greek' || n === 'Roman' || n === 'Greek/Roman')) matches = true;
-          else if (nd.id === 'ASEAN' && (n === 'Vietnamese' || n === 'ASEAN' || n === 'Thai' || n === 'Malaysian' || n === 'Indonesian' || n === 'Filipino' || n === 'Singaporean' || n === 'Cambodian' || n === 'Lao' || n === 'Burmese' || n === 'Bruneian' || n === 'ASEAN/Taiwanese')) matches = true;
-          else if (nd.id === 'Chinese' && (n === 'Chinese' || n === 'Chinese/Taiwanese')) matches = true;
-          else if (nd.id === 'Taiwanese' && (n === 'Taiwanese' || n === 'Chinese/Taiwanese' || n === 'ASEAN/Taiwanese')) matches = true;
-          else if (nd.id === 'Scandinavian' && (n === 'Scandinavian' || n === 'Norwegian' || n === 'Swedish' || n === 'Danish' || n === 'Finnish')) matches = true;
-          else if (nd.id === 'Others' && !KNOWN_NATS_FOR_COUNT.has(n)) matches = true;
-          else if (nd.id === n) matches = true;
+          if (nd.id === 'Others') {
+            matches = !isKnown;
+          } else if (nd.id === n || (NATIONALITY_GROUPS[nd.id] && NATIONALITY_GROUPS[nd.id].has(n))) {
+            matches = true;
+          }
 
           if (matches) {
             natCounts[nd.id] = (natCounts[nd.id] || 0) + 1;
@@ -2779,7 +3399,7 @@
     // Theme metadata: icons, descriptions
     const THEME_GROUP_META = {
       'Music':      { icon: '🎼', color: '#d4a0ff' },
-      'Cinema':     { icon: '🎦', color: '#70e4c4' },
+      'Cinema':     { icon: '🎬', color: '#70e4c4' },
       'World History': { icon: '🌍', color: '#ff9966' },
       'VN History': { icon: '<svg viewBox="0 0 30 20" width="16" height="11" style="vertical-align: middle; display: inline-block; border-radius: 1px; box-shadow: 0 1px 2px rgba(0,0,0,0.5);"><rect width="30" height="20" fill="#da251d"/><polygon points="15,4 16.17,7.62 20,7.62 16.9,9.88 18.08,13.5 15,11.24 11.92,13.5 13.1,9.88 10,7.62 13.83,7.62" fill="#ffff00"/></svg>', color: '#ffd700' },
       'Science':    { icon: '🧬', color: '#66ccff' },
@@ -2791,11 +3411,15 @@
     const THEME_SUB_META = {
       'Classical Music': { icon: '🎻', desc: 'Bach to Brahms era' },
       'Rocker':          { icon: '🎸', desc: 'Biểu tượng và nghệ sĩ nhạc Rock' },
+      'Film Directors':  { icon: '🎬', desc: 'Các đạo diễn điện ảnh kinh điển & đương đại' },
       'French New Wave': { icon: '🎞', desc: 'La Nouvelle Vague, 1950s–70s' },
       'Xuan Thu Chien Quoc': { icon: '🏹', desc: '770 TCN – 221 TCN · Bách gia chư tử' },
       'Tam Quoc':        { icon: '🛡️', desc: '184 – 280 · Thời kỳ Tam Quốc' },
+      'Renaissance':     { icon: '🎨', desc: 'TK 14–17 · Phục Hưng nghệ thuật, khoa học & nhân văn châu Âu' },
+      'Napoleonic Era':  { icon: '⚜️', desc: '1789–1815 · Cách mạng Pháp & Đế chế Napoléon' },
       'World War I':     { icon: '⚔️', desc: '1914–1918 · The Great War' },
       'World War II':    { icon: '💣', desc: '1939–1945 · The Second World War' },
+      'African Independence': { icon: '🌍', desc: '1950s–1990s · Giải phóng dân tộc & chống Apartheid châu Phi' },
       'Khang chien chong Phap': { icon: '🪖', desc: '1945–1954 · Kháng chiến chống Pháp' },
       'Khang chien chong My': { icon: '🎖️', desc: '1954–1975 · Kháng chiến chống Mỹ' },
       'Psychoanalysis':  { icon: '🛋️', desc: 'Depth psychology & the unconscious' },
@@ -2887,6 +3511,7 @@
           const btn = document.createElement('button');
           btn.className = 'theme-btn';
           btn.dataset.themeId = sub.id;
+          if (subMeta.desc) btn.title = subMeta.desc;
           btn.innerHTML = `
             <span class="theme-btn-icon">${subMeta.icon}</span>
             <span class="theme-btn-label">${sub.label}</span>
@@ -2904,8 +3529,9 @@
               btn.classList.add('active');
               btnThemes.classList.add('active-theme');
               btnThemes.querySelector('i').textContent = '🔍';
-              // Show banner
-              document.getElementById('themes-active-text').textContent = sub.label;
+              // Show banner with icon & historical period description
+              const activeTextEl = document.getElementById('themes-active-text');
+              activeTextEl.innerHTML = `${subMeta.icon} <strong>${sub.label}</strong>${subMeta.desc ? `<span class="theme-active-desc">${subMeta.desc}</span>` : ''}`;
               document.getElementById('themes-active-banner').classList.add('show');
               recomputeLanes();
               
