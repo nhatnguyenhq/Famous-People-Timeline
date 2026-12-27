@@ -1818,3 +1818,64 @@
     #quiz-close-btn:active {
       transform: translateY(0);
     }
+
+    /* ── QUIZ EXIT CONFIRM MODAL ── */
+    #quiz-confirm-modal {
+      position: fixed; inset: 0; z-index: 20;
+      display: none; align-items: center; justify-content: center;
+      background: rgba(0, 0, 0, .65);
+      backdrop-filter: blur(4px);
+      padding: 16px;
+    }
+    #quiz-confirm-modal.show {
+      display: flex;
+      animation: quizConfirmFade .16s ease-out;
+    }
+    @keyframes quizConfirmFade {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    .quiz-confirm-card {
+      width: 100%; max-width: 360px;
+      background: linear-gradient(150deg, #1b1713 0%, #12100e 100%);
+      border: 1px solid rgba(245, 197, 66, .35);
+      border-radius: 14px;
+      padding: 22px 22px 20px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .8), 0 0 28px rgba(245, 197, 66, .12);
+    }
+    .quiz-confirm-icon {
+      font-size: 26px; margin-bottom: 8px;
+    }
+    .quiz-confirm-card h3 {
+      margin: 0 0 8px; font-size: 16px; color: #f5ebd6;
+      font-family: 'Playfair Display', serif;
+    }
+    .quiz-confirm-card p {
+      margin: 0 0 18px; font-size: 13px; line-height: 1.5;
+      color: rgba(255, 255, 255, .68);
+    }
+    .quiz-confirm-actions {
+      display: flex; gap: 10px; justify-content: center;
+    }
+    .quiz-confirm-btn {
+      flex: 1; padding: 9px 14px; border-radius: 8px;
+      font-size: 13px; font-weight: 600; cursor: pointer;
+      transition: all .18s ease;
+    }
+    .quiz-confirm-btn.primary {
+      background: linear-gradient(135deg, rgba(30, 80, 45, .95), rgba(15, 40, 22, .95));
+      border: 1px solid rgba(74, 222, 128, .5); color: #4ade80;
+    }
+    .quiz-confirm-btn.primary:hover {
+      border-color: #4ade80; color: #fff;
+      box-shadow: 0 0 18px rgba(74, 222, 128, .3);
+    }
+    .quiz-confirm-btn.danger {
+      background: rgba(220, 38, 38, .12);
+      border: 1px solid rgba(239, 68, 68, .4); color: #fca5a5;
+    }
+    .quiz-confirm-btn.danger:hover {
+      background: rgba(220, 38, 38, .25);
+      border-color: #ef4444; color: #fff;
+    }

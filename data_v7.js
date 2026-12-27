@@ -179,11 +179,16 @@ const RAW_DATA = [
     "fullName": "Hammurabi",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/F0182_Louvre_Code_Hammourabi_Bas-relief_Sb8_rwk.jpg/500px-F0182_Louvre_Code_Hammourabi_Bas-relief_Sb8_rwk.jpg",
     "relations": [
-      "Charles de Gaulle",
+      "Thành Thang",
       "Thương Ưởng",
-      "Nayib Bukele"
+      "Y Doãn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng lĩnh vực",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": -1675,
@@ -200,11 +205,16 @@ const RAW_DATA = [
     "fullName": "Thành Thang",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/King_Tang_of_Shang.jpg",
     "relations": [
-      "Vương Mãng",
-      "Sĩ Nhiếp",
-      "Charles de Gaulle"
+      "Y Doãn",
+      "Trụ Vương",
+      "Hammurabi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": -1649,
@@ -221,11 +231,16 @@ const RAW_DATA = [
     "fullName": "Y Doãn",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Portrait_of_Yi_Yin_1607.jpg",
     "relations": [
+      "Thành Thang",
       "Khương Tử Nha",
-      "Vương Mãng",
-      "Charles de Gaulle"
+      "Trụ Vương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "bối cảnh lân cận",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": -1341,
@@ -242,11 +257,43 @@ const RAW_DATA = [
     "fullName": "Tutankhamun",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
     "relations": [
-      "Lý Thái Tổ",
-      "Patrick Gordon",
-      "Anders Celsius"
+      "Trụ Vương",
+      "Thales",
+      "Khương Tử Nha"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng lĩnh vực",
+      "bối cảnh lân cận",
+      "bối cảnh lân cận"
+    ]
+  },
+  {
+    "born": -1303,
+    "died": -1213,
+    "title": "Ramesses II",
+    "fullName": "Ramesses II (Ramses II, Ramesses Đại đế, Ozymandias)",
+    "desc": "Pharaon vĩ đại và quyền lực nhất của Vương quốc Ai Cập cổ đại (Vương triều thứ 19), trị vì suốt 66 năm từ 1279 đến 1213 TCN. Ông nổi tiếng với trận chiến Kadesh trước đế chế Hittite, hiệp ước hòa bình đầu tiên được ghi nhận trong lịch sử và hàng loạt công trình đồ sộ như đền Abu Simbel và khu phức hợp Ramesseum.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Military"
+    ],
+    "nationality": "African",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Ramses_II_British_Museum.jpg/500px-Ramses_II_British_Museum.jpg",
+    "relations": [
+      "Cleopatra",
+      "Tutankhamun",
+      "Trụ Vương"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": -1150,
@@ -263,11 +310,16 @@ const RAW_DATA = [
     "fullName": "Khương Tử Nha",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Portrait_of_Jiang_Ziya.jpg",
     "relations": [
-      "Sĩ Nhiếp",
       "Trụ Vương",
-      "Tống Thái Tổ"
+      "Sĩ Nhiếp",
+      "Lão Tử"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "bối cảnh lân cận",
+      "bối cảnh lân cận",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": -1105,
@@ -284,11 +336,16 @@ const RAW_DATA = [
     "fullName": "Trụ Vương",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E7%B5%B5%E6%9C%AC%E4%B8%89%E5%9B%BD%E5%A6%96%E5%A9%A6%E4%BC%9D_%E6%AE%B7%E7%B4%82%E7%8E%8B.jpg",
     "relations": [
-      "Ngô Tam Quế",
-      "Nguyễn Xí",
-      "Vương Mãng"
+      "Khương Tử Nha",
+      "Tôn Tử",
+      "Y Doãn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "bối cảnh lân cận",
+      "bối cảnh lân cận",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": -800,
@@ -306,10 +363,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Homer_British_Museum.jpg",
     "relations": [
       "Anne Carson",
-      "Khương Tử Nha",
-      "Edmund Husserl"
+      "Thales",
+      "Plato"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "bối cảnh lân cận",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": -715,
@@ -326,12 +388,17 @@ const RAW_DATA = [
     "fullName": "Tề Hoàn công",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Qihuangongguanzhong.jpg",
     "relations": [
-      "Thương Ưởng",
       "Sở Trang vương",
-      "Tống Thái Tổ"
+      "Ngô vương Hạp Lư",
+      "Thương Ưởng"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -349,12 +416,17 @@ const RAW_DATA = [
     "fullName": "Sở Trang vương",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/%E6%A5%9A%E8%8E%8A%E7%8E%8B_%E7%B9%A1%E5%83%8F%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%85%A8%E5%BF%97.jpg/500px-%E6%A5%9A%E8%8E%8A%E7%8E%8B_%E7%B9%A1%E5%83%8F%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%85%A8%E5%BF%97.jpg",
     "relations": [
-      "Bạch Khởi",
-      "Nguyễn Xí",
-      "Liêm Pha"
+      "Ngô vương Hạp Lư",
+      "Ngũ Tử Tư",
+      "Tề Hoàn công"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -373,10 +445,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/CIMRM_44-Mithraic_pater_%28Dura_Europos%29.jpg",
     "relations": [
       "Friedrich Nietzsche",
-      "Hồ Chí Minh",
-      "Vương Mãng"
+      "Richard Strauss",
+      "Pythagoras"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": -624,
@@ -393,12 +470,17 @@ const RAW_DATA = [
     "fullName": "Thales",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Illustrerad_Verldshistoria_band_I_Ill_107.jpg/500px-Illustrerad_Verldshistoria_band_I_Ill_107.jpg",
     "relations": [
+      "Hypatia",
       "Pythagoras",
-      "Plato",
-      "Hypatia"
+      "Socrates"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -416,13 +498,18 @@ const RAW_DATA = [
     "fullName": "Lão Tử (Laozi, Lao Tzu, 老子, Li Er)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Lao_Zi.jpg",
     "relations": [
+      "Nguyễn Hiến Lê",
       "Khổng Tử",
-      "Plato",
       "Mạnh Tử"
     ],
     "themes": [
       "Xuan Thu Chien Quoc",
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -442,10 +529,15 @@ const RAW_DATA = [
     "relations": [
       "Plato",
       "Aristotle",
-      "Plotinus"
+      "Thales"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -463,11 +555,16 @@ const RAW_DATA = [
     "fullName": "Thích-ca Mâu-ni",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Gandhara_Buddha_%28tnm%29.jpeg/500px-Gandhara_Buddha_%28tnm%29.jpeg",
     "relations": [
-      "Thích Nhất Hạnh",
-      "Plato",
-      "Zeno xứ Citium"
+      "Zeno xứ Citium",
+      "Pythagoras",
+      "Zarathustra"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "bối cảnh lân cận",
+      "bối cảnh lân cận",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": -551,
@@ -491,6 +588,11 @@ const RAW_DATA = [
     "themes": [
       "Xuan Thu Chien Quoc",
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -508,12 +610,17 @@ const RAW_DATA = [
     "fullName": "Tôn Tử (Sun Tzu, Sun Wu, 孫武, The Art of War, Binh Pháp Tôn Tử)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E5%90%B4%E5%8F%B8%E9%A9%AC%E5%AD%99%E6%AD%A6.jpg",
     "relations": [
-      "Trương Nghi",
-      "Phạm Lãi",
-      "Mạnh Tử"
+      "Mạnh Tử",
+      "Tôn Tẫn",
+      "Phạm Lãi"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -538,6 +645,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -555,12 +667,17 @@ const RAW_DATA = [
     "fullName": "Phạm Lãi",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Fanli.jpg",
     "relations": [
-      "Tôn Tử",
       "Trương Nghi",
-      "Tôn Tẫn"
+      "Tôn Tử",
+      "Mạnh Tử"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -578,12 +695,17 @@ const RAW_DATA = [
     "fullName": "Heraclitus",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Heraclitus_b_4_compressed.jpg/500px-Heraclitus_b_4_compressed.jpg",
     "relations": [
-      "Khổng Tử",
       "Plato",
-      "Mạnh Tử"
+      "Khổng Tử",
+      "Anaxagoras"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -604,10 +726,15 @@ const RAW_DATA = [
     "relations": [
       "Ngô vương Hạp Lư",
       "Ngô vương Phù Sai",
-      "Câu Tiễn"
+      "Sở Trang vương"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -631,6 +758,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -649,12 +781,45 @@ const RAW_DATA = [
     "fullName": "Ngô vương Phù Sai (Ngô Phù Sai, Cơ Phù Sai)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Statue_of_Fuchai.jpg/500px-Statue_of_Fuchai.jpg",
     "relations": [
-      "Câu Tiễn",
       "Ngũ Tử Tư",
+      "Câu Tiễn",
       "Ngô vương Hạp Lư"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
+    ]
+  },
+  {
+    "born": -515,
+    "died": -450,
+    "title": "Parmenides",
+    "fullName": "Parmenides (Parmenides xứ Elea)",
+    "desc": "Triết gia Hy Lạp cổ đại, người sáng lập trường phái Elea và được xem là cha đẻ của bản thể học (ontology) phương Tây. Trong tác phẩm 'Bàn về Tự nhiên', ông lập luận rằng Thực tại ('Cái Đang Là') là duy nhất, bất biến và vĩnh cửu, còn sự biến đổi chỉ là ảo giác của giác quan.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy"
+    ],
+    "nationality": "Greek",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Busto_di_Parmenide_%28cropped%29.jpg/500px-Busto_di_Parmenide_%28cropped%29.jpg",
+    "relations": [
+      "Zeno xứ Elea",
+      "Plato",
+      "Heraclitus"
+    ],
+    "themes": [
+      "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -672,12 +837,17 @@ const RAW_DATA = [
     "fullName": "Anaxagoras",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Anaxagoras_Lebiedzki_Rahl.jpg/500px-Anaxagoras_Lebiedzki_Rahl.jpg",
     "relations": [
-      "Zeno xứ Elea",
+      "Socrates",
       "Democritos",
-      "Socrates"
+      "Zeno xứ Elea"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -697,10 +867,15 @@ const RAW_DATA = [
     "relations": [
       "Anaxagoras",
       "Socrates",
-      "Mặc Tử"
+      "Democritos"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -724,6 +899,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -741,13 +921,18 @@ const RAW_DATA = [
     "fullName": "Mặc Tử (Mozi, Mo Di, 墨子)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84_%D0%9C%D0%BE-%D0%A6%D0%B7%D1%8B.jpg",
     "relations": [
+      "Nguyễn Hiến Lê",
       "Mạnh Tử",
-      "Khổng Tử",
-      "Lão Tử"
+      "Tôn Tử"
     ],
     "themes": [
       "Xuan Thu Chien Quoc",
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -765,11 +950,16 @@ const RAW_DATA = [
     "fullName": "Hippocrates (Ἱπποκράτης, Father of Medicine, Hippocratic Oath)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hippocrates.jpg",
     "relations": [
-      "Galileo Galilei",
-      "Anders Celsius",
-      "Tom Cruise"
+      "Socrates",
+      "Democritos",
+      "Zeno xứ Elea"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": -460,
@@ -787,11 +977,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Anaxagoras",
-      "Socrates",
-      "Plato"
+      "Plato",
+      "Zeno xứ Elea"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -809,12 +1004,17 @@ const RAW_DATA = [
     "fullName": "Chu Uy Liệt Vương Cơ Ngọ (周威烈王 姬午)",
     "image": "",
     "relations": [
-      "Thương Ưởng",
       "Tần Thủy Hoàng",
+      "Thương Ưởng",
       "Khổng Tử"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -838,6 +1038,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -855,12 +1060,17 @@ const RAW_DATA = [
     "fullName": "Diogenes (Diogenes of Sinope, Diogenes the Cynic, Δiογένης)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg/500px-Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg",
     "relations": [
-      "Plato",
+      "Lão Tử",
       "Zeno xứ Citium",
-      "Mạnh Tử"
+      "Plotinus"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -883,7 +1093,12 @@ const RAW_DATA = [
       "Alexander Đại Đế",
       "Plato"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": -408,
@@ -905,7 +1120,12 @@ const RAW_DATA = [
       "Plato",
       "Aristotle"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": -390,
@@ -923,11 +1143,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Statue_of_Shang_Yang.jpg/500px-Statue_of_Shang_Yang.jpg",
     "relations": [
       "Chu Uy Liệt Vương",
-      "Tề Hoàn công",
-      "Tần Thủy Hoàng"
+      "Bạch Khởi",
+      "Tề Hoàn công"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -951,6 +1176,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -968,12 +1198,17 @@ const RAW_DATA = [
     "fullName": "Tôn Tẫn",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sun_Bin.jpg",
     "relations": [
+      "Tôn Tử",
       "Trương Nghi",
-      "Phạm Lãi",
-      "Tôn Tử"
+      "Công Tôn Diễn"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -992,11 +1227,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Tôn Tẫn",
-      "Tôn Tử",
-      "Phạm Lãi"
+      "Phạm Lãi",
+      "Tôn Tử"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1015,12 +1255,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg/500px-Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg",
     "relations": [
       "Mặc Tử",
-      "Khổng Tử",
-      "Lão Tử"
+      "Tôn Tử",
+      "Khổng Tử"
     ],
     "themes": [
       "Xuan Thu Chien Quoc",
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1038,12 +1283,17 @@ const RAW_DATA = [
     "fullName": "Công Tôn Diễn",
     "image": "",
     "relations": [
-      "Mạnh Tử",
-      "Trương Nghi",
-      "Phạm Lãi"
+      "Tôn Tẫn",
+      "Phạm Lãi",
+      "Sở Hoài vương"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1063,9 +1313,14 @@ const RAW_DATA = [
     "relations": [
       "Timoléon",
       "Aristotle",
-      "Bạch Khởi"
+      "Tôn Tẫn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": -355,
@@ -1083,11 +1338,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Khuất Nguyên",
-      "Thương Ưởng",
-      "Lã Bất Vi"
+      "Công Tôn Diễn",
+      "Sở Trang vương"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1106,11 +1366,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/QuYuan.jpg",
     "relations": [
       "Sở Hoài vương",
-      "Thương Ưởng",
-      "Tôn Tẫn"
+      "Tôn Tẫn",
+      "Công Tôn Diễn"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1128,12 +1393,17 @@ const RAW_DATA = [
     "fullName": "Zeno xứ Citium",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Paolo_Monti_-_Servizio_fotografico_%28Napoli%2C_1969%29_-_BEIC_6353768.jpg/500px-Paolo_Monti_-_Servizio_fotografico_%28Napoli%2C_1969%29_-_BEIC_6353768.jpg",
     "relations": [
+      "Plotinus",
       "Mạnh Tử",
-      "Diogenes",
-      "Plotinus"
+      "Mặc Tử"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -1152,11 +1422,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/%E5%BB%89%E9%A0%97.jpg",
     "relations": [
       "Bạch Khởi",
-      "Sở Trang vương",
-      "Hàn Tín"
+      "Thương Ưởng",
+      "Tần Chiêu Tương vương"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1174,12 +1449,17 @@ const RAW_DATA = [
     "fullName": "Tần Chiêu Tương vương",
     "image": "",
     "relations": [
-      "Thương Ưởng",
       "Lã Bất Vi",
-      "Liêm Pha"
+      "Thương Ưởng",
+      "Bạch Khởi"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1197,11 +1477,16 @@ const RAW_DATA = [
     "fullName": "Pyrros của Ipiros",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Pyrrhus_MAN_Napoli_Inv6150_n03.jpg/500px-Pyrrhus_MAN_Napoli_Inv6150_n03.jpg",
     "relations": [
+      "Bạch Khởi",
       "Liêm Pha",
-      "Hannibal Barca",
-      "Hạng Vũ"
+      "Alexander Đại Đế"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": -300,
@@ -1218,12 +1503,17 @@ const RAW_DATA = [
     "fullName": "Bạch Khởi (Bai Qi, 白起, Nhân đồ - god of slaughter)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bai_Qi.jpg",
     "relations": [
-      "Liêm Pha",
       "Hàn Tín",
-      "Sở Trang vương"
+      "Thương Ưởng",
+      "Liêm Pha"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1242,10 +1532,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jusepe_de_Ribera_-_Euclid_-_2001.26_-_J._Paul_Getty_Museum.jpg/500px-Jusepe_de_Ribera_-_Euclid_-_2001.26_-_J._Paul_Getty_Museum.jpg",
     "relations": [
       "Archimedes",
-      "Bernhard Riemann",
-      "Pierre Bourdieu"
+      "Zeno xứ Citium",
+      "Pyrros của Ipiros"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": -290,
@@ -1264,11 +1559,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%E5%91%82%E4%B8%8D%E9%9F%8B.jpg",
     "relations": [
       "Tần Thủy Hoàng",
-      "Sở Trang vương",
-      "Thương Ưởng"
+      "Tần Chiêu Tương vương",
+      "Bạch Khởi"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1286,11 +1586,16 @@ const RAW_DATA = [
     "fullName": "Archimedes",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Domenico-Fetti_Archimedes_1620.jpg/500px-Domenico-Fetti_Archimedes_1620.jpg",
     "relations": [
-      "Lê Thanh Hải",
       "Euclid",
-      "Thạch Kính Đường"
+      "Pyrros của Ipiros",
+      "Aristotle"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": -259,
@@ -1309,10 +1614,41 @@ const RAW_DATA = [
     "relations": [
       "Tùy Văn Đế",
       "Chu Uy Liệt Vương",
-      "Lã Bất Vi"
+      "Triệu Cao"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
+  },
+  {
+    "born": -258,
+    "died": -207,
+    "title": "Triệu Cao",
+    "fullName": "Triệu Cao (Zhao Gao / 赵高)",
+    "desc": "Hoạn quan và quyền thần khét tiếng cuối thời nhà Tần trong lịch sử Trung Quốc. Sau khi Tần Thủy Hoàng qua đời, ông thông đồng với Lý Tư giả mạo di chiếu đưa Hồ Hợi lên ngôi (Tần Nhị Thế), lũng đoạn triều chính với điển tích 'chỉ hươu bảo ngựa' và góp phần đẩy nhà Tần đến chỗ sụp đổ.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "",
+    "relations": [
+      "Tần Thủy Hoàng",
+      "Lã Bất Vi",
+      "Lưu Bang"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -1333,9 +1669,14 @@ const RAW_DATA = [
     "relations": [
       "Triệu Đà",
       "Lưu Bang",
-      "Hồ Quý Ly"
+      "Triệu Cao"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": -257,
@@ -1354,10 +1695,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Zhao_Tuo.jpg",
     "relations": [
       "An Dương Vương",
-      "Trần Hưng Đạo",
-      "Hán Quang Vũ Đế"
+      "Lưu Bang",
+      "Tần Thủy Hoàng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": -256,
@@ -1375,11 +1721,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Hạng Vũ",
-      "Tần Thủy Hoàng",
-      "Vương Mãng"
+      "Hàn Tín",
+      "Chu Uy Liệt Vương"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1398,10 +1749,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Hannibal_Barca_bust_from_Capua_photo.jpg",
     "relations": [
       "Hạng Vũ",
-      "KuroKy",
-      "ana"
+      "Hàn Tín",
+      "Tôn Tẫn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": -232,
@@ -1424,6 +1780,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1442,11 +1803,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/H%C3%A1n_X%C3%ACn.jpg",
     "relations": [
       "Hạng Vũ",
-      "Bạch Khởi",
-      "Lưu Bang"
+      "Lưu Bang",
+      "Bạch Khởi"
     ],
     "themes": [
       "Xuan Thu Chien Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Xuan Thu Chien Quoc)"
     ]
   },
   {
@@ -1466,10 +1832,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Prime_Minister_L%E1%BB%AF_Gia_%28%E5%91%82%E5%98%89%29.jpg",
     "relations": [
       "Hán Vũ Đế",
-      "Trần Thủ Độ",
-      "Trần Dần"
+      "Timoléon",
+      "Trưng Nhị"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "bối cảnh lân cận",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": -156,
@@ -1487,11 +1858,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%E6%BC%A2%E6%AD%A6%E5%B8%9D.jpg",
     "relations": [
-      "Nguyễn Xí",
       "Lữ Gia",
-      "Lưu Bang"
+      "Tư Mã Thiên",
+      "Hán Quang Vũ Đế"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": -145,
@@ -1508,11 +1884,16 @@ const RAW_DATA = [
     "fullName": "Tư Mã Thiên",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Sima_Qian_%28painted_portrait%29.jpg/500px-Sima_Qian_%28painted_portrait%29.jpg",
     "relations": [
-      "Tôn Tẫn",
-      "Trụ Vương",
-      "Khương Tử Nha"
+      "Hán Vũ Đế",
+      "Trương Nghi",
+      "Chu Uy Liệt Vương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "bối cảnh lân cận",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": -106,
@@ -1530,10 +1911,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/%28Venice%29_Pompey_the_Great%2C_Museo_Archeologico_Nazionale.jpg/500px-%28Venice%29_Pompey_the_Great%2C_Museo_Archeologico_Nazionale.jpg",
     "relations": [
       "Julius Caesar",
-      "Oliver Cromwell",
-      "Jeanne d'Arc"
+      "Germanicus",
+      "Hạng Vũ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "bối cảnh lân cận",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": -100,
@@ -1552,9 +1938,14 @@ const RAW_DATA = [
     "relations": [
       "Cleopatra",
       "Pompey",
-      "Trần Thiện Khiêm"
+      "Germanicus"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": -70,
@@ -1573,9 +1964,14 @@ const RAW_DATA = [
     "relations": [
       "Julius Caesar",
       "Vương Mãng",
-      "Ngô Tam Quế"
+      "Triệu Phi Yến"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": -45,
@@ -1593,10 +1989,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Zhao_Feiyan.jpg/500px-Zhao_Feiyan.jpg",
     "relations": [
       "Vương Mãng",
-      "An Lộc Sơn",
-      "Marie Antoinette"
+      "Hán Quang Vũ Đế",
+      "Cleopatra"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": -45,
@@ -1613,11 +2014,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/WUL-he21_01467_%E6%96%B0%E5%AE%A4%E7%8E%8B%E8%8E%BD.jpg",
     "relations": [
-      "Hán Quang Vũ Đế",
-      "Sùng Trinh",
-      "Nguyễn Xí"
+      "Vương Bột",
+      "Lý Bạch",
+      "Bạch Cư Dị"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": -18,
@@ -1634,11 +2040,16 @@ const RAW_DATA = [
     "fullName": "Arminius",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Hermannsdenkmal_statue.jpg/500px-Hermannsdenkmal_statue.jpg",
     "relations": [
-      "Lý Quang Bật",
       "Germanicus",
-      "Đỗ Quang"
+      "Thi Sách",
+      "Thái Tổ Đại Vương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": -15,
@@ -1655,11 +2066,16 @@ const RAW_DATA = [
     "fullName": "Germanicus",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/%28Toulouse%29_Portrait_de_Germanicus_-_Mus%C3%A9e_Saint-Raymond_Ra_342_c.jpg/500px-%28Toulouse%29_Portrait_de_Germanicus_-_Mus%C3%A9e_Saint-Raymond_Ra_342_c.jpg",
     "relations": [
-      "Dwight D. Eisenhower",
-      "Hạng Vũ",
-      "Hannibal Barca"
+      "Arminius",
+      "Thi Sách",
+      "Pompey"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": -10,
@@ -1679,9 +2095,14 @@ const RAW_DATA = [
     "relations": [
       "Tô Định",
       "Trưng Trắc",
-      "Nguyễn Chánh Thi"
+      "Trưng Nhị"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": -5,
@@ -1699,11 +2120,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Hai_B%C3%A0_Tr%C6%B0ng_%28tranh_%C4%90%C3%B4ng_H%E1%BB%93%29.jpeg/500px-Hai_B%C3%A0_Tr%C6%B0ng_%28tranh_%C4%90%C3%B4ng_H%E1%BB%93%29.jpeg",
     "relations": [
-      "Trưng Trắc",
       "Thi Sách",
+      "Trưng Trắc",
       "Hán Quang Vũ Đế"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": -5,
@@ -1722,10 +2148,15 @@ const RAW_DATA = [
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Han_Guangwu_Di.jpg",
     "relations": [
       "Vương Mãng",
-      "Tùy Văn Đế",
-      "Nguyễn Xí"
+      "Trưng Trắc",
+      "Trưng Nhị"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 12,
@@ -1744,10 +2175,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Trưng Nhị",
-      "Mai Hắc Đế",
-      "Đinh Công Tráng"
+      "Tô Định",
+      "Thi Sách"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 12,
@@ -1766,10 +2202,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Trưng Trắc",
-      "Trần Hưng Đạo",
-      "Mai Hắc Đế"
+      "Hán Quang Vũ Đế",
+      "Thi Sách"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 46,
@@ -1787,11 +2228,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Portrait_of_a_philosopher%2C_maybe_Plutarch%2C_2nd_century_BC%2C_AM_Delphi%2C_0135.jpg/500px-Portrait_of_a_philosopher%2C_maybe_Plutarch%2C_2nd_century_BC%2C_AM_Delphi%2C_0135.jpg",
     "relations": [
       "Aristotle",
-      "Plato",
-      "Khổng Tử"
+      "Diogenes",
+      "Heraclitus"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -1810,11 +2256,16 @@ const RAW_DATA = [
     "nationality": "Korean",
     "image": "",
     "relations": [
-      "Lý Anh Tông",
-      "Tôn Sách",
-      "Nguyễn Xí"
+      "Hadrianus",
+      "Tacitus",
+      "Tôn Sách"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 56,
@@ -1831,11 +2282,16 @@ const RAW_DATA = [
     "fullName": "Tacitus",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Wien-_Parlament-Tacitus.jpg/500px-Wien-_Parlament-Tacitus.jpg",
     "relations": [
-      "Chloé Zhao",
+      "Hadrianus",
       "Plutarchus",
-      "Hán Quang Vũ Đế"
+      "Thái Tổ Đại Vương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 76,
@@ -1852,11 +2308,16 @@ const RAW_DATA = [
     "fullName": "Hadrianus",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bust_Hadrian_Musei_Capitolini_MC817.jpg",
     "relations": [
-      "Michael Schumacher",
-      "Hán Vũ Đế",
-      "Timoléon"
+      "Tacitus",
+      "Thái Tổ Đại Vương",
+      "Plutarchus"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 100,
@@ -1873,11 +2334,16 @@ const RAW_DATA = [
     "fullName": "Ptolemy",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ptolemy_1476_with_armillary_sphere_model.jpg/500px-Ptolemy_1476_with_armillary_sphere_model.jpg",
     "relations": [
-      "Diophantus",
-      "Euclid",
-      "Blaise Pascal"
+      "Hadrianus",
+      "Marcus Aurelius",
+      "Diophantus"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 121,
@@ -1894,12 +2360,17 @@ const RAW_DATA = [
     "fullName": "Marcus Aurelius (Marcus Aurelius Antoninus, Philosopher King, Meditations)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/MSR-ra-61-b-1-DM.jpg/500px-MSR-ra-61-b-1-DM.jpg",
     "relations": [
-      "Socrates",
       "Lão Tử",
-      "Plotinus"
+      "Zeno xứ Citium",
+      "Socrates"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -1919,10 +2390,15 @@ const RAW_DATA = [
     "relations": [
       "Đổng Trác",
       "Tư Mã Ý",
-      "Lã Bố"
+      "Hoa Đà"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -1941,11 +2417,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Dong_Zhuo_Portrait.jpg",
     "relations": [
       "Viên Thiệu",
-      "Sĩ Nhiếp",
-      "Mã Đằng"
+      "Mã Đằng",
+      "Lã Bố"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -1969,6 +2450,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -1986,12 +2472,17 @@ const RAW_DATA = [
     "fullName": "Hoa Đà",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/%E6%B1%89%E5%90%8D%E5%8C%BB%E5%8D%8E%E4%BD%97.jpg",
     "relations": [
-      "Sĩ Nhiếp",
       "Tư Mã Ý",
-      "Tư Mã Viêm"
+      "Hoàng Phủ Tung",
+      "Đổng Trác"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2010,11 +2501,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Dian_Wei_Qing_illustration.jpg/500px-Dian_Wei_Qing_illustration.jpg",
     "relations": [
       "Tào Tháo",
-      "Lã Bố",
-      "Hứa Chử"
+      "Hứa Chử",
+      "Lã Bố"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2032,12 +2528,17 @@ const RAW_DATA = [
     "fullName": "Tư Mã Huy (Sima Hui, Thủy Kính tiên sinh)",
     "image": "",
     "relations": [
-      "Gia Cát Lượng",
+      "Bàng Thống",
       "Lưu Bị",
-      "Bàng Thống"
+      "Gia Cát Lượng"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -2057,11 +2558,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Yuan_Shao_Portrait.jpg/500px-Yuan_Shao_Portrait.jpg",
     "relations": [
       "Tào Tháo",
-      "Mã Đằng",
-      "Đổng Trác"
+      "Đổng Trác",
+      "Mã Đằng"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2079,12 +2585,17 @@ const RAW_DATA = [
     "fullName": "Tào Tháo (Cao Cao, Cao Tháo, 曹操, Mạnh Đức)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cao_Cao_scth.jpg",
     "relations": [
-      "Viên Thiệu",
-      "Trương Liêu",
-      "Điển Vi"
+      "Tư Mã Ý",
+      "Quách Gia",
+      "Lưu Bị"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -2103,11 +2614,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/L%C3%BC_Bu_Portrait.jpg",
     "relations": [
       "Tào Tháo",
-      "Điển Vi",
-      "Quan Vũ"
+      "Đổng Trác",
+      "Mã Đằng"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2128,10 +2644,15 @@ const RAW_DATA = [
     "relations": [
       "Mã Siêu",
       "Tào Tháo",
-      "Viên Thiệu"
+      "Đổng Trác"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -2155,6 +2676,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2172,12 +2698,17 @@ const RAW_DATA = [
     "fullName": "Lưu Bị (Liu Bei, 劉備, Huyền Đức)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Liu_Bei_Tang.jpg",
     "relations": [
-      "Tôn Quyền",
       "Mã Siêu",
+      "Tôn Quyền",
       "Bàng Thống"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -2195,12 +2726,17 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/%E6%95%85%E5%AE%AB%E5%8D%97%E8%96%B0%E6%AE%BF%E5%BC%A0%E9%A3%9E%E7%94%BB%E5%83%8F.jpg/500px-%E6%95%85%E5%AE%AB%E5%8D%97%E8%96%B0%E6%AE%BF%E5%BC%A0%E9%A3%9E%E7%94%BB%E5%83%8F.jpg",
     "relations": [
+      "Lưu Bị",
       "Quan Vũ",
-      "Hứa Chử",
-      "Trương Liêu"
+      "Mã Siêu"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2219,11 +2755,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Xu_Chu_Qing_illustration.jpg/500px-Xu_Chu_Qing_illustration.jpg",
     "relations": [
       "Tào Tháo",
-      "Trương Phi",
-      "Trương Liêu"
+      "Điển Vi",
+      "Trương Phi"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2243,10 +2784,15 @@ const RAW_DATA = [
     "relations": [
       "Tào Tháo",
       "Quan Vũ",
-      "Trương Phi"
+      "Hứa Chử"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2265,11 +2811,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/GuoJia.jpg",
     "relations": [
       "Tào Tháo",
-      "Trương Liêu",
-      "Tư Mã Ý"
+      "Tào Xung",
+      "Trương Liêu"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2289,10 +2840,15 @@ const RAW_DATA = [
     "relations": [
       "Tôn Quyền",
       "Tôn Sách",
-      "Trương Liêu"
+      "Tào Tháo"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -2313,10 +2869,15 @@ const RAW_DATA = [
     "relations": [
       "Tôn Quyền",
       "Chu Du",
-      "Thái Tổ Đại Vương"
+      "Sĩ Nhiếp"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2336,10 +2897,15 @@ const RAW_DATA = [
     "relations": [
       "Mã Đằng",
       "Lưu Bị",
-      "Tư Mã Ý"
+      "Tào Tháo"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -2357,12 +2923,17 @@ const RAW_DATA = [
     "fullName": "Tư Mã Ý (Sima Yi, 司馬懿, Trọng Đạt - Zhongda)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/%E9%AD%8F%C2%B7%E5%A4%AA%E5%82%85_%E5%8F%B8%E9%A6%AC%E6%87%BF.jpg",
     "relations": [
-      "Hạ Hầu Bá",
       "Tào Tháo",
+      "Hạ Hầu Bá",
       "Gia Cát Lượng"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2386,6 +2957,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -2404,11 +2980,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/%E8%9C%80%E6%B1%89%E4%B8%9E%E7%9B%B8%E5%BF%A0%E6%AD%A6%E4%BE%AF%E8%AF%B8%E8%91%9B%E4%BA%AE.jpg",
     "relations": [
       "Bàng Thống",
-      "Tư Mã Ý",
-      "Lưu Bị"
+      "Lưu Bị",
+      "Tư Mã Huy"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -2427,12 +3008,17 @@ const RAW_DATA = [
     "fullName": "Tôn Quyền (Sun Quan, 孫權, Trọng Mưu)",
     "image": "",
     "relations": [
-      "Tôn Sách",
+      "Chu Du",
       "Tào Tháo",
       "Lưu Bị"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -2452,10 +3038,15 @@ const RAW_DATA = [
     "relations": [
       "Tào Tháo",
       "Tư Mã Ý",
-      "Gia Cát Lượng"
+      "Hứa Chử"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2474,11 +3065,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Tào Tháo",
-      "Tôn Quyền",
-      "Tôn Sách"
+      "Quách Gia",
+      "Tôn Quyền"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2496,11 +3092,16 @@ const RAW_DATA = [
     "fullName": "Diophantus",
     "image": "",
     "relations": [
+      "Plotinus",
       "Ptolemy",
-      "Blaise Pascal",
-      "Edmund Husserl"
+      "Muhammad ibn Mūsā al-Khwārizmī"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 204,
@@ -2518,11 +3119,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Plotinos.jpg/500px-Plotinos.jpg",
     "relations": [
       "Plato",
-      "Khổng Tử",
-      "Lão Tử"
+      "Zeno xứ Citium",
+      "Khổng Tử"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -2540,11 +3146,16 @@ const RAW_DATA = [
     "fullName": "Bà Triệu (Lady Triệu, Triệu Thị Trinh, Triệu Ẩu)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Ba_trieu_cuoi_voi.jpg",
     "relations": [
-      "Trưng Nhị",
-      "Trần Nguyên Hãn",
-      "Đinh Núp"
+      "Tôn Lâm",
+      "Hạ Hầu Bá",
+      "Trưng Trắc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": 231,
@@ -2564,10 +3175,15 @@ const RAW_DATA = [
     "relations": [
       "Đổng Trác",
       "Tư Mã Viêm",
-      "Tư Mã Ý"
+      "Tôn Sách"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2586,12 +3202,17 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "",
     "relations": [
-      "Hán Quang Vũ Đế",
+      "Tôn Lâm",
       "Tôn Quyền",
-      "Sĩ Nhiếp"
+      "Lưu Bị"
     ],
     "themes": [
       "Tam Quoc"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)",
+      "cùng chủ đề (Tam Quoc)"
     ]
   },
   {
@@ -2609,12 +3230,17 @@ const RAW_DATA = [
     "fullName": "Hypatia (Υπατία, first known female mathematician)",
     "image": "",
     "relations": [
-      "Plotinus",
-      "Aristotle",
-      "Plato"
+      "Plato",
+      "Thales",
+      "Pythagoras"
     ],
     "themes": [
       "Ancient Philosophy"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Ancient Philosophy)",
+      "cùng chủ đề (Ancient Philosophy)"
     ]
   },
   {
@@ -2633,10 +3259,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Tùy Văn Đế",
-      "Vương Mãng",
-      "Sùng Trinh"
+      "Avicenna",
+      "Hypatia"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "bối cảnh lân cận",
+      "bối cảnh lân cận",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 466,
@@ -2655,9 +3286,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Saint_Remy_baptise_Clovis_d%C3%A9tail.jpg",
     "relations": [
-      "Trần Quốc Hoàn",
-      "Venus Williams",
-      "Philippe II của Pháp"
+      "Tùy Văn Đế",
+      "Thái Tổ Đại Vương",
+      "Tôn Sách"
+    ],
+    "relationReasons": [
+      "cùng lĩnh vực",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
     ]
   },
   {
@@ -2675,11 +3311,16 @@ const RAW_DATA = [
     "nationality": "Greek/Roman",
     "relations": [
       "Pope Gregory I",
-      "Thạch Kính Đường",
-      "Martin Luther"
+      "Martin Luther",
+      "Clovis I"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Statue_of_Queen_Mother_%E1%BB%B6_Lan%2C_2013.png/500px-Statue_of_Queen_Mother_%E1%BB%B6_Lan%2C_2013.png"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Statue_of_Queen_Mother_%E1%BB%B6_Lan%2C_2013.png/500px-Statue_of_Queen_Mother_%E1%BB%B6_Lan%2C_2013.png",
+    "relationReasons": [
+      "cùng lĩnh vực",
+      "cùng lĩnh vực",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": 503,
@@ -2697,10 +3338,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Emperor_Ly_Nam_De.jpg",
     "relations": [
       "Triệu Quang Phục",
-      "Vương Mãng",
-      "Muammar Gaddafi"
+      "Triệu Đà",
+      "Trưng Trắc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 524,
@@ -2718,10 +3364,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Lý Nam Đế",
-      "Trần Hưng Đạo",
-      "Lê Thái Tổ"
+      "Lê Đại Hành",
+      "Phạm Ngũ Lão"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "bối cảnh lân cận",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 540,
@@ -2739,10 +3390,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gregory_the_Great_with_the_Holy_Spirit.jpg",
     "relations": [
       "Thánh Biển Đức",
-      "Vương Mãng",
-      "Nguyễn Xí"
+      "Đường Tam Tạng",
+      "Tùy Văn Đế"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng lĩnh vực",
+      "cùng lĩnh vực",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": 541,
@@ -2764,7 +3420,12 @@ const RAW_DATA = [
       "Tào Tháo",
       "Lý Thế Dân"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 566,
@@ -2781,11 +3442,16 @@ const RAW_DATA = [
     "fullName": "Đường Cao Tổ (Tang Gaozu Li Yuan, 唐高祖李淵, founder of Tang Dynasty), Lý Uyên",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/TangGaozu.jpg/500px-TangGaozu.jpg",
     "relations": [
-      "Lý Nam Đế",
-      "Hồng y Mazarin",
-      "Minh Mạng"
+      "Tùy Văn Đế",
+      "Lý Thế Dân",
+      "Thái tử Shotoku"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 571,
@@ -2802,11 +3468,16 @@ const RAW_DATA = [
     "fullName": "Li Jing",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/%E6%9D%8E%E9%9D%96.jpg/500px-%E6%9D%8E%E9%9D%96.jpg",
     "relations": [
-      "Nguyễn Xí",
-      "Đỗ Quang",
-      "Trưởng Tôn Vô Kỵ"
+      "Lý Thế Dân",
+      "Trưởng Tôn Vô Kỵ",
+      "Tùy Văn Đế"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 573,
@@ -2823,11 +3494,16 @@ const RAW_DATA = [
     "fullName": "Đậu Kiến Đức",
     "image": "",
     "relations": [
-      "Thái Tổ Đại Vương",
-      "Ngô Tam Quế",
-      "Harriet Tubman"
+      "Lý Thế Dân",
+      "Lý Tĩnh",
+      "Đường Cao Tổ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 574,
@@ -2844,11 +3520,68 @@ const RAW_DATA = [
     "fullName": "Thái tử Shotoku",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Sh%C5%8Dtoku_Taishi_Sh%C5%8Dmanky%C5%8D_K%C5%8Dsan.jpg",
     "relations": [
-      "Nguyễn Sinh Hùng",
       "Đường Cao Tổ",
-      "Vương An Thạch"
+      "Trưởng Tôn Vô Kỵ",
+      "Lý Thế Dân"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 579,
+    "died": 648,
+    "title": "Phòng Huyền Linh",
+    "fullName": "Phòng Huyền Linh (Fang Xuanling / 房玄齡)",
+    "desc": "Tể tướng kiệt xuất đầu thời nhà Đường trong lịch sử Trung Quốc, một trong những mưu sĩ hàng đầu giúp Đường Thái Tông Lý Thế Dân kiến tạo thời kỳ thịnh trị 'Trinh Quán chi trị'. Ông nổi tiếng với tài dùng người, cai trị liêm chính và chủ biên bộ Tấn thư.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/%E6%88%BF%E7%8E%84%E9%BE%84.jpg/500px-%E6%88%BF%E7%8E%84%E9%BE%84.jpg",
+    "relations": [
+      "Lý Kiến Thành",
+      "Đường Cao Tổ",
+      "Lý Thế Dân"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
+    ]
+  },
+  {
+    "born": 589,
+    "died": 626,
+    "title": "Lý Kiến Thành",
+    "fullName": "Lý Kiến Thành (Li Jiancheng / 李建成)",
+    "desc": "Hoàng thái tử đầu tiên của triều đại nhà Đường, con trai trưởng của Đường Cao Tổ Lý Uyên và là anh trai của Lý Thế Dân. Dù có công lớn trong việc thống nhất thiên hạ đầu thời Đường, ông bị Lý Thế Dân sát hại trong Sự biến Huyền Vũ Môn năm 626.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "",
+    "relations": [
+      "Phòng Huyền Linh",
+      "Đường Cao Tổ",
+      "Lý Thế Dân"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 594,
@@ -2865,11 +3598,16 @@ const RAW_DATA = [
     "fullName": "Trưởng Tôn Vô Kỵ (Trưởng Tôn Vô Kị)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Zhangsun_Wuji.jpg",
     "relations": [
-      "Lý Thế Dân",
       "Võ Tắc Thiên",
-      "Nguyễn Xí"
+      "Lý Thế Dân",
+      "Lý Tĩnh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 598,
@@ -2886,11 +3624,16 @@ const RAW_DATA = [
     "fullName": "Lý Thế Dân (Đường Thái Tông) (Tang Taizong Li Shimin, 唐太宗李世民, Minh Quân)",
     "image": "",
     "relations": [
-      "Tùy Văn Đế",
       "Thạch Kính Đường",
+      "Tùy Văn Đế",
       "Trưởng Tôn Vô Kỵ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 602,
@@ -2907,11 +3650,16 @@ const RAW_DATA = [
     "fullName": "Đường Tam Tạng",
     "image": "",
     "relations": [
-      "Sĩ Nhiếp",
-      "Diane Keaton",
-      "Châu Kiệt Luân"
+      "Địch Nhân Kiệt",
+      "Lý Thế Dân",
+      "Võ Tắc Thiên"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 624,
@@ -2928,11 +3676,16 @@ const RAW_DATA = [
     "fullName": "Võ Tắc Thiên, Vũ Tắc Thiên",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/A_Tang_Dynasty_Empress_Wu_Zetian.JPG",
     "relations": [
+      "Bạch Cư Dị",
       "Trưởng Tôn Vô Kỵ",
-      "Tùy Văn Đế",
-      "Tống Thái Tổ"
+      "Thượng Quan Uyển Nhi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 630,
@@ -2949,11 +3702,16 @@ const RAW_DATA = [
     "fullName": "Địch Nhân Kiệt",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/%E7%8B%84%E4%BB%81%E6%9D%B0.jpg",
     "relations": [
-      "Che Guevara",
-      "Michael Schumacher",
-      "Lý Thế Dân"
+      "Lý Thế Dân",
+      "Trưởng Tôn Vô Kỵ",
+      "Đường Tam Tạng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 650,
@@ -2970,11 +3728,16 @@ const RAW_DATA = [
     "fullName": "Vương Bột",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Wang_Bo.jpg",
     "relations": [
-      "Trần Hưng Đạo",
-      "Vương Mãng",
-      "Leopoldo Galtieri"
+      "Lý Bạch",
+      "Bạch Cư Dị",
+      "Đỗ Phủ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 664,
@@ -2991,11 +3754,16 @@ const RAW_DATA = [
     "fullName": "Thượng Quan Uyển Nhi",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Shangguan_Wan%27er.jpg/500px-Shangguan_Wan%27er.jpg",
     "relations": [
-      "Quắc Quốc phu nhân",
-      "Dương Quý phi",
-      "Vương Mãng"
+      "An Lộc Sơn",
+      "Võ Tắc Thiên",
+      "Lý Long Cơ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 670,
@@ -3012,11 +3780,16 @@ const RAW_DATA = [
     "fullName": "Mai Hắc Đế",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Mai_h%E1%BA%AFc_%C4%91%E1%BA%BF.png",
     "relations": [
-      "Jomo Kenyatta",
-      "Trưng Nhị",
-      "Trưng Trắc"
+      "Quách Tử Nghi",
+      "Sử Tư Minh",
+      "Lý Quang Bật"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 671,
@@ -3035,9 +3808,14 @@ const RAW_DATA = [
     "relations": [
       "Quách Tử Nghi",
       "An Lộc Sơn",
-      "Leopoldo Galtieri"
+      "Lý Long Cơ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 685,
@@ -3054,11 +3832,16 @@ const RAW_DATA = [
     "fullName": "Lý Long Cơ (Đường Huyền Tông) (Tang Xuanzong Li Longji, 唐玄宗李隆基, Khai Nguyên thịnh thế)",
     "image": "",
     "relations": [
-      "Dương Quý phi",
       "An Lộc Sơn",
-      "Hán Vũ Đế"
+      "Sử Tư Minh",
+      "Quách Tử Nghi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 688,
@@ -3076,10 +3859,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Charles_Martel_divise_le_royaume_entre_P%C3%A9pin_et_Carloman.jpg/500px-Charles_Martel_divise_le_royaume_entre_P%C3%A9pin_et_Carloman.jpg",
     "relations": [
       "Charlemagne",
-      "Bernard Montgomery",
-      "KuroKy"
+      "Lý Quang Bật",
+      "Mai Hắc Đế"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 697,
@@ -3098,9 +3886,14 @@ const RAW_DATA = [
     "relations": [
       "Lý Quang Bật",
       "An Lộc Sơn",
-      "Ngô Tam Quế"
+      "Sử Tư Minh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 701,
@@ -3118,10 +3911,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/LiBai.jpg",
     "relations": [
       "Bạch Cư Dị",
-      "Đỗ Phủ",
-      "Vương Mãng"
+      "Vương Bột",
+      "Đỗ Phủ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 703,
@@ -3139,10 +3937,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%E5%AE%89%E7%A5%BF%E5%B1%B1.jpg",
     "relations": [
       "Quách Tử Nghi",
-      "Tùy Văn Đế",
-      "Tống Thái Tổ"
+      "Lý Long Cơ",
+      "Sử Tư Minh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 708,
@@ -3160,10 +3963,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Quách Tử Nghi",
-      "Nguyễn Xí",
-      "Ngô Tam Quế"
+      "Lý Bí",
+      "An Lộc Sơn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 712,
@@ -3180,11 +3988,16 @@ const RAW_DATA = [
     "fullName": "Đỗ Phủ",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Du_Fu.jpg",
     "relations": [
+      "Bạch Cư Dị",
       "Lý Bạch",
-      "Tống Thái Tổ",
-      "Tăng Khánh Hồng"
+      "Vương Bột"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 715,
@@ -3201,11 +4014,16 @@ const RAW_DATA = [
     "fullName": "Quắc Quốc phu nhân",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/%E5%8F%A4%E4%BB%8A%E7%99%BE%E7%BE%8E%E5%9C%96%E4%B9%8B%E8%99%A2%E5%9B%BD%E5%A4%AB%E4%BA%BA%EF%BC%88One_hundred_beauties_Lady_of_Guo%EF%BC%89.png/500px-%E5%8F%A4%E4%BB%8A%E7%99%BE%E7%BE%8E%E5%9C%96%E4%B9%8B%E8%99%A2%E5%9B%BD%E5%A4%AB%E4%BA%BA%EF%BC%88One_hundred_beauties_Lady_of_Guo%EF%BC%89.png",
     "relations": [
-      "Thượng Quan Uyển Nhi",
+      "An Lộc Sơn",
       "Dương Quý phi",
-      "Lý Bí"
+      "Lý Long Cơ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 719,
@@ -3222,11 +4040,16 @@ const RAW_DATA = [
     "fullName": "Dương Quý phi",
     "image": "",
     "relations": [
-      "Vương Mãng",
-      "Lý Long Cơ",
-      "Lý Bạch"
+      "Lý Bí",
+      "Lý Bạch",
+      "An Lộc Sơn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 722,
@@ -3243,11 +4066,16 @@ const RAW_DATA = [
     "fullName": "Lý Bí",
     "image": "",
     "relations": [
-      "Nguyễn Xí",
-      "Trần Thủ Độ",
-      "Đoàn Nhữ Hài"
+      "An Lộc Sơn",
+      "Quách Tử Nghi",
+      "Lý Quang Bật"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 748,
@@ -3266,9 +4094,14 @@ const RAW_DATA = [
     "relations": [
       "Charles Martel",
       "Dương Quý phi",
-      "Lý Long Cơ"
+      "Lý Bí"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 772,
@@ -3286,10 +4119,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bai_Juyi.jpg",
     "relations": [
       "Lý Bạch",
-      "Vương Mãng",
-      "Võ Tắc Thiên"
+      "Đỗ Phủ",
+      "Vương Bột"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 780,
@@ -3306,11 +4144,42 @@ const RAW_DATA = [
     "fullName": "Muhammad ibn Mūsā al-Khwārizmī",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/1983_CPA_5426_%281%29.png/500px-1983_CPA_5426_%281%29.png",
     "relations": [
-      "Immanuel Kant",
-      "Carl Jung",
-      "Paul Erdős"
+      "Diophantus",
+      "Alhazen",
+      "Évariste Galois"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng lĩnh vực",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 810,
+    "died": 859,
+    "title": "Đường Tuyên Tông",
+    "fullName": "Đường Tuyên Tông (Lý Thầm / 李忱)",
+    "desc": "Hoàng đế thứ 17 của triều đại nhà Đường, trị vì từ năm 846 đến năm 859. Ông nổi tiếng với thời kỳ 'Đại Trung chi trị', chỉnh đốn triều cương, kiềm chế thế lực hoạn quan và thu phục lại vùng Hà Tây từ tay Thổ Phồn.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "",
+    "relations": [
+      "Đường Cao Tổ",
+      "Khúc Thừa Dụ",
+      "Bạch Cư Dị"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 824,
@@ -3327,11 +4196,16 @@ const RAW_DATA = [
     "fullName": "Cao Biền",
     "image": "",
     "relations": [
+      "Sử Tư Minh",
       "Lý Long Tường",
-      "Sĩ Nhiếp",
       "Dương Đình Nghệ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng lĩnh vực",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 830,
@@ -3349,10 +4223,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Khúc Hạo",
-      "Đỗ Quang",
-      "Sĩ Nhiếp"
+      "Kiều Công Tiễn",
+      "Dương Đình Nghệ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": 860,
@@ -3371,10 +4250,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Khúc Thừa Dụ",
-      "Maria Theresia",
-      "Dương Vân Nga"
+      "Dương Đình Nghệ",
+      "Ngô Quyền"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 870,
@@ -3396,7 +4280,12 @@ const RAW_DATA = [
       "Ngô Quyền",
       "Ngô Xương Ngập"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Ngô)"
+    ]
   },
   {
     "born": 874,
@@ -3418,7 +4307,12 @@ const RAW_DATA = [
       "Ngô Quyền",
       "Ngô Xương Ngập"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Ngô)",
+      "cùng triều đại (nhà Ngô)"
+    ]
   },
   {
     "born": 892,
@@ -3437,10 +4331,15 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Shi_Jingtang_%28Jin_Gaozu%29.jpg/500px-Shi_Jingtang_%28Jin_Gaozu%29.jpg",
     "relations": [
       "Tùy Văn Đế",
-      "Ngô Quyền",
-      "Lý Thế Dân"
+      "Lý Thế Dân",
+      "Ngô Quyền"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 898,
@@ -3457,11 +4356,16 @@ const RAW_DATA = [
     "fullName": "Ngô Quyền (Ngo Quyen, chiến thắng Bạch Đằng 938), Tiền Ngô Vương",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/T%C6%B0%E1%BB%A3ng_Ng%C3%B4_Quy%E1%BB%81n.jpg",
     "relations": [
-      "Thạch Kính Đường",
       "Kiều Công Tiễn",
+      "Thạch Kính Đường",
       "Ngô Xương Ngập"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 924,
@@ -3478,11 +4382,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Siêu",
     "image": "",
     "relations": [
-      "Trịnh Bồng",
-      "Trần Hưng Đạo",
-      "Trần Thiện Khiêm"
+      "Nguyễn Bặc",
+      "Ngô Xương Văn",
+      "Ngô Quyền"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 924,
@@ -3501,9 +4410,14 @@ const RAW_DATA = [
     "relations": [
       "Dương Vân Nga",
       "Nguyễn Bặc",
-      "Hồ Chí Minh"
+      "Ngô Quyền"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 924,
@@ -3521,10 +4435,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Đinh Tiên Hoàng",
-      "Dương Vân Nga",
-      "Tống Thái Tổ"
+      "Lê Đại Hành",
+      "Dương Vân Nga"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Đinh)"
+    ]
   },
   {
     "born": 927,
@@ -3542,11 +4461,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Song_Taizu.jpg",
     "relations": [
-      "Hán Quang Vũ Đế",
-      "Nguyễn Bặc",
-      "Ngô Tam Quế"
+      "Đỗ Phủ",
+      "Thạch Kính Đường",
+      "Nguyễn Bặc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 929,
@@ -3565,9 +4489,14 @@ const RAW_DATA = [
     "relations": [
       "Ngô Quyền",
       "Ngô Xương Văn",
-      "Dương Đình Nghệ"
+      "Kiều Công Tiễn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Ngô)",
+      "cùng triều đại (nhà Ngô)"
+    ]
   },
   {
     "born": 934,
@@ -3586,9 +4515,14 @@ const RAW_DATA = [
     "relations": [
       "Ngô Xương Ngập",
       "Ngô Quyền",
-      "Dương Đình Nghệ"
+      "Kiều Công Tiễn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Ngô)",
+      "cùng triều đại (nhà Ngô)",
+      "cùng triều đại (nhà Ngô)"
+    ]
   },
   {
     "born": 938,
@@ -3605,11 +4539,16 @@ const RAW_DATA = [
     "fullName": "Sư Vạn Hạnh",
     "image": "",
     "relations": [
-      "Che Guevara",
-      "Nguyễn Thiếp",
-      "Mikhail Bakunin"
+      "Lý Thái Tổ",
+      "Ngô Xương Ngập",
+      "Lê Đại Hành"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 941,
@@ -3628,9 +4567,14 @@ const RAW_DATA = [
     "relations": [
       "Dương Vân Nga",
       "Lý Thái Tổ",
-      "Lý Anh Tông"
+      "Nguyễn Bặc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 952,
@@ -3647,11 +4591,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/D%C6%B0%C6%A1ng_V%C3%A2n_Nga.JPG",
     "relations": [
-      "Đinh Tiên Hoàng",
       "Lê Đại Hành",
+      "Đinh Tiên Hoàng",
       "Nguyễn Bặc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Đinh)"
+    ]
   },
   {
     "born": 965,
@@ -3669,10 +4618,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Avicenna",
-      "Nguyễn Thiếp",
-      "Tống Thái Tổ"
+      "Nicolaus Copernicus",
+      "Galileo Galilei"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "bối cảnh lân cận",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 970,
@@ -3689,11 +4643,16 @@ const RAW_DATA = [
     "fullName": "Leif Ericson",
     "image": "",
     "relations": [
+      "Ngô Xương Văn",
       "Juan Ponce de León",
-      "Vasco da Gama",
-      "Kwame Nkrumah"
+      "Đinh Tiên Hoàng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 974,
@@ -3712,9 +4671,14 @@ const RAW_DATA = [
     "relations": [
       "Lý Huệ Tông",
       "Lê Đại Hành",
-      "Lý Anh Tông"
+      "Sư Vạn Hạnh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 980,
@@ -3733,11 +4697,16 @@ const RAW_DATA = [
     "nationality": "Iranian",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Avicenna_Bust%2C_left_profile_%28cropped%29.jpg",
     "relations": [
-      "Tống Thái Tổ",
-      "Martin Luther",
-      "Karl Jaspers"
+      "Alhazen",
+      "Chu Hi",
+      "Tống Thái Tổ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "bối cảnh lân cận",
+      "bối cảnh lân cận",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": 986,
@@ -3756,9 +4725,42 @@ const RAW_DATA = [
     "relations": [
       "Lý Thái Tổ",
       "Dương Vân Nga",
-      "Phan Huy Quát"
+      "Lý Thái Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 991,
+    "died": 1050,
+    "title": "Guido d'Arezzo",
+    "fullName": "Guido d'Arezzo (Guido of Arezzo / Guido Aretinus)",
+    "desc": "Tu sĩ dòng Biển Đức và nhà lý luận âm nhạc người Ý thời Trung cổ, được xem là người phát minh ra hệ thống ký âm khuông nhạc hiện đại (staff notation) và phương pháp xướng âm (solfège: ut/do, re, mi, fa, sol, la), giúp âm nhạc phương Tây có thể ghi chép và truyền bá chính xác.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "Italian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Guido_van_Arezzo.jpg",
+    "relations": [
+      "Andreas Werckmeister",
+      "Wolfgang Amadeus Mozart",
+      "Arnold Schönberg"
+    ],
+    "themes": [
+      "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
+    ]
   },
   {
     "born": 1000,
@@ -3775,11 +4777,16 @@ const RAW_DATA = [
     "fullName": "Lý Thái Tông (Lý Phật Mã, Ly Thai Tong)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/L%C3%BDTh%C3%A1iT%C3%B4ng.jpg",
     "relations": [
-      "Lý Thái Tổ",
-      "Lý Nhân Tông",
-      "Tô Hiến Thành"
+      "Lý Huệ Tông",
+      "Lý Anh Tông",
+      "Lý Thái Tổ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Lý)",
+      "cùng triều đại (nhà Lý)",
+      "cùng triều đại (nhà Lý)"
+    ]
   },
   {
     "born": 1019,
@@ -3796,11 +4803,16 @@ const RAW_DATA = [
     "fullName": "Lý Thường Kiệt (Ngô Tuấn, Ly Thuong Kiet, đánh Tống bình Chiêm)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/L%C3%BD_Th%C6%B0%E1%BB%9Dng_Ki%E1%BB%87t.png",
     "relations": [
-      "Lý Anh Tông",
       "Lý Thái Tổ",
-      "Tô Hiến Thành"
+      "Lý Nhân Tông",
+      "Lý Anh Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Lý)",
+      "cùng triều đại (nhà Lý)",
+      "cùng triều đại (nhà Lý)"
+    ]
   },
   {
     "born": 1021,
@@ -3817,11 +4829,42 @@ const RAW_DATA = [
     "fullName": "Vương An Thạch",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Wang_Anshi.jpg",
     "relations": [
-      "Nguyễn Trường Tộ",
-      "Hán Quang Vũ Đế",
-      "Martin Luther"
+      "Tô Đông Pha",
+      "Lê Văn Thịnh",
+      "Lý Thái Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1023,
+    "died": 1072,
+    "title": "Lý Thánh Tông",
+    "fullName": "Lý Thánh Tông (Lý Nhật Tôn)",
+    "desc": "Hoàng đế thứ ba của triều đại nhà Lý, trị vì từ năm 1054 đến năm 1072. Ông là vị vua đặt quốc hiệu Đại Việt, cho xây dựng Văn Miếu (1070), cải cách hình luật khoan dung và cùng danh tướng Lý Thường Kiệt bảo vệ vững chắc biên cương.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/L%C3%BD_Th%C3%A1nh_T%C3%B4ng.JPG/500px-L%C3%BD_Th%C3%A1nh_T%C3%B4ng.JPG",
+    "relations": [
+      "Lý Nhân Tông",
+      "Lý Thái Tông",
+      "Lý Thường Kiệt"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1025,
@@ -3838,11 +4881,16 @@ const RAW_DATA = [
     "fullName": "Nùng Trí Cao",
     "image": "",
     "relations": [
-      "Lê Trọng Tấn",
-      "Đinh Núp",
-      "Trần Nguyên Hãn"
+      "Lê Văn Thịnh",
+      "Lý Thường Kiệt",
+      "Lê Long Đĩnh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1028,
@@ -3860,10 +4908,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/King_William_I_%28%27The_Conqueror%27%29_from_NPG.jpg/500px-King_William_I_%28%27The_Conqueror%27%29_from_NPG.jpg",
     "relations": [
       "Lê Văn Thịnh",
-      "Henry V",
-      "Vương Thừa Vũ"
+      "Vương An Thạch",
+      "Lý Thái Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1037,
@@ -3880,11 +4933,16 @@ const RAW_DATA = [
     "fullName": "Tô Đông Pha",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Su_shi.jpg",
     "relations": [
-      "Trần Dần",
-      "Lý Bạch",
-      "Harriet Tubman"
+      "Vương An Thạch",
+      "Vương Bột",
+      "Nguyễn Hiến Lê"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 1038,
@@ -3901,11 +4959,16 @@ const RAW_DATA = [
     "fullName": "Lê Văn Thịnh",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Le_Van_Thinh.JPG",
     "relations": [
-      "Lương Thế Vinh",
       "Lý Nhân Tông",
-      "Nguyễn Xí"
+      "Lý Thường Kiệt",
+      "Nùng Trí Cao"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1058,
@@ -3923,11 +4986,16 @@ const RAW_DATA = [
     "fullName": "Abū Ḥāmid Al-Ghazali",
     "image": "",
     "relations": [
-      "Anne Conway",
-      "Phan Đình Phùng",
-      "Georg W. F. Hegel"
+      "John Duns Scotus",
+      "Avicenna",
+      "Shota Rustaveli"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng lĩnh vực",
+      "bối cảnh lân cận",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "title": "Lý Nhân Tông",
@@ -3944,11 +5012,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Lý Huệ Tông",
-      "Lý Thái Tổ",
+      "Lê Văn Thịnh",
       "Lý Anh Tông"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/L%C3%BD_Nh%C3%A2n_T%C3%B4ng.JPG/500px-L%C3%BD_Nh%C3%A2n_T%C3%B4ng.JPG"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/L%C3%BD_Nh%C3%A2n_T%C3%B4ng.JPG/500px-L%C3%BD_Nh%C3%A2n_T%C3%B4ng.JPG",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Lý)"
+    ]
   },
   {
     "born": 1091,
@@ -3967,9 +5040,14 @@ const RAW_DATA = [
     "relations": [
       "Nhạc Phi",
       "Tô Hiến Thành",
-      "Tống Thái Tổ"
+      "Lý Nhân Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1101,
@@ -3990,7 +5068,12 @@ const RAW_DATA = [
       "Lý Long Tường",
       "Lý Thái Tổ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "cùng triều đại (nhà Lý)"
+    ]
   },
   {
     "born": 1103,
@@ -4008,10 +5091,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/20100215_Statue_of_Yue_Fei_at_Zhuxian_Town.jpg",
     "relations": [
       "Tần Cối",
-      "Tống Thái Tổ",
-      "Bạch Khởi"
+      "Chu Hi",
+      "Saladin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1122,
@@ -4031,8 +5119,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/1188_Frederic_Barbarossa.jpg/500px-1188_Frederic_Barbarossa.jpg",
     "relations": [
       "Lý Anh Tông",
-      "Richard Sư Tử Tâm",
-      "Muammar Gaddafi"
+      "Tô Hiến Thành",
+      "Richard Sư Tử Tâm"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "cùng lĩnh vực"
     ]
   },
   {
@@ -4050,11 +5143,16 @@ const RAW_DATA = [
     "fullName": "Chu Hi",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Chuhai_Japanese_Hard_Seltzer.jpg",
     "relations": [
-      "Trần Dần",
-      "Avicenna",
-      "Karl Jaspers"
+      "Nhạc Phi",
+      "Tần Cối",
+      "Thành Cát Tư Hãn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1136,
@@ -4072,10 +5170,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Lý Long Tường",
-      "Tô Hiến Thành",
-      "Lý Huệ Tông"
+      "Lý Huệ Tông",
+      "Tô Hiến Thành"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1137,
@@ -4093,10 +5196,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Al-Nasir_I_Salah_al-Din_Yusuf_%28Saladin%29._AH_564-589_%281169-1193_CE%29_%C3%86_Dirham_%2830.1mm%2C_13.28_g%2C_6h%29._Without_mint-name._Dated_AH_586_%28AD_1190-91%29._Sultan_sitting_facing%2C_cross-legged%2C_on_high-backed_throne_%28obverse%29.jpg/500px-thumbnail.jpg",
     "relations": [
       "Baldwin IV",
-      "Richard Sư Tử Tâm",
-      "Peter Paul Rubens"
+      "Thành Cát Tư Hãn",
+      "Lý Long Tường"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1157,
@@ -4113,11 +5221,16 @@ const RAW_DATA = [
     "fullName": "Richard Sư Tử Tâm",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Richard_coeur_de_lion.jpg/500px-Richard_coeur_de_lion.jpg",
     "relations": [
-      "Frederick Barbarossa",
-      "Cù Chính Lan",
-      "Nhạc Phi"
+      "Philippe II của Pháp",
+      "Lý Anh Tông",
+      "Oa Khoát Đài"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1161,
@@ -4134,12 +5247,17 @@ const RAW_DATA = [
     ],
     "nationality": "Others",
     "relations": [
+      "Saladin",
       "Lý Long Tường",
-      "Nguyễn Xí",
-      "Ngô Tam Quế"
+      "Thành Cát Tư Hãn"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/King_Baldwin_IV.png"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/King_Baldwin_IV.png",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1162,
@@ -4157,10 +5275,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/YuanEmperorAlbumGenghisPortrait.jpg",
     "relations": [
       "Oa Khoát Đài",
-      "Babur",
+      "Sát Hợp Đài",
       "Lý Long Tường"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1165,
@@ -4179,9 +5302,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg/500px-Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
     "relations": [
-      "Ngô Tam Quế",
-      "Sĩ Nhiếp",
-      "Lý Anh Tông"
+      "Sát Hợp Đài",
+      "Lý Anh Tông",
+      "Trần Thủ Độ"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -4199,11 +5327,16 @@ const RAW_DATA = [
     "fullName": "Shota Rustaveli",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Jerusalem-Monastery-of-the-Cross-689.jpg/500px-Jerusalem-Monastery-of-the-Cross-689.jpg",
     "relations": [
-      "Kazuo Ishiguro",
-      "Nguyễn Khoa Điềm",
-      "Nguyễn Huy Thiệp"
+      "Avicenna",
+      "Junichiro Tanizaki",
+      "Trần Hưng Đạo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "bối cảnh lân cận",
+      "cùng lĩnh vực",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": 1174,
@@ -4224,7 +5357,12 @@ const RAW_DATA = [
       "Trần Thủ Độ",
       "Tô Hiến Thành"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1183,
@@ -4241,11 +5379,16 @@ const RAW_DATA = [
     "fullName": "Sát Hợp Đài",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Chagatai_Khan_%28cropped%29.JPG/500px-Chagatai_Khan_%28cropped%29.JPG",
     "relations": [
-      "Oa Khoát Đài",
       "Thành Cát Tư Hãn",
+      "Oa Khoát Đài",
       "Philippe II của Pháp"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1186,
@@ -4263,10 +5406,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/YuanEmperorAlbumOgedeiPortrait.jpg/500px-YuanEmperorAlbumOgedeiPortrait.jpg",
     "relations": [
       "Thành Cát Tư Hãn",
-      "Trần Thủ Độ",
-      "Sát Hợp Đài"
+      "Sát Hợp Đài",
+      "Philippe II của Pháp"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1194,
@@ -4287,7 +5435,12 @@ const RAW_DATA = [
       "Lý Thái Tổ",
       "Lý Nhân Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1194,
@@ -4309,7 +5462,12 @@ const RAW_DATA = [
       "Trần Hưng Đạo",
       "Trần Quang Khải"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1229,
@@ -4327,10 +5485,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/T%C6%B0%E1%BB%A3ng_%C4%91%E1%BB%93ng_Tr%E1%BA%A7n_H%C6%B0ng_%C4%90%E1%BA%A1o_t%E1%BA%A1i_%C4%91%E1%BB%81n_Ki%E1%BA%BFp_B%E1%BA%A1c.jpg",
     "relations": [
       "Trần Thủ Độ",
-      "Đoàn Nhữ Hài",
-      "Nguyễn Khoái"
+      "Ô Mã Nhi",
+      "Đoàn Nhữ Hài"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "title": "Hàn Thuyên",
@@ -4348,9 +5511,14 @@ const RAW_DATA = [
     "relations": [
       "Trần Nhân Tông",
       "Đoàn Nhữ Hài",
-      "Lý Long Tường"
+      "Trần Thánh Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Trần)",
+      "cùng triều đại (nhà Trần)"
+    ]
   },
   {
     "born": 1230,
@@ -4367,11 +5535,16 @@ const RAW_DATA = [
     "fullName": "Lê Văn Hưu",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/T%C6%B0%E1%BB%A3ng_s%E1%BB%AD_gia_L%C3%AA_V%C4%83n_H%C6%B0u_t%E1%BA%A1i_Khu_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_TP_H%E1%BB%93_Ch%C3%AD_Minh%2C_Th%E1%BB%A7_%C4%90%E1%BB%A9c%2C_TPHCM%2C_Vi%E1%BB%87t_Nam_Apr_2022.jpg/500px-T%C6%B0%E1%BB%A3ng_s%E1%BB%AD_gia_L%C3%AA_V%C4%83n_H%C6%B0u_t%E1%BA%A1i_Khu_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_TP_H%E1%BB%93_Ch%C3%AD_Minh%2C_Th%E1%BB%A7_%C4%90%E1%BB%A9c%2C_TPHCM%2C_Vi%E1%BB%87t_Nam_Apr_2022.jpg",
     "relations": [
-      "Lê Quý Đôn",
-      "Nguyễn Hiền",
-      "Ngô Sĩ Liên"
+      "Trần Hưng Đạo",
+      "Phạm Ngũ Lão",
+      "Lý Huệ Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1234,
@@ -4388,11 +5561,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Hiền",
     "image": "",
     "relations": [
-      "s1mple",
-      "ana",
-      "Lê Công Tuấn Anh"
+      "Lê Tắc",
+      "Trần Nhân Tông",
+      "Lê Văn Hưu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1240,
@@ -4409,11 +5587,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Trần Hưng Đạo",
+      "Trần Ích Tắc",
       "Trần Thủ Độ",
-      "Lý Long Tường"
+      "Trần Thánh Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Trần)",
+      "cùng triều đại (nhà Trần)",
+      "cùng triều đại (nhà Trần)"
+    ]
   },
   {
     "born": 1240,
@@ -4432,11 +5615,16 @@ const RAW_DATA = [
     "fullName": "Trần Khánh Dư",
     "image": "",
     "relations": [
-      "Trần Hưng Đạo",
       "Nguyễn Khoái",
+      "Trần Hưng Đạo",
       "Ô Mã Nhi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1240,
@@ -4457,7 +5645,12 @@ const RAW_DATA = [
       "Trần Ích Tắc",
       "Trần Thủ Độ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Trần)"
+    ]
   },
   {
     "born": 1241,
@@ -4476,9 +5669,14 @@ const RAW_DATA = [
     "relations": [
       "Trần Thủ Độ",
       "Trần Nhật Duật",
-      "Trần Hưng Đạo"
+      "Lý Long Tường"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng triều đại (nhà Trần)",
+      "cùng triều đại (nhà Trần)"
+    ]
   },
   {
     "born": 1250,
@@ -4497,9 +5695,14 @@ const RAW_DATA = [
     "relations": [
       "Trần Hưng Đạo",
       "Thoát Hoan",
-      "Lý Long Tường"
+      "Nguyễn Khoái"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1254,
@@ -4520,7 +5723,12 @@ const RAW_DATA = [
       "Juan Ponce de León",
       "Hernán Cortés"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "bối cảnh lân cận",
+      "bối cảnh lân cận",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": 1254,
@@ -4538,10 +5746,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Trần Thánh Tông",
-      "Trần Nhân Tông",
-      "Trần Thủ Độ"
+      "Trần Thủ Độ",
+      "Nguyễn Khoái"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Trần)",
+      "cùng triều đại (nhà Trần)"
+    ]
   },
   {
     "born": 1255,
@@ -4560,9 +5773,14 @@ const RAW_DATA = [
     "relations": [
       "Nguyễn Khoái",
       "Trần Quang Khải",
-      "Trần Nguyên Hãn"
+      "Trần Hưng Đạo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1255,
@@ -4580,10 +5798,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Trần Quang Khải",
-      "Trần Hưng Đạo",
-      "Nguyễn Khoái"
+      "Lý Long Tường",
+      "Trần Nhân Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Trần)",
+      "cùng triều đại (nhà Trần)",
+      "cùng triều đại (nhà Trần)"
+    ]
   },
   {
     "born": 1258,
@@ -4602,9 +5825,14 @@ const RAW_DATA = [
     "relations": [
       "Đoàn Nhữ Hài",
       "Trần Thánh Tông",
-      "Trần Hưng Đạo"
+      "Hàn Thuyên"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1263,
@@ -4622,11 +5850,16 @@ const RAW_DATA = [
     "fullName": "Thoát Hoan (Toghan, Toghon, Trấn Nam Vương, 脱歡)",
     "image": "",
     "relations": [
-      "Ô Mã Nhi",
       "Trần Hưng Đạo",
-      "Trịnh Bồng"
+      "Thiếp Mộc Nhi",
+      "Ô Mã Nhi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1263,
@@ -4644,11 +5877,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/%E5%AE%89%E5%8D%97%E5%BF%97%E7%95%A5%EF%BC%88%E5%9B%9B%E5%BA%AB%EF%BC%89.jpg",
     "relations": [
+      "Trần Ích Tắc",
       "Trần Hưng Đạo",
-      "Ô Mã Nhi",
       "Nguyễn Khoái"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1265,
@@ -4665,11 +5903,45 @@ const RAW_DATA = [
     "fullName": "Thiết Mộc Nhĩ",
     "image": "",
     "relations": [
-      "Trần Nhân Tông",
-      "Đoàn Nhữ Hài",
-      "Maria Theresia"
+      "Thoát Hoan",
+      "Trần Thánh Tông",
+      "Trần Nhân Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1265,
+    "died": 1321,
+    "title": "Dante Alighieri",
+    "fullName": "Dante Alighieri (Durante di Alighiero degli Alighieri)",
+    "desc": "Đại thi hào, nhà văn và triết gia người Ý thời Trung cổ – đầu Phục Hưng, tác giả của kiệt tác sử thi 'Thần khúc' (La Divina Commedia). Bằng việc sáng tác bằng tiếng Ý bản địa thay vì tiếng Latin, ông được tôn vinh là 'cha đẻ của ngôn ngữ Ý' và một trong những trụ cột của văn học châu Âu.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Philosophy"
+    ],
+    "nationality": "Italian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bargello_-_Kapelle_Fresko_2a.jpg",
+    "relations": [
+      "William Shakespeare",
+      "Sandro Botticelli",
+      "Tullia d'Aragona"
+    ],
+    "themes": [
+      "Renaissance"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
+    ]
   },
   {
     "born": 1266,
@@ -4687,11 +5959,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Scoto_%28Duns_Scoto%29.jpg/500px-Scoto_%28Duns_Scoto%29.jpg",
     "relations": [
-      "Mikhail Bakunin",
-      "Karl Jaspers",
-      "Mạnh Tử"
+      "Chu Văn An",
+      "Al-Ghazali",
+      "Mikhail Bakunin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 1272,
@@ -4709,10 +5986,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/%C4%90%E1%BB%81n_th%E1%BB%9D_%C4%90%E1%BB%A9c_Th%C3%A1nh_Tr%E1%BA%A7n_%E1%BB%9F_T%C3%A2n_Ph%C3%BA_n2022_%28th%E1%BB%9D_M%E1%BA%A1c_%C4%90%C4%A9nh_Chi%29_%283%29.jpg/500px-%C4%90%E1%BB%81n_th%E1%BB%9D_%C4%90%E1%BB%A9c_Th%C3%A1nh_Tr%E1%BA%A7n_%E1%BB%9F_T%C3%A2n_Ph%C3%BA_n2022_%28th%E1%BB%9D_M%E1%BA%A1c_%C4%90%C4%A9nh_Chi%29_%283%29.jpg",
     "relations": [
       "Đoàn Nhữ Hài",
-      "Thiết Mộc Nhĩ",
-      "Trần Nhân Tông"
+      "Trần Nhật Duật",
+      "Trần Ích Tắc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1276,
@@ -4731,9 +6013,14 @@ const RAW_DATA = [
     "relations": [
       "Đoàn Nhữ Hài",
       "Trần Nhân Tông",
-      "Trần Hưng Đạo"
+      "Trần Thủ Độ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Trần)",
+      "cùng triều đại (nhà Trần)"
+    ]
   },
   {
     "title": "Đoàn Nhữ Hài",
@@ -4755,7 +6042,12 @@ const RAW_DATA = [
       "Trần Hưng Đạo"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/%C4%90o%C3%A0n_Nh%E1%BB%AF_H%C3%A0i.jpg/500px-%C4%90o%C3%A0n_Nh%E1%BB%AF_H%C3%A0i.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/%C4%90o%C3%A0n_Nh%E1%BB%AF_H%C3%A0i.jpg/500px-%C4%90o%C3%A0n_Nh%E1%BB%AF_H%C3%A0i.jpg",
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1292,
@@ -4772,11 +6064,16 @@ const RAW_DATA = [
     "fullName": "Chu Văn An (Thánh Tổ của nền giáo dục Việt Nam)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Institut_des_Fils_de_lEtat_%28Temple_de_la_litt%C3%A9rature%2C_Hanoi%29_%284356119550%29.jpg/500px-Institut_des_Fils_de_lEtat_%28Temple_de_la_litt%C3%A9rature%2C_Hanoi%29_%284356119550%29.jpg",
     "relations": [
-      "Trần Anh Tông",
-      "Trần Hưng Đạo",
-      "Đoàn Nhữ Hài"
+      "Phạm Sư Mạnh",
+      "Hàn Thuyên",
+      "Trần Anh Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Trần)",
+      "cùng triều đại (nhà Trần)"
+    ]
   },
   {
     "born": 1296,
@@ -4794,10 +6091,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Statue_of_Shi_Naian.jpg",
     "relations": [
       "La Quán Trung",
-      "Đặng Đức Siêu",
-      "Châu Kiệt Luân"
+      "Thoát Hoan",
+      "Phạm Sư Mạnh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Phạm Sư Mạnh",
@@ -4816,9 +6118,14 @@ const RAW_DATA = [
     "relations": [
       "Chu Văn An",
       "Đoàn Nhữ Hài",
-      "Hồ Nguyên Trừng"
+      "Trần Dụ Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1321,
@@ -4837,10 +6144,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/ZhangShicheng.jpg/500px-ZhangShicheng.jpg",
     "relations": [
       "Chu Nguyên Chương",
-      "Vương Mãng",
-      "Martin Luther"
+      "Triều Tiên Thái Tổ",
+      "Hồ Quý Ly"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1328,
@@ -4858,11 +6170,16 @@ const RAW_DATA = [
     "fullName": "Chu Nguyên Chương (Minh Thái Tổ, Hongwu Emperor)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/A_Seated_Portrait_of_Ming_Emperor_Taizu.jpg/500px-A_Seated_Portrait_of_Ming_Emperor_Taizu.jpg",
     "relations": [
-      "Trương Sĩ Thành",
       "Hồ Quý Ly",
-      "Thiếp Mộc Nhi"
+      "Thiếp Mộc Nhi",
+      "Trần Dụ Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1328,
@@ -4881,10 +6198,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Hồ Quý Ly",
-      "Trần Thủ Độ",
-      "Đoàn Nhữ Hài"
+      "Trương Sĩ Thành",
+      "Triều Tiên Thái Tổ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1330,
@@ -4902,10 +6224,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E7%BD%97%E8%B4%AF%E4%B8%AD_01.jpg",
     "relations": [
       "Thi Nại Am",
-      "Gia Cát Lượng",
-      "Alexandre Dumas cha"
+      "Chu Nguyên Chương",
+      "Phạm Sư Mạnh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1330,
@@ -4922,11 +6249,16 @@ const RAW_DATA = [
     "fullName": "Tuệ Tĩnh",
     "image": "",
     "relations": [
-      "Lê Quý Đôn",
-      "Frédéric Chopin",
-      "Cao Văn Lầu"
+      "Trần Dụ Tông",
+      "Hồ Quý Ly",
+      "Lê Lai"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1330,
@@ -4943,11 +6275,16 @@ const RAW_DATA = [
     "fullName": "Nicolas Flamel",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Nicolas_Flamel_Histoire_critique.jpg",
     "relations": [
-      "Hồ Chí Minh",
-      "Ernest Hemingway",
-      "Frank Sinatra"
+      "Ibn Khaldun",
+      "Tuệ Tĩnh",
+      "Jeanne d'Arc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "bối cảnh lân cận",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": 1332,
@@ -4966,10 +6303,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg",
     "relations": [
       "Nicolas Flamel",
-      "Avicenna",
-      "Quentin Skinner"
+      "La Quán Trung",
+      "Ngô Sĩ Liên"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "bối cảnh lân cận",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 1335,
@@ -4988,9 +6330,14 @@ const RAW_DATA = [
     "relations": [
       "Chu Nguyên Chương",
       "Hồ Quý Ly",
-      "Dương Vân Nga"
+      "Chế Bồng Nga"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1336,
@@ -5011,7 +6358,12 @@ const RAW_DATA = [
       "Chu Nguyên Chương",
       "Trần Dụ Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1336,
@@ -5029,10 +6381,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Timur_reconstruction03.jpg/500px-Timur_reconstruction03.jpg",
     "relations": [
       "Chu Nguyên Chương",
-      "Thiết Mộc Nhĩ",
-      "Trương Sĩ Thành"
+      "Thoát Hoan",
+      "Minh Thành Tổ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1336,
@@ -5051,9 +6408,14 @@ const RAW_DATA = [
     "relations": [
       "Hồ Quý Ly",
       "Chu Nguyên Chương",
-      "Đoàn Nhữ Hài"
+      "Trần Anh Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng triều đại (nhà Trần)"
+    ]
   },
   {
     "born": 1355,
@@ -5070,11 +6432,16 @@ const RAW_DATA = [
     "fullName": "Lê Lai",
     "image": "",
     "relations": [
+      "Lê Thái Tổ",
       "Nguyễn Xí",
-      "Nguyễn Chích",
-      "Lê Thái Tổ"
+      "Nguyễn Chích"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1357,
@@ -5094,9 +6461,41 @@ const RAW_DATA = [
     "relations": [
       "Đặng Dung",
       "Trần Khát Chân",
-      "Lý Long Tường"
+      "Nguyễn Khoái"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Trần)"
+    ]
+  },
+  {
+    "born": 1357,
+    "died": 1402,
+    "title": "Phương Hiếu Nhụ",
+    "fullName": "Phương Hiếu Nhụ (Fang Xiaoru / 方孝孺)",
+    "desc": "Đại thần, nhà tư tưởng và học giả Nho giáo nổi tiếng đầu thời nhà Minh. Sau khi Minh Thành Tổ Chu Đệ cướp ngôi của Minh Huệ Đế năm 1402, ông kiên quyết từ chối viết chiếu lên ngôi và chịu thảm án tru di thập tộc kinh hoàng nhất lịch sử Trung Quốc.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "",
+    "relations": [
+      "Minh Thành Tổ",
+      "Chu Nguyên Chương",
+      "La Quán Trung"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1360,
@@ -5114,11 +6513,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Portrait_assis_de_l%27empereur_Ming_Chengzu.jpg/500px-Portrait_assis_de_l%27empereur_Ming_Chengzu.jpg",
     "relations": [
-      "Sùng Trinh",
+      "Chu Nguyên Chương",
       "Trần Dụ Tông",
-      "Khang Hi"
+      "Thiếp Mộc Nhi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1370,
@@ -5137,9 +6541,14 @@ const RAW_DATA = [
     "relations": [
       "Đặng Tất",
       "Đặng Dung",
-      "Hồ Nguyên Trừng"
+      "Hồ Quý Ly"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng triều đại (nhà Hồ)"
+    ]
   },
   {
     "title": "Đặng Dung",
@@ -5160,7 +6569,12 @@ const RAW_DATA = [
       "Nguyễn Xí",
       "Trần Khát Chân"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1374,
@@ -5182,7 +6596,12 @@ const RAW_DATA = [
       "Trần Khát Chân",
       "Nguyễn Xí"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Hồ)",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1382,
@@ -5199,11 +6618,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Chích",
     "image": "",
     "relations": [
-      "Nguyễn Xí",
       "Lê Thái Tổ",
+      "Lê Lai",
       "Lê Ngân"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1385,
@@ -5221,10 +6645,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Le_Loi_statue.JPG",
     "relations": [
       "Nguyễn Xí",
-      "Lê Ngân",
-      "Lê Thánh Tông"
+      "Lê Lai",
+      "Lê Sát"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1386,
@@ -5242,11 +6671,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/King_Henry_V_from_NPG.jpg/500px-King_Henry_V_from_NPG.jpg",
     "relations": [
-      "Trần Dần",
-      "Leopoldo Galtieri",
-      "Bạch Khởi"
+      "Lê Thái Tổ",
+      "Lê Sát",
+      "Minh Thành Tổ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1386,
@@ -5269,6 +6703,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -5286,11 +6725,16 @@ const RAW_DATA = [
     "fullName": "Trần Nguyên Hãn",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tran_Nguyen_Han.jpg",
     "relations": [
-      "Phạm Ngũ Lão",
-      "Trần Hưng Đạo",
-      "Hoàng Văn Thái"
+      "Lê Thái Tổ",
+      "Jeanne d'Arc",
+      "Ngô Sĩ Liên"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1392,
@@ -5308,10 +6752,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Nguyễn Xí",
-      "Lê Sát",
+      "Ngô Thị Ngọc Dao",
       "Lê Thái Tổ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1397,
@@ -5330,10 +6779,15 @@ const RAW_DATA = [
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tetuong-NguyenXi.jpg",
     "relations": [
       "Lê Thái Tổ",
-      "Nguyễn Chích",
-      "Đặng Dung"
+      "Đặng Dung",
+      "Lê Thánh Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1398,
@@ -5350,11 +6804,16 @@ const RAW_DATA = [
     "fullName": "Lê Sát",
     "image": "",
     "relations": [
-      "Lê Ngân",
       "Lê Thái Tổ",
+      "Lê Ngân",
       "Nguyễn Xí"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1400,
@@ -5371,11 +6830,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Thiên Tích",
     "image": "",
     "relations": [
-      "Trương Tấn Sang",
-      "Nguyễn Trường Tộ",
-      "Đỗ Mười"
+      "Lương Nhữ Hộc",
+      "Lê Ngân",
+      "Nguyễn Xí"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1400,
@@ -5392,11 +6856,16 @@ const RAW_DATA = [
     "fullName": "Ngô Sĩ Liên",
     "image": "",
     "relations": [
-      "Vũ Trinh",
-      "Lê Quý Đôn",
-      "Tim Cahill"
+      "Ngô Thì Sĩ",
+      "Trần Nguyên Hãn",
+      "Hồ Nguyên Trừng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1400,
@@ -5415,10 +6884,15 @@ const RAW_DATA = [
     "relations": [
       "Adrian Le Roy",
       "Albrecht Dürer",
-      "Donatello"
+      "Johannes Kepler"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -5436,11 +6910,16 @@ const RAW_DATA = [
     "fullName": "Jeanne d'Arc (Joan of Arc, The Maid of Orléans, Saint Joan)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Joan_of_Arc_miniature_graded.jpg/500px-Joan_of_Arc_miniature_graded.jpg",
     "relations": [
-      "Đinh Núp",
-      "Che Guevara",
-      "Pompey"
+      "Trần Nguyên Hãn",
+      "Hồ Nguyên Trừng",
+      "Nguyễn Chích"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Thân Nhân Trung",
@@ -5457,12 +6936,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Nguyễn Xí",
-      "Nguyễn Thiếp",
-      "Sùng Trinh"
+      "Lê Thánh Tông",
+      "Lương Nhữ Hộc",
+      "Lương Thế Vinh"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1420,
@@ -5479,11 +6963,16 @@ const RAW_DATA = [
     "fullName": "Lương Nhữ Hộc",
     "image": "",
     "relations": [
-      "Đoàn Nhữ Hài",
-      "Louis XI",
-      "Nguyễn Thiên Tích"
+      "Nguyễn Thiên Tích",
+      "Lương Thế Vinh",
+      "Lorenzo de' Medici"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1421,
@@ -5500,11 +6989,16 @@ const RAW_DATA = [
     "fullName": "Ngô Thị Ngọc Dao",
     "image": "",
     "relations": [
-      "Nguyễn Xí",
       "Lê Thánh Tông",
-      "Lê Ngân"
+      "Lê Ngân",
+      "Lương Thế Vinh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1423,
@@ -5522,9 +7016,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Louis_XI_%281423-1483%29.jpg/500px-Louis_XI_%281423-1483%29.jpg",
     "relations": [
-      "Lý Anh Tông",
-      "Louis XIV",
-      "Charles Maurice de Talleyrand"
+      "Mehmed II",
+      "Lương Nhữ Hộc",
+      "Nguyễn Thiên Tích"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -5542,11 +7041,16 @@ const RAW_DATA = [
     "fullName": "Mehmed II",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg/500px-Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg",
     "relations": [
-      "Thiên hoàng Minh Trị",
-      "La Malinche",
-      "Louis XI"
+      "Louis XI",
+      "Ngô Thị Ngọc Dao",
+      "Lê Thánh Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1441,
@@ -5563,11 +7067,16 @@ const RAW_DATA = [
     "fullName": "Lương Thế Vinh",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Luong_The_Vinh.jpg",
     "relations": [
-      "Nguyễn Xí",
       "Lê Thánh Tông",
-      "Ngô Thị Ngọc Dao"
+      "Ngô Thị Ngọc Dao",
+      "Trương Công Giai"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1442,
@@ -5588,7 +7097,12 @@ const RAW_DATA = [
       "Ngô Thị Ngọc Dao",
       "Lương Thế Vinh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1445,
@@ -5606,11 +7120,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Sandro_Botticelli_083.jpg/500px-Sandro_Botticelli_083.jpg",
     "relations": [
       "Lorenzo de' Medici",
-      "Leonardo da Vinci",
-      "Donatello"
+      "Donatello",
+      "Alessandro Allori"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -5629,12 +7148,17 @@ const RAW_DATA = [
     "fullName": "Lorenzo de' Medici (Il Magnifico)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lorenzo_de_Medici.jpg/500px-Lorenzo_de_Medici.jpg",
     "relations": [
+      "Sandro Botticelli",
       "Michelangelo",
-      "Leonardo da Vinci",
-      "Sandro Botticelli"
+      "Leonardo da Vinci"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -5653,10 +7177,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg",
     "relations": [
       "Juan Ponce de León",
-      "Vasco da Gama",
-      "Lương Thế Vinh"
+      "Ferdinand Magellan",
+      "Vasco da Gama"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1452,
@@ -5674,11 +7203,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Francesco_Melzi_-_Portrait_of_Leonardo.png",
     "relations": [
       "Lorenzo de' Medici",
-      "Donatello",
-      "Albrecht Dürer"
+      "Albrecht Dürer",
+      "Donatello"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -5696,11 +7230,16 @@ const RAW_DATA = [
     "fullName": "Vasco da Gama",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Ignoto_portoghese%2C_ritratto_di_un_cavaliere_dell%27ordine_di_cristo%2C_1525-50_ca._02.jpg/500px-Ignoto_portoghese%2C_ritratto_di_un_cavaliere_dell%27ordine_di_cristo%2C_1525-50_ca._02.jpg",
     "relations": [
-      "Harriet Tubman",
-      "Venus Williams",
-      "IShowSpeed"
+      "Moacir Barbosa",
+      "Ferdinand Magellan",
+      "Christopher Columbus"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1466,
@@ -5724,6 +7263,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -5747,6 +7291,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -5770,6 +7319,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -5788,11 +7342,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Nikolaus_Kopernikus_MOT.jpg/500px-Nikolaus_Kopernikus_MOT.jpg",
     "relations": [
       "Gerolamo Cardano",
-      "Raphael",
+      "Caravaggio",
       "Tullia d'Aragona"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -5811,11 +7370,16 @@ const RAW_DATA = [
     "nationality": "Spanish",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Ponce_de_Le%C3%B3n.jpg",
     "relations": [
+      "Christopher Columbus",
       "Hernán Cortés",
-      "Cuitlahuac",
-      "Flora Tristan"
+      "Cuitlahuac"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1475,
@@ -5838,6 +7402,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -5860,7 +7429,12 @@ const RAW_DATA = [
       "Hernán Cortés",
       "La Malinche"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "title": "Thomas More",
@@ -5878,13 +7452,18 @@ const RAW_DATA = [
     "nationality": "British",
     "relations": [
       "Erasmus",
-      "Niccolò Machiavelli",
-      "Francis Bacon"
+      "Francis Bacon",
+      "Lorenzo de' Medici"
     ],
     "themes": [
       "Renaissance"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg/500px-Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg/500px-Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
+    ]
   },
   {
     "born": 1480,
@@ -5901,11 +7480,16 @@ const RAW_DATA = [
     "fullName": "Ferdinand Magellan",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Ferdinand_Magellan.jpg/500px-Ferdinand_Magellan.jpg",
     "relations": [
-      "Nicolaus Copernicus",
       "Vasco da Gama",
-      "Christopher Columbus"
+      "Christopher Columbus",
+      "Gerolamo Cardano"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1483,
@@ -5922,11 +7506,16 @@ const RAW_DATA = [
     "fullName": "Mạc Thái Tổ (Mạc Đăng Dung, Mac Dang Dung, nhà Mạc)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/%E8%8E%AB%E5%A4%AA%E7%A5%96%C2%B7%E5%AE%89%E5%8D%97%E4%BE%86%E5%A8%81%E5%9C%96%E5%86%8A.jpeg",
     "relations": [
-      "Nguyễn Xí",
-      "Lê Uy Mục",
-      "Lê Tương Dực"
+      "Trịnh Bồng",
+      "Ngô Thị Ngọc Dao",
+      "Lê Thánh Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1483,
@@ -5943,11 +7532,16 @@ const RAW_DATA = [
     "fullName": "Babur",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Humayun_and_Babur_%28Late_Shah_Jahan_Album%29_Babur_detail.jpg/500px-Humayun_and_Babur_%28Late_Shah_Jahan_Album%29_Babur_detail.jpg",
     "relations": [
-      "Thành Cát Tư Hãn",
-      "Đoàn Nhữ Hài",
-      "Mạc Thái Tổ"
+      "Mạc Thái Tổ",
+      "Niccolò Machiavelli",
+      "Lê Tương Dực"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1483,
@@ -5965,10 +7559,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg/500px-Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg",
     "relations": [
       "Erasmus",
-      "Che Guevara",
-      "Mikhail Bakunin"
+      "Albrecht Dürer",
+      "Erwin Schrödinger"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "bối cảnh lân cận"
+    ]
   },
   {
     "born": 1483,
@@ -5991,6 +7590,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6009,10 +7613,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg",
     "relations": [
       "Cuitlahuac",
-      "Cuauhtemoc",
-      "La Malinche"
+      "La Malinche",
+      "Cuauhtemoc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "title": "Lê Uy Mục",
@@ -6029,11 +7638,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Lê Tương Dực",
-      "Mạc Thái Tổ",
+      "Lê Hy Tông",
       "Lê Thánh Tông"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1491,
@@ -6050,11 +7664,43 @@ const RAW_DATA = [
     "fullName": "Nguyễn Bỉnh Khiêm (Trạng Trình)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tr%E1%BA%A1ng_Tr%C3%ACnh_Nguy%E1%BB%85n_B%E1%BB%89nh_Khi%C3%AAm_n.jpg",
     "relations": [
-      "Minh Mạng",
-      "Đặng Hoàng Giang",
-      "Mikhail Bakunin"
+      "Nguyễn Hoàng",
+      "Trịnh Kiểm",
+      "Mạc Thái Tổ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
+  },
+  {
+    "born": 1494,
+    "died": 1566,
+    "title": "Suleiman I",
+    "fullName": "Suleiman I (Suleiman Đại đế, Suleiman the Magnificent, Kanuni)",
+    "desc": "Vị Sultan thứ 10 và trị vì lâu nhất của Đế chế Ottoman (1520–1566), đưa Ottoman đạt đến đỉnh cao vàng son cả về lãnh thổ, quân sự lẫn văn hóa. Tại phương Tây ông được gọi là 'Suleiman Hùng mạnh', còn tại phương Đông là 'Kanuni' (Người lập pháp) nhờ hệ thống luật pháp cải cách sâu rộng.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Military"
+    ],
+    "nationality": "Others",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/EmperorSuleiman.jpg/500px-EmperorSuleiman.jpg",
+    "relations": [
+      "Trịnh Kiểm",
+      "Babur",
+      "Hải Thụy"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Lê Tương Dực",
@@ -6071,10 +7717,15 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Lê Uy Mục",
-      "Mạc Thái Tổ",
+      "Lê Hy Tông",
       "Ngô Thị Ngọc Dao"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1496,
@@ -6093,10 +7744,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Bust_of_Cuauht%C3%A9moc_%28Z%C3%B3calo%2C_Mexico_City%29.jpg/500px-Bust_of_Cuauht%C3%A9moc_%28Z%C3%B3calo%2C_Mexico_City%29.jpg",
     "relations": [
       "Cuitlahuac",
-      "Hernán Cortés",
-      "La Malinche"
+      "La Malinche",
+      "Hernán Cortés"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1500,
@@ -6117,7 +7773,12 @@ const RAW_DATA = [
       "Cuauhtemoc",
       "Cuitlahuac"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1501,
@@ -6135,11 +7796,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Girolamo_Cardano._Stipple_engraving_by_R._Cooper._Wellcome_V0001004.jpg",
     "relations": [
       "Nicolaus Copernicus",
-      "Donatello",
-      "Galileo Galilei"
+      "Galileo Galilei",
+      "Erasmus"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6156,12 +7822,17 @@ const RAW_DATA = [
     ],
     "nationality": "British",
     "relations": [
+      "Thomas More",
       "La Malinche",
-      "Hải Thụy",
-      "Mikhail Bakunin"
+      "Hải Thụy"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/AnneBoleynHever.jpg/500px-AnneBoleynHever.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/AnneBoleynHever.jpg/500px-AnneBoleynHever.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1503,
@@ -6179,10 +7850,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Tr%E1%BB%8Bnh_Ki%E1%BB%83m_%282%29.jpg",
     "relations": [
       "Nguyễn Hoàng",
-      "Trịnh Tùng",
-      "Đào Duy Từ"
+      "Lê Uy Mục",
+      "Babur"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1503,
@@ -6200,9 +7876,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Parmigianino_Selfportrait.jpg/500px-Parmigianino_Selfportrait.jpg",
     "relations": [
-      "Jean-Honoré Fragonard",
-      "Massimo Stanzione",
-      "Vũ Hoàng Chương"
+      "Alessandro Allori",
+      "Adrian Le Roy",
+      "Michelangelo"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -6221,12 +7902,17 @@ const RAW_DATA = [
     "nationality": "Italian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Moretto_da_Brescia_-_Portrait_of_Tullia_d%27Aragona_as_Salome_-_WGA16230.jpg",
     "relations": [
-      "Sandro Botticelli",
+      "Plato",
       "Nicolaus Copernicus",
-      "Raphael"
+      "Sandro Botticelli"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6245,10 +7931,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/%E6%B5%B7%E7%91%9E.jpg/500px-%E6%B5%B7%E7%91%9E.jpg",
     "relations": [
       "La Malinche",
-      "Ngô Tam Quế",
-      "Hàn Chính"
+      "Anne Boleyn",
+      "Ivan Bạo Chúa"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1516,
@@ -6265,11 +7956,16 @@ const RAW_DATA = [
     "fullName": "Mary Tudor",
     "image": "",
     "relations": [
-      "Nguyễn Hoàng",
-      "Hải Thụy",
-      "Ivan Bạo Chúa"
+      "Jane Grey",
+      "Elizabeth I",
+      "Nguyễn Hoàng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1520,
@@ -6287,11 +7983,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Albrecht Dürer",
-      "Alessandro Allori",
-      "Donatello"
+      "Donatello",
+      "Claudio Monteverdi"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6310,10 +8011,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Takeda_Harunobu.jpg",
     "relations": [
       "Oda Nobunaga",
-      "Trần Quang Diệu",
-      "Phạm Ngũ Lão"
+      "Toyotomi Hideyoshi",
+      "Sen no Rikyū"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1522,
@@ -6330,11 +8036,16 @@ const RAW_DATA = [
     "fullName": "Sen no Rikyū",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sen_no_Rikyu_JPN_%28cropped%29.jpg",
     "relations": [
-      "Charles Dickens",
-      "Georg W. F. Hegel",
-      "Virginia Woolf"
+      "Toyotomi Hideyoshi",
+      "Parmigianino",
+      "Adrian Le Roy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1525,
@@ -6351,11 +8062,43 @@ const RAW_DATA = [
     "fullName": "Nguyễn Hoàng",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Nguyen_hoang.jpg",
     "relations": [
+      "Nguyễn Phúc Khoát",
       "Minh Mạng",
-      "Gia Long",
-      "Tự Đức"
+      "Gia Long"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
+  },
+  {
+    "born": 1528,
+    "died": 1594,
+    "title": "Mạc Ngọc Liễn",
+    "fullName": "Mạc Ngọc Liễn (Nguyễn Ngọc Liễn / Đà Quốc công)",
+    "desc": "Danh tướng và trọng thần trụ cột cuối thời nhà Mạc trong lịch sử Việt Nam, phò tá từ thời Mạc Tuyên Tông đến Mạc Mậu Hợp. Sau khi nhà Mạc mất Thăng Long về tay nhà Lê trung hưng, ông lui về giữ vùng Cao Bằng và để lại bức di thư nổi tiếng khuyên con cháu không nên cầu viện quân Minh.",
+    "color": "#780606",
+    "position": "top",
+    "primary_tag": "Military",
+    "tags": [
+      "Military",
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/T%C6%B0%E1%BB%A3ng_ch%C3%A2n_dung_%C4%90%C3%A0_Qu%E1%BB%91c_c%C3%B4ng_M%E1%BA%A1c_Ng%E1%BB%8Dc_Li%E1%BB%85n_v%C3%A0_phu_nh%C3%A2n_l%C3%A0_Ph%C3%BAc_Th%C3%A0nh_Th%C3%A1i_tr%C6%B0%E1%BB%9Fng_C%C3%B4ng_ch%C3%BAa_M%E1%BA%A1c_Th%E1%BB%8B_Ng%E1%BB%8Dc_L%C3%A2m_t%E1%BA%A1i_ch%C3%B9a_Linh_Ti%C3%AAn.JPG/500px-thumbnail.jpg",
+    "relations": [
+      "Trịnh Tùng",
+      "Trương Công Giai",
+      "Trịnh Bồng"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1530,
@@ -6373,10 +8116,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Nguyễn Hoàng",
-      "Elizabeth I",
-      "Jane Grey"
+      "Toyotomi Hideyoshi",
+      "Elizabeth I"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1532,
@@ -6393,11 +8141,16 @@ const RAW_DATA = [
     "fullName": "Yermak Timofeyevich",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Yermak_Timofeyevich.jpg",
     "relations": [
-      "Hernán Cortés",
-      "Juan Ponce de León",
-      "Oda Nobunaga"
+      "Oda Nobunaga",
+      "Takeda Shingen",
+      "Cuauhtemoc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1533,
@@ -6414,11 +8167,16 @@ const RAW_DATA = [
     "fullName": "Elizabeth I",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Nicholas_Hilliard_%28called%29_-_Portrait_of_Queen_Elizabeth_I_-_Google_Art_Project.jpg/500px-Nicholas_Hilliard_%28called%29_-_Portrait_of_Queen_Elizabeth_I_-_Google_Art_Project.jpg",
     "relations": [
-      "Nguyễn Hoàng",
-      "Oliver Cromwell",
-      "Ivan Bạo Chúa"
+      "Mary Tudor",
+      "Jane Grey",
+      "Nguyễn Hoàng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1534,
@@ -6437,9 +8195,14 @@ const RAW_DATA = [
     "relations": [
       "Toyotomi Hideyoshi",
       "Takeda Shingen",
-      "Phạm Ngũ Lão"
+      "Tokugawa Ieyasu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1535,
@@ -6460,8 +8223,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Self-portrait_by_Alessandro_Allori.jpg/500px-Self-portrait_by_Alessandro_Allori.jpg",
     "relations": [
       "Sandro Botticelli",
-      "Albrecht Dürer",
-      "El Greco"
+      "Caravaggio",
+      "Albrecht Dürer"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6479,11 +8247,16 @@ const RAW_DATA = [
     "fullName": "Jane Grey",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Jane_Grey.jpg/500px-Jane_Grey.jpg",
     "relations": [
-      "Toyotomi Hideyoshi",
-      "Ivan Bạo Chúa",
-      "Nguyễn Đức Cảnh"
+      "Mary Tudor",
+      "Elizabeth I",
+      "Marguerite de Valois"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1537,
@@ -6501,10 +8274,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Toyotomi_Hideyoshi_c1598_Kodai-ji_Temple.png",
     "relations": [
       "Oda Nobunaga",
-      "Eiji Yoshikawa",
-      "Akihito"
+      "Tokugawa Ieyasu",
+      "Sen no Rikyū"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1541,
@@ -6521,12 +8299,17 @@ const RAW_DATA = [
     "fullName": "El Greco (Doménikos Theotokópoulos)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/El_Greco_-_Portrait_of_a_Man_-_WGA10554.jpg/500px-El_Greco_-_Portrait_of_a_Man_-_WGA10554.jpg",
     "relations": [
-      "Michelangelo",
       "Leonardo da Vinci",
-      "Alessandro Allori"
+      "Michelangelo",
+      "Donatello"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6544,11 +8327,16 @@ const RAW_DATA = [
     "fullName": "Tokugawa Ieyasu (徳川家康, First Tokugawa Shogun)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Tokugawa_Ieyasu2.JPG",
     "relations": [
-      "Toyotomi Hideyoshi",
       "Oda Nobunaga",
-      "Akihito"
+      "Toyotomi Hideyoshi",
+      "Nỗ Nhĩ Cáp Xích"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1550,
@@ -6565,11 +8353,16 @@ const RAW_DATA = [
     "fullName": "Trịnh Tùng (Bình An Vương)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Tr%E1%BB%8Bnh_T%C3%B9ng.png",
     "relations": [
-      "Hoàng Văn Thái",
-      "Toyotomi Hideyoshi",
-      "Đào Duy Từ"
+      "Đào Duy Từ",
+      "Nguyễn Hoàng",
+      "Toyotomi Hideyoshi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1553,
@@ -6586,11 +8379,16 @@ const RAW_DATA = [
     "fullName": "Marguerite de Valois",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Reine_Marguerite_de_Valois.jpg",
     "relations": [
-      "Maria Theresia",
-      "Trần Dần",
-      "Trịnh Tùng"
+      "Hồng y Richelieu",
+      "Trịnh Tùng",
+      "Đào Duy Từ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1559,
@@ -6607,11 +8405,16 @@ const RAW_DATA = [
     "fullName": "Nỗ Nhĩ Cáp Xích",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E6%B8%85_%E4%BD%9A%E5%90%8D_%E3%80%8A%E6%B8%85%E5%A4%AA%E7%A5%96%E5%A4%A9%E5%91%BD%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B.jpg",
     "relations": [
+      "Hoàng Thái Cực",
       "Ngụy Trung Hiền",
-      "Thành Cát Tư Hãn",
-      "Sùng Trinh"
+      "Phùng Mộng Long"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1561,
@@ -6632,10 +8435,15 @@ const RAW_DATA = [
     "relations": [
       "Thomas Hobbes",
       "Galileo Galilei",
-      "Johannes Kepler"
+      "Thomas More"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6653,12 +8461,17 @@ const RAW_DATA = [
     "fullName": "William Shakespeare (The Bard of Avon)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/500px-William_Shakespeare_by_John_Taylor%2C_edited.jpg",
     "relations": [
-      "Phùng Mộng Long",
       "Tullia d'Aragona",
-      "Sandro Botticelli"
+      "Sandro Botticelli",
+      "El Greco"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6676,12 +8489,17 @@ const RAW_DATA = [
     "fullName": "Galileo Galilei (Galileo di Vincenzo Bonaiuti de' Galilei, Father of modern science)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg",
     "relations": [
-      "Johannes Kepler",
+      "Léon Foucault",
       "Francis Bacon",
-      "Alessandro Allori"
+      "Johannes Kepler"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6700,12 +8518,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Bernardo_Strozzi_-_Claudio_Monteverdi_%28c.1630%29.jpg",
     "relations": [
       "Caravaggio",
-      "Adrian Le Roy",
-      "Georg Philipp Telemann"
+      "Georg Philipp Telemann",
+      "Adrian Le Roy"
     ],
     "themes": [
       "Classical Music",
       "Renaissance"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6725,9 +8548,14 @@ const RAW_DATA = [
     "relations": [
       "Sùng Trinh",
       "Nỗ Nhĩ Cáp Xích",
-      "Ngô Tam Quế"
+      "Hoàng Thái Cực"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1571,
@@ -6744,12 +8572,17 @@ const RAW_DATA = [
     "fullName": "Johannes Kepler",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/JKepler.jpg/500px-JKepler.jpg",
     "relations": [
-      "Galileo Galilei",
       "Isaac Newton",
-      "Francis Bacon"
+      "Galileo Galilei",
+      "Nicolaus Copernicus"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6768,11 +8601,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bild-Ottavio_Leoni%2C_Caravaggio.jpg",
     "relations": [
       "Massimo Stanzione",
-      "Claudio Monteverdi",
+      "Alessandro Allori",
       "Donatello"
     ],
     "themes": [
       "Renaissance"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Renaissance)",
+      "cùng chủ đề (Renaissance)"
     ]
   },
   {
@@ -6790,11 +8628,16 @@ const RAW_DATA = [
     "fullName": "Đào Duy Từ",
     "image": "",
     "relations": [
-      "Đỗ Quang",
-      "Trần Nguyên Hãn",
-      "Phạm Ngũ Lão"
+      "Hồng y Mazarin",
+      "Trịnh Tùng",
+      "Oliver Cromwell"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1572,
@@ -6811,11 +8654,16 @@ const RAW_DATA = [
     "nationality": "Dutch",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Drebbel_Van_Sichem_ca_1631_groot.jpg",
     "relations": [
-      "Orville Wright",
-      "ana",
-      "Max Verstappen"
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "Francis Bacon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1574,
@@ -6832,11 +8680,16 @@ const RAW_DATA = [
     "fullName": "Phùng Mộng Long (Feng Menglong)",
     "image": "",
     "relations": [
-      "William Shakespeare",
-      "Đoàn Thị Điểm",
-      "Prosper Mérimée"
+      "Ngô Tam Quế",
+      "Sùng Trinh",
+      "Viên Sùng Hoán"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1577,
@@ -6853,11 +8706,16 @@ const RAW_DATA = [
     "fullName": "Peter Paul Rubens",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_%28after_restoration%29.jpg",
     "relations": [
-      "Nguyễn Trường Tộ",
       "Caravaggio",
-      "Nguyễn Xí"
+      "Massimo Stanzione",
+      "Diego Velázquez"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1584,
@@ -6875,10 +8733,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Miyamoto_Musashi_Self-Portrait.jpg",
     "relations": [
       "Eiji Yoshikawa",
-      "Nguyễn Thiếp",
-      "Erich von Manstein"
+      "Claudio Monteverdi",
+      "Massimo Stanzione"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1584,
@@ -6896,10 +8759,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E8%A2%81%E5%B4%87%E7%85%A5%28Yuanchonghuan%29.jpg",
     "relations": [
       "Sùng Trinh",
-      "Nhạc Phi",
-      "Trần Dần"
+      "Ngô Tam Quế",
+      "Trịnh Thành Công"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1585,
@@ -6917,10 +8785,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Massimo_Stanzione.jpg",
     "relations": [
       "Caravaggio",
-      "Agnès Varda",
-      "Parmigianino"
+      "Peter Paul Rubens",
+      "Diego Velázquez"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1585,
@@ -6938,10 +8811,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Santa_Teresa_de_Jes%C3%BAs_%28Museo_del_Prado%29.jpg/500px-Santa_Teresa_de_Jes%C3%BAs_%28Museo_del_Prado%29.jpg",
     "relations": [
       "Hồng y Mazarin",
-      "Trần Thiện Khiêm",
-      "Oliver Cromwell"
+      "Oliver Cromwell",
+      "Đào Duy Từ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1588,
@@ -6963,7 +8841,12 @@ const RAW_DATA = [
       "René Descartes",
       "Francis Bacon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1592,
@@ -6984,7 +8867,12 @@ const RAW_DATA = [
       "Đa Nhĩ Cổn",
       "Khang Hi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1594,
@@ -7001,11 +8889,16 @@ const RAW_DATA = [
     "fullName": "Gustav II Adolf (Gustavus Adolphus, Lion of the North, warrior king of Sweden)",
     "image": "",
     "relations": [
-      "Hạng Vũ",
-      "Simo Häyhä",
-      "Che Guevara"
+      "Ngô Tam Quế",
+      "Trịnh Thành Công",
+      "Viên Sùng Hoán"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1595,
@@ -7023,10 +8916,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Bohdan_Khmelnytsky_%28Portrait%2C_sec._half_17th_century%2C_Chernihiv_Historical_Museum%29_%28cropped%29.jpg",
     "relations": [
       "Lý Tự Thành",
-      "Triều Tiên Nhân Tổ",
-      "Hoàng Thái Cực"
+      "Hoàng Thái Cực",
+      "Đào Duy Từ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1595,
@@ -7043,11 +8941,16 @@ const RAW_DATA = [
     "nationality": "Korean",
     "image": "",
     "relations": [
-      "Charles de Gaulle",
-      "Nguyễn Xí",
-      "Ion Antonescu"
+      "Sùng Trinh",
+      "Hoàng Thái Cực",
+      "Đa Nhĩ Cổn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1596,
@@ -7068,7 +8971,12 @@ const RAW_DATA = [
       "Nicolas Malebranche",
       "Blaise Pascal"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1599,
@@ -7087,9 +8995,14 @@ const RAW_DATA = [
     "relations": [
       "Diego Velázquez",
       "Massimo Stanzione",
-      "Antonio Vivaldi"
+      "Peter Paul Rubens"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1599,
@@ -7106,11 +9019,16 @@ const RAW_DATA = [
     "fullName": "Diego Velázquez",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg",
     "relations": [
-      "Massimo Stanzione",
-      "Francisco de Goya",
-      "Anthony van Dyck"
+      "Anthony van Dyck",
+      "Peter Paul Rubens",
+      "Massimo Stanzione"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1599,
@@ -7128,10 +9046,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Oliver_Cromwell_by_Samuel_Cooper.jpg/500px-Oliver_Cromwell_by_Samuel_Cooper.jpg",
     "relations": [
       "Hồng y Mazarin",
-      "Hồng y Richelieu",
-      "Che Guevara"
+      "Đào Duy Từ",
+      "Anne d'Autriche"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1601,
@@ -7149,10 +9072,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/After_Rubens_-_Anne_of_Austria%2C_Queen_of_France_-_Versailles_MV_3410.jpg/500px-After_Rubens_-_Anne_of_Austria%2C_Queen_of_France_-_Versailles_MV_3410.jpg",
     "relations": [
       "Hồng y Mazarin",
-      "Oliver Cromwell",
-      "Đa Nhĩ Cổn"
+      "Louis XIV",
+      "Oliver Cromwell"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1602,
@@ -7169,11 +9097,16 @@ const RAW_DATA = [
     "fullName": "Hồng y Mazarin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/500px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
     "relations": [
-      "Anne d'Autriche",
       "Hồng y Richelieu",
-      "Oliver Cromwell"
+      "Anne d'Autriche",
+      "Đào Duy Từ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1606,
@@ -7194,7 +9127,12 @@ const RAW_DATA = [
       "Diego Velázquez",
       "Luca Giordano"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1606,
@@ -7215,7 +9153,12 @@ const RAW_DATA = [
       "Ngô Tam Quế",
       "Đa Nhĩ Cổn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1611,
@@ -7236,7 +9179,12 @@ const RAW_DATA = [
       "Lý Tự Thành",
       "Hoàng Thái Cực"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1612,
@@ -7254,10 +9202,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Dorgon%2C_the_Prince_Rui_(17th_century).jpg",
     "relations": [
       "Hoàng Thái Cực",
-      "Lý Tự Thành",
-      "Ngô Tam Quế"
+      "Ngô Tam Quế",
+      "Lý Tự Thành"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1612,
@@ -7279,7 +9232,12 @@ const RAW_DATA = [
       "Lý Tự Thành",
       "Khang Hi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1616,
@@ -7297,10 +9255,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Carlo_Dolci_002.jpg",
     "relations": [
       "Massimo Stanzione",
-      "Nguyễn Thiếp",
-      "Caravaggio"
+      "Luca Giordano",
+      "Johannes Vermeer"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1620,
@@ -7317,11 +9280,16 @@ const RAW_DATA = [
     "fullName": "Ninon de Lenclos",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Ch%C3%A2teau_de_Bussy-Rabutin_-_Anne%2C_dite_Ninon_de_Lenclos_%28bgw19_0345%29.jpg/500px-Ch%C3%A2teau_de_Bussy-Rabutin_-_Anne%2C_dite_Ninon_de_Lenclos_%28bgw19_0345%29.jpg",
     "relations": [
-      "Nguyễn Trường Tộ",
+      "Madame de Montespan",
       "Charles Perrault",
-      "Lorenzo de' Medici"
+      "Matsuo Bashō"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1621,
@@ -7338,11 +9306,16 @@ const RAW_DATA = [
     "fullName": "Jean de La Fontaine",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Jean_de_La_Fontaine.PNG/500px-Jean_de_La_Fontaine.PNG",
     "relations": [
-      "Charles Perrault",
-      "Alexandre Dumas cha",
-      "Antoine Galland"
+      "Molière",
+      "Antoine Galland",
+      "Charles Perrault"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1622,
@@ -7359,11 +9332,16 @@ const RAW_DATA = [
     "fullName": "Molière",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_%281622-1673%29_-_Google_Art_Project_%28cropped%29.jpg",
     "relations": [
-      "Prosper Mérimée",
+      "Jean de La Fontaine",
       "Johannes Vermeer",
-      "Voltaire"
+      "Rembrandt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1623,
@@ -7380,11 +9358,16 @@ const RAW_DATA = [
     "fullName": "Margaret Cavendish",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Margaret_cavendish_from_Luminarium.jpg",
     "relations": [
-      "Raymond Aron",
-      "Chu Hảo",
-      "Éric-Emmanuel Schmitt"
+      "Daniel Defoe",
+      "John Locke",
+      "Robert Hooke"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1623,
@@ -7401,11 +9384,16 @@ const RAW_DATA = [
     "fullName": "Blaise Pascal",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Blaise_Pascal_Versailles.JPG/500px-Blaise_Pascal_Versailles.JPG",
     "relations": [
-      "Robert Hooke",
-      "Jean-Paul Sartre",
-      "Simone de Beauvoir"
+      "René Descartes",
+      "Jacob Bernoulli",
+      "Isaac Newton"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1624,
@@ -7424,9 +9412,14 @@ const RAW_DATA = [
     "relations": [
       "Trịnh Kinh",
       "Ngô Tam Quế",
-      "Hạng Vũ"
+      "Hoàng Thái Cực"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1628,
@@ -7444,11 +9437,16 @@ const RAW_DATA = [
     "fullName": "Charles Perrault",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/ChPerrault.jpg/500px-ChPerrault.jpg",
     "relations": [
+      "Antoine Galland",
       "Jean de La Fontaine",
-      "Gottlob Frege",
-      "Junichiro Tanizaki"
+      "Matsuo Bashō"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1629,
@@ -7465,11 +9463,16 @@ const RAW_DATA = [
     "fullName": "Jan III Sobieski",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Coques_John_III_Sobieski.jpg",
     "relations": [
-      "Bernard Montgomery",
-      "Ô Mã Nhi",
-      "Ngô Tam Quế"
+      "Eugène de Savoie-Carignan",
+      "Ngô Tam Quế",
+      "Boris Petrovich Sheremetev"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1631,
@@ -7486,11 +9489,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "",
     "relations": [
+      "Plato",
       "John Locke",
-      "Edmund Husserl",
-      "Jean-Honoré Fragonard"
+      "Baruch Spinoza"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1632,
@@ -7511,7 +9519,12 @@ const RAW_DATA = [
       "Quentin Skinner",
       "John Rawls"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1632,
@@ -7528,11 +9541,16 @@ const RAW_DATA = [
     "fullName": "Johannes Vermeer",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg/500px-Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg",
     "relations": [
-      "Luca Giordano",
-      "Lương Khải Siêu",
-      "Trần Dần"
+      "Rembrandt",
+      "Molière",
+      "Carlo Dolci"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1632,
@@ -7550,9 +9568,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Spinoza.jpg",
     "themes": [],
     "relations": [
-      "John Locke",
       "Anne Conway",
-      "Nicolas Malebranche"
+      "Nicolas Malebranche",
+      "John Locke"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -7570,11 +9593,16 @@ const RAW_DATA = [
     "fullName": "Luca Giordano",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Luca_Giordano_Fapresto.jpg",
     "relations": [
-      "Alessandro Allori",
-      "Albrecht Dürer",
-      "Johannes Vermeer"
+      "Arcangelo Corelli",
+      "Johann Pachelbel",
+      "Carlo Dolci"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1635,
@@ -7591,11 +9619,16 @@ const RAW_DATA = [
     "fullName": "Patrick Gordon",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/FotoGordon.jpg/500px-FotoGordon.jpg",
     "relations": [
+      "Boris Petrovich Sheremetev",
       "Ngô Tam Quế",
-      "Tống Thái Tổ",
-      "Nguyễn Xí"
+      "Fyodor Matveyevich Apraksin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1635,
@@ -7614,9 +9647,14 @@ const RAW_DATA = [
     "relations": [
       "Louis XIV",
       "Madame de Montespan",
-      "Marie Antoinette"
+      "Anne d'Autriche"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1635,
@@ -7633,11 +9671,16 @@ const RAW_DATA = [
     "fullName": "Robert Hooke",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/13_Portrait_of_Robert_Hooke.JPG/500px-13_Portrait_of_Robert_Hooke.JPG",
     "relations": [
-      "Blaise Pascal",
       "Isaac Newton",
-      "Gottfried Wilhelm Leibniz"
+      "Blaise Pascal",
+      "Jacob Bernoulli"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1638,
@@ -7656,9 +9699,14 @@ const RAW_DATA = [
     "relations": [
       "Madame de Montespan",
       "Madame de Maintenon",
-      "Louis XI"
+      "Anne d'Autriche"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1638,
@@ -7678,9 +9726,14 @@ const RAW_DATA = [
     "relations": [
       "René Descartes",
       "John Locke",
-      "Baruch Spinoza"
+      "Blaise Pascal"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1640,
@@ -7699,9 +9752,14 @@ const RAW_DATA = [
     "relations": [
       "Louis XIV",
       "Madame de Maintenon",
-      "Khang Hi"
+      "Ninon de Lenclos"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1642,
@@ -7719,10 +9777,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/%E9%84%AD%E7%B6%93.jpg",
     "relations": [
       "Trịnh Thành Công",
-      "Ngô Tam Quế",
-      "Trịnh Bồng"
+      "Karl XII của Thụy Điển",
+      "Ngô Tam Quế"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1643,
@@ -7739,11 +9802,16 @@ const RAW_DATA = [
     "fullName": "Isaac Newton (Sir Isaac Newton, Philosophiae Naturalis Principia Mathematica)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Portrait_of_Sir_Isaac_Newton%2C_1689.jpg/500px-Portrait_of_Sir_Isaac_Newton%2C_1689.jpg",
     "relations": [
+      "Léon Foucault",
       "Johannes Kepler",
-      "Gottfried Wilhelm Leibniz",
-      "Erwin Schrödinger"
+      "Gottfried Wilhelm Leibniz"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1644,
@@ -7760,11 +9828,16 @@ const RAW_DATA = [
     "fullName": "Matsuo Bashō",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Basho_by_Morikawa_Kyoriku_%281656-1715%29.jpg",
     "relations": [
-      "Akihito",
-      "Đỗ Mười",
-      "Lý Anh Tông"
+      "Margaret Cavendish",
+      "Ninon de Lenclos",
+      "Daniel Defoe"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1644,
@@ -7782,10 +9855,43 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/R%C3%B8mer%2C_Ole_%28ur_Ber%C3%B8mte_danske_maend%29.jpg/500px-R%C3%B8mer%2C_Ole_%28ur_Ber%C3%B8mte_danske_maend%29.jpg",
     "relations": [
       "Isaac Newton",
-      "Jean Piaget",
-      "Gottfried Wilhelm Leibniz"
+      "Edmund Halley",
+      "Blaise Pascal"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1645,
+    "died": 1706,
+    "title": "Andreas Werckmeister",
+    "fullName": "Andreas Werckmeister",
+    "desc": "Nhà lý luận âm nhạc, nghệ sĩ đàn organ và nhà soạn nhạc người Đức thời kỳ Baroque. Ông nổi tiếng với việc phát triển hệ thống lên dây điều hòa không đều (Werckmeister temperament), mở đường cho việc chơi nhạc trên mọi điệu thức và ảnh hưởng trực tiếp đến Johann Sebastian Bach.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "German",
+    "image": "",
+    "relations": [
+      "Johann Sebastian Bach",
+      "Felix Mendelssohn",
+      "Johann Pachelbel"
+    ],
+    "themes": [
+      "Classical Music"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
+    ]
   },
   {
     "born": 1646,
@@ -7803,10 +9909,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_%28ca._1695%29.jpg/500px-Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_%28ca._1695%29.jpg",
     "relations": [
       "Isaac Newton",
-      "Johannes Kepler",
-      "Carl Jung"
+      "Johann Bernoulli",
+      "Blaise Pascal"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1646,
@@ -7824,11 +9935,16 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/QT_-_Antoine_Galland.PNG",
     "relations": [
-      "Nguyễn Trường Tộ",
-      "Sĩ Nhiếp",
-      "Alexandre Dumas cha"
+      "Jean de La Fontaine",
+      "Louis XIV",
+      "Charles Perrault"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1650,
@@ -7845,11 +9961,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Hữu Cảnh",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ch%C3%A2n_dung_Nguy%E1%BB%85n_H%E1%BB%AFu_C%E1%BA%A3nh.jpg",
     "relations": [
-      "Lê Văn Duyệt",
-      "Trần Thiện Khiêm",
-      "Nguyễn Khánh"
+      "Ngô Tam Quế",
+      "Mạc Cửu",
+      "Eugène de Savoie-Carignan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1652,
@@ -7866,11 +9987,16 @@ const RAW_DATA = [
     "nationality": "Russian",
     "relations": [
       "Fyodor Matveyevich Apraksin",
-      "Jean-de-Dieu Soult",
-      "Lê Chất"
+      "Karl XII của Thụy Điển",
+      "Patrick Gordon"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Boris_Sheremetyev_by_I.Argunov_%281768%2C_Kuskovo%29.jpg/500px-Boris_Sheremetyev_by_I.Argunov_%281768%2C_Kuskovo%29.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Boris_Sheremetyev_by_I.Argunov_%281768%2C_Kuskovo%29.jpg/500px-Boris_Sheremetyev_by_I.Argunov_%281768%2C_Kuskovo%29.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Johann Pachelbel",
@@ -7888,9 +10014,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "",
     "relations": [
-      "Arcangelo Corelli",
-      "Felix Mendelssohn",
-      "Antonio Vivaldi"
+      "Feliks Nowowiejski",
+      "Oskar Merikanto",
+      "Felix Mendelssohn"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -7909,11 +10040,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Arcangelo_Corelli%2C_portrait_by_Hugh_Howard_%281697%29_-_2.jpg/500px-Arcangelo_Corelli%2C_portrait_by_Hugh_Howard_%281697%29_-_2.jpg",
     "relations": [
       "Antonio Vivaldi",
-      "Johann Pachelbel",
+      "Niccolò Paganini",
       "Giuseppe Tartini"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -7935,7 +10071,12 @@ const RAW_DATA = [
       "Càn Long",
       "Ung Chính"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1654,
@@ -7953,10 +10094,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Jakob_Bernoulli.jpg/500px-Jakob_Bernoulli.jpg",
     "relations": [
       "Johann Bernoulli",
-      "Isaac Newton",
-      "Karl Jaspers"
+      "Blaise Pascal",
+      "Isaac Newton"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1655,
@@ -7973,11 +10119,16 @@ const RAW_DATA = [
     "fullName": "Mạc Cửu",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/T%C6%B0%E1%BB%A3ng_M%E1%BA%A1c_C%E1%BB%ADu.jpg/500px-T%C6%B0%E1%BB%A3ng_M%E1%BA%A1c_C%E1%BB%ADu.jpg",
     "relations": [
-      "Gia Long",
       "Phan Thanh Giản",
+      "Gia Long",
       "Nguyễn Trường Tộ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1656,
@@ -7994,11 +10145,16 @@ const RAW_DATA = [
     "fullName": "Edmund Halley",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lspn_comet_halley.jpg/500px-Lspn_comet_halley.jpg",
     "relations": [
+      "Isaac Newton",
       "Gottfried Wilhelm Leibniz",
-      "Johann Bernoulli",
-      "Isaac Newton"
+      "Ole Rømer"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1660,
@@ -8015,11 +10171,16 @@ const RAW_DATA = [
     "fullName": "Daniel Defoe",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Daniel_Defoe.jpg",
     "relations": [
-      "Jack London",
-      "Alexandre Dumas con",
-      "Ivan Turgenev"
+      "Margaret Cavendish",
+      "Robert Hooke",
+      "Antoine Galland"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1661,
@@ -8036,11 +10197,16 @@ const RAW_DATA = [
     "nationality": "Russian",
     "relations": [
       "Boris Petrovich Sheremetev",
-      "Eugène de Savoie-Carignan",
-      "Horatio Nelson"
+      "Patrick Gordon",
+      "Eugène de Savoie-Carignan"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Apraxin.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Apraxin.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1663,
@@ -8057,11 +10223,16 @@ const RAW_DATA = [
     "nationality": "Austrian",
     "image": "",
     "relations": [
-      "Nguyễn Xí",
-      "Ngô Tam Quế",
-      "Friedrich Wilhelm von Seydlitz"
+      "Jan III Sobieski",
+      "Fyodor Matveyevich Apraksin",
+      "Boris Petrovich Sheremetev"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1663,
@@ -8078,9 +10249,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Trương Công Giai"
+      "Trương Công Giai",
+      "Trịnh Bồng",
+      "Trịnh Doanh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1665,
@@ -8097,11 +10275,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "",
     "relations": [
-      "Dwight D. Eisenhower",
-      "Maria Theresia",
-      "Ion Antonescu"
+      "Louis XIV",
+      "Lê Hy Tông",
+      "Khang Hi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1665,
@@ -8119,9 +10302,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Lê Hy Tông"
+      "Lê Hy Tông",
+      "Trịnh Bồng",
+      "Trịnh Doanh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1667,
@@ -8139,10 +10329,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Bernoulli2.jpg",
     "relations": [
       "Jacob Bernoulli",
-      "Bernhard Riemann",
-      "Hendrik Lorentz"
+      "Leonhard Euler",
+      "Gottfried Wilhelm Leibniz"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1672,
@@ -8160,10 +10355,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Elizaveta Petrovna",
-      "Ung Chính",
-      "Akihito"
+      "Khang Hi",
+      "Lê Hy Tông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1678,
@@ -8181,11 +10381,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vivaldi.jpg",
     "relations": [
       "Giuseppe Tartini",
-      "Arcangelo Corelli",
-      "Niccolò Paganini"
+      "Niccolò Paganini",
+      "Arcangelo Corelli"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -8204,10 +10409,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Khang Hi",
-      "Maria Theresia",
-      "Tống Thái Tổ"
+      "Lê Hy Tông",
+      "Càn Long"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Georg Philipp Telemann",
@@ -8225,9 +10435,14 @@ const RAW_DATA = [
     ],
     "position": "bottom",
     "relations": [
-      "Antonio Vivaldi",
-      "Giuseppe Tartini",
-      "Johann Sebastian Bach"
+      "Johann Pachelbel",
+      "Claudio Monteverdi",
+      "Antonio Vivaldi"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -8246,10 +10461,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Karl_XII_1706.jpg/500px-Karl_XII_1706.jpg",
     "relations": [
       "Boris Petrovich Sheremetev",
-      "Gustav II Adolf",
-      "Fyodor Matveyevich Apraksin"
+      "Trịnh Kinh",
+      "Friedrich Wilhelm von Seydlitz"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1684,
@@ -8266,11 +10486,16 @@ const RAW_DATA = [
     "fullName": "Jean-Antoine Watteau",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/%28Treviso%29_The_painter_Antoine_Watteau_by_Rosalba_Carriera_-_Museo_civico_di_Santa_Caterina.jpg",
     "relations": [
-      "Paul Gauguin",
-      "Jean-Honoré Fragonard",
-      "Du Tử Lê"
+      "Antonio Vivaldi",
+      "Jean-Baptiste-Siméon Chardin",
+      "Jean-Jacques Rousseau"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1685,
@@ -8287,12 +10512,17 @@ const RAW_DATA = [
     "fullName": "Johann Sebastian Bach",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg",
     "relations": [
-      "Georg Philipp Telemann",
-      "Giuseppe Tartini",
-      "Georg Friedrich Händel"
+      "Frédéric Chopin",
+      "Wolfgang Amadeus Mozart",
+      "Charles Ives"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -8311,10 +10541,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/John_Smibert_-_Bishop_George_Berkeley_-_Google_Art_Project.jpg/500px-John_Smibert_-_Bishop_George_Berkeley_-_Google_Art_Project.jpg",
     "relations": [
       "Immanuel Kant",
-      "Montesquieu",
-      "Mikhail Bakunin"
+      "Im Yunjidang",
+      "David Hume"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1685,
@@ -8334,9 +10569,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/George_Frideric_Handel_by_Balthasar_Denner.jpg",
     "relations": [
-      "Georg Philipp Telemann",
       "Antonio Vivaldi",
-      "Giuseppe Tartini"
+      "Claudio Monteverdi",
+      "Richard Wagner"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -8354,11 +10594,16 @@ const RAW_DATA = [
     "fullName": "Montesquieu (Charles-Louis de Secondat, Baron de La Brède et de Montesquieu)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Charles_Montesquieu.jpg/500px-Charles_Montesquieu.jpg",
     "relations": [
-      "Charles de Gaulle",
-      "Tống Thái Tổ",
-      "Frantz Fanon"
+      "Voltaire",
+      "Denis Diderot",
+      "Immanuel Kant"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1692,
@@ -8376,11 +10621,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Abb%C3%A9_Ferr%C3%A8_%28or_Giuseppe_Tartini%29_-_painting%2C_anonymous_painter%2C_XVIII_century.png/500px-Abb%C3%A9_Ferr%C3%A8_%28or_Giuseppe_Tartini%29_-_painting%2C_anonymous_painter%2C_XVIII_century.png",
     "relations": [
       "Antonio Vivaldi",
-      "Niccolò Paganini",
-      "Georg Philipp Telemann"
+      "Arcangelo Corelli",
+      "Niccolò Paganini"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -8398,11 +10648,16 @@ const RAW_DATA = [
     "fullName": "Voltaire (François-Marie Arouet)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_%281694-1778%29_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_%28cropped%29.jpg/500px-Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_%281694-1778%29_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_%28cropped%29.jpg",
     "relations": [
-      "Trần Dần",
+      "Montesquieu",
       "Đoàn Thị Điểm",
-      "Martin Luther"
+      "Denis Diderot"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1699,
@@ -8419,11 +10674,16 @@ const RAW_DATA = [
     "fullName": "Jean-Baptiste-Siméon Chardin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Chardin_pastel_selfportrait.jpg/500px-Chardin_pastel_selfportrait.jpg",
     "relations": [
-      "Victor Hugo",
-      "Karl Deisseroth",
-      "Jean-Antoine Watteau"
+      "Jean-Antoine Watteau",
+      "Giuseppe Tartini",
+      "Johann Sebastian Bach"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1701,
@@ -8440,11 +10700,16 @@ const RAW_DATA = [
     "fullName": "Anders Celsius",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Headshot_of_Anders_Celsius.jpg/500px-Headshot_of_Anders_Celsius.jpg",
     "relations": [
-      "Galileo Galilei",
-      "Jean Piaget",
-      "Isaac Newton"
+      "Leonhard Euler",
+      "Johann Bernoulli",
+      "Charles-Augustin de Coulomb"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1705,
@@ -8461,11 +10726,16 @@ const RAW_DATA = [
     "fullName": "Đoàn Thị Điểm (Hồng Hà Nữ Sĩ)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Nh%C3%A0_l%C6%B0u_ni%E1%BB%87m_H%E1%BB%93ng_H%C3%A0_n%E1%BB%AF_s%C4%A9_%C4%90o%C3%A0n_Th%E1%BB%8B_%C4%90i%E1%BB%83m.jpg/500px-Nh%C3%A0_l%C6%B0u_ni%E1%BB%87m_H%E1%BB%93ng_H%C3%A0_n%E1%BB%AF_s%C4%A9_%C4%90o%C3%A0n_Th%E1%BB%8B_%C4%90i%E1%BB%83m.jpg",
     "relations": [
-      "Hồ Xuân Hương",
       "Trịnh Doanh",
+      "Hồ Xuân Hương",
       "Lê Quý Đôn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "title": "Hoàng Công Chất",
@@ -8481,12 +10751,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
+      "Trịnh Doanh",
       "Nguyễn Xí",
-      "Lê Ngân",
-      "Lê Thái Tổ"
+      "Lê Ngân"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1707,
@@ -8503,11 +10778,16 @@ const RAW_DATA = [
     "fullName": "Leonhard Euler",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Leonhard_Euler_-_Jakob_Emanuel_Handmann_%28Kunstmuseum_Basel%29.jpg/500px-Leonhard_Euler_-_Jakob_Emanuel_Handmann_%28Kunstmuseum_Basel%29.jpg",
     "relations": [
+      "Johann Bernoulli",
       "Anders Celsius",
-      "Maria Gaetana Agnesi",
-      "Jean Piaget"
+      "Maria Gaetana Agnesi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1709,
@@ -8525,9 +10805,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Elizabeth_of_Russia_by_V.Eriksen.jpg/500px-Elizabeth_of_Russia_by_V.Eriksen.jpg",
     "relations": [
-      "Maria Theresia",
-      "Che Guevara",
-      "Trần Dần"
+      "Pyotr Đại đế",
+      "Friedrich II",
+      "Louis XV"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -8545,11 +10830,16 @@ const RAW_DATA = [
     "fullName": "Louis XV",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Louis_XV%2C_King_of_France_%281710-1774%29_edited_2.jpg/500px-Louis_XV%2C_King_of_France_%281710-1774%29_edited_2.jpg",
     "relations": [
-      "Louis XVI",
       "Elizaveta Petrovna",
-      "Maximilien Robespierre"
+      "Jean-Jacques Rousseau",
+      "Càn Long"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Trương Phúc Loan",
@@ -8565,11 +10855,16 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Đỗ Quang",
       "Cao Bá Quát",
+      "Nguyễn Phúc Khoát",
       "Đỗ Thúc Tịnh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1711,
@@ -8587,10 +10882,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/%E6%B8%85_%E9%83%8E%E4%B8%96%E5%AE%81%E7%BB%98%E3%80%8A%E6%B8%85%E9%AB%98%E5%AE%97%E4%B9%BE%E9%9A%86%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B.jpg/500px-%E6%B8%85_%E9%83%8E%E4%B8%96%E5%AE%81%E7%BB%98%E3%80%8A%E6%B8%85%E9%AB%98%E5%AE%97%E4%B9%BE%E9%9A%86%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B.jpg",
     "relations": [
       "Khang Hi",
-      "Elizaveta Petrovna",
-      "Sùng Trinh"
+      "Yekaterina II Đại đế",
+      "Ung Chính"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1711,
@@ -8607,11 +10907,16 @@ const RAW_DATA = [
     "fullName": "Mikhail Vasilyevich Lomonosov",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/M.V._Lomonosov_by_L.Miropolskiy_after_G.C.Prenner_%281787%2C_RAN%29.jpg",
     "relations": [
-      "Maria Gaetana Agnesi",
       "Anders Celsius",
-      "David Hume"
+      "Pierre-Simon Laplace",
+      "James Watt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1711,
@@ -8629,11 +10934,16 @@ const RAW_DATA = [
     "fullName": "David Hume",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Painting_of_David_Hume.jpg/500px-Painting_of_David_Hume.jpg",
     "relations": [
-      "Diogenes",
-      "John Locke",
-      "John Cage"
+      "Adam Smith",
+      "Denis Diderot",
+      "Lê Quý Đôn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1712,
@@ -8650,11 +10960,16 @@ const RAW_DATA = [
     "fullName": "Jean-Jacques Rousseau",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg/500px-Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg",
     "relations": [
-      "Alexis de Tocqueville",
-      "Georg W. F. Hegel",
-      "Mikhail Bakunin"
+      "Louis XV",
+      "Marquis de Condorcet",
+      "Montesquieu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1712,
@@ -8672,10 +10987,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_%28cropped_2%29.jpg/500px-Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_%28cropped_2%29.jpg",
     "relations": [
       "Elizaveta Petrovna",
-      "Maria Theresia",
-      "Muammar Gaddafi"
+      "George III",
+      "Maria Theresia"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1713,
@@ -8692,11 +11012,16 @@ const RAW_DATA = [
     "fullName": "Denis Diderot (Encyclopédie, French Enlightenment)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Denis_Diderot_by_Louis-Michel_van_Loo.jpg/500px-Denis_Diderot_by_Louis-Michel_van_Loo.jpg",
     "relations": [
+      "Montesquieu",
       "David Hume",
-      "Chu Hảo",
-      "Agnès Varda"
+      "Voltaire"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1714,
@@ -8713,10 +11038,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
+      "Gia Long",
       "Nguyễn Hoàng",
-      "Gia Long"
+      "Trương Phúc Loan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1715,
@@ -8734,10 +11065,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Đoàn Thị Điểm",
-      "Nguyễn Xí",
+      "Càn Long",
       "Ngô Thì Sĩ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1716,
@@ -8755,10 +11091,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Châu Văn Tiếp",
-      "Võ Tánh",
-      "Nguyễn Xí"
+      "Nguyễn Lữ",
+      "Nguyễn Huy Tự"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1717,
@@ -8776,9 +11117,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Kaiserin_Maria_Theresia_%28HRR%29.jpg/500px-Kaiserin_Maria_Theresia_%28HRR%29.jpg",
     "relations": [
-      "Lý Anh Tông",
-      "Vương Mãng",
-      "Napoleon Bonaparte"
+      "Elizaveta Petrovna",
+      "Thomas Jefferson",
+      "Rama I"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -8797,11 +11143,16 @@ const RAW_DATA = [
     "nationality": "Italian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Maria_Gaetana_Agnesi.jpg",
     "relations": [
-      "Helen Keller",
-      "Vương Đình Huệ",
-      "Gottfried Wilhelm Leibniz"
+      "Lê Quý Đôn",
+      "Leonhard Euler",
+      "Joseph-Louis Lagrange"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Trịnh Doanh",
@@ -8820,10 +11171,15 @@ const RAW_DATA = [
     "relations": [
       "Đoàn Thị Điểm",
       "Trịnh Bồng",
-      "Trương Phúc Loan"
+      "Lê Hy Tông"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Tr%E1%BB%8Bnh_Doanh.png"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Tr%E1%BB%8Bnh_Doanh.png",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng triều đại (nhà Lê)",
+      "cùng triều đại (nhà Lê)"
+    ]
   },
   {
     "born": 1721,
@@ -8840,11 +11196,16 @@ const RAW_DATA = [
     "nationality": "Others",
     "image": "",
     "relations": [
-      "Karl Jaspers",
       "Johann Gottfried Herder",
-      "Ignaz Semmelweis"
+      "Immanuel Kant",
+      "George Berkeley"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1721,
@@ -8862,9 +11223,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/FriedrichWilhelmvonSeydlitz.jpg/500px-FriedrichWilhelmvonSeydlitz.jpg",
     "relations": [
-      "Trần Hưng Đạo",
-      "Eugène de Savoie-Carignan",
-      "Nguyễn Xí"
+      "Horatio Nelson",
+      "Châu Văn Tiếp",
+      "Trần Quang Diệu"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -8883,10 +11249,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Adam_Smith_The_Muir_portrait.jpg/500px-Adam_Smith_The_Muir_portrait.jpg",
     "relations": [
       "Eugen von Böhm-Bawerk",
-      "Pierre Bourdieu",
-      "Immanuel Kant"
+      "David Hume",
+      "Mary Wollstonecraft"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1723,
@@ -8908,7 +11279,12 @@ const RAW_DATA = [
       "Nguyễn Nhạc",
       "Lê Quý Đôn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1724,
@@ -8925,11 +11301,16 @@ const RAW_DATA = [
     "fullName": "Hải Thượng Lãn Ông",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Danh-y-le-huu-trac.jpg",
     "relations": [
-      "Nguyễn Trường Tộ",
-      "Edmund Husserl",
-      "Akihito"
+      "Nguyễn Phúc Khoát",
+      "Đoàn Thị Điểm",
+      "Nguyễn Thiếp"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1724,
@@ -8948,9 +11329,14 @@ const RAW_DATA = [
     "relations": [
       "Bùi Văn Nam Sơn",
       "John Rawls",
-      "Carl Jung"
+      "Johann Gottfried Herder"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1726,
@@ -8969,9 +11355,14 @@ const RAW_DATA = [
     "relations": [
       "Đoàn Thị Điểm",
       "Nguyễn Thiếp",
-      "Tuệ Tĩnh"
+      "Lê Chiêu Thống"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1726,
@@ -8988,11 +11379,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Nguyễn Trường Tộ",
-      "Lê Văn Thịnh",
-      "Đoàn Thị Điểm"
+      "Phan Huy Ích",
+      "Trịnh Hoài Đức",
+      "Nguyễn Huy Tự"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1729,
@@ -9010,10 +11406,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Thomas Jefferson",
-      "Rama I",
-      "Maria Theresia"
+      "Càn Long",
+      "Elizaveta Petrovna"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1732,
@@ -9030,13 +11431,18 @@ const RAW_DATA = [
     "fullName": "Joseph Haydn",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Joseph_Haydn.jpg",
     "relations": [
-      "Ludwig van Beethoven",
-      "Robert Schumann",
-      "Pyotr Ilyich Tchaikovsky"
+      "Pyotr Ilyich Tchaikovsky",
+      "Maurice Ravel",
+      "Jean Sibelius"
     ],
     "themes": [
       "Classical Music",
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -9055,11 +11461,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
     "relations": [
       "James Madison",
-      "Harry S. Truman",
-      "Rutherford B. Hayes"
+      "John Adams",
+      "Theodore Roosevelt"
     ],
     "themes": [
       "US Presidents"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -9078,9 +11489,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Jean-Honor%C3%A9_Fragonard_-_Self-portrait_with_smiling_face.jpg/500px-Jean-Honor%C3%A9_Fragonard_-_Self-portrait_with_smiling_face.jpg",
     "relations": [
-      "Parmigianino",
-      "Che Guevara",
-      "Thâm Tâm"
+      "Marguerite Gérard",
+      "Francisco de Goya",
+      "Marie Antoinette"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -9099,11 +11515,16 @@ const RAW_DATA = [
     "nationality": "Thai",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/King_Taksin_monument.jpg/500px-King_Taksin_monument.jpg",
     "relations": [
-      "Abigail Adams",
-      "Charles de Gaulle",
-      "Rama I"
+      "Rama I",
+      "Gia Long",
+      "George Washington"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1735,
@@ -9124,8 +11545,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/John_Adams_Portrait.jpg/500px-John_Adams_Portrait.jpg",
     "relations": [
       "John Quincy Adams",
-      "George Washington",
-      "Abigail Adams"
+      "Abigail Adams",
+      "James Madison"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -9143,11 +11569,16 @@ const RAW_DATA = [
     "fullName": "Charles-Augustin de Coulomb",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Charles_de_Coulomb.png/500px-Charles_de_Coulomb.png",
     "relations": [
-      "Antoine Lavoisier",
       "Alessandro Volta",
-      "James Watt"
+      "Anders Celsius",
+      "Antoine Lavoisier"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1736,
@@ -9164,11 +11595,16 @@ const RAW_DATA = [
     "fullName": "James Watt",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Watt_James_von_Breda.jpg/500px-Watt_James_von_Breda.jpg",
     "relations": [
-      "Nguyễn Trường Tộ",
-      "Charles-Augustin de Coulomb",
-      "Alessandro Volta"
+      "Alessandro Volta",
+      "Anders Celsius",
+      "Charles-Augustin de Coulomb"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1736,
@@ -9185,11 +11621,16 @@ const RAW_DATA = [
     "fullName": "Joseph-Louis Lagrange",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Lagrange_crop.jpg/500px-Lagrange_crop.jpg",
     "relations": [
+      "Évariste Galois",
       "Pierre-Simon Laplace",
-      "Johann Bernoulli",
       "André Marie Ampère"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1737,
@@ -9206,11 +11647,16 @@ const RAW_DATA = [
     "nationality": "Thai",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/King_Rama_I_of_Thailand.jpg/500px-King_Rama_I_of_Thailand.jpg",
     "relations": [
-      "George III",
       "Rama II",
-      "Nguyễn Xí"
+      "Taksin",
+      "George III"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1738,
@@ -9227,11 +11673,16 @@ const RAW_DATA = [
     "fullName": "William Herschel",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/William_Herschel01.jpg/500px-William_Herschel01.jpg",
     "relations": [
-      "Galileo Galilei",
-      "Mykhailo Fedorov",
-      "Antoine Lavoisier"
+      "Anders Celsius",
+      "Antoine Lavoisier",
+      "Jane Austen"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Châu Văn Tiếp",
@@ -9248,10 +11699,15 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Võ Tánh",
-      "Lê Chất",
+      "Đặng Đức Siêu",
       "Nguyễn Tri Phương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1738,
@@ -9271,9 +11727,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg/500px-Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg",
     "relations": [
-      "Marie Antoinette",
-      "Maximilien Robespierre",
-      "Arthur Wellesley"
+      "Arthur Wellesley",
+      "Michel Ney",
+      "Marie Antoinette"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)"
     ]
   },
   {
@@ -9292,11 +11753,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Trịnh Bồng",
-      "Nguyễn Huy Tự",
-      "Ngô Tùng Châu"
+      "Trịnh Doanh",
+      "Võ Tánh"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Tr%E1%BB%8Bnh_S%C3%A2m.png"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Tr%E1%BB%8Bnh_S%C3%A2m.png",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1741,
@@ -9315,11 +11781,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Hữu Chỉnh (Chim Hải Đông, Điện tiền tướng quân)",
     "image": "",
     "relations": [
-      "Trịnh Bồng",
       "Lê Chiêu Thống",
+      "Trịnh Bồng",
       "Trần Quang Diệu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1743,
@@ -9336,11 +11807,16 @@ const RAW_DATA = [
     "fullName": "Marquis de Condorcet",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Nicolas_de_Condorcet.PNG/500px-Nicolas_de_Condorcet.PNG",
     "relations": [
-      "Montesquieu",
-      "John Locke",
-      "Louis Althusser"
+      "Jean-Jacques Rousseau",
+      "Henri de Saint Simon",
+      "Mary Wollstonecraft"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1743,
@@ -9357,11 +11833,16 @@ const RAW_DATA = [
     "fullName": "Antoine Lavoisier",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/David_-_Portrait_of_Monsieur_Lavoisier_%28cropped%292.jpg/500px-David_-_Portrait_of_Monsieur_Lavoisier_%28cropped%292.jpg",
     "relations": [
+      "André Marie Ampère",
       "Charles-Augustin de Coulomb",
-      "William Herschel",
-      "Albert Einstein"
+      "Louis-Nicolas Davout"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Nguyễn Nhạc",
@@ -9379,11 +11860,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Nguyễn Thiếp",
-      "Nguyễn Hữu Chỉnh",
-      "Nguyễn Lữ"
+      "Lê Chất",
+      "Châu Văn Tiếp"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/NguyenNhac.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/NguyenNhac.jpg",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1743,
@@ -9402,11 +11888,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Huy Tự (hiệu Hạo Hiên)",
     "image": "",
     "relations": [
-      "Trịnh Bồng",
       "Nguyễn Du",
-      "Văn Cao"
+      "Phan Huy Ích",
+      "Đoàn Thị Điểm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1743,
@@ -9427,9 +11918,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Official_Presidential_portrait_of_Thomas_Jefferson_%28by_Rembrandt_Peale%2C_1800%29.jpg/500px-Official_Presidential_portrait_of_Thomas_Jefferson_%28by_Rembrandt_Peale%2C_1800%29.jpg",
     "relations": [
-      "James Madison",
       "Martin Van Buren",
+      "Andrew Jackson",
       "John Adams"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -9449,9 +11945,14 @@ const RAW_DATA = [
     "image": "",
     "themes": [],
     "relations": [
-      "Karl Jaspers",
-      "Martin Luther",
+      "Georg W. F. Hegel",
+      "Immanuel Kant",
       "Mary Wollstonecraft"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -9470,9 +11971,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Abigail_Adams_by_Gilbert_Stuart.jpg/500px-Abigail_Adams_by_Gilbert_Stuart.jpg",
     "relations": [
+      "John Quincy Adams",
       "John Adams",
-      "Charles de Gaulle",
-      "John Quincy Adams"
+      "James Monroe"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -9492,9 +11998,14 @@ const RAW_DATA = [
     "relations": [
       "Charles-Augustin de Coulomb",
       "James Watt",
-      "William Herschel"
+      "Carl Friedrich Gauss"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1745,
@@ -9510,14 +12021,19 @@ const RAW_DATA = [
     ],
     "nationality": "Russian",
     "relations": [
-      "Horatio Nelson",
       "Michel Ney",
-      "Napoleon Bonaparte"
+      "Horatio Nelson",
+      "Louis-Nicolas Davout"
     ],
     "themes": [
       "Napoleonic Era"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Kutuzov_by_Volkov.jpg/500px-Kutuzov_by_Volkov.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Kutuzov_by_Volkov.jpg/500px-Kutuzov_by_Volkov.jpg",
+    "relationReasons": [
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)"
+    ]
   },
   {
     "born": 1746,
@@ -9534,12 +12050,17 @@ const RAW_DATA = [
     "nationality": "Spanish",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg",
     "relations": [
-      "Marguerite Gérard",
-      "Agnès Varda",
-      "Marie Antoinette"
+      "Ludwig van Beethoven",
+      "Marie Antoinette",
+      "Horatio Nelson"
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)"
     ]
   },
   {
@@ -9557,11 +12078,16 @@ const RAW_DATA = [
     "fullName": "Johann Wolfgang von Goethe",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Goethe_%28Stieler_1828%29.jpg/500px-Goethe_%28Stieler_1828%29.jpg",
     "relations": [
+      "Nguyễn Du",
       "Phan Huy Ích",
-      "Vũ Trinh",
-      "Friedrich Nietzsche"
+      "Arthur Schopenhauer"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1749,
@@ -9578,11 +12104,16 @@ const RAW_DATA = [
     "fullName": "Pierre-Simon Laplace",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Laplace%2C_Pierre-Simon%2C_marquis_de.jpg",
     "relations": [
+      "Carl Friedrich Gauss",
       "Joseph-Louis Lagrange",
-      "James Watt",
-      "Johannes Kepler"
+      "André Marie Ampère"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1749,
@@ -9603,7 +12134,12 @@ const RAW_DATA = [
       "Nguyễn Hữu Chỉnh",
       "Trịnh Sâm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1750,
@@ -9623,9 +12159,14 @@ const RAW_DATA = [
     "relations": [
       "Phan Huy Chú",
       "Lê Ngọc Hân",
-      "Trần Quang Diệu"
+      "Nguyễn Thiếp"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (Tây Sơn)",
+      "cùng triều đại (Tây Sơn)"
+    ]
   },
   {
     "title": "Đặng Đức Siêu",
@@ -9641,12 +12182,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Trịnh Hoài Đức",
       "Châu Văn Tiếp",
-      "Lê Chất"
+      "Võ Tánh",
+      "Nguyễn Tri Phương"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1751,
@@ -9666,9 +12212,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/James_Madison.jpg/500px-James_Madison.jpg",
     "relations": [
-      "George Washington",
-      "Thomas Jefferson",
-      "Lyndon B. Johnson"
+      "John Adams",
+      "Martin Van Buren",
+      "George Washington"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -9686,11 +12237,16 @@ const RAW_DATA = [
     "fullName": "Bùi Thị Xuân",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n.jpg",
     "relations": [
-      "Châu Văn Tiếp",
+      "Trần Quang Diệu",
       "Võ Tánh",
-      "Tôn Thất Thuyết"
+      "Châu Văn Tiếp"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "title": "Ngô Tùng Châu",
@@ -9707,11 +12263,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Võ Tánh",
-      "Châu Văn Tiếp",
+      "Hoàng Diệu",
       "Nguyễn Tri Phương"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1754,
@@ -9730,10 +12291,15 @@ const RAW_DATA = [
     "relations": [
       "Marie Antoinette",
       "Charles Maurice de Talleyrand",
-      "Maximilien Robespierre"
+      "Georges Danton"
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Napoleonic Era)"
     ]
   },
   {
@@ -9752,10 +12318,15 @@ const RAW_DATA = [
     "relations": [
       "Nguyễn Hữu Chỉnh",
       "Trần Quang Diệu",
-      "Nguyễn Nhạc"
+      "Lê Chiêu Thống"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/3/3c/NguyenLu.jpg/500px-NguyenLu.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/3/3c/NguyenLu.jpg/500px-NguyenLu.jpg",
+    "relationReasons": [
+      "cùng triều đại (Tây Sơn)",
+      "cùng triều đại (Tây Sơn)",
+      "cùng triều đại (Tây Sơn)"
+    ]
   },
   {
     "born": 1754,
@@ -9778,6 +12349,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -9801,6 +12377,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -9820,17 +12401,22 @@ const RAW_DATA = [
     "relations": [
       "Ludwig van Beethoven",
       "Johann Sebastian Bach",
-      "Georg Philipp Telemann"
+      "Franz Schubert"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
     "born": 1757,
     "died": 1822,
     "title": "Antonio Canova",
-    "desc": "Nhà điêu khắc tân cổ điển người Ý nổi tiếng với những kiệt tác bằng đá cẩm thạch như *Psyche Revived by Cupid's Kiss.*",
+    "desc": "Nhà điêu khắc kiệt xuất người Ý và là gương mặt tiêu biểu nhất của trường phái Tân cổ điển châu Âu. Nổi tiếng với kỹ thuật chạm khắc đá cẩm thạch tinh xảo đến mức như có sinh khí, ông tạo nên những kiệt tác bất hủ như 'Thần Tình Ái đánh thức Psyche' (Psyche Revived by Cupid's Kiss), 'Ba nữ thần duyên dáng' (The Three Graces) và được mời tạc tượng cho Napoléon Bonaparte cùng Giáo hoàng.",
     "color": "#e46a6a",
     "position": "bottom",
     "primary_tag": "Art",
@@ -9842,10 +12428,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Antonio_Canova_Selfportrait_1792.jpg",
     "relations": [
       "Marguerite Gérard",
-      "Donatello",
-      "Wolfgang Amadeus Mozart"
+      "Wolfgang Amadeus Mozart",
+      "Francisco de Goya"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1758,
@@ -9864,10 +12455,15 @@ const RAW_DATA = [
     "relations": [
       "Marie Antoinette",
       "Georges Danton",
-      "Louis XVI"
+      "Napoleon Bonaparte"
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)"
     ]
   },
   {
@@ -9889,8 +12485,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg/500px-James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg",
     "relations": [
       "John Quincy Adams",
-      "Harry S. Truman",
-      "Rutherford B. Hayes"
+      "Rutherford B. Hayes",
+      "Harry S. Truman"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -9914,6 +12515,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -9933,10 +12539,15 @@ const RAW_DATA = [
     "relations": [
       "Maximilien Robespierre",
       "Marie Antoinette",
-      "Louis XVI"
+      "Camille Desmoulins"
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)"
     ]
   },
   {
@@ -9957,9 +12568,14 @@ const RAW_DATA = [
     "relations": [
       "Phan Huy Ích",
       "Lê Ngọc Hân",
-      "Francisco de Goya"
+      "Nguyễn Văn Siêu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Mary Wollstonecraft",
@@ -9978,8 +12594,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mary_Wollstonecraft_Portrait.jpg/500px-Mary_Wollstonecraft_Portrait.jpg",
     "relations": [
       "Elizabeth Cady Stanton",
-      "Agnès Varda",
+      "Kimberle Crenshaw",
       "Julia Kristeva"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Feminism Movement)",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -9997,11 +12618,16 @@ const RAW_DATA = [
     "fullName": "Henri de Saint Simon",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Portrait_de_Claude-Henri_de_Rouvroy%2C_comte_de_Saint-Simon.jpg/500px-Portrait_de_Claude-Henri_de_Rouvroy%2C_comte_de_Saint-Simon.jpg",
     "relations": [
-      "Quentin Skinner",
-      "Pierre-Joseph Proudhon",
-      "Louis Althusser"
+      "Georg W. F. Hegel",
+      "Marquis de Condorcet",
+      "Mary Wollstonecraft"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1760,
@@ -10021,10 +12647,15 @@ const RAW_DATA = [
     "relations": [
       "Georges Danton",
       "Maximilien Robespierre",
-      "Louis XVI"
+      "Klemens von Metternich"
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)"
     ]
   },
   {
@@ -10043,11 +12674,16 @@ const RAW_DATA = [
     "fullName": "Trần Quang Diệu",
     "image": "",
     "relations": [
-      "Nguyễn Hữu Chỉnh",
       "Lê Chiêu Thống",
+      "Nguyễn Hữu Chỉnh",
       "Lê Chất"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1761,
@@ -10065,9 +12701,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Dumont_-_Marguerite_G%C3%A9rard.jpg/500px-Dumont_-_Marguerite_G%C3%A9rard.jpg",
     "relations": [
+      "Jean-Honoré Fragonard",
       "Francisco de Goya",
-      "Diane Keaton",
-      "Jean-Honoré Fragonard"
+      "Antonio Canova"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -10087,9 +12728,14 @@ const RAW_DATA = [
     "relations": [
       "Lê Văn Duyệt",
       "Lê Chất",
-      "Minh Mạng"
+      "Nguyễn Phúc Khoát"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1763,
@@ -10110,7 +12756,12 @@ const RAW_DATA = [
       "Gia Long",
       "Võ Tánh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1765,
@@ -10127,11 +12778,16 @@ const RAW_DATA = [
     "fullName": "Võ Trường Toản",
     "image": "",
     "relations": [
-      "Hoàng Văn Thái",
-      "Nguyễn Trường Tộ",
-      "Vương Thừa Vũ"
+      "Lê Văn Duyệt",
+      "Phan Thanh Giản",
+      "Phan Huy Chú"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Trịnh Hoài Đức",
@@ -10149,11 +12805,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Đặng Đức Siêu",
-      "Phạm Văn Nghị",
-      "Nguyễn Tri Phương"
+      "Phan Thanh Giản",
+      "Hoàng Kế Viêm"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1765,
@@ -10171,11 +12832,16 @@ const RAW_DATA = [
     "fullName": "Lê Chiêu Thống (Lê Duy Khiêm, Lê Mẫn Đế, Chiêu Thống Đế, Duy Khiêm Đế)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/The_King_of_Annam_at_Chengde_Mountain_Resort.jpg/500px-The_King_of_Annam_at_Chengde_Mountain_Resort.jpg",
     "relations": [
-      "Trịnh Bồng",
       "Nguyễn Hữu Chỉnh",
+      "Trịnh Bồng",
       "Trần Quang Diệu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1766,
@@ -10193,10 +12859,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_c%E1%BB%A5_Nguy%E1%BB%85n_Du.jpg",
     "relations": [
       "Nguyễn Huy Tự",
-      "Vũ Trinh",
-      "Jane Austen"
+      "Jane Austen",
+      "Hồ Xuân Hương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1766,
@@ -10217,7 +12888,12 @@ const RAW_DATA = [
       "Jean-de-Dieu Soult",
       "Horatio Nelson"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1767,
@@ -10238,9 +12914,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Andrew_jackson_head_%28cropped%29.jpg/500px-Andrew_jackson_head_%28cropped%29.jpg",
     "relations": [
-      "John Quincy Adams",
-      "Martin Van Buren",
-      "Lyndon B. Johnson"
+      "Thomas Jefferson",
+      "Lyndon B. Johnson",
+      "Martin Van Buren"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -10261,9 +12942,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/JQA_Photo_Crop_%28cropped%29.jpg/500px-JQA_Photo_Crop_%28cropped%29.jpg",
     "relations": [
-      "Bill Clinton",
-      "Joe Biden",
+      "Abigail Adams",
+      "John Adams",
       "Harry S. Truman"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -10282,10 +12968,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Rama_II.jpg/500px-Rama_II.jpg",
     "relations": [
       "Rama I",
-      "Marie Antoinette",
-      "Càn Long"
+      "Rama III",
+      "Rama IV"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Võ Tánh",
@@ -10301,12 +12992,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Lê Văn Duyệt",
       "Châu Văn Tiếp",
+      "Lê Văn Duyệt",
       "Ngô Tùng Châu"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1769,
@@ -10323,12 +13019,17 @@ const RAW_DATA = [
     "fullName": "Napoleon Bonaparte (Napoleon I, Emperor of the French, Napoléon Bonaparte, Tiểu Nã Phá Luân)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/500px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
     "relations": [
-      "Charles Maurice de Talleyrand",
       "Arthur Wellesley",
+      "Charles Maurice de Talleyrand",
       "Jean-de-Dieu Soult"
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -10352,7 +13053,12 @@ const RAW_DATA = [
     "themes": [
       "Napoleonic Era"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Marechal_Ney.jpg/500px-Marechal_Ney.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Marechal_Ney.jpg/500px-Marechal_Ney.jpg",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)"
+    ]
   },
   {
     "born": 1769,
@@ -10376,6 +13082,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -10400,6 +13111,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -10419,11 +13135,16 @@ const RAW_DATA = [
     "relations": [
       "Joseph Haydn",
       "Robert Schumann",
-      "Clara Schumann"
+      "Dmitri Shostakovich"
     ],
     "themes": [
       "Classical Music",
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -10442,10 +13163,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Bùi Văn Nam Sơn",
-      "Mikhail Bakunin",
-      "Che Guevara"
+      "Johann Gottfried Herder",
+      "John Stuart Mill"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1770,
@@ -10463,9 +13189,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/William_Wordsworth_by_Benjamin_Robert_Haydon.jpg",
     "themes": [],
     "relations": [
+      "John Keats",
       "Achim von Arnim",
-      "Clemens Brentano",
-      "Vũ Trinh"
+      "J. M. W. Turner"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -10485,10 +13216,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ng%E1%BB%8Dc_H%C3%A2n_C%C3%B4ng_Ch%C3%BAa_t%E1%BA%A1i_Dinh_%C4%90%E1%BB%99c_L%E1%BA%ADp.JPG",
     "relations": [
       "Nguyễn Thiếp",
-      "Trần Quang Diệu",
+      "Lê Chiêu Thống",
       "Phan Huy Ích"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng triều đại (Tây Sơn)",
+      "cùng triều đại (Tây Sơn)"
+    ]
   },
   {
     "born": 1770,
@@ -10511,6 +13247,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -10529,10 +13270,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ho_Xuan_Huong.png",
     "relations": [
       "Đoàn Thị Điểm",
-      "Nguyễn Du",
-      "Vũ Trinh"
+      "Jane Austen",
+      "Nguyễn Du"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1772,
@@ -10549,11 +13295,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/David_Ricardo_by_Thomas_Phillips_clean.jpg/500px-David_Ricardo_by_Thomas_Phillips_clean.jpg",
     "relations": [
-      "Eugen von Böhm-Bawerk",
-      "Eiji Yoshikawa",
-      "Frantz Fanon"
+      "Charles Dickens",
+      "John Stuart Mill",
+      "Charles Babbage"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1773,
@@ -10571,11 +13322,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Prince_Metternich_by_Lawrence.jpeg/500px-Prince_Metternich_by_Lawrence.jpeg",
     "relations": [
       "Charles Maurice de Talleyrand",
-      "Maximilien Robespierre",
-      "Camille Desmoulins"
+      "Camille Desmoulins",
+      "Joseph Haydn"
     ],
     "themes": [
       "Napoleonic Era"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Napoleonic Era)",
+      "cùng chủ đề (Napoleonic Era)"
     ]
   },
   {
@@ -10598,7 +13354,38 @@ const RAW_DATA = [
       "Gia Long",
       "Trần Quang Diệu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1774,
+    "died": 1840,
+    "title": "Caspar David Friedrich",
+    "fullName": "Caspar David Friedrich",
+    "desc": "Họa sĩ phong cảnh vĩ đại người Đức, gương mặt tiêu biểu nhất của hội họa Lãng mạn Đức thế kỷ 19. Nổi tiếng với các kiệt tác như 'Kẻ lữ hành trên biển sương mù' (Wanderer above the Sea of Fog), tranh của ông khắc họa sự nhỏ bé của con người trước thiên nhiên hùng vĩ và chiều sâu tâm linh.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Gerhard_von_K%C3%BCgelgen_portrait_of_Friedrich.jpg/500px-Gerhard_von_K%C3%BCgelgen_portrait_of_Friedrich.jpg",
+    "relations": [
+      "Antonio Canova",
+      "J. M. W. Turner",
+      "Francisco de Goya"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1775,
@@ -10615,11 +13402,16 @@ const RAW_DATA = [
     "fullName": "Jane Austen",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/500px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg",
     "relations": [
-      "Mieko Kawakami",
-      "Octavio Paz",
-      "Vũ Trinh"
+      "Nguyễn Du",
+      "Alexander Pushkin",
+      "Hồ Xuân Hương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1775,
@@ -10636,11 +13428,16 @@ const RAW_DATA = [
     "fullName": "André Marie Ampère",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ampere_Andre_1825.jpg",
     "relations": [
-      "Carl Friedrich Gauss",
-      "Charles-Augustin de Coulomb",
-      "Joseph-Louis Lagrange"
+      "Joseph-Louis Lagrange",
+      "Pierre-Simon Laplace",
+      "Charles Babbage"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1775,
@@ -10657,11 +13454,16 @@ const RAW_DATA = [
     "fullName": "J. M. W. Turner (William Turner, Joseph Mallord William Turner)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Turner_selfportrait.jpg/500px-Turner_selfportrait.jpg",
     "relations": [
-      "Claude Monet",
-      "Lý Bạch",
-      "Trần Dần"
+      "Eugène Delacroix",
+      "Lord Byron",
+      "Fanny Mendelssohn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1777,
@@ -10678,11 +13480,16 @@ const RAW_DATA = [
     "fullName": "Carl Friedrich Gauss",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Carl_Friedrich_Gauss_1840_by_Jensen.jpg/500px-Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
     "relations": [
-      "Charles Babbage",
-      "Gottlob Frege",
-      "Carl Jung"
+      "Évariste Galois",
+      "Pierre-Simon Laplace",
+      "Auguste Bravais"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1778,
@@ -10701,8 +13508,13 @@ const RAW_DATA = [
     "themes": [],
     "relations": [
       "Achim von Arnim",
-      "Jane Austen",
-      "Lord Byron"
+      "Johann Gottfried Herder",
+      "Heinrich Heine"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -10720,11 +13532,16 @@ const RAW_DATA = [
     "fullName": "Carl von Clausewitz",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Clausewitz.jpg/500px-Clausewitz.jpg",
     "relations": [
-      "Lê Chất",
       "Louis-Nicolas Davout",
-      "Napoleon Bonaparte"
+      "Trần Quang Diệu",
+      "Karl Marx"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1781,
@@ -10743,8 +13560,13 @@ const RAW_DATA = [
     "themes": [],
     "relations": [
       "Clemens Brentano",
-      "Lương Thế Vinh",
-      "Jon Fosse"
+      "Fanny Mendelssohn",
+      "Hans Christian Andersen"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -10762,12 +13584,17 @@ const RAW_DATA = [
     "fullName": "Niccolò Paganini",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Paganini.jpeg",
     "relations": [
-      "Frédéric Chopin",
-      "Ludwig van Beethoven",
-      "Chloe Chua"
+      "Antonio Vivaldi",
+      "Franz Liszt",
+      "Arcangelo Corelli"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -10789,7 +13616,12 @@ const RAW_DATA = [
       "Lê Ngọc Hân",
       "Lê Chiêu Thống"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (Tây Sơn)",
+      "cùng triều đại (Tây Sơn)"
+    ]
   },
   {
     "born": 1782,
@@ -10809,9 +13641,40 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Martin_Van_Buren_by_Mathew_Brady_c1855-58-%284%29.jpg/500px-Martin_Van_Buren_by_Mathew_Brady_c1855-58-%284%29.jpg",
     "relations": [
-      "John Quincy Adams",
       "Thomas Jefferson",
-      "Andrew Jackson"
+      "James Madison",
+      "Dwight D. Eisenhower"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
+    ]
+  },
+  {
+    "born": 1782,
+    "died": 1852,
+    "title": "Daniel Webster",
+    "fullName": "Daniel Webster",
+    "desc": "Luật sư, nhà hùng biện lừng danh và chính khách hàng đầu nước Mỹ nửa đầu thế kỷ 19. Ông từng giữ chức Thượng nghị sĩ bang Massachusetts và hai lần làm Ngoại trưởng Hoa Kỳ, nổi tiếng với những bài diễn văn bảo vệ sự thống nhất của Liên bang trước cuộc Nội chiến.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Daniel_Webster_Photograph_edited.jpg/500px-Daniel_Webster_Photograph_edited.jpg",
+    "relations": [
+      "Abraham Lincoln",
+      "John Quincy Adams",
+      "Stephen A. Douglas"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -10829,11 +13692,43 @@ const RAW_DATA = [
     "fullName": "Simón Bolívar",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sim%C3%B3n_Bol%C3%ADvar._Toro_Moreno%2C_Luis._1922%2C_Legislative_Palace%2C_La_Paz.png",
     "relations": [
+      "Benito Juárez",
       "Charles Maurice de Talleyrand",
-      "Otto von Bismarck",
-      "Germán Busch"
+      "James K. Polk"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1783,
+    "died": 1868,
+    "title": "John Crawfurd",
+    "fullName": "John Crawfurd",
+    "desc": "Bác sĩ, nhà ngoại giao, nhà quản trị thuộc địa và học giả người Scotland nổi tiếng với các công trình nghiên cứu về Đông Nam Á. Ông từng dẫn đầu phái đoàn Anh sang triều kiến vua Minh Mạng (Việt Nam) và vua Rama II (Xiêm) năm 1822, đồng thời giữ chức Thống đốc Singapore thứ hai (1823–1826).",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Science"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/John_Crawfurd.jpg",
+    "relations": [
+      "Minh Mạng",
+      "Rama II",
+      "Đỗ Quang"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1787,
@@ -10850,11 +13745,16 @@ const RAW_DATA = [
     "nationality": "Thai",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/King_Rama_III_of_Siam_%28Nangklao%29_Portrait_2.jpg/500px-King_Rama_III_of_Siam_%28Nangklao%29_Portrait_2.jpg",
     "relations": [
-      "Ngô Tam Quế",
-      "Minh Mạng",
-      "Sùng Trinh"
+      "Rama II",
+      "Rama IV",
+      "Minh Mạng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1788,
@@ -10872,10 +13772,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Byron_1813_by_Phillips.jpg",
     "relations": [
       "John Keats",
-      "Heinrich Heine",
-      "Victor Hugo"
+      "Emily Bronte",
+      "Heinrich Heine"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1788,
@@ -10892,11 +13797,43 @@ const RAW_DATA = [
     "fullName": "Arthur Schopenhauer",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859b.jpg/500px-Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859b.jpg",
     "relations": [
-      "Martin Heidegger",
-      "Friedrich Nietzsche",
-      "Karl Jaspers"
+      "John Stuart Mill",
+      "Georg W. F. Hegel",
+      "Pierre-Joseph Proudhon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1788,
+    "died": 1834,
+    "title": "Lê Văn Khôi",
+    "fullName": "Lê Văn Khôi (Nguyễn Hữu Khôi)",
+    "desc": "Con nuôi của Tả quân Lê Văn Duyệt và là thủ lĩnh cuộc nổi dậy ở thành Phiên An (Gia Định) chống lại triều đình vua Minh Mạng từ năm 1833 đến 1835. Cuộc khởi nghĩa quy mô lớn này đã làm chấn động toàn bộ vùng Nam Kỳ lục tỉnh thời Nguyễn.",
+    "color": "#780606",
+    "position": "top",
+    "primary_tag": "Military",
+    "tags": [
+      "Military",
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Joseph Marchand",
+      "Lê Văn Duyệt",
+      "Minh Mạng"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1791,
@@ -10915,9 +13852,14 @@ const RAW_DATA = [
     "relations": [
       "Đỗ Quang",
       "Lê Chất",
-      "Gia Long"
+      "Tự Đức"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1791,
@@ -10934,11 +13876,16 @@ const RAW_DATA = [
     "fullName": "Michael Faraday",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Michael_Faraday_001.jpg/500px-Michael_Faraday_001.jpg",
     "relations": [
-      "Karl Jaspers",
-      "Anders Celsius",
-      "Donald Winnicott"
+      "Léon Foucault",
+      "Bernhard Riemann",
+      "Évariste Galois"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1791,
@@ -10958,8 +13905,40 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Charles_Babbage_-_1860.jpg/500px-Charles_Babbage_-_1860.jpg",
     "relations": [
       "Ada Lovelace",
-      "Carl Friedrich Gauss",
-      "Bernhard Riemann"
+      "Bernhard Riemann",
+      "Carl Friedrich Gauss"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1791,
+    "died": 1872,
+    "title": "Samuel Morse",
+    "fullName": "Samuel Finley Breese Morse",
+    "desc": "Nhà phát minh và họa sĩ chân dung người Mỹ, người đóng góp quyết định vào việc phát minh hệ thống điện báo một dây thương mại và đồng sáng tạo bảng mã Morse (Morse code). Phát minh của ông đã mở ra kỷ nguyên viễn thông hiện đại, kết nối thông tin xuyên lục địa chỉ trong tích tắc.",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science",
+      "Art"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Samuel_Morse.jpg/500px-Samuel_Morse.jpg",
+    "relations": [
+      "Alexander Graham Bell",
+      "Rutherford B. Hayes",
+      "Léon Foucault"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -10978,9 +13957,68 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Rossini_young-circa-1815.jpg",
     "relations": [
+      "Georges Bizet",
       "Richard Strauss",
-      "Franz Schubert",
-      "Georges Bizet"
+      "Edward Elgar"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
+    ]
+  },
+  {
+    "born": 1792,
+    "died": 1841,
+    "title": "Trương Minh Giảng",
+    "fullName": "Trương Minh Giảng",
+    "desc": "Danh thần và tướng lĩnh trọng yếu dưới hai triều vua Minh Mạng và Thiệu Trị của nhà Nguyễn. Ông từng giữ chức Tổng đốc An Hà, Kinh lược đại thần và Trấn Tây tướng quân phụ trách vùng đất Trấn Tây Thành (Chân Lạp) trước khi rút quân về An Giang năm 1841.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Military"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Minh Mạng",
+      "Thiệu Trị",
+      "Lê Văn Đức"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
+  },
+  {
+    "born": 1793,
+    "died": 1842,
+    "title": "Lê Văn Đức",
+    "fullName": "Lê Văn Đức",
+    "desc": "Danh thần và tướng lĩnh trọng yếu dưới hai triều vua Minh Mạng và Thiệu Trị của nhà Nguyễn. Ông từng giữ chức Tổng đốc, Thượng thư Bộ Binh, tham gia dẹp nhiều cuộc nổi dậy và đảm nhiệm trọng trách Khâm sai đại thần.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Military"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Minh Mạng",
+      "Thiệu Trị",
+      "Đỗ Quang"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Nguyễn)"
     ]
   },
   {
@@ -10999,11 +14037,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Polk_crop.jpg/500px-Polk_crop.jpg",
     "relations": [
       "Abraham Lincoln",
-      "Rutherford B. Hayes",
-      "Dwight D. Eisenhower"
+      "Dwight D. Eisenhower",
+      "Thomas Jefferson"
     ],
     "themes": [
       "US Presidents"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -11022,10 +14065,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/John_Keats_by_William_Hilton_circa_1822.jpg/500px-John_Keats_by_William_Hilton_circa_1822.jpg",
     "relations": [
       "Lord Byron",
-      "Heinrich Heine",
-      "Victor Hugo"
+      "William Wordsworth",
+      "Achim von Arnim"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1795,
@@ -11046,7 +14094,12 @@ const RAW_DATA = [
       "Abraham Lincoln",
       "Alexis de Tocqueville"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1796,
@@ -11065,9 +14118,14 @@ const RAW_DATA = [
     "relations": [
       "Đỗ Quang",
       "Phạm Phú Thứ",
-      "Nguyễn Trường Tộ"
+      "Huỳnh Mẫn Đạt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1796,
@@ -11085,10 +14143,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Botman_-_Emperor_Nicholas_I_%28cropped%29_%28b%29.jpg",
     "relations": [
       "Minh Mạng",
-      "Elizaveta Petrovna",
+      "Rutherford B. Hayes",
       "Thiệu Trị"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1797,
@@ -11106,11 +14169,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg",
     "relations": [
       "Robert Schumann",
-      "Frédéric Chopin",
-      "Gioacchino Rossini"
+      "Ludwig van Beethoven",
+      "Gustav Mahler"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -11128,11 +14196,16 @@ const RAW_DATA = [
     "fullName": "Nezumi Kozō",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kodanji_Ichikawa_IV_as_Nezumi-koz%C5%8D_Jirokichi.jpg",
     "relations": [
-      "Charles Dickens",
-      "Kazuo Ishiguro",
-      "Pavel Durov"
+      "Hijikata Toshizō",
+      "Tokugawa Yoshinobu",
+      "Sakamoto Ryōma"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Heinrich Heine",
@@ -11149,11 +14222,16 @@ const RAW_DATA = [
     "nationality": "German",
     "relations": [
       "Nikolai Gogol",
-      "Saki",
-      "Alexander Pushkin"
+      "Robert Schumann",
+      "Clemens Brentano"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Heinrich_Heine-Oppenheim.jpg/500px-Heinrich_Heine-Oppenheim.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Heinrich_Heine-Oppenheim.jpg/500px-Heinrich_Heine-Oppenheim.jpg",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1798,
@@ -11170,11 +14248,16 @@ const RAW_DATA = [
     "fullName": "Eugène Delacroix",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/F%C3%A9lix_Nadar_1820-1910_portraits_Eug%C3%A8ne_Delacroix_restored.jpg",
     "relations": [
-      "Vincent van Gogh",
       "Frédéric Chopin",
-      "Paul Gauguin"
+      "J. M. W. Turner",
+      "Franz Liszt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1799,
@@ -11191,11 +14274,16 @@ const RAW_DATA = [
     "fullName": "Alexander Pushkin (Alexander Sergeyevich Pushkin, Пушкин)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg",
     "relations": [
-      "Jon Fosse",
       "Alexandre Dumas con",
-      "Nikolai Gogol"
+      "Ivan Turgenev",
+      "Jane Austen"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1799,
@@ -11212,11 +14300,16 @@ const RAW_DATA = [
     "fullName": "Honoré de Balzac",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/%E5%A5%A5%C2%B7%E5%B7%B4%E5%B0%94%E6%89%8E%E5%85%8B.png/500px-%E5%A5%A5%C2%B7%E5%B7%B4%E5%B0%94%E6%89%8E%E5%85%8B.png",
     "relations": [
+      "Jules Verne",
       "Alexandre Dumas cha",
-      "Prosper Mérimée",
-      "Victor Hugo"
+      "Ivan Turgenev"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1799,
@@ -11236,9 +14329,14 @@ const RAW_DATA = [
     "relations": [
       "Cao Bá Quát",
       "Vũ Tông Phan",
-      "Anne Carson"
+      "Vũ Trinh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1800,
@@ -11256,10 +14354,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Portrait_of_V%C5%A9_T%C3%B4ng_Phan_%28%E6%AD%A6%E5%AE%97%E7%92%A0%29.jpg/500px-Portrait_of_V%C5%A9_T%C3%B4ng_Phan_%28%E6%AD%A6%E5%AE%97%E7%92%A0%29.jpg",
     "relations": [
       "Nguyễn Văn Siêu",
-      "Huỳnh Mẫn Đạt",
+      "Phạm Văn Nghị",
       "Nguyễn Khuyến"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1800,
@@ -11279,10 +14382,41 @@ const RAW_DATA = [
     "relations": [
       "Đỗ Quang",
       "Trương Định",
-      "Hoàng Diệu"
+      "Lê Đình Lý"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
+  },
+  {
+    "born": 1800,
+    "died": 1835,
+    "title": "Nông Văn Vân",
+    "fullName": "Nông Văn Vân (Nùng Văn Vân)",
+    "desc": "Thủ lĩnh dân tộc Tày và là người lãnh đạo cuộc khởi nghĩa Nông Văn Vân (1833–1835) tại vùng núi Việt Bắc chống lại chính sách lưu quan của triều đình vua Minh Mạng. Cùng thời điểm với cuộc nổi dậy Lê Văn Khôi ở miền Nam, phong trào của ông đã gây nhiều khó khăn cho quân đội nhà Nguyễn.",
+    "color": "#780606",
+    "position": "top",
+    "primary_tag": "Military",
+    "tags": [
+      "Military"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Lê Văn Khôi",
+      "Minh Mạng",
+      "Cao Bá Quát"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng triều đại (nhà Nguyễn)"
     ]
   },
   {
@@ -11301,10 +14435,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Nadar_-_Alexander_Dumas_p%C3%A8re_%281802-1870%29_-_Google_Art_Project_2.jpg/500px-Nadar_-_Alexander_Dumas_p%C3%A8re_%281802-1870%29_-_Google_Art_Project_2.jpg",
     "relations": [
       "Prosper Mérimée",
-      "Charles Dickens",
-      "Hans Christian Andersen"
+      "Alexandre Dumas con",
+      "Charles Dickens"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1802,
@@ -11322,10 +14461,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/500px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
     "relations": [
       "Charles Dickens",
-      "Trần Dần",
-      "Alexandre Dumas cha"
+      "Lev Tolstoy",
+      "Charles Baudelaire"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1803,
@@ -11342,12 +14486,17 @@ const RAW_DATA = [
     "fullName": "Flora Tristan",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Flora_Tristan_par_Jules_Laure.jpg/500px-Flora_Tristan_par_Jules_Laure.jpg",
     "relations": [
-      "Harriet Tubman",
-      "Clara Zetkin",
-      "Venus Williams"
+      "Karl Marx",
+      "Paul Gauguin",
+      "Clara Zetkin"
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -11368,9 +14517,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Hector-Berlioz-1845.png",
     "relations": [
-      "Felix Mendelssohn",
-      "Robert Schumann",
-      "Fanny Mendelssohn"
+      "Eugène Ysaÿe",
+      "Toivo Kuula",
+      "Camille Saint-Saëns"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -11391,9 +14545,40 @@ const RAW_DATA = [
     "relations": [
       "Georges Bizet",
       "Alexandre Dumas cha",
-      "Éric-Emmanuel Schmitt"
+      "Fyodor Dostoyevsky"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1803,
+    "died": 1835,
+    "title": "Joseph Marchand",
+    "fullName": "Joseph Marchand (Giuse Du, Cố Du)",
+    "desc": "Nhà truyền giáo người Pháp thuộc Hội Thừa sai Paris (MEP) sang hoạt động tại Việt Nam dưới triều vua Minh Mạng. Ông bị bắt giữ sau khi thành Phiên An thất thủ trong cuộc nổi dậy Lê Văn Khôi, bị xử lăng trì năm 1835 và được Giáo hội Công giáo tôn phong Hiển thánh.",
+    "color": "#8d6e63",
+    "position": "bottom",
+    "primary_tag": "Religious",
+    "tags": [
+      "Religious"
+    ],
+    "nationality": "French",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Joseph_Marchand.jpg",
+    "relations": [
+      "Lê Văn Khôi",
+      "Minh Mạng",
+      "Thánh Damien đảo Molokai"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1804,
@@ -11410,12 +14595,17 @@ const RAW_DATA = [
     "fullName": "Mikhail Ivanovich Glinka",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Michail_Glinka_by_Brullov.jpg",
     "relations": [
-      "Frédéric Chopin",
-      "Robert Schumann",
-      "Franz Liszt"
+      "Pyotr Ilyich Tchaikovsky",
+      "Joseph Haydn",
+      "Frédéric Chopin"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -11433,11 +14623,42 @@ const RAW_DATA = [
     "nationality": "Thai",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Mongkut.JPG/500px-Mongkut.JPG",
     "relations": [
-      "Rama V",
+      "Rama III",
       "Phạm Phú Thứ",
-      "Maria Theresia"
+      "Rama II"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
+  },
+  {
+    "born": 1804,
+    "died": 1872,
+    "title": "Ludwig Feuerbach",
+    "fullName": "Ludwig Andreas von Feuerbach",
+    "desc": "Triết gia và nhà nhân học duy vật người Đức, nhân vật trung gian quan trọng nối liền triết học Hegel với chủ nghĩa Marx. Tác phẩm 'Bản chất của Kitô giáo' (1841) của ông phê phán tôn giáo là sự phóng chiếu bản chất con người, tác động mạnh mẽ đến tư tưởng của Karl Marx và Friedrich Engels.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Ludwig_Feuerbach_%28cropped%29.jpg/500px-Ludwig_Feuerbach_%28cropped%29.jpg",
+    "relations": [
+      "Karl Marx",
+      "Mikhail Bakunin",
+      "Georg W. F. Hegel"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1805,
@@ -11458,7 +14679,12 @@ const RAW_DATA = [
       "Mikhail Bakunin",
       "Pierre-Joseph Proudhon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1805,
@@ -11475,11 +14701,16 @@ const RAW_DATA = [
     "fullName": "Franz Xaver Winterhalter",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Franz_Xaver_Winterhalter_BNF_Gallica.jpg/500px-Franz_Xaver_Winterhalter_BNF_Gallica.jpg",
     "relations": [
-      "Francisco de Goya",
-      "Franz Liszt",
-      "Fanny Mendelssohn"
+      "Ludwig van Beethoven",
+      "Édouard Manet",
+      "Giuseppe Verdi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Fanny Mendelssohn",
@@ -11498,8 +14729,13 @@ const RAW_DATA = [
     "position": "bottom",
     "relations": [
       "Felix Mendelssohn",
-      "Clara Schumann",
-      "Frédéric Chopin"
+      "Franz Schubert",
+      "Selim Palmgren"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -11518,10 +14754,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Alexandre Dumas cha",
-      "Prosper Mérimée",
-      "Tove Jansson"
+      "Achim von Arnim",
+      "Prosper Mérimée"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1806,
@@ -11539,10 +14780,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/John_Stuart_Mill_by_London_Stereoscopic_Company%2C_c1870.jpg/500px-John_Stuart_Mill_by_London_Stereoscopic_Company%2C_c1870.jpg",
     "relations": [
       "Pierre-Joseph Proudhon",
-      "Mikhail Bakunin",
-      "Alexis de Tocqueville"
+      "Georg W. F. Hegel",
+      "Mikhail Bakunin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1806,
@@ -11559,11 +14805,16 @@ const RAW_DATA = [
     "fullName": "Benito Juárez",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Photograph_of_Benito_Juarez.jpg",
     "relations": [
-      "Robert Mugabe",
-      "Hồ Chí Minh",
-      "James K. Polk"
+      "James K. Polk",
+      "Simón Bolívar",
+      "Giuseppe Garibaldi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1807,
@@ -11580,11 +14831,16 @@ const RAW_DATA = [
     "fullName": "Huỳnh Mẫn Đạt",
     "image": "",
     "relations": [
-      "Đỗ Quang",
-      "Phạm Phú Thứ",
-      "Nguyễn Thượng Hiền"
+      "Phan Thanh Giản",
+      "Nguyễn Trung Trực",
+      "Phạm Phú Thứ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1807,
@@ -11602,10 +14858,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Robert_Edward_Lee_%283x4_cropped%29.jpg/500px-Robert_Edward_Lee_%283x4_cropped%29.jpg",
     "relations": [
       "Ulysses S. Grant",
-      "Otto von Bismarck",
-      "Heinz Guderian"
+      "Harriet Tubman",
+      "Carl von Clausewitz"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1807,
@@ -11622,11 +14883,16 @@ const RAW_DATA = [
     "fullName": "Giuseppe Garibaldi",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Garibaldi_%281866%29.jpg",
     "relations": [
-      "Charles de Gaulle",
+      "Benito Juárez",
       "Flora Tristan",
-      "Đỗ Quang"
+      "Sakamoto Ryōma"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1807,
@@ -11644,10 +14910,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Minh Mạng",
-      "Đỗ Quang",
-      "Đỗ Thúc Tịnh"
+      "Khải Định",
+      "Tự Đức"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1807,
@@ -11664,13 +14935,18 @@ const RAW_DATA = [
     "nationality": "French",
     "relations": [
       "Nguyễn Tri Phương",
-      "Võ Nguyên Giáp",
-      "Trương Định"
+      "Henri Rivière",
+      "Francis Garnier"
     ],
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/500px-de-genouilly.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/500px-de-genouilly.jpg",
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
+    ]
   },
   {
     "born": 1807,
@@ -11694,6 +14970,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -11711,11 +14992,16 @@ const RAW_DATA = [
     "fullName": "Napoleon III",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Alexandre_Cabanel_002.jpg/500px-Alexandre_Cabanel_002.jpg",
     "relations": [
-      "Harriet Tubman",
-      "Charles de Gaulle",
-      "Flora Tristan"
+      "Napoleon Bonaparte",
+      "Maximilian I của Mexico",
+      "Tự Đức"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1808,
@@ -11733,10 +15019,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Antonio_Meucci.jpg",
     "relations": [
       "Alexander Graham Bell",
-      "Carlo Matteucci",
-      "Alessandro Volta"
+      "Alfred Nobel",
+      "Léon Foucault"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1809,
@@ -11753,11 +15044,16 @@ const RAW_DATA = [
     "fullName": "Edgar Allan Poe",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg/500px-Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg",
     "relations": [
-      "Prosper Mérimée",
       "Huỳnh Mẫn Đạt",
-      "Fyodor Dostoyevsky"
+      "Charles Baudelaire",
+      "Prosper Mérimée"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1809,
@@ -11774,11 +15070,16 @@ const RAW_DATA = [
     "fullName": "Cao Bá Quát (Thần Siêu, Cao Chu Thần)",
     "image": "",
     "relations": [
-      "Phạm Văn Nghị",
-      "Đỗ Thúc Tịnh",
-      "Thành Thái"
+      "Nguyễn Văn Siêu",
+      "Thành Thái",
+      "Trương Phúc Loan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1809,
@@ -11797,10 +15098,15 @@ const RAW_DATA = [
     "relations": [
       "Harriet Tubman",
       "Johns Hopkins",
-      "James K. Polk"
+      "Dwight D. Eisenhower"
     ],
     "themes": [
       "US Presidents"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -11822,8 +15128,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Felix_Mendelssohn_Bartholdy_by_Eduard_Magnus_%281833%29.jpg",
     "relations": [
       "Fanny Mendelssohn",
-      "Clara Schumann",
-      "Franz Liszt"
+      "Camille Saint-Saëns",
+      "Edvard Grieg"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -11842,10 +15153,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/N.Gogol_by_F.Moller_%281840%2C_Tretyakov_gallery%29.jpg",
     "relations": [
       "Heinrich Heine",
-      "Charles Dickens",
-      "Charlotte Bronte"
+      "Nguyễn Khuyến",
+      "Prosper Mérimée"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1809,
@@ -11864,10 +15180,41 @@ const RAW_DATA = [
     "relations": [
       "Mikhail Bakunin",
       "Karl Marx",
-      "Simone de Beauvoir"
+      "John Stuart Mill"
     ],
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Pierre_Joseph_Proudhon_1865.jpg",
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1809,
+    "died": 1882,
+    "title": "Charles Darwin",
+    "fullName": "Charles Robert Darwin",
+    "desc": "Nhà tự nhiên học và sinh học vĩ đại người Anh, tác giả của thuyết tiến hóa thông qua chọn lọc tự nhiên. Tác phẩm kinh điển 'Nguồn gốc các loài' (1859) của ông đã tạo ra cuộc cách mạng khoa học, chứng minh mọi loài sinh vật đều tiến hóa từ tổ tiên chung qua hàng triệu năm.",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Charles_Darwin_seated_crop.jpg/500px-Charles_Darwin_seated_crop.jpg",
+    "relations": [
+      "Isaac Newton",
+      "Gregor Mendel",
+      "Georg Cantor"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1810,
@@ -11890,6 +15237,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -11908,11 +15260,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Robert_Schumann_1839.jpg",
     "relations": [
       "Clara Schumann",
-      "Frédéric Chopin",
-      "Franz Schubert"
+      "Ludwig van Beethoven",
+      "Dmitri Shostakovich"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -11930,12 +15287,17 @@ const RAW_DATA = [
     "fullName": "Franz Liszt (Liszt Ferenc)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Franz_Liszt_by_Herman_Biow-_1843.png",
     "relations": [
-      "Frédéric Chopin",
+      "Johannes Brahms",
       "Clara Schumann",
-      "Johannes Brahms"
+      "Frédéric Chopin"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -11953,11 +15315,16 @@ const RAW_DATA = [
     "fullName": "Carlo Matteucci",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/L%27Illustration_1862_gravure_ministre_Matteucci.jpg/500px-L%27Illustration_1862_gravure_ministre_Matteucci.jpg",
     "relations": [
-      "Antonio Meucci",
-      "Karl Deisseroth",
-      "Vladimir Bekhterev"
+      "Léon Foucault",
+      "André Marie Ampère",
+      "Antonio Meucci"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1811,
@@ -11975,9 +15342,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Évariste Galois",
-      "Léon Foucault"
+      "Léon Foucault",
+      "Carl Friedrich Gauss"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1811,
@@ -11994,11 +15367,16 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Evariste_galois.jpg/500px-Evariste_galois.jpg",
     "relations": [
-      "Joseph-Louis Lagrange",
+      "Auguste Bravais",
       "Carl Friedrich Gauss",
-      "Auguste Bravais"
+      "Joseph-Louis Lagrange"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1812,
@@ -12016,10 +15394,15 @@ const RAW_DATA = [
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dickens_Gurney_head.jpg",
     "relations": [
       "Victor Hugo",
-      "Jon Fosse",
-      "Virginia Woolf"
+      "Gustave Flaubert",
+      "Emily Bronte"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1813,
@@ -12036,12 +15419,17 @@ const RAW_DATA = [
     "fullName": "Richard Wagner",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/RichardWagner.jpg",
     "relations": [
-      "Robert Schumann",
-      "Frédéric Chopin",
-      "Clara Schumann"
+      "Joseph Haydn",
+      "Giuseppe Verdi",
+      "Richard Strauss"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -12059,12 +15447,17 @@ const RAW_DATA = [
     "fullName": "Søren Kierkegaard (Søren Aabye Kierkegaard)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/S%C3%B8ren_Kierkegaard_%281813-1855%29_-_%28cropped%29.jpg/500px-S%C3%B8ren_Kierkegaard_%281813-1855%29_-_%28cropped%29.jpg",
     "relations": [
+      "Simone de Beauvoir",
       "Karl Jaspers",
-      "Maurice Merleau-Ponty",
-      "Friedrich Nietzsche"
+      "Maurice Merleau-Ponty"
     ],
     "themes": [
       "Existentialism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Existentialism)",
+      "cùng chủ đề (Existentialism)",
+      "cùng chủ đề (Existentialism)"
     ]
   },
   {
@@ -12086,8 +15479,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg",
     "relations": [
       "Richard Wagner",
-      "Frédéric Chopin",
-      "Robert Schumann"
+      "Claude Debussy",
+      "Nikolai Rimsky-Korsakov"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -12106,11 +15504,42 @@ const RAW_DATA = [
     "fullName": "Phạm Văn Nghị",
     "image": "",
     "relations": [
-      "Đỗ Quang",
       "Nguyễn Tri Phương",
-      "Cao Bá Quát"
+      "Đỗ Quang",
+      "Hoàng Diệu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
+  },
+  {
+    "born": 1813,
+    "died": 1861,
+    "title": "Stephen A. Douglas",
+    "fullName": "Stephen Arnold Douglas (The Little Giant)",
+    "desc": "Chính khách và Thượng nghị sĩ nổi tiếng người Mỹ trước Nội chiến Hoa Kỳ, người khởi xướng Đạo luật Kansas–Nebraska năm 1854. Ông nổi tiếng nhất với loạt cuộc tranh luận lịch sử năm 1858 cùng Abraham Lincoln và là đối thủ chính của Lincoln trong cuộc bầu cử Tổng thống Mỹ năm 1860.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Senator_Stephen_A._Douglas_%28edited%29.png/500px-Senator_Stephen_A._Douglas_%28edited%29.png",
+    "relations": [
+      "Abraham Lincoln",
+      "Rutherford B. Hayes",
+      "James A. Garfield"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1814,
@@ -12127,11 +15556,16 @@ const RAW_DATA = [
     "fullName": "Samuel Colt",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Samuel_Colt_engraving_by_John_Chester_Buttre%2C_c1855.jpg/500px-Samuel_Colt_engraving_by_John_Chester_Buttre%2C_c1855.jpg",
     "relations": [
-      "Alfred Nobel",
-      "Chu Nguyên Chương",
-      "Henry Ford"
+      "John D. Rockefeller",
+      "Johns Hopkins",
+      "William T. G. Morton"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Eugène Charles Catalan",
@@ -12148,11 +15582,16 @@ const RAW_DATA = [
     "nationality": "Belgian",
     "relations": [
       "Bernhard Riemann",
-      "Ada Lovelace",
-      "Georg Cantor"
+      "Georg Cantor",
+      "Carl Friedrich Gauss"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1814,
@@ -12169,12 +15608,17 @@ const RAW_DATA = [
     ],
     "nationality": "Russian",
     "relations": [
-      "Karl Marx",
       "Pierre-Joseph Proudhon",
-      "Che Guevara"
+      "Karl Marx",
+      "Gottlob Frege"
     ],
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail_Bakunin_Nader_(3x4_cropped).jpg",
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1815,
@@ -12191,11 +15635,16 @@ const RAW_DATA = [
     "fullName": "Otto von Bismarck",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Otto_von_Bismarck_1885_%28cropped%29.jpg/500px-Otto_von_Bismarck_1885_%28cropped%29.jpg",
     "relations": [
-      "Charles de Gaulle",
-      "Jomo Kenyatta",
-      "Napoleon Bonaparte"
+      "Enomoto Takeaki",
+      "Paul von Hindenburg",
+      "Carl von Clausewitz"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1815,
@@ -12213,10 +15662,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ada_Byron_daguerreotype_by_Antoine_Claudet_1843_or_1850.jpg/500px-Ada_Byron_daguerreotype_by_Antoine_Claudet_1843_or_1850.jpg",
     "relations": [
       "Charles Babbage",
-      "Bernhard Riemann",
-      "Carl Friedrich Gauss"
+      "Carl Friedrich Gauss",
+      "Bernhard Riemann"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1815,
@@ -12240,6 +15694,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -12258,10 +15717,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Charlotte_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg/500px-Charlotte_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
     "relations": [
       "Gustave Flaubert",
-      "Nikolai Gogol",
-      "Roberto Rossellini"
+      "Emily Bronte",
+      "Nikolai Gogol"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1818,
@@ -12279,10 +15743,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Turgenev_by_Repin.jpg",
     "relations": [
       "Alexandre Dumas con",
-      "Lev Tolstoy",
-      "Prosper Mérimée"
+      "Fyodor Dostoyevsky",
+      "Alexander Pushkin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1818,
@@ -12299,11 +15768,16 @@ const RAW_DATA = [
     "fullName": "Karl Marx",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored_%26_Adjusted_%283x4_cropped_b%29.png/500px-Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored_%26_Adjusted_%283x4_cropped_b%29.png",
     "relations": [
+      "Friedrich Engels",
       "Mikhail Bakunin",
-      "Pierre-Joseph Proudhon",
-      "Eugen von Böhm-Bawerk"
+      "Pierre-Joseph Proudhon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1818,
@@ -12320,12 +15794,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Đỗ Quang",
-      "Tôn Thất Thuyết",
-      "Trương Định"
+      "Lê Khiết",
+      "Phạm Văn Nghị",
+      "Tôn Thất Thuyết"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -12343,11 +15822,16 @@ const RAW_DATA = [
     "fullName": "Emily Jane Brontë",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg/500px-Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
     "relations": [
+      "Thomas Hardy",
       "Charles Dickens",
-      "Prosper Mérimée",
-      "Gustave Flaubert"
+      "Charlotte Bronte"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1818,
@@ -12364,11 +15848,16 @@ const RAW_DATA = [
     "nationality": "Hungarian",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg",
     "relations": [
-      "Florence Nightingale",
       "Carlos Finlay",
-      "Vladimir Bekhterev"
+      "Florence Nightingale",
+      "Louis Pasteur"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1819,
@@ -12386,11 +15875,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Franz_Hanfstaengl_-_Clara_Schumann_%281857%29.jpg",
     "relations": [
       "Robert Schumann",
-      "Johannes Brahms",
-      "Franz Liszt"
+      "Franz Liszt",
+      "Johannes Brahms"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -12408,11 +15902,16 @@ const RAW_DATA = [
     "fullName": "William T. G. Morton",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/WTG_Morton.jpg/500px-WTG_Morton.jpg",
     "relations": [
+      "Samuel Colt",
       "Ignaz Semmelweis",
-      "Louis Pasteur",
       "Wilhelm Wundt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1819,
@@ -12429,12 +15928,42 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Foucault.jpg/500px-Foucault.jpg",
     "relations": [
-      "Galileo Galilei",
-      "Isaac Newton",
       "Auguste Bravais",
-      "James Clerk Maxwell"
+      "Galileo Galilei",
+      "Isaac Newton"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1819,
+    "died": 1901,
+    "title": "Victoria",
+    "fullName": "Victoria (Nữ hoàng Victoria, Queen Victoria, Alexandrina Victoria)",
+    "desc": "Nữ hoàng Vương quốc Liên hiệp Anh và Ireland (1837–1901) và Nữ hoàng Ấn Độ, người trị vì suốt 63 năm đánh dấu 'Kỷ nguyên Victoria' huy hoàng. Dưới thời đại của bà, Đế quốc Anh đạt đến đỉnh cao quyền lực công nghiệp, thương mại, khoa học và mở rộng lãnh thổ khắp toàn cầu.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Queen_Victoria_by_Bassano.jpg/500px-Queen_Victoria_by_Bassano.jpg",
+    "relations": [
+      "Winston Churchill",
+      "Otto von Bismarck",
+      "Charles Dickens"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1820,
@@ -12452,11 +15981,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Truong_Dinh.JPG",
     "relations": [
       "Đỗ Quang",
-      "Hoàng Diệu",
-      "Nguyễn Tri Phương"
+      "Nguyễn Tri Phương",
+      "Hoàng Diệu"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -12473,12 +16007,17 @@ const RAW_DATA = [
     ],
     "nationality": "British",
     "relations": [
+      "Ivan Pavlov",
       "Ignaz Semmelweis",
-      "Dương Văn Minh",
-      "Dwight D. Eisenhower"
+      "Louis Pasteur"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Florence_Nightingale_Colorized.jpg/500px-Florence_Nightingale_Colorized.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Florence_Nightingale_Colorized.jpg/500px-Florence_Nightingale_Colorized.jpg",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Hoàng Kế Viêm",
@@ -12494,12 +16033,44 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Hoàng Diệu",
-      "Lê Đình Lý",
-      "Lê Chất"
+      "Henri Rivière",
+      "Francis Garnier",
+      "Lê Đình Lý"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
+  },
+  {
+    "born": 1820,
+    "died": 1895,
+    "title": "Friedrich Engels",
+    "fullName": "Friedrich Engels",
+    "desc": "Triết gia, nhà lý luận chính trị, nhà sử học và nhà cách mạng người Đức, người bạn chiến đấu thân thiết và đồng sáng lập chủ nghĩa Marx cùng Karl Marx. Ông đồng tác giả 'Tuyên ngôn của Đảng Cộng sản' (1848), viết 'Tình cảnh giai cấp công nhân ở Anh' và hoàn thiện hai tập sau của bộ 'Tư bản' sau khi Marx qua đời.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy",
+      "Political"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Friedrich_Engels_portrait_%28cropped%29.jpg/500px-Friedrich_Engels_portrait_%28cropped%29.jpg",
+    "relations": [
+      "Karl Marx",
+      "Ludwig Feuerbach",
+      "Vladimir Lenin"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1821,
@@ -12516,12 +16087,17 @@ const RAW_DATA = [
     "fullName": "Fyodor Dostoyevsky (Fyodor Mikhailovich Dostoevsky, Достоевский)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
     "relations": [
-      "Jack London",
-      "Lev Tolstoy",
-      "Franz Kafka"
+      "Franz Kafka",
+      "Jean-Paul Sartre",
+      "Albert Camus"
     ],
     "themes": [
       "Existentialism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Existentialism)",
+      "cùng chủ đề (Existentialism)",
+      "cùng chủ đề (Existentialism)"
     ]
   },
   {
@@ -12539,11 +16115,16 @@ const RAW_DATA = [
     "fullName": "Gustave Flaubert",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Gustave_Flaubert.jpg/500px-Gustave_Flaubert.jpg",
     "relations": [
+      "Charles Dickens",
       "Charles Baudelaire",
-      "Charlotte Bronte",
-      "Charles Dickens"
+      "Charlotte Bronte"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1821,
@@ -12561,11 +16142,16 @@ const RAW_DATA = [
     "fullName": "Phạm Phú Thứ",
     "image": "",
     "relations": [
-      "Nguyễn Trường Tộ",
       "Phan Thanh Giản",
+      "Nguyễn Trường Tộ",
       "Đỗ Quang"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1821,
@@ -12582,11 +16168,16 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg",
     "relations": [
-      "Trần Dần",
-      "Harriet Tubman",
+      "Paul Gauguin",
+      "Gustave Flaubert",
       "Charles Dickens"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1821,
@@ -12603,11 +16194,16 @@ const RAW_DATA = [
     "nationality": "Russian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Konstantin_Makovsky_%E2%80%93_Portrait_of_poet_Nikolay_Nekrasov_%281856%29.jpg",
     "relations": [
-      "Charles Dickens",
-      "Thạch Lam",
-      "Dư Hoa"
+      "Fyodor Dostoyevsky",
+      "Nikolai Gogol",
+      "Vũ Tông Phan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1822,
@@ -12624,11 +16220,16 @@ const RAW_DATA = [
     "fullName": "Louis Pasteur (pasteurization, vaccines)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg/500px-Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg",
     "relations": [
-      "Đặng Văn Ngữ",
-      "Đồ U U",
-      "Ignaz Semmelweis"
+      "Georges Méliès",
+      "Alexandre Dumas con",
+      "Victor Hugo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1822,
@@ -12646,11 +16247,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Ulysses_S._Grant_1870-1880_%28cropped%29.jpg/500px-Ulysses_S._Grant_1870-1880_%28cropped%29.jpg",
     "relations": [
       "James K. Polk",
-      "Dwight D. Eisenhower",
-      "Lyndon B. Johnson"
+      "James A. Garfield",
+      "Abraham Lincoln"
     ],
     "themes": [
       "US Presidents"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -12668,11 +16274,16 @@ const RAW_DATA = [
     "nationality": "Austrian",
     "relations": [
       "Robert Trivers",
-      "Ignaz Semmelweis",
-      "Wilhelm Wundt"
+      "Wilhelm Wundt",
+      "Ivan Pavlov"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Gregor_Mendel_2.jpg/500px-Gregor_Mendel_2.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Gregor_Mendel_2.jpg/500px-Gregor_Mendel_2.jpg",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1822,
@@ -12693,8 +16304,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg/500px-President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
     "relations": [
       "James A. Garfield",
-      "Harry S. Truman",
-      "Dwight D. Eisenhower"
+      "Dwight D. Eisenhower",
+      "Abraham Lincoln"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -12718,6 +16334,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -12735,11 +16356,16 @@ const RAW_DATA = [
     "fullName": "Alexandre Dumas con",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Alexandre_Dumas_fils_elderly.jpg",
     "relations": [
-      "Jules Verne",
-      "Ivan Turgenev",
-      "Charles Dickens"
+      "Alexander Pushkin",
+      "Alexandre Dumas cha",
+      "Ivan Turgenev"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1826,
@@ -12756,11 +16382,16 @@ const RAW_DATA = [
     "nationality": "German",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Georg_Friedrich_Bernhard_Riemann.jpeg/500px-Georg_Friedrich_Bernhard_Riemann.jpeg",
     "relations": [
-      "Robert Lucas, Jr.",
       "Albert Einstein",
-      "Jean Piaget"
+      "Hendrik Lorentz",
+      "Max Planck"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1827,
@@ -12776,14 +16407,19 @@ const RAW_DATA = [
     ],
     "nationality": "French",
     "relations": [
-      "Francis Garnier",
       "Hoàng Kế Viêm",
-      "Hoàng Diệu"
+      "Francis Garnier",
+      "Rigault de Genouilly"
     ],
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
+    ]
   },
   {
     "born": 1828,
@@ -12802,9 +16438,14 @@ const RAW_DATA = [
     "relations": [
       "Jon Fosse",
       "Sławomir Mrożek",
-      "Ichikawa Takuji"
+      "August Strindberg"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1828,
@@ -12822,10 +16463,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Leo_Tolstoy_1908_Portrait_%283x4_cropped%29.jpg",
     "relations": [
       "Fyodor Dostoyevsky",
-      "Ivan Turgenev",
-      "Jon Fosse"
+      "Victor Hugo",
+      "Alexander Pushkin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1828,
@@ -12843,10 +16489,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Henry_Dunant-young.jpg/500px-Henry_Dunant-young.jpg",
     "relations": [
       "Carl Jung",
-      "Đỗ Đức Dục",
-      "Harriet Tubman"
+      "Hermann Gmeiner",
+      "Oskar Schindler"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "bối cảnh lân cận",
+      "cùng lĩnh vực",
+      "cùng lĩnh vực"
+    ]
   },
   {
     "born": 1828,
@@ -12864,10 +16515,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Jules_Verne_by_%C3%89tienne_Carjat.jpg/500px-Jules_Verne_by_%C3%89tienne_Carjat.jpg",
     "relations": [
       "Alexandre Dumas con",
-      "Ivan Turgenev",
-      "Hector Malot"
+      "Honoré de Balzac",
+      "Alexandre Dumas cha"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1829,
@@ -12887,10 +16543,15 @@ const RAW_DATA = [
     "relations": [
       "Trương Định",
       "Nguyễn Tri Phương",
-      "Tôn Thất Thuyết"
+      "Ngô Tùng Châu"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng triều đại (nhà Nguyễn)"
     ]
   },
   {
@@ -12908,11 +16569,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Vua_T%E1%BB%B1_%C4%90%E1%BB%A9c.jpg",
     "relations": [
-      "Nguyễn Trường Tộ",
       "Đỗ Quang",
-      "Minh Mạng"
+      "Nguyễn Trường Tộ",
+      "Trương Định"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1830,
@@ -12930,10 +16596,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%C5%8Ckubo_Toshimichi_1872_%28cropped%29.jpg",
     "relations": [
       "Sakamoto Ryōma",
-      "Duy Tân",
+      "Enomoto Takeaki",
       "Tokugawa Yoshinobu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1830,
@@ -12951,10 +16622,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Hector_Malot.jpg",
     "relations": [
       "Alexandre Dumas con",
-      "Jules Verne",
-      "Gustave Flaubert"
+      "Guy de Maupassant",
+      "Arthur Conan Doyle"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1830,
@@ -12972,11 +16648,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
+      "Tự Đức",
       "Phạm Phú Thứ",
-      "Phan Thanh Giản",
-      "Tự Đức"
+      "Phan Thanh Giản"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1831,
@@ -12993,11 +16674,16 @@ const RAW_DATA = [
     "fullName": "James Clerk Maxwell",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/James-Clerk-Maxwell-1831-1879.jpg/500px-James-Clerk-Maxwell-1831-1879.jpg",
     "relations": [
+      "Léon Foucault",
       "Alexander Graham Bell",
-      "Bernhard Riemann",
       "Oliver Heaviside"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1831,
@@ -13018,8 +16704,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/James_Abram_Garfield%2C_photo_portrait_seated.jpg/500px-James_Abram_Garfield%2C_photo_portrait_seated.jpg",
     "relations": [
       "Rutherford B. Hayes",
-      "George Washington",
-      "Harry S. Truman"
+      "James Madison",
+      "Lyndon B. Johnson"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -13037,11 +16728,16 @@ const RAW_DATA = [
     "fullName": "Maximilian I của Mexico",
     "image": "",
     "relations": [
-      "Nguyễn Trường Tộ",
-      "Tự Đức",
-      "Harriet Tubman"
+      "Franz Ferdinand",
+      "Napoleon III",
+      "Wilhelm II"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1832,
@@ -13059,10 +16755,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%89douard_Manet%2C_en_buste%2C_de_face_-_Nadar.jpg/500px-%C3%89douard_Manet%2C_en_buste%2C_de_face_-_Nadar.jpg",
     "relations": [
       "Paul Cézanne",
-      "Hồ Chí Minh",
-      "Pierre-Auguste Renoir"
+      "Henri de Toulouse-Lautrec",
+      "Charles Baudelaire"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Nguyễn Quang Bích",
@@ -13080,10 +16781,15 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Tạ Hiện",
-      "Nguyễn Khuyến",
-      "Paul Verlaine"
+      "Cao Thắng",
+      "Đinh Công Tráng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1832,
@@ -13106,6 +16812,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -13124,10 +16835,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Finlay_Carlos_1833-1915.jpg",
     "relations": [
       "Ignaz Semmelweis",
-      "Florence Nightingale",
-      "Vladimir Bekhterev"
+      "Vladimir Bekhterev",
+      "Florence Nightingale"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1833,
@@ -13144,12 +16860,17 @@ const RAW_DATA = [
     "fullName": "Alfred Nobel",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Alfred_Nobel3.jpg/500px-Alfred_Nobel3.jpg",
     "relations": [
-      "Jon Fosse",
+      "Shinichiro Tomonaga",
       "Pavel Alekseyevich Cherenkov",
-      "Shinichiro Tomonaga"
+      "Ernest Rutherford"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -13169,9 +16890,14 @@ const RAW_DATA = [
     "relations": [
       "Nguyễn Tri Phương",
       "Trương Định",
-      "Châu Văn Tiếp"
+      "Tôn Thất Đạm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1833,
@@ -13191,9 +16917,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/JohannesBrahms_%28cropped%29.jpg",
     "relations": [
-      "Clara Schumann",
+      "Franz Liszt",
       "Camille Saint-Saëns",
-      "Franz Liszt"
+      "Ludwig van Beethoven"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -13212,9 +16943,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Borodin.jpg/500px-Borodin.jpg",
     "relations": [
-      "Pyotr Ilyich Tchaikovsky",
-      "Johannes Brahms",
-      "Camille Saint-Saëns"
+      "Edward Elgar",
+      "Gioacchino Rossini",
+      "Anton Arensky"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -13232,11 +16968,16 @@ const RAW_DATA = [
     "fullName": "Dmitri Mendeleev",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Dmitri_Mendeleev.jpg",
     "relations": [
-      "Alexander Graham Bell",
-      "Serena Williams",
-      "Georg Cantor"
+      "Giuseppe Peano",
+      "Marie Curie",
+      "Auguste Bravais"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Phạm Hy Lượng",
@@ -13254,10 +16995,15 @@ const RAW_DATA = [
     "relations": [
       "Tự Đức",
       "Nguyễn Trường Tộ",
-      "Huỳnh Mẫn Đạt"
+      "Đỗ Quang"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Pham_Hy_Luong_-_chan_dung.gif"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Pham_Hy_Luong_-_chan_dung.gif",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1835,
@@ -13275,10 +17021,15 @@ const RAW_DATA = [
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chan_dung_tam_nguyen_yen_do_nguyen_khuyen.jpg",
     "relations": [
       "Vũ Phạm Hàm",
-      "Đỗ Quang",
-      "Trần Dần"
+      "Nikolai Gogol",
+      "Huỳnh Mẫn Đạt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1835,
@@ -13297,11 +17048,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Ph%E1%BB%A5_ch%C3%ADnh_%C4%91%E1%BA%A1i_th%E1%BA%A7n_T%C3%B4n_Th%E1%BA%A5t_Thuy%E1%BA%BFt.jpg",
     "relations": [
       "Tôn Thất Đạm",
-      "Trương Định",
-      "Nguyễn Tri Phương"
+      "Hàm Nghi",
+      "Trần Xuân Soạn"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)"
     ]
   },
   {
@@ -13319,11 +17075,16 @@ const RAW_DATA = [
     "fullName": "Hijikata Toshizō",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Photo-Hijikata-Toshizo-c1869.png",
     "relations": [
-      "Hoàng Diệu",
-      "Enomoto Takeaki",
-      "Francis Garnier"
+      "Sakamoto Ryōma",
+      "Thiên hoàng Minh Trị",
+      "Nezumi Kozō"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1835,
@@ -13343,9 +17104,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Saint-Sa%C3%ABns-circa-1880.jpg",
     "relations": [
+      "Felix Mendelssohn",
       "Johannes Brahms",
-      "Edvard Grieg",
-      "Georges Bizet"
+      "Edvard Grieg"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -13363,11 +17129,43 @@ const RAW_DATA = [
     "fullName": "Samuel Langhorne Clemens",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Mark_Twain_by_AF_Bradley.jpg/500px-Mark_Twain_by_AF_Bradley.jpg",
     "relations": [
-      "Charles Baudelaire",
+      "Charlotte Bronte",
       "Nguyễn Khuyến",
-      "Gustave Flaubert"
+      "Harriet Tubman"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
+  },
+  {
+    "born": 1835,
+    "died": 1901,
+    "title": "Fukuzawa Yukichi",
+    "fullName": "Fukuzawa Yukichi (福澤 諭吉)",
+    "desc": "Nhà tư tưởng, nhà giáo dục và nhà cải cách khai sáng vĩ đại nhất của Nhật Bản thời Minh Trị. Ông sáng lập Đại học Keio, tờ báo Jiji Shinpo và viết tác phẩm kinh điển 'Khuyến học', góp phần đưa Nhật Bản thoát khỏi phong kiến để hiện đại hóa theo phương Tây.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy",
+      "Literature"
+    ],
+    "nationality": "Japanese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Fukuzawa_Yukichi_1891_%28cropped%29.jpg",
+    "relations": [
+      "Thiên hoàng Minh Trị",
+      "Tokugawa Yoshinobu",
+      "Gottlob Frege"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1836,
@@ -13384,12 +17182,17 @@ const RAW_DATA = [
     "fullName": "Hoàng Hoa Thám",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/%C4%90%E1%BB%81_Th%C3%A1m.jpg/500px-%C4%90%E1%BB%81_Th%C3%A1m.jpg",
     "relations": [
+      "Nguyễn Thái Học",
       "Nguyễn Trung Trực",
-      "Đinh Công Tráng",
-      "Phan Đình Phùng"
+      "Trương Định"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -13407,11 +17210,16 @@ const RAW_DATA = [
     "fullName": "Enomoto Takeaki",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Enomoto_Takeaki.jpg",
     "relations": [
-      "Charles Maurice de Talleyrand",
-      "Henri Rivière",
-      "Phan Đình Phùng"
+      "Tokugawa Yoshinobu",
+      "Ōkubo Toshimichi",
+      "Otto von Bismarck"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1836,
@@ -13428,11 +17236,16 @@ const RAW_DATA = [
     "fullName": "Sakamoto Ryōma (Saitani Umetarou, 坂本 龍馬)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sakamoto_Ryoma.jpg",
     "relations": [
-      "Ōkubo Toshimichi",
       "Tokugawa Yoshinobu",
-      "Hồ Chí Minh"
+      "Ōkubo Toshimichi",
+      "Enomoto Takeaki"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1837,
@@ -13449,11 +17262,16 @@ const RAW_DATA = [
     "fullName": "Tokugawa Yoshinobu",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/1867_Osaka_Yoshinobu_Tokugawa.jpg",
     "relations": [
+      "Duy Tân",
       "Sakamoto Ryōma",
-      "Thiên hoàng Minh Trị",
-      "Duy Tân"
+      "Enomoto Takeaki"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1837,
@@ -13476,7 +17294,12 @@ const RAW_DATA = [
     "relations": [
       "Đinh Công Tráng",
       "Phan Đình Phùng",
-      "Tôn Thất Thuyết"
+      "Cao Thắng"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -13494,12 +17317,17 @@ const RAW_DATA = [
     "fullName": "Nguyễn Trung Trực (hỏa công Nhật Tảo, bắn cháy tàu L'Espérance)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Nguyen_Trung_Truc_portrait.jpg/500px-Nguyen_Trung_Truc_portrait.jpg",
     "relations": [
+      "Huỳnh Mẫn Đạt",
       "Hoàng Hoa Thám",
-      "Đinh Công Tráng",
-      "Võ Nguyên Giáp"
+      "Charles de Gaulle"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -13519,8 +17347,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Georges_bizet.jpg/500px-Georges_bizet.jpg",
     "relations": [
       "Prosper Mérimée",
-      "Camille Saint-Saëns",
-      "Gioacchino Rossini"
+      "Gioacchino Rossini",
+      "Richard Strauss"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -13538,11 +17371,16 @@ const RAW_DATA = [
     "nationality": "German",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Franz_Brentano_in_Vienna%2C_1890_%28cropped%29.png",
     "relations": [
-      "Alexius Meinong",
       "Edmund Husserl",
-      "Carl Jung"
+      "Alexius Meinong",
+      "Kazimierz Twardowski"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1839,
@@ -13560,10 +17398,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Paul-Cezanne.jpg",
     "relations": [
       "Édouard Manet",
-      "Pierre-Auguste Renoir",
-      "Claude Monet"
+      "Maurice Ravel",
+      "Claude Debussy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1839,
@@ -13581,10 +17424,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Portrait_of_J._D._Rockefeller.jpg/500px-Portrait_of_J._D._Rockefeller.jpg",
     "relations": [
       "Johns Hopkins",
-      "Charles Dickens",
-      "PewDiePie"
+      "Bertha Benz",
+      "Samuel Colt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Francis Garnier",
@@ -13600,14 +17448,19 @@ const RAW_DATA = [
     ],
     "nationality": "French",
     "relations": [
-      "Henri Rivière",
       "Hoàng Kế Viêm",
-      "Phan Đình Phùng"
+      "Henri Rivière",
+      "Rigault de Genouilly"
     ],
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Lieutenant_Francis_Garnier_in_the_early_1870s.jpg/500px-Lieutenant_Francis_Garnier_in_the_early_1870s.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Lieutenant_Francis_Garnier_in_the_early_1870s.jpg/500px-Lieutenant_Francis_Garnier_in_the_early_1870s.jpg",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
+    ]
   },
   {
     "born": 1840,
@@ -13624,11 +17477,16 @@ const RAW_DATA = [
     "fullName": "Claude Monet",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Claude_Monet_1899_Nadar_crop.jpg",
     "relations": [
-      "Paul Gauguin",
+      "Pierre-Auguste Renoir",
       "Gustav Klimt",
-      "Trần Dần"
+      "Vincent van Gogh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1840,
@@ -13645,12 +17503,17 @@ const RAW_DATA = [
     "fullName": "Pyotr Ilyich Tchaikovsky",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tchaikovsky_by_Reutlinger_%28cropped%29.jpg",
     "relations": [
-      "Selim Palmgren",
-      "Antonín Dvořák",
-      "Anton Arensky"
+      "Maurice Ravel",
+      "Nikolai Rimsky-Korsakov",
+      "Joseph Haydn"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -13668,11 +17531,16 @@ const RAW_DATA = [
     "fullName": "Thánh Damien đảo Molokai",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Father_Damien%2C_photograph_by_William_Brigham.jpg",
     "relations": [
-      "Mother Teresa",
-      "Harriet Tubman",
-      "Helen Keller"
+      "Ekai Kawaguchi",
+      "Grigori Yefimovich Rasputin",
+      "Eugène Ysaÿe"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1840,
@@ -13689,11 +17557,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "",
     "relations": [
-      "Nguyễn Khuyến",
-      "Guy de Maupassant",
+      "Emily Bronte",
+      "Charles Dickens",
       "Lev Tolstoy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1841,
@@ -13710,12 +17583,17 @@ const RAW_DATA = [
     "fullName": "Antonín Dvořák",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Dvorak.jpg",
     "relations": [
+      "Jean Sibelius",
       "Pyotr Ilyich Tchaikovsky",
-      "Johannes Brahms",
-      "Jean Sibelius"
+      "Ludwig van Beethoven"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -13733,11 +17611,16 @@ const RAW_DATA = [
     "fullName": "Pierre-Auguste Renoir",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Pierre_Auguste_Renoir%2C_uncropped_image.jpg/500px-Pierre_Auguste_Renoir%2C_uncropped_image.jpg",
     "relations": [
-      "Paul Gauguin",
       "Claude Monet",
+      "Paul Gauguin",
       "Vincent van Gogh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1841,
@@ -13758,8 +17641,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Georges_Clemenceau_par_Nadar.jpg",
     "relations": [
       "Raymond Poincaré",
-      "Paul von Hindenburg",
-      "Woodrow Wilson"
+      "Woodrow Wilson",
+      "Mustafa Kemal Atatürk"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -13777,11 +17665,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Tôn Thất Thuyết",
       "Trần Xuân Soạn",
-      "Tôn Thất Đạm"
+      "Tôn Thất Đạm",
+      "Thành Thái"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "title": "Đinh Công Tráng",
@@ -13797,14 +17690,19 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Phan Đình Phùng",
       "Tống Duy Tân",
-      "Hoàng Hoa Thám"
+      "Phan Đình Phùng",
+      "Cao Thắng"
     ],
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/%C4%90inh_C%C3%B4ng_Tr%C3%A1ng.jpg/500px-%C4%90inh_C%C3%B4ng_Tr%C3%A1ng.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/%C4%90inh_C%C3%B4ng_Tr%C3%A1ng.jpg/500px-%C4%90inh_C%C3%B4ng_Tr%C3%A1ng.jpg",
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
+    ]
   },
   {
     "born": 1843,
@@ -13824,9 +17722,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Edvard_Grieg_portrait_%28cropped%29.jpg",
     "relations": [
+      "Felix Mendelssohn",
       "Camille Saint-Saëns",
-      "Johannes Brahms",
-      "Sir Edward Elgar"
+      "Selim Palmgren"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -13845,11 +17748,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Walentin_Alexandrowitsch_Serow_004_%28cropped_3x4%29.jpg",
     "relations": [
       "Pyotr Ilyich Tchaikovsky",
-      "Eugène Ysaÿe",
-      "Anton Arensky"
+      "Giuseppe Verdi",
+      "Maurice Ravel"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -13867,12 +17775,17 @@ const RAW_DATA = [
     "fullName": "Friedrich Nietzsche (Friedrich Wilhelm Nietzsche, Thus Spoke Zarathustra)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Nietzsche187a.jpg/500px-Nietzsche187a.jpg",
     "relations": [
-      "Martin Heidegger",
-      "Jean-Paul Sartre",
-      "Lou Andreas-Salomé"
+      "Lou Andreas-Salomé",
+      "Zarathustra",
+      "Martin Heidegger"
     ],
     "themes": [
       "Existentialism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Existentialism)"
     ]
   },
   {
@@ -13890,11 +17803,16 @@ const RAW_DATA = [
     "fullName": "Menelik II",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Emperor_Menelik_II.png",
     "relations": [
+      "Rama V",
       "Thiên hoàng Minh Trị",
-      "Lê Khiết",
-      "Hồ Chí Minh"
+      "Phạm Phú Thứ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1844,
@@ -13912,11 +17830,16 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Netsurf17_-_Paul_Verlaine.png",
     "relations": [
+      "Charles Baudelaire",
       "Nguyễn Quang Bích",
-      "Guy de Maupassant",
-      "Nguyễn Khuyến"
+      "Marcel Proust"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1844,
@@ -13935,10 +17858,41 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Nguyễn Duy Hiệu",
-      "Nguyễn Trường Tộ",
-      "Lê Khiết"
+      "Tống Duy Tân",
+      "Thành Thái"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
+  },
+  {
+    "born": 1844,
+    "died": 1926,
+    "title": "Mary Cassatt",
+    "fullName": "Mary Stevenson Cassatt",
+    "desc": "Nữ họa sĩ và nghệ sĩ in ấn người Mỹ sống và sáng tác phần lớn cuộc đời tại Pháp, gắn bó mật thiết với trường phái Ấn tượng (Impressionism). Bà nổi tiếng với những bức tranh tinh tế khắc họa đời sống thường nhật và tình mẫu tử ấm áp giữa mẹ và con.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Mary_Cassatt_photograph_1913.jpg/500px-Mary_Cassatt_photograph_1913.jpg",
+    "relations": [
+      "Pierre-Auguste Renoir",
+      "Niko Pirosmani",
+      "Claude Monet"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1845,
@@ -13955,11 +17909,16 @@ const RAW_DATA = [
     "fullName": "Georg Cantor",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Georg_Cantor_%28Portr%C3%A4t%29.jpg/500px-Georg_Cantor_%28Portr%C3%A4t%29.jpg",
     "relations": [
-      "Roger Penrose",
       "Giuseppe Peano",
-      "Johannes Kepler"
+      "Max Born",
+      "Bernhard Riemann"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Wilhelm Röntgen",
@@ -13978,9 +17937,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg/500px-Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg",
     "relations": [
-      "Erwin Schrödinger",
-      "Max Planck",
-      "Hendrik Lorentz"
+      "Max Born",
+      "Marie Curie",
+      "Max Planck"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -14004,6 +17968,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -14021,12 +17990,17 @@ const RAW_DATA = [
     "fullName": "Paul von Hindenburg",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Bundesarchiv_Bild_183-C06886%2C_Paul_v._Hindenburg_%28cropped%29%282%29.jpg/500px-Bundesarchiv_Bild_183-C06886%2C_Paul_v._Hindenburg_%28cropped%29%282%29.jpg",
     "relations": [
-      "Raymond Poincaré",
-      "Gustav V",
-      "Ion Antonescu"
+      "Adolf Hitler",
+      "Ion Antonescu",
+      "Raymond Poincaré"
     ],
     "themes": [
       "World War I"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -14045,10 +18019,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Alexander_Graham_Bell_1895_NPG_77_363.jpg/500px-Alexander_Graham_Bell_1895_NPG_77_363.jpg",
     "relations": [
       "Antonio Meucci",
-      "Nikola Tesla",
-      "Jean Piaget"
+      "James Clerk Maxwell",
+      "Alfred Nobel"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1847,
@@ -14068,9 +18047,40 @@ const RAW_DATA = [
     "relations": [
       "Phạm Như Xương",
       "Tống Duy Tân",
-      "Phan Đình Phùng"
+      "Trần Xuân Soạn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1847,
+    "died": 1883,
+    "title": "Hiệp Hòa",
+    "fullName": "Hiệp Hòa (Nguyễn Phúc Hồng Dật / Văn Lãng quận công)",
+    "desc": "Hoàng đế thứ sáu của triều đại nhà Nguyễn, lên ngôi tháng 7 năm 1883 sau khi vua Dục Đức bị phế truất. Trước sức ép quân sự của thực dân Pháp, triều đình buộc phải ký Hiệp ước Harmand, và ông bị hai phụ chính đại thần Tôn Thất Thuyết và Nguyễn Văn Tường bức tử chỉ sau 4 tháng trị vì.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/7/78/Hiep_Hoa.jpg/500px-Hiep_Hoa.jpg",
+    "relations": [
+      "Dục Đức",
+      "Tôn Thất Thuyết",
+      "Tự Đức"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1848,
@@ -14087,11 +18097,16 @@ const RAW_DATA = [
     "fullName": "Paul Gauguin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Paul_Gauguin_1891.png",
     "relations": [
-      "Vincent van Gogh",
-      "Claude Monet",
-      "Gustav Klimt"
+      "Flora Tristan",
+      "Henri Matisse",
+      "Vincent van Gogh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1848,
@@ -14110,9 +18125,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Young_frege.jpg",
     "relations": [
-      "Pierre Bourdieu",
+      "Alfred Tarski",
       "Bertrand Russell",
-      "Frantz Fanon"
+      "Stanisław Leśniewski"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -14130,11 +18150,16 @@ const RAW_DATA = [
     "fullName": "August Strindberg",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/AugustStrindberg.jpg",
     "relations": [
-      "Maurice Maeterlinck",
-      "Dương Nghiễm Mậu",
-      "Agnès Varda"
+      "Knut Hamsun",
+      "Henrik Ibsen",
+      "Maurice Maeterlinck"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1849,
@@ -14152,11 +18177,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ivan_Pavlov_NLM3.jpg",
     "relations": [
       "Vladimir Bekhterev",
-      "Erwin Schrödinger",
+      "Đồ U U",
       "Robert Lucas, Jr."
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -14174,11 +18204,43 @@ const RAW_DATA = [
     "fullName": "Trần Xuân Soạn",
     "image": "",
     "relations": [
-      "Tôn Thất Đạm",
       "Tôn Thất Thuyết",
+      "Tôn Thất Đạm",
       "Tạ Hiện"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
+  },
+  {
+    "born": 1849,
+    "died": 1944,
+    "title": "Bertha Benz",
+    "fullName": "Bertha Benz (Cäcilie Bertha Ringer)",
+    "desc": "Nhà tiên phong trong ngành ô tô người Đức, vợ và đối tác kinh doanh của Karl Benz. Năm 1888, bà thực hiện chuyến lái xe đường dài đầu tiên trong lịch sử (106 km từ Mannheim đến Pforzheim) trên chiếc Benz Patent-Motorwagen, chứng minh tính khả thi của ô tô và phát minh ra má phanh.",
+    "color": "#ff9f1c",
+    "position": "bottom",
+    "primary_tag": "Business",
+    "tags": [
+      "Business",
+      "Science"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Berthabenzportrait.jpg/500px-Berthabenzportrait.jpg",
+    "relations": [
+      "Henry Ford",
+      "Wilhelm Röntgen",
+      "John D. Rockefeller"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1850,
@@ -14195,11 +18257,16 @@ const RAW_DATA = [
     "fullName": "Guy de Maupassant",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Maupassant_par_Nadar.jpg/500px-Maupassant_par_Nadar.jpg",
     "relations": [
-      "Milan Kundera",
-      "Italo Calvino",
-      "Arthur Conan Doyle"
+      "Alexandre Dumas con",
+      "Fyodor Dostoyevsky",
+      "Pierre-Auguste Renoir"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1850,
@@ -14217,10 +18284,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Oheaviside.jpg/500px-Oheaviside.jpg",
     "relations": [
       "Alexander Graham Bell",
-      "Joseph John Thomson",
-      "Hendrik Lorentz"
+      "James Clerk Maxwell",
+      "Nikola Tesla"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1850,
@@ -14238,11 +18310,16 @@ const RAW_DATA = [
     "nationality": "Czech",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Tom%C3%A1%C5%A1_Garrigue_Masaryk_1925.PNG/500px-Tom%C3%A1%C5%A1_Garrigue_Masaryk_1925.PNG",
     "relations": [
-      "Charles de Gaulle",
-      "Nguyễn Cao Kỳ",
-      "Raymond Poincaré"
+      "Raymond Poincaré",
+      "Huỳnh Thúc Kháng",
+      "Vladimir Lenin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1851,
@@ -14265,7 +18342,12 @@ const RAW_DATA = [
       "Adam Smith",
       "John Maynard Keynes"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1852,
@@ -14282,11 +18364,42 @@ const RAW_DATA = [
     "fullName": "Thiên hoàng Minh Trị",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Meiji_Emperor_%28cropped%29%28b%29.jpg",
     "relations": [
-      "Hirohito",
-      "Mieko Kawakami",
-      "Ngô Tam Quế"
+      "Ōkubo Toshimichi",
+      "Tokugawa Yoshinobu",
+      "Rutherford B. Hayes"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1852,
+    "died": 1883,
+    "title": "Dục Đức",
+    "fullName": "Dục Đức (Nguyễn Phúc Ưng Ái / Nguyễn Phúc Ưng Chân / Cung Tông)",
+    "desc": "Hoàng đế thứ năm của triều đại nhà Nguyễn và là thân phụ của vua Thành Thái. Được vua Tự Đức truyền ngôi nhưng ông bị hai phụ chính đại thần Tôn Thất Thuyết và Nguyễn Văn Tường phế truất chỉ sau ba ngày trị vì rồi giam cầm đến chết.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/An_lang.jpg/500px-An_lang.jpg",
+    "relations": [
+      "Hiệp Hòa",
+      "Thành Thái",
+      "Tự Đức"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1853,
@@ -14305,9 +18418,14 @@ const RAW_DATA = [
     "relations": [
       "Paul Gauguin",
       "Gustav Klimt",
-      "Maurice Maeterlinck"
+      "Niko Pirosmani"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1853,
@@ -14324,13 +18442,18 @@ const RAW_DATA = [
     "fullName": "Hendrik Lorentz",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Nobelprijswinnaars._H.A._Lorentz_%28cropped%29.jpg/500px-Nobelprijswinnaars._H.A._Lorentz_%28cropped%29.jpg",
     "relations": [
-      "Erwin Schrödinger",
-      "Shinichiro Tomonaga",
-      "Max Planck"
+      "Marie Curie",
+      "Werner Heisenberg",
+      "Paul Dirac"
     ],
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -14349,10 +18472,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Chulalongkorn_LoC.jpg/500px-Chulalongkorn_LoC.jpg",
     "relations": [
       "Nguyễn Trường Tộ",
-      "Theodore Roosevelt",
-      "Gustav V"
+      "Gustav V",
+      "Menelik II"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1853,
@@ -14370,10 +18498,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Alexius_Meinong_1900.jpg",
     "relations": [
       "Franz Brentano",
-      "Henri Bergson",
+      "Stanisław Leśniewski",
       "Edmund Husserl"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1854,
@@ -14391,10 +18524,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Oscar_Wilde_portrait_by_Napoleon_Sarony_-_albumen.jpg/500px-Oscar_Wilde_portrait_by_Napoleon_Sarony_-_albumen.jpg",
     "relations": [
       "Bernard Shaw",
-      "H. G. Wells",
-      "Knut Hamsun"
+      "Jules Verne",
+      "Rabindranath Tagore"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1854,
@@ -14412,10 +18550,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/PSM_V82_D416_Henri_Poincare.png/500px-PSM_V82_D416_Henri_Poincare.png",
     "relations": [
       "Raymond Poincaré",
-      "Giuseppe Peano",
-      "Dorothy Maud Wrinch"
+      "Dorothy Maud Wrinch",
+      "Émile Durkheim"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Lương Văn Can",
@@ -14432,12 +18575,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Nguyễn Thượng Hiền",
       "Nguyễn Hữu Cầu",
+      "Nguyễn Thượng Hiền",
       "Doãn Kế Thiện"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%E1%BA%A2nh_L%C6%B0%C6%A1ng_V%C4%83n_Can.jpg/500px-%E1%BA%A2nh_L%C6%B0%C6%A1ng_V%C4%83n_Can.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%E1%BA%A2nh_L%C6%B0%C6%A1ng_V%C4%83n_Can.jpg/500px-%E1%BA%A2nh_L%C6%B0%C6%A1ng_V%C4%83n_Can.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1856,
@@ -14454,12 +18602,17 @@ const RAW_DATA = [
     "fullName": "Bernard Shaw",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/George_Bernard_Shaw_-_Dec_1922_Shadowland.jpg",
     "relations": [
-      "Knut Hamsun",
-      "Kawabata Yasunari",
-      "Cao Hành Kiện"
+      "Cao Hành Kiện",
+      "Jon Fosse",
+      "Maurice Maeterlinck"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -14483,6 +18636,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -14500,11 +18658,16 @@ const RAW_DATA = [
     "fullName": "Nikola Tesla",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Tesla_circa_1890.jpeg/500px-Tesla_circa_1890.jpeg",
     "relations": [
-      "Alexander Graham Bell",
-      "Wilbur Wright",
+      "Erwin Schrödinger",
+      "Albert Einstein",
       "Orville Wright"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1856,
@@ -14527,8 +18690,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/President_Woodrow_Wilson_Harris_%26_Ewing_%283x4_cropped_b%29.jpg",
     "relations": [
       "Raymond Poincaré",
-      "Barack Obama",
-      "Jimmy Carter"
+      "Franklin D. Roosevelt",
+      "Barack Obama"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -14546,12 +18714,17 @@ const RAW_DATA = [
     "fullName": "Joseph John Thomson",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/J.J_Thomson.jpg/500px-J.J_Thomson.jpg",
     "relations": [
-      "Wilhelm Röntgen",
       "Albert Einstein",
-      "Shinichiro Tomonaga"
+      "Shinichiro Tomonaga",
+      "Wilhelm Röntgen"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -14570,10 +18743,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Lekhiet.png/500px-Lekhiet.png",
     "relations": [
       "Đỗ Thúc Tịnh",
-      "Thành Thái",
-      "Nguyễn Trường Tộ"
+      "Tự Đức",
+      "Đỗ Quang"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1857,
@@ -14591,15 +18769,20 @@ const RAW_DATA = [
     "relations": [
       "Phạm Hồng Thái",
       "Charles de Gaulle",
-      "Lê Hồng Phong"
+      "Philippe Leclerc"
     ],
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
+    ]
   },
   {
-    "title": "Sir Edward Elgar",
+    "title": "Edward Elgar",
     "born": 1857,
     "died": 1934,
     "desc": "Nhà soạn nhạc lừng danh người Anh thời kỳ cuối lãng mạn. Ông là tác giả của các tác phẩm cổ điển đỉnh cao mang đậm bản sắc Anh Quốc như 'Enigma Variations', 'Pomp and Circumstance Marches' (gồm bản nhạc không chính thức của Anh Quốc 'Land of Hope and Glory') và bản Concerto viết cho đàn Cello.",
@@ -14614,10 +18797,16 @@ const RAW_DATA = [
     ],
     "position": "bottom",
     "relations": [
-      "Anton Arensky",
-      "Richard Strauss",
+      "Selim Palmgren",
+      "Alexander Borodin",
       "Edvard Grieg"
-    ]
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
+    ],
+    "fullName": "Sir Edward Elgar"
   },
   {
     "born": 1857,
@@ -14635,10 +18824,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tsiolkovsky_1913.jpg",
     "relations": [
       "Jean Piaget",
-      "Joseph John Thomson",
+      "Erwin Schrödinger",
       "Wilbur Wright"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1857,
@@ -14662,6 +18856,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -14684,7 +18883,12 @@ const RAW_DATA = [
       "Sigmund Freud",
       "Wilhelm Wundt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1858,
@@ -14701,12 +18905,17 @@ const RAW_DATA = [
     "fullName": "Theodore Roosevelt",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Theodore_Roosevelt_by_the_Pach_Bros_%284x5_cropped%29.jpg/500px-Theodore_Roosevelt_by_the_Pach_Bros_%284x5_cropped%29.jpg",
     "relations": [
-      "Woodrow Wilson",
+      "Abraham Lincoln",
       "Franklin D. Roosevelt",
-      "Harry S. Truman"
+      "George Washington"
     ],
     "themes": [
       "US Presidents"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -14725,12 +18934,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg/500px-Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg",
     "relations": [
       "Albert Einstein",
-      "Erwin Schrödinger",
-      "Max Born"
+      "Max Born",
+      "Roger Penrose"
     ],
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -14750,9 +18964,14 @@ const RAW_DATA = [
     "image": "",
     "themes": [],
     "relations": [
-      "Phan Đình Phùng",
-      "Tôn Thất Đạm",
-      "Trần Xuân Soạn"
+      "Tống Duy Tân",
+      "Trần Xuân Soạn",
+      "Phan Đình Phùng"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -14773,9 +18992,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/GiacomoPuccini.jpg",
     "relations": [
-      "Gustav Mahler",
-      "Claude Debussy",
-      "Richard Strauss"
+      "Richard Wagner",
+      "Nikolai Rimsky-Korsakov",
+      "Giuseppe Verdi"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -14795,8 +19019,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Eug%C3%A8ne_Ysa%C3%BFe.jpg/500px-Eug%C3%A8ne_Ysa%C3%BFe.jpg",
     "relations": [
       "Anton Arensky",
-      "Gustav Mahler",
-      "Richard Strauss"
+      "Richard Strauss",
+      "Johannes Brahms"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -14815,11 +19044,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Phan Bội Châu",
-      "Phan Châu Trinh",
-      "Hàm Nghi"
+      "Tôn Đức Thắng",
+      "Thái Văn Lung"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -14840,8 +19074,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Giuseppe_Peano.jpg/500px-Giuseppe_Peano.jpg",
     "relations": [
       "Georg Cantor",
-      "Henri Poincaré",
-      "Sándor Ferenczi"
+      "Dmitri Mendeleev",
+      "Dorothy Maud Wrinch"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -14863,9 +19102,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Gustav_V_of_Sweden_c_1939.jpg/500px-Gustav_V_of_Sweden_c_1939.jpg",
     "relations": [
-      "Ion Antonescu",
-      "Bernard Montgomery",
-      "Raymond Poincaré"
+      "Harry S. Truman",
+      "Hirohito",
+      "Mustafa Kemal Atatürk"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -14884,10 +19128,15 @@ const RAW_DATA = [
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile_Durkheim.jpg",
     "relations": [
       "Pierre Bourdieu",
-      "Joseph John Thomson",
-      "Henri Poincaré"
+      "Henri Poincaré",
+      "Erwin Schrödinger"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1859,
@@ -14904,11 +19153,16 @@ const RAW_DATA = [
     "fullName": "Arthur Conan Doyle",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Arthur_Conan_Doyle_by_Walter_Benington%2C_1914.png/500px-Arthur_Conan_Doyle_by_Walter_Benington%2C_1914.png",
     "relations": [
+      "Agatha Christie",
       "William Somerset Maugham",
-      "W. Somerset Maugham",
       "Guy de Maupassant"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1859,
@@ -14926,15 +19180,20 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Pini_PParisien_15_05.png",
     "themes": [],
     "relations": [
-      "Pierre-Joseph Proudhon",
-      "Vladimir Bukovsky",
-      "Clara Zetkin"
+      "Maria Montessori",
+      "Ottorino Respighi",
+      "Giacomo Puccini"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
     ]
   },
   {
     "born": 1859,
     "died": 1941,
-    "title": "Kaiser Wilhelm II",
+    "title": "Wilhelm II",
     "fullName": "Wilhelm II of Germany",
     "desc": "Hoàng đế cuối cùng của Đức và Vua nước Phổ. Sự sụp đổ quyền lực của ông sau thất bại của Đức trong Thế chiến I đã chấm dứt sự cai trị của triều đại Hohenzollern.",
     "color": "#5b1a99",
@@ -14951,9 +19210,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kaiser_Wilhelm_II_of_Germany_-_1902_%283x4_cropped%29.jpg",
     "relations": [
-      "Gustav V",
       "Nikolai II",
-      "Ion Antonescu"
+      "Gustav V",
+      "Phổ Nghi"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -14971,12 +19235,17 @@ const RAW_DATA = [
     "fullName": "Henri Bergson",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Bergson.jpg/500px-Bergson.jpg",
     "relations": [
-      "Albert Einstein",
       "Martin Heidegger",
-      "Erwin Schrödinger"
+      "Albert Einstein",
+      "Knut Hamsun"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -14996,10 +19265,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Edmund_Husserl_1910s.jpg/500px-Edmund_Husserl_1910s.jpg",
     "relations": [
       "Maurice Merleau-Ponty",
-      "Martin Heidegger",
-      "Jean-Paul Sartre"
+      "Franz Brentano",
+      "Trần Đức Thảo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1859,
@@ -15018,10 +19292,15 @@ const RAW_DATA = [
     "relations": [
       "Jon Fosse",
       "Thomas Mann",
-      "Kawabata Yasunari"
+      "Franz Kafka"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -15040,10 +19319,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Anton_Chekhov_1889.jpg",
     "relations": [
       "W. Somerset Maugham",
-      "William Somerset Maugham",
-      "Guy de Maupassant"
+      "James Joyce",
+      "William Somerset Maugham"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1860,
@@ -15063,9 +19347,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg/500px-Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg",
     "relations": [
-      "Richard Strauss",
-      "Anton Arensky",
-      "Eugène Ysaÿe"
+      "Johannes Brahms",
+      "Franz Schubert",
+      "Richard Strauss"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -15089,6 +19378,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "World War I"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -15108,9 +19402,14 @@ const RAW_DATA = [
     "relations": [
       "B. R. Ambedkar",
       "Anton Chekhov",
-      "Oscar Wilde"
+      "W. Somerset Maugham"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Lou Andreas-Salomé",
@@ -15126,15 +19425,20 @@ const RAW_DATA = [
     ],
     "nationality": "German",
     "relations": [
+      "Friedrich Nietzsche",
       "Sigmund Freud",
-      "Carl Jung",
-      "Friedrich Nietzsche"
+      "Otto Rank"
     ],
     "themes": [
       "Existentialism",
       "Psychoanalysis"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Lou_Andreas-Salom%C3%A9_-_Foto_Atelier_Elvira.jpg/500px-Lou_Andreas-Salom%C3%A9_-_Foto_Atelier_Elvira.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Lou_Andreas-Salom%C3%A9_-_Foto_Atelier_Elvira.jpg/500px-Lou_Andreas-Salom%C3%A9_-_Foto_Atelier_Elvira.jpg",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Psychoanalysis)"
+    ]
   },
   {
     "title": "William Bateson",
@@ -15151,11 +19455,16 @@ const RAW_DATA = [
     "nationality": "British",
     "relations": [
       "Thomas Hunt Morgan",
-      "Karl Deisseroth",
-      "Vladimir Bekhterev"
+      "Alexander Fleming",
+      "Donald Winnicott"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bateson2.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bateson2.jpg",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Anton Arensky",
@@ -15173,9 +19482,42 @@ const RAW_DATA = [
     ],
     "position": "bottom",
     "relations": [
-      "Eugène Ysaÿe",
       "Richard Strauss",
-      "Sir Edward Elgar"
+      "John Ireland",
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
+    ]
+  },
+  {
+    "born": 1861,
+    "died": 1938,
+    "title": "Georges Méliès",
+    "fullName": "Marie-Georges-Jean Méliès",
+    "desc": "Ảo thuật gia và nhà làm phim tiên phong người Pháp, được mệnh danh là cha đẻ của kỹ xảo điện ảnh. Với hơn 500 bộ phim, nổi bật nhất là kiệt tác 'Chuyến du hành lên Mặt Trăng' (1902), ông đã phát minh ra kỹ thuật chồng hình, phơi sáng kép và kể chuyện giả tưởng trên màn ảnh.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "French",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/M%C3%A9li%C3%A8s_portrait_%28cropped%29.png/500px-M%C3%A9li%C3%A8s_portrait_%28cropped%29.png",
+    "relations": [
+      "Alfred Hitchcock",
+      "Agnès Varda",
+      "Christopher Nolan"
+    ],
+    "themes": [
+      "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -15194,11 +19536,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Claude_Debussy_by_Atelier_Nadar.jpg",
     "relations": [
       "John Ireland",
-      "Maurice Ravel",
-      "Oskar Merikanto"
+      "Giuseppe Verdi",
+      "Maurice Ravel"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -15216,11 +19563,16 @@ const RAW_DATA = [
     "fullName": "Gustav Klimt",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Klimt.jpg",
     "relations": [
-      "Paul Gauguin",
       "Claude Monet",
-      "Vincent van Gogh"
+      "Vincent van Gogh",
+      "Maurice Maeterlinck"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1862,
@@ -15237,12 +19589,17 @@ const RAW_DATA = [
     "fullName": "Maurice Maeterlinck",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Maurice_Maeterlinck_2.jpg",
     "relations": [
-      "Jon Fosse",
-      "Jean-Paul Sartre",
-      "Thomas Mann"
+      "Pavel Alekseyevich Cherenkov",
+      "Kazuo Ishiguro",
+      "Octavio Paz"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -15259,9 +19616,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Joseph_Merrick_carte_de_visite_photo%2C_c._1889.jpg/500px-Joseph_Merrick_carte_de_visite_photo%2C_c._1889.jpg",
     "relations": [
-      "Oskar Schindler",
-      "Aleister Crowley",
-      "Phan Thị Bích Hằng"
+      "T. E. Lawrence",
+      "Donald Winnicott",
+      "Aleister Crowley"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -15279,11 +19641,16 @@ const RAW_DATA = [
     "fullName": "Niko Pirosmanashvili",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Niko_Pirosmani_1916.jpg/500px-Niko_Pirosmani_1916.jpg",
     "relations": [
+      "Vincent van Gogh",
       "Gustav Klimt",
-      "Henri Matisse",
-      "Vincent van Gogh"
+      "Edward Hopper"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1863,
@@ -15300,11 +19667,16 @@ const RAW_DATA = [
     "fullName": "Henry Ford",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Henry_Ford_portrait_1915_original_%283x4_cropped%29.png/500px-Henry_Ford_portrait_1915_original_%283x4_cropped%29.png",
     "relations": [
-      "Pavel Durov",
-      "Samuel Colt",
-      "Michael Jackson"
+      "Bertha Benz",
+      "Edwin Hubble",
+      "John D. Rockefeller"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1863,
@@ -15322,10 +19694,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Portrait_of_Edvard_Munch_%28cropped%29.png/500px-Portrait_of_Edvard_Munch_%28cropped%29.png",
     "relations": [
       "Vincent van Gogh",
-      "Diane Keaton",
-      "Federico Fellini"
+      "Cao Văn Lầu",
+      "Gustav Klimt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1863,
@@ -15342,12 +19719,17 @@ const RAW_DATA = [
     "fullName": "Franz Ferdinand",
     "image": "",
     "relations": [
-      "Archduke Franz Ferdinand",
       "Gavrilo Princip",
-      "Raymond Poincaré"
+      "Archduke Franz Ferdinand",
+      "Nikolai II"
     ],
     "themes": [
       "World War I"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -15369,8 +19751,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ferdinand_Schmutzer_-_Franz_Ferdinand_von_%C3%96sterreich-Este%2C_um_1914_%28cropped%29.jpg",
     "relations": [
       "Franz Ferdinand",
-      "Raymond Poincaré",
-      "Nikolai II"
+      "Gavrilo Princip",
+      "Raymond Poincaré"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -15389,11 +19776,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Cao_Th%E1%BA%AFng.jpg/500px-Cao_Th%E1%BA%AFng.jpg",
     "relations": [
       "Phan Đình Phùng",
-      "Đỗ Quang",
-      "Đinh Công Tráng"
+      "Đinh Công Tráng",
+      "Tống Duy Tân"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -15411,11 +19803,16 @@ const RAW_DATA = [
     "fullName": "Rudolf Kjellén (Johan Rudolf Kjellén)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Rudolf_Kjellen_Riksarkivet.jpg/500px-Rudolf_Kjellen_Riksarkivet.jpg",
     "relations": [
+      "Benito Mussolini",
       "Gustav V",
-      "Nguyễn Trường Tộ",
-      "Raymond Poincaré"
+      "Tống Khánh Linh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1864,
@@ -15432,11 +19829,16 @@ const RAW_DATA = [
     "fullName": "Henri de Toulouse-Lautrec",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Photolautrec.jpg/500px-Photolautrec.jpg",
     "relations": [
-      "Henri Matisse",
-      "Niko Pirosmani",
-      "Michel Houellebecq"
+      "Paul Gauguin",
+      "Édouard Manet",
+      "Henri Matisse"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Vũ Phạm Hàm",
@@ -15453,11 +19855,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Nguyễn Khuyến",
-      "H. G. Wells",
-      "E. M. Forster"
+      "Phạm Như Xương",
+      "Phạm Hy Lượng"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E6%AD%A6%E7%AF%84%E8%AB%B4.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E6%AD%A6%E7%AF%84%E8%AB%B4.jpg",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Richard Strauss",
@@ -15476,8 +19883,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/1904_Richard_Strauss_%28cropped%29.jpg/500px-1904_Richard_Strauss_%28cropped%29.jpg",
     "relations": [
       "Anton Arensky",
-      "Gustav Mahler",
-      "Gioacchino Rossini"
+      "Gioacchino Rossini",
+      "Felix Mendelssohn"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -15496,10 +19908,42 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Tôn Thất Thuyết",
-      "Trần Xuân Soạn",
-      "Nguyễn Tri Phương"
+      "Hàm Nghi",
+      "Trần Xuân Soạn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
+  },
+  {
+    "born": 1864,
+    "died": 1920,
+    "title": "Max Weber",
+    "fullName": "Max Weber (Maximilian Karl Emil Weber)",
+    "desc": "Nhà xã hội học, sử học, luật gia và kinh tế chính trị học người Đức, một trong ba người sáng lập ngành xã hội học hiện đại cùng Karl Marx và Émile Durkheim. Tác phẩm kinh điển 'Đạo đức Tin Lành và tinh thần của chủ nghĩa tư bản' cùng lý thuyết về bộ máy hành chính và quyền lực của ông có ảnh hưởng sâu rộng đến khoa học xã hội.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy",
+      "Science"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Max_Weber%2C_1918.jpg/500px-Max_Weber%2C_1918.jpg",
+    "relations": [
+      "Karl Marx",
+      "Émile Durkheim",
+      "Friedrich Nietzsche"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1865,
@@ -15517,11 +19961,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Jean_Sibelius_circa_1898-1900_%283x4_cropped%29.jpg",
     "relations": [
       "Toivo Kuula",
-      "Anton Arensky",
-      "Selim Palmgren"
+      "Joseph Haydn",
+      "Antonín Dvořák"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -15543,9 +19992,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Erich_Ludendorff_1924_Portrait_%283x4_cropped%29%282%29.jpg",
     "relations": [
+      "Manfred von Richthofen",
       "Bernard Montgomery",
-      "Aleksandr Vasilyevich Kolchak",
-      "Manfred von Richthofen"
+      "Archduke Franz Ferdinand"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -15563,11 +20017,16 @@ const RAW_DATA = [
     "fullName": "Trần Cao Vân",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Tr%E1%BA%A7n_Cao_V%C3%A2n.JPG?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "relations": [
-      "Nguyễn Thái Học",
-      "Hồ Chí Minh",
-      "Lê Khiết"
+      "Duy Tân",
+      "Lê Đình Dương",
+      "Nguyễn Thái Học"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1866,
@@ -15585,10 +20044,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg/500px-%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg",
     "relations": [
       "Lương Khải Siêu",
-      "Vladimir Lenin",
-      "Tống Khánh Linh"
+      "Tống Khánh Linh",
+      "Vladimir Lenin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1866,
@@ -15605,11 +20069,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/H.G._Wells_by_Beresford.jpg/500px-H.G._Wells_by_Beresford.jpg",
     "relations": [
-      "Trần Dần",
-      "Lưu Từ Hân",
+      "Bernard Montgomery",
+      "F. Scott Fitzgerald",
       "Marcel Proust"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1866,
@@ -15626,11 +20095,16 @@ const RAW_DATA = [
     "fullName": "Léon Bakst (Lev Samoylovich Rosenberg)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/L%C3%A9on_Bakst%2C_Self-Portrait%2C_1906%2C_Tretyakov_Gallery_9077.jpg",
     "relations": [
-      "Jean Sibelius",
-      "Gustav Klimt",
-      "Niko Pirosmani"
+      "Alexander Borodin",
+      "Claude Monet",
+      "Henri de Toulouse-Lautrec"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Ekai Kawaguchi",
@@ -15646,12 +20120,17 @@ const RAW_DATA = [
     ],
     "nationality": "Japanese",
     "relations": [
-      "Hồng y Trịnh Văn Căn",
-      "Juan Ponce de León",
-      "Thích Tuệ Sỹ"
+      "Thích Quảng Đức",
+      "Eiji Yoshikawa",
+      "Thiên hoàng Minh Trị"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Ekai_Kawaguchi_by_Zaida_Ben-Yusuf.jpg/500px-Ekai_Kawaguchi_by_Zaida_Ben-Yusuf.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Ekai_Kawaguchi_by_Zaida_Ben-Yusuf.jpg/500px-Ekai_Kawaguchi_by_Zaida_Ben-Yusuf.jpg",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Thomas Hunt Morgan",
@@ -15668,13 +20147,18 @@ const RAW_DATA = [
     "nationality": "American",
     "relations": [
       "Robert Trivers",
-      "Alexander Fleming",
-      "Ivan Pavlov"
+      "Ivan Pavlov",
+      "Wilhelm Röntgen"
     ],
     "themes": [
       "Giai Nobel"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Thomas_Hunt_Morgan.jpg/500px-Thomas_Hunt_Morgan.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Thomas_Hunt_Morgan.jpg/500px-Thomas_Hunt_Morgan.jpg",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
+    ]
   },
   {
     "born": 1866,
@@ -15691,11 +20175,16 @@ const RAW_DATA = [
     "nationality": "Polish",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kazimierz_Twardowski_1933.jpg",
     "relations": [
-      "Jan Łukasiewicz",
+      "Franz Brentano",
       "Izydora Dąmbska",
-      "Otto Weininger"
+      "Tadeusz Kotarbiński"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1867,
@@ -15712,11 +20201,16 @@ const RAW_DATA = [
     "fullName": "Natsume Sōseki (夏目漱石, Natsume Kinnosuke)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Natsume_Soseki_photo.jpg",
     "relations": [
-      "H. G. Wells",
-      "Marcel Proust",
-      "Willa Cather"
+      "Junichiro Tanizaki",
+      "Kawabata Yasunari",
+      "L. M. Montgomery"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1867,
@@ -15739,6 +20233,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -15757,12 +20256,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c._1920s.jpg/500px-Marie_Curie_c._1920s.jpg",
     "relations": [
       "Ernest Rutherford",
-      "Max Planck",
-      "Albert Einstein"
+      "Wilhelm Röntgen",
+      "Paul Dirac"
     ],
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -15783,10 +20287,15 @@ const RAW_DATA = [
     "relations": [
       "Ion Antonescu",
       "Günther von Kluge",
-      "Jean de Lattre de Tassigny"
+      "Dwight D. Eisenhower"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -15805,10 +20314,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Wilbur_Wright-crop.jpg",
     "relations": [
       "Orville Wright",
-      "Alfred Adler",
-      "Ernest Rutherford"
+      "Marie Curie",
+      "Nikola Tesla"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1868,
@@ -15825,12 +20339,17 @@ const RAW_DATA = [
     "fullName": "Nikolai II (Nicholas II)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Mikola_II_%28cropped%29-2.jpg",
     "relations": [
-      "Leon Trotsky",
-      "Kaiser Wilhelm II",
-      "Gustav V"
+      "Wilhelm II",
+      "Vladimir Lenin",
+      "Archduke Franz Ferdinand"
     ],
     "themes": [
       "World War I"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -15848,12 +20367,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Đỗ Quang",
-      "Thành Thái",
-      "Nguyễn Trường Tộ"
+      "Phan Châu Trinh",
+      "Phan Bội Châu",
+      "Lê Khiết"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Nguyen_Thuong_Hien.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Nguyen_Thuong_Hien.jpg",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "title": "Oskar Merikanto",
@@ -15872,8 +20396,13 @@ const RAW_DATA = [
     "position": "bottom",
     "relations": [
       "John Ireland",
-      "Selim Palmgren",
-      "Charles Ives"
+      "Feliks Nowowiejski",
+      "Selim Palmgren"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -15896,9 +20425,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Bundesarchiv_Bild_102-00457%2C_Emanuel_Lasker.jpg/500px-Bundesarchiv_Bild_102-00457%2C_Emanuel_Lasker.jpg",
     "relations": [
+      "Albert Einstein",
       "Mikhail Tal",
-      "Alexander Alekhine",
-      "Anatoly Karpov"
+      "Alexander Alekhine"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -15918,9 +20452,14 @@ const RAW_DATA = [
     "relations": [
       "Jawaharlal Nehru",
       "B. R. Ambedkar",
-      "Vladimir Lenin"
+      "Hàm Nghi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1869,
@@ -15937,11 +20476,16 @@ const RAW_DATA = [
     "fullName": "Grigori Yefimovich Rasputin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rasputin_PA.jpg",
     "relations": [
-      "Lý Anh Tông",
-      "Tống Thái Tổ",
-      "Vladimir Bukovsky"
+      "Nikolai II",
+      "Phạm Công Tắc",
+      "Anton Arensky"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1869,
@@ -15959,10 +20503,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Henri_Matisse%2C_1913%2C_photograph_by_Alvin_Langdon_Coburn.jpg/500px-Henri_Matisse%2C_1913%2C_photograph_by_Alvin_Langdon_Coburn.jpg",
     "relations": [
       "Paul Gauguin",
-      "Gustav Klimt",
-      "Pablo Picasso"
+      "Pablo Picasso",
+      "John Ireland"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Nguyễn Hải Thần",
@@ -15978,9 +20527,66 @@ const RAW_DATA = [
     "position": "top",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Nguyen_hai_than.jpg",
     "relations": [
-      "Huỳnh Thúc Kháng",
       "Hồ Chí Minh",
-      "Marcelino dos Santos"
+      "Nguyễn Lương Bằng",
+      "Huỳnh Thúc Kháng"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1869,
+    "died": 1884,
+    "title": "Kiến Phúc",
+    "fullName": "Kiến Phúc (Nguyễn Phúc Ưng Đăng / Giản Tông)",
+    "desc": "Hoàng đế thứ bảy của triều đại nhà Nguyễn, lên ngôi năm 1883 khi mới 14 tuổi trong giai đoạn biến động 'Tứ nguyệt tam vương'. Triều đại ngắn ngủi của ông gắn với Hiệp ước Patenôtre năm 1884 trước khi ông qua đời đột ngột ở tuổi 15.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Kien_Phuc.jpg/500px-Kien_Phuc.jpg",
+    "relations": [
+      "Tự Đức",
+      "Tôn Thất Thuyết",
+      "Hàm Nghi"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1869,
+    "died": 1968,
+    "title": "Ramón Menéndez Pidal",
+    "fullName": "Ramón Menéndez Pidal",
+    "desc": "Nhà ngữ văn học, sử học và học giả văn học vĩ đại người Tây Ban Nha, Chủ tịch Viện Hàn lâm Hoàng gia Tây Ban Nha trong nhiều thập kỷ. Ông nổi tiếng với các công trình nghiên cứu nền tảng về lịch sử tiếng Tây Ban Nha và sử thi 'El Cid'.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Spanish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Ram%C3%B3n_Men%C3%A9ndez_Pidal_01.jpg/500px-Ram%C3%B3n_Men%C3%A9ndez_Pidal_01.jpg",
+    "relations": [
+      "Salvador Dalí",
+      "Andre Maurois",
+      "Santiago Bernabéu"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -16000,10 +20606,15 @@ const RAW_DATA = [
     "relations": [
       "Leon Trotsky",
       "Joseph Stalin",
-      "Muammar Gaddafi"
+      "Nikolai II"
     ],
     "themes": [
       "World War I"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -16027,7 +20638,12 @@ const RAW_DATA = [
     "relations": [
       "Carl Jung",
       "Sigmund Freud",
-      "Karen Horney"
+      "Sándor Ferenczi"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -16045,11 +20661,16 @@ const RAW_DATA = [
     "fullName": "Hector Hugh Munro",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Hector_Hugh_Munro_aka_Saki%2C_by_E_O_Hoppe%2C_1913.jpg/500px-Hector_Hugh_Munro_aka_Saki%2C_by_E_O_Hoppe%2C_1913.jpg",
     "relations": [
-      "Sławomir Mrożek",
-      "Heinrich Heine",
-      "Erasmus"
+      "Ernest Hemingway",
+      "William Somerset Maugham",
+      "Anton Chekhov"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1870,
@@ -16067,11 +20688,16 @@ const RAW_DATA = [
     "nationality": "Italian",
     "image": "",
     "relations": [
+      "Lev Vygotsky",
       "Vladimir Bekhterev",
-      "Karl Deisseroth",
-      "Nguyễn Trường Tộ"
+      "Melanie Klein"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1871,
@@ -16088,11 +20714,16 @@ const RAW_DATA = [
     "fullName": "Marcel Proust (Valentin Louis Georges Eugène Marcel Proust)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Otto_Wegener_Proust_vers_1895_bis.jpg/500px-Otto_Wegener_Proust_vers_1895_bis.jpg",
     "relations": [
-      "Virginia Woolf",
       "Andre Maurois",
-      "E. M. Forster"
+      "E. M. Forster",
+      "André Malraux"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1871,
@@ -16110,11 +20741,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Vua_H%C3%A0m_Nghi_n%C4%83m_1900.jpg/500px-Vua_H%C3%A0m_Nghi_n%C4%83m_1900.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "relations": [
       "Tôn Thất Thuyết",
-      "Tôn Đức Thắng",
+      "Tôn Thất Đạm",
       "Duy Tân"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -16135,8 +20771,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg/500px-Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg",
     "relations": [
       "Marie Curie",
-      "Max Planck",
-      "Peter Debye"
+      "Niels Bohr",
+      "Enrico Fermi"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -16155,10 +20796,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Orville_Wright_1905-crop.jpg",
     "relations": [
       "Wilbur Wright",
-      "IShowSpeed",
-      "Dương Văn Minh"
+      "Nikola Tesla",
+      "Marie Curie"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1872,
@@ -16175,11 +20821,16 @@ const RAW_DATA = [
     "fullName": "Bertrand Russell (Bertrand Arthur William Russell)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Bertrand_Russell_smoking_in_1936.jpg/500px-Bertrand_Russell_smoking_in_1936.jpg",
     "relations": [
-      "Otto Weininger",
+      "Noam Chomsky",
       "Gottlob Frege",
-      "Edmund Husserl"
+      "Raymond Aron"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1872,
@@ -16198,10 +20849,15 @@ const RAW_DATA = [
     "relations": [
       "Lương Khải Siêu",
       "Phan Bội Châu",
-      "Tạ Thu Thâu"
+      "Nguyên Ngọc"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -16219,11 +20875,16 @@ const RAW_DATA = [
     "fullName": "Sergei Rachmaninoff",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sergei_Rachmaninoff_cph.3a40575.jpg",
     "relations": [
+      "Igor Stravinsky",
       "Anton Arensky",
-      "Johannes Brahms",
-      "Frédéric Chopin"
+      "Edvard Grieg"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1873,
@@ -16247,6 +20908,11 @@ const RAW_DATA = [
       "Sigmund Freud",
       "Otto Rank",
       "Alfred Adler"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -16265,10 +20931,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Cather_Van_Vechten.jpg/500px-Cather_Van_Vechten.jpg",
     "relations": [
       "Jack London",
-      "L. M. Montgomery",
-      "Virginia Woolf"
+      "Vladimir Nabokov",
+      "Hồ Biểu Chánh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1873,
@@ -16290,7 +20961,38 @@ const RAW_DATA = [
       "Phan Châu Trinh",
       "Tôn Trung Sơn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1873,
+    "died": 1916,
+    "title": "Karl Schwarzschild",
+    "fullName": "Karl Schwarzschild",
+    "desc": "Nhà vật lý và thiên văn học người Đức, người đầu tiên tìm ra nghiệm chính xác của phương trình trường Einstein trong thuyết tương đối rộng vào năm 1916 khi đang phục vụ tại mặt trận Thế chiến I. Bán kính Schwarzschild đặt nền móng lý thuyết cho khái niệm lỗ đen (black hole).",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Karl_schwarzschild.portrait.jpg",
+    "relations": [
+      "Albert Einstein",
+      "Arthur Eddington",
+      "Max Planck"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1874,
@@ -16307,12 +21009,17 @@ const RAW_DATA = [
     "fullName": "Aleksandr Vasilyevich Kolchak",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kolchak.jpg",
     "relations": [
-      "Ion Antonescu",
       "Bernard Montgomery",
-      "Erich Ludendorff"
+      "Ion Antonescu",
+      "Leon Trotsky"
     ],
     "themes": [
       "World War I"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -16332,11 +21039,16 @@ const RAW_DATA = [
     "relations": [
       "Charles de Gaulle",
       "Keir Starmer",
-      "Dwight D. Eisenhower"
+      "Benito Mussolini"
     ],
     "themes": [
       "World War II",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -16355,10 +21067,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Somerset_Maugham_%281934%29.jpg/500px-Somerset_Maugham_%281934%29.jpg",
     "relations": [
       "W. Somerset Maugham",
-      "E. M. Forster",
-      "Junichiro Tanizaki"
+      "F. Scott Fitzgerald",
+      "Anton Chekhov"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1874,
@@ -16377,9 +21094,14 @@ const RAW_DATA = [
     "relations": [
       "William Somerset Maugham",
       "Anton Chekhov",
-      "E. M. Forster"
+      "Kawabata Yasunari"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Bạch Thái Bưởi",
@@ -16395,12 +21117,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Cù Chính Lan",
-      "Pavel Durov",
-      "Hoài Thanh"
+      "Nguyễn Hữu Cầu",
+      "Hoài Thanh",
+      "Nguyễn Thượng Hiền"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/vi/7/76/B%E1%BA%A1ch_Th%C3%A1i_B%C6%B0%E1%BB%9Fi.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/vi/7/76/B%E1%BA%A1ch_Th%C3%A1i_B%C6%B0%E1%BB%9Fi.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Charles Ives",
@@ -16418,9 +21145,14 @@ const RAW_DATA = [
     ],
     "position": "bottom",
     "relations": [
-      "Arnold Schönberg",
       "Maurice Ravel",
+      "Arnold Schönberg",
       "Oskar Merikanto"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -16440,8 +21172,13 @@ const RAW_DATA = [
     "position": "bottom",
     "relations": [
       "Charles Ives",
-      "Oskar Merikanto",
-      "Feliks Nowowiejski"
+      "Alban Berg",
+      "Oskar Merikanto"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -16460,10 +21197,15 @@ const RAW_DATA = [
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LMM_signed_photo.jpg",
     "relations": [
       "Eiji Yoshikawa",
-      "Margaret Atwood",
-      "Mario Puzo"
+      "E. M. Forster",
+      "H. G. Wells"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1875,
@@ -16480,12 +21222,17 @@ const RAW_DATA = [
     "fullName": "Maurice Ravel",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Maurice_Ravel_1925.jpg",
     "relations": [
-      "Charles Ives",
       "Pyotr Ilyich Tchaikovsky",
-      "Frédéric Chopin"
+      "Frédéric Chopin",
+      "Joseph Haydn"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -16510,6 +21257,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -16528,11 +21280,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bundesarchiv_Bild_183-S37772%2C_Gerd_v._Rundstedt_%28cropped%29.jpg",
     "relations": [
       "Günther von Kluge",
-      "Fedor von Bock",
-      "Bernard Montgomery"
+      "Bernard Montgomery",
+      "Fedor von Bock"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -16550,11 +21307,16 @@ const RAW_DATA = [
     "fullName": "Aleister Crowley",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Aleister_Crowley%2C_thinker.jpg/500px-Aleister_Crowley%2C_thinker.jpg",
     "relations": [
-      "Neil Armstrong",
-      "Maria Gaetana Agnesi",
-      "Carl Jung"
+      "Virginia Woolf",
+      "Alexander Fleming",
+      "Bertrand Russell"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1875,
@@ -16571,11 +21333,16 @@ const RAW_DATA = [
     "fullName": "Phan Kế Bính",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Portrait_of_Phan_K%E1%BA%BF_B%C3%ADnh_%28cropped%29.jpg",
     "relations": [
+      "Nguyễn Hiến Lê",
       "Phạm Duy Tốn",
-      "Phan Khôi",
-      "Nguyễn Hữu Cầu"
+      "Hoàng Ngọc Phách"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1875,
@@ -16593,11 +21360,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Thomas_Mann_1929.jpg",
     "relations": [
       "Knut Hamsun",
-      "Jon Fosse",
-      "Kawabata Yasunari"
+      "László Krasznahorkai",
+      "Maurice Maeterlinck"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -16615,11 +21387,16 @@ const RAW_DATA = [
     "fullName": "Jack London",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Jack_London_young.jpg/500px-Jack_London_young.jpg",
     "relations": [
-      "Fyodor Dostoyevsky",
       "E. M. Forster",
-      "Daniel Defoe"
+      "Franz Kafka",
+      "Ernest Hemingway"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1876,
@@ -16638,9 +21415,14 @@ const RAW_DATA = [
     "relations": [
       "Nguyễn Hải Thần",
       "Hồ Chí Minh",
-      "Charles de Gaulle"
+      "Lê Giản"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1876,
@@ -16658,12 +21440,17 @@ const RAW_DATA = [
     "fullName": "Mata Hari (Margaretha Geertruida MacLeod)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/MataHari15.jpg/500px-MataHari15.jpg",
     "relations": [
-      "Charles de Gaulle",
       "Ion Antonescu",
-      "Nikolai II"
+      "Vladimir Lenin",
+      "Georges Clemenceau"
     ],
     "themes": [
       "World War I"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -16683,9 +21470,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Hjalmar_Schacht.jpg",
     "themes": [],
     "relations": [
-      "Vương Đình Huệ",
-      "Ajay Banga",
-      "Ariane de Rothschild"
+      "Eugen von Böhm-Bawerk",
+      "John Maynard Keynes",
+      "Clara Zetkin"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -16704,9 +21496,14 @@ const RAW_DATA = [
     ],
     "position": "bottom",
     "relations": [
-      "Charles Ives",
       "Oskar Merikanto",
-      "Arnold Schönberg"
+      "Johann Pachelbel",
+      "Béla Bartók"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -16724,12 +21521,17 @@ const RAW_DATA = [
     "fullName": "Lise Meitner",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Lise_Meitner_NatGeo.jpg/500px-Lise_Meitner_NatGeo.jpg",
     "relations": [
-      "Erwin Schrödinger",
-      "Albert Einstein",
-      "Peter Debye"
+      "Enrico Fermi",
+      "Hans Bethe",
+      "Wilhelm Röntgen"
     ],
     "themes": [
       "Quantum Physics"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -16752,9 +21554,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/StalinCropped1943.jpg/500px-StalinCropped1943.jpg",
     "relations": [
-      "Leon Trotsky",
       "Vladimir Lenin",
+      "Leon Trotsky",
       "Adolf Hitler"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -16773,9 +21580,14 @@ const RAW_DATA = [
     ],
     "position": "bottom",
     "relations": [
-      "John Ireland",
       "Sergei Prokofiev",
-      "Oskar Merikanto"
+      "Felix Mendelssohn",
+      "Edward Elgar"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -16794,10 +21606,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Jan_%C5%81ukasiewicz_NAC.jpg",
     "relations": [
       "Stanisław Leśniewski",
-      "Tadeusz Kotarbiński",
-      "Kazimierz Twardowski"
+      "Izydora Dąmbska",
+      "Alfred Tarski"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1879,
@@ -16814,11 +21631,16 @@ const RAW_DATA = [
     "fullName": "Ottorino Respighi",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Ottorino_Respighi%2C_1927_%28cropped%29.jpg",
     "relations": [
-      "Frédéric Chopin",
       "Maurice Ravel",
-      "Robert Schumann"
+      "Charles Ives",
+      "Béla Bartók"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1879,
@@ -16835,11 +21657,16 @@ const RAW_DATA = [
     "fullName": "Thành Thái (Nguyễn Phúc Bửu Lân, Thanh Thai)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Emperor_Thanh_Thai_in_court_costume_%28colored%29.jpg",
     "relations": [
-      "Nguyễn Trường Tộ",
       "Phạm Phú Thứ",
-      "Đỗ Quang"
+      "Đỗ Quang",
+      "Khải Định"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1879,
@@ -16858,10 +21685,15 @@ const RAW_DATA = [
     "relations": [
       "Vladimir Lenin",
       "Joseph Stalin",
-      "Nikolai II"
+      "Ion Antonescu"
     ],
     "themes": [
       "World War I"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -16886,6 +21718,11 @@ const RAW_DATA = [
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -16905,9 +21742,14 @@ const RAW_DATA = [
     "relations": [
       "John Ireland",
       "Pablo Picasso",
-      "John Cage"
+      "Bertolt Brecht"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1879,
@@ -16924,11 +21766,16 @@ const RAW_DATA = [
     "fullName": "E. M. Forster (Edward Morgan Forster)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/E._M._Forster_von_Dora_Carrington%2C_1924-25.jpg/500px-E._M._Forster_von_Dora_Carrington%2C_1924-25.jpg",
     "relations": [
-      "Virginia Woolf",
       "Junichiro Tanizaki",
-      "Marcel Proust"
+      "Marcel Proust",
+      "Virginia Woolf"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1879,
@@ -16950,7 +21797,12 @@ const RAW_DATA = [
     "relations": [
       "Adolf Hitler",
       "Kurt von Schleicher",
-      "Charles de Gaulle"
+      "Rudolf Hess"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -16968,11 +21820,16 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
+      "Lương Văn Can",
       "Nguyễn Thượng Hiền",
-      "Doãn Kế Thiện",
-      "Đỗ Đức Dục"
+      "Huy Cận"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "John Ireland",
@@ -16990,9 +21847,14 @@ const RAW_DATA = [
     ],
     "position": "bottom",
     "relations": [
-      "Selim Palmgren",
       "Oskar Merikanto",
-      "Igor Stravinsky"
+      "Claude Debussy",
+      "Anton Arensky"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -17011,11 +21873,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/MacArthur_Manila_%28cropped2%29.jpg",
     "relations": [
       "Chester W. Nimitz",
-      "Günther von Kluge",
-      "Ion Antonescu"
+      "Dwight D. Eisenhower",
+      "Günther von Kluge"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -17035,10 +21902,15 @@ const RAW_DATA = [
     "relations": [
       "Günther von Kluge",
       "Gerd von Rundstedt",
-      "George S. Patton"
+      "Walter Model"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -17057,9 +21929,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Otto_Weininger.jpg",
     "themes": [],
     "relations": [
-      "Slavoj Žižek",
-      "Pierre Bourdieu",
-      "Bertrand Russell"
+      "Franz Kafka",
+      "Sigmund Freud",
+      "Wilhelm Reich"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -17078,11 +21955,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Akiba-RubinsteinC.jpg",
     "relations": [
       "Nguyễn Ngọc Trường Sơn",
-      "José Raúl Capablanca",
-      "Gukesh D"
+      "Mikhail Tal",
+      "Đinh Lập Nhân"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -17101,11 +21983,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Helen_Keller_(circa_1904).jpg",
     "relations": [
-      "Venus Williams",
-      "Trần Dần",
-      "Charles Dickens"
+      "Phan Khôi",
+      "Gwendolyn Brooks",
+      "Knut Hamsun"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1881,
@@ -17122,11 +22009,16 @@ const RAW_DATA = [
     "fullName": "Pablo Picasso (Pablo Diego José Francisco de Paula Juan Nepomuceno Crispín Crispiniano María Remedios de la Santísima Trinidad Ruiz Picasso)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg",
     "relations": [
-      "Trần Dần",
       "Henri Matisse",
-      "Igor Stravinsky"
+      "Kazimir Malevich",
+      "Dmitri Shostakovich"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1881,
@@ -17143,12 +22035,17 @@ const RAW_DATA = [
     "fullName": "Sir Alexander Fleming",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Synthetic_Production_of_Penicillin_TR1468.jpg/500px-Synthetic_Production_of_Penicillin_TR1468.jpg",
     "relations": [
-      "Đồ U U",
       "Erwin Schrödinger",
-      "Robert Lucas, Jr."
+      "Robert Lucas, Jr.",
+      "Đồ U U"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -17166,12 +22063,17 @@ const RAW_DATA = [
     "fullName": "Erwin von Witzleben",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Erwin_v._Witzleben_%283x4_cropped%29.jpg",
     "relations": [
-      "Ion Antonescu",
       "Günther von Kluge",
-      "Charles de Gaulle"
+      "Erich von Manstein",
+      "Hideki Tojo"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -17193,8 +22095,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bart%C3%B3k_B%C3%A9la_1927.jpg",
     "relations": [
       "Frédéric Chopin",
-      "Igor Stravinsky",
-      "John Ireland"
+      "Franz Liszt",
+      "Igor Stravinsky"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -17219,7 +22126,12 @@ const RAW_DATA = [
     "relations": [
       "Charles de Gaulle",
       "Gustav V",
-      "Ion Antonescu"
+      "Wilhelm II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -17237,11 +22149,16 @@ const RAW_DATA = [
     "fullName": "Nikolai Yakovlevich Myaskovsky",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Nikolai_Myaskovsky.jpg",
     "relations": [
-      "Sergei Prokofiev",
       "Dmitri Shostakovich",
-      "Igor Stravinsky"
+      "Jean Sibelius",
+      "Sergei Prokofiev"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1882,
@@ -17258,12 +22175,17 @@ const RAW_DATA = [
     "fullName": "Igor Stravinsky",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Igor_Stravinsky_LOC_32392u.jpg",
     "relations": [
-      "John Ireland",
       "Frédéric Chopin",
-      "Sergei Prokofiev"
+      "Clara Schumann",
+      "Camille Saint-Saëns"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -17281,12 +22203,17 @@ const RAW_DATA = [
     "fullName": "Melanie Klein",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Melanie_Klein_1952.jpg/500px-Melanie_Klein_1952.jpg",
     "relations": [
-      "Donald Winnicott",
       "Anna Freud",
-      "Carl Jung"
+      "Donald Winnicott",
+      "Erich Fromm"
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -17310,6 +22237,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -17333,6 +22265,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -17357,6 +22294,11 @@ const RAW_DATA = [
     "themes": [
       "World War I",
       "World War II"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -17381,6 +22323,11 @@ const RAW_DATA = [
     "themes": [
       "World War II",
       "US Presidents"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -17399,11 +22346,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bundesarchiv_Bild_183-B0527-0001-020%2C_Kurt_von_Schleicher_%28cropped%29%282%29.jpg",
     "relations": [
       "Franz von Papen",
-      "Charles de Gaulle",
-      "Adolf Hitler"
+      "Otto Strasser",
+      "Baldur von Schirach"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -17421,11 +22373,16 @@ const RAW_DATA = [
     "fullName": "Arthur Eddington",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Arthur_Stanley_Eddington.jpg/500px-Arthur_Stanley_Eddington.jpg",
     "relations": [
-      "Erwin Schrödinger",
-      "Dorothy Maud Wrinch",
-      "Jean Piaget"
+      "Max Planck",
+      "Albert Einstein",
+      "Erwin Schrödinger"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1882,
@@ -17442,11 +22399,16 @@ const RAW_DATA = [
     "fullName": "Edward Hopper",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Edward_Hopper%2C_New_York_artist_LCCN2016871478_%28cropped%29.jpg/500px-Edward_Hopper%2C_New_York_artist_LCCN2016871478_%28cropped%29.jpg",
     "relations": [
-      "Henri Matisse",
-      "Charles Dickens",
-      "Pablo Picasso"
+      "Gustav Klimt",
+      "Claude Debussy",
+      "Niko Pirosmani"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Ngô Tử Hạ",
@@ -17463,12 +22425,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Vương Đình Huệ",
       "Bùi Bằng Đoàn",
+      "Thái Văn Lung",
       "Huỳnh Thúc Kháng"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Mr._Ng%C3%B4_T%E1%BB%AD_H%E1%BA%A1.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Mr._Ng%C3%B4_T%E1%BB%AD_H%E1%BA%A1.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1882,
@@ -17487,11 +22454,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg/500px-George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg",
     "relations": [
       "Silvia Federici",
-      "Charles Dickens",
-      "Karen Horney"
+      "Sally Potter",
+      "Julia Kristeva"
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -17511,9 +22483,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Max_Born.jpg/500px-Max_Born.jpg",
     "relations": [
-      "Erwin Schrödinger",
-      "Albert Einstein",
-      "Max Planck"
+      "Max Planck",
+      "Werner Heisenberg",
+      "Paul Dirac"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -17533,9 +22510,14 @@ const RAW_DATA = [
     "relations": [
       "Virginia Woolf",
       "Knut Hamsun",
-      "Hồ Biểu Chánh"
+      "Ernest Hemingway"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1883,
@@ -17554,9 +22536,14 @@ const RAW_DATA = [
     "relations": [
       "Eugen von Böhm-Bawerk",
       "Maurice Glasman",
-      "Hjalmar Schacht"
+      "Lee Byung-chul"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1883,
@@ -17579,6 +22566,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Existentialism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -17596,11 +22588,16 @@ const RAW_DATA = [
     "fullName": "Nikos Kazantzakis (Νίκος Καζαντζάκης, Zorba the Greek)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Nikos_Kazantzakis_1904.jpg/500px-Nikos_Kazantzakis_1904.jpg",
     "relations": [
+      "Junichiro Tanizaki",
       "E. M. Forster",
-      "Thomas Mann",
-      "Virginia Woolf"
+      "Albert Camus"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1883,
@@ -17617,11 +22614,16 @@ const RAW_DATA = [
     "fullName": "Trần Trọng Kim",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Mr._Tran_Trong_Kim.jpg",
     "relations": [
-      "Doãn Kế Thiện",
       "Kim Định",
-      "Lê Văn Lan"
+      "Lê Văn Lan",
+      "Doãn Kế Thiện"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1883,
@@ -17639,11 +22641,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg",
     "relations": [
       "Adolf Hitler",
-      "Franz von Papen",
-      "Charles de Gaulle"
+      "Winston Churchill",
+      "Harry S. Truman"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -17663,8 +22670,13 @@ const RAW_DATA = [
     "position": "bottom",
     "relations": [
       "Jean Sibelius",
-      "Selim Palmgren",
-      "Igor Stravinsky"
+      "Anton Arensky",
+      "Selim Palmgren"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -17685,7 +22697,12 @@ const RAW_DATA = [
     "relations": [
       "Alban Berg",
       "John Ireland",
-      "Maurice Ravel"
+      "Claude Debussy"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -17703,11 +22720,16 @@ const RAW_DATA = [
     "fullName": "Phạm Duy Tốn",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Portrait_of_Ph%E1%BA%A1m_Duy_T%E1%BB%91n_%28cropped%29.jpg/500px-Portrait_of_Ph%E1%BA%A1m_Duy_T%E1%BB%91n_%28cropped%29.jpg",
     "relations": [
-      "Dư Hoa",
-      "Nguyễn Huy Thiệp",
-      "Hồ Biểu Chánh"
+      "Hồ Biểu Chánh",
+      "Kim Lân",
+      "Hồ Dzếnh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1883,
@@ -17726,11 +22748,16 @@ const RAW_DATA = [
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Jaspers_1946.jpg",
     "relations": [
       "Martin Heidegger",
-      "Nguyễn Trường Tộ",
-      "Johann Gottfried Herder"
+      "Friedrich Nietzsche",
+      "Jean-Paul Sartre"
     ],
     "themes": [
       "Existentialism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Existentialism)",
+      "cùng chủ đề (Existentialism)",
+      "cùng chủ đề (Existentialism)"
     ]
   },
   {
@@ -17749,12 +22776,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Debye100.jpg",
     "relations": [
       "Niels Bohr",
-      "Erwin Schrödinger",
-      "Ernest Rutherford"
+      "Ernest Rutherford",
+      "Enrico Fermi"
     ],
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -17776,8 +22808,13 @@ const RAW_DATA = [
     ],
     "relations": [
       "Chester W. Nimitz",
-      "Günther von Kluge",
-      "Wilhelm Keitel"
+      "Wilhelm Keitel",
+      "Carl Gustaf Emil Mannerheim"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -17801,8 +22838,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hideki_Tojo_Portrait_1941_%283x4_cropped%29%282%29.jpg",
     "relations": [
       "Hirohito",
-      "George S. Patton",
-      "Heinz Guderian"
+      "Wilhelm Keitel",
+      "George S. Patton"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -17824,9 +22866,14 @@ const RAW_DATA = [
       "Psychoanalysis"
     ],
     "relations": [
+      "Sigmund Freud",
       "Sándor Ferenczi",
-      "Alfred Adler",
-      "Karen Horney"
+      "Carl Jung"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -17845,10 +22892,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Old_portrait_of_writer_H%E1%BB%93_Bi%E1%BB%83u_Ch%C3%A1nh.png/500px-Old_portrait_of_writer_H%E1%BB%93_Bi%E1%BB%83u_Ch%C3%A1nh.png",
     "relations": [
       "Phạm Duy Tốn",
-      "Ngô Tất Tố",
-      "Hoàng Ngọc Phách"
+      "Hoàng Ngọc Phách",
+      "Knut Hamsun"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1884,
@@ -17870,8 +22922,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg/500px-TRUMAN_58-766-06_%28cropped%29.jpg",
     "relations": [
       "Franklin D. Roosevelt",
-      "Dwight D. Eisenhower",
+      "John Quincy Adams",
       "Rutherford B. Hayes"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -17889,9 +22946,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Edward_Sapir.jpg",
     "relations": [
-      "Noam Chomsky"
+      "Noam Chomsky",
+      "Alfred Adler",
+      "Erich Fromm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1885,
@@ -17916,6 +22980,11 @@ const RAW_DATA = [
       "Quantum Physics",
       "World War II",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -17935,10 +23004,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Duy Tân",
-      "Hồ Chí Minh",
-      "Charles de Gaulle"
+      "Trần Cao Vân",
+      "Nguyễn Thái Học"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1885,
@@ -17957,9 +23031,14 @@ const RAW_DATA = [
     "relations": [
       "Thành Thái",
       "Tự Đức",
-      "Nguyễn Hy"
+      "Lê Khiết"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1885,
@@ -17982,6 +23061,11 @@ const RAW_DATA = [
       "Bernard Montgomery",
       "Dwight D. Eisenhower",
       "Erwin Rommel"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -18004,9 +23088,14 @@ const RAW_DATA = [
       "Feminism Movement"
     ],
     "relations": [
+      "Sigmund Freud",
       "Erich Fromm",
-      "Alfred Adler",
-      "Sándor Ferenczi"
+      "Alfred Adler"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -18026,8 +23115,13 @@ const RAW_DATA = [
     "position": "bottom",
     "relations": [
       "Anton Webern",
-      "John Ireland",
+      "Arnold Schönberg",
       "Toivo Kuula"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -18046,10 +23140,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Maurois_Harcourt_1936.jpg",
     "relations": [
       "Marcel Proust",
-      "Eiji Yoshikawa",
-      "Jon Fosse"
+      "E. M. Forster",
+      "Raymond Aron"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1885,
@@ -18066,12 +23165,17 @@ const RAW_DATA = [
     "fullName": "Chester William Nimitz",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Chester_Nimitz_as_CNO_%28cropped%29.jpg/500px-Chester_Nimitz_as_CNO_%28cropped%29.jpg",
     "relations": [
-      "Douglas MacArthur",
       "Dwight D. Eisenhower",
+      "Douglas MacArthur",
       "Franklin D. Roosevelt"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -18090,10 +23194,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Stanislaw_Lesniewski_%2869447640%29_%28cropped%29.jpg",
     "relations": [
       "Alfred Tarski",
-      "Tadeusz Kotarbiński",
-      "Jan Łukasiewicz"
+      "Jan Łukasiewicz",
+      "Gottlob Frege"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1886,
@@ -18110,11 +23219,16 @@ const RAW_DATA = [
     "nationality": "Polish",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tadeusz_Kotarbi%C5%84ski.jpg",
     "relations": [
+      "Izydora Dąmbska",
       "Alfred Tarski",
-      "Stanisław Leśniewski",
       "Jan Łukasiewicz"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1886,
@@ -18135,7 +23249,12 @@ const RAW_DATA = [
       "Akutagawa Ryūnosuke",
       "Dazai Osamu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1887,
@@ -18153,11 +23272,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bundesarchiv_Bild_183-H01757%2C_Erich_von_Manstein.jpg",
     "relations": [
       "Günther von Kluge",
-      "Ion Antonescu",
-      "Bernard Montgomery"
+      "Bernard Montgomery",
+      "Georgy Zhukov"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -18176,10 +23300,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%B8%BD%E7%B5%B1%E7%8E%89%E7%85%A7.png",
     "relations": [
       "Tưởng Vạn An",
-      "Charles de Gaulle",
+      "Tưởng Kinh Quốc",
       "Tống Mỹ Linh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1887,
@@ -18203,6 +23332,11 @@ const RAW_DATA = [
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -18227,6 +23361,11 @@ const RAW_DATA = [
       "George S. Patton",
       "Dwight D. Eisenhower",
       "Erwin Rommel"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -18243,12 +23382,17 @@ const RAW_DATA = [
     ],
     "nationality": "Indian",
     "relations": [
-      "Erwin Schrödinger",
-      "Jean Piaget",
-      "Arthur Eddington"
+      "Paul Erdős",
+      "Shinichiro Tomonaga",
+      "John von Neumann"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg/500px-Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg/500px-Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1887,
@@ -18266,11 +23410,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Arthur_Rubinstein.jpg/500px-Arthur_Rubinstein.jpg",
     "relations": [
       "Frédéric Chopin",
-      "Selim Palmgren",
-      "Igor Stravinsky"
+      "Béla Bartók",
+      "Chloe Chua"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -18296,6 +23445,11 @@ const RAW_DATA = [
     "themes": [
       "Bat dong chinh kien VN",
       "Tho Moi"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -18314,11 +23468,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Heinz_Guderian_portrait.jpg",
     "relations": [
       "Erich von Manstein",
-      "George S. Patton",
-      "Hideki Tojo"
+      "Hermann Göring",
+      "Georgy Zhukov"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -18336,12 +23495,17 @@ const RAW_DATA = [
     "fullName": "T. E. Lawrence (Lawrence of Arabia, Thomas Edward Lawrence, Thất trụ tri tuệ)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Te_lawrence.jpg/500px-Te_lawrence.jpg",
     "relations": [
-      "Ion Antonescu",
-      "Bernard Montgomery",
-      "Manfred von Richthofen"
+      "Paul von Hindenburg",
+      "Erich Ludendorff",
+      "Ion Antonescu"
     ],
     "themes": [
       "World War I"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -18360,10 +23524,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Aleksandr_Fridman.png",
     "relations": [
       "Edwin Hubble",
-      "Bernhard Riemann",
-      "Otto Rank"
+      "Joseph John Thomson",
+      "Shinichiro Tomonaga"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1888,
@@ -18381,14 +23550,19 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/7/73/Tonducthang.jpg/250px-Tonducthang.jpg",
     "relations": [
-      "Phạm Hùng",
       "Võ Chí Công",
-      "Hồ Chí Minh"
+      "Nguyễn Lương Bằng",
+      "Phạm Hùng"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -18408,10 +23582,15 @@ const RAW_DATA = [
     "relations": [
       "Alexander Alekhine",
       "Magnus Carlsen",
-      "Akiba Rubinstein"
+      "Emanuel Lasker"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -18432,9 +23611,14 @@ const RAW_DATA = [
     "relations": [
       "Woody Allen",
       "Diane Keaton",
-      "Maurice Ravel"
+      "Nat King Cole"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1889,
@@ -18457,6 +23641,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Existentialism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -18480,6 +23669,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -18497,11 +23691,16 @@ const RAW_DATA = [
     "fullName": "Edwin Hubble",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Studio_portrait_photograph_of_Edwin_Powell_Hubble_%28cropped%29.JPG/500px-Studio_portrait_photograph_of_Edwin_Powell_Hubble_%28cropped%29.JPG",
     "relations": [
-      "Erwin Schrödinger",
-      "Jean Piaget",
-      "Galileo Galilei"
+      "Alexander Friedmann",
+      "Lise Meitner",
+      "Pavel Alekseyevich Cherenkov"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Tản Đà",
@@ -18524,7 +23723,12 @@ const RAW_DATA = [
     "themes": [
       "Tho Moi"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/TanDaNguyenKhacHieu.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/TanDaNguyenKhacHieu.jpg",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)"
+    ]
   },
   {
     "title": "Jean de Lattre de Tassigny",
@@ -18540,15 +23744,20 @@ const RAW_DATA = [
     ],
     "nationality": "French",
     "relations": [
-      "Henri Navarre",
       "Philippe Leclerc",
-      "Günther von Kluge"
+      "Henri Navarre",
+      "Carl Gustaf Emil Mannerheim"
     ],
     "themes": [
       "World War II",
       "Khang chien chong Phap"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Jean_de_Lattre_de_Tassigny_%281946%29.jpg/500px-Jean_de_Lattre_de_Tassigny_%281946%29.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Jean_de_Lattre_de_Tassigny_%281946%29.jpg/500px-Jean_de_Lattre_de_Tassigny_%281946%29.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (World War II)"
+    ]
   },
   {
     "title": "Bùi Bằng Đoàn",
@@ -18564,9 +23773,14 @@ const RAW_DATA = [
     "position": "top",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Mr._Bui_Bang_Doan.jpg/250px-Mr._Bui_Bang_Doan.jpg",
     "relations": [
-      "Thành Thái",
-      "Phan Thanh Giản",
-      "Nguyễn Hy"
+      "Bùi Tín",
+      "Lê Khiết",
+      "Đặng Đức Siêu"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
     ]
   },
   {
@@ -18584,11 +23798,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soong_Ai-ling.jpg",
     "relations": [
-      "Charles de Gaulle",
-      "Mao Trạch Đông",
-      "Tống Khánh Linh"
+      "Tống Khánh Linh",
+      "Tống Mỹ Linh",
+      "Gamal Abdel Nasser"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1889,
@@ -18608,9 +23827,14 @@ const RAW_DATA = [
     "relations": [
       "Doãn Kế Thiện",
       "Bùi Bằng Đoàn",
-      "Lê Hồng Phong"
+      "Thái Văn Lung"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1889,
@@ -18631,7 +23855,12 @@ const RAW_DATA = [
       "B. R. Ambedkar",
       "Indira Gandhi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1890,
@@ -18648,12 +23877,17 @@ const RAW_DATA = [
     "fullName": "Robert Ley",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Robert_Ley_%28cropped%29.jpg/500px-Robert_Ley_%28cropped%29.jpg",
     "relations": [
-      "Reinhard Heydrich",
-      "Arthur Seyss-Inquart",
-      "Klaus Fuchs"
+      "Heinrich Himmler",
+      "Hermann Göring",
+      "Arthur Seyss-Inquart"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -18671,11 +23905,16 @@ const RAW_DATA = [
     "fullName": "Agatha Christie",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg/500px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg",
     "relations": [
-      "Eiji Yoshikawa",
-      "E. M. Forster",
-      "Ngô Tất Tố"
+      "Mario Puzo",
+      "Arthur Conan Doyle",
+      "Alfred Hitchcock"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1890,
@@ -18699,6 +23938,11 @@ const RAW_DATA = [
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -18716,13 +23960,18 @@ const RAW_DATA = [
     "fullName": "Dwight D. Eisenhower",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959_%28cropped%29%283%29.jpg",
     "relations": [
-      "Charles de Gaulle",
       "Bernard Montgomery",
+      "Charles de Gaulle",
       "George S. Patton"
     ],
     "themes": [
       "World War II",
       "US Presidents"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -18746,8 +23995,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/De_Gaulle-OWI.jpg",
     "relations": [
       "Dwight D. Eisenhower",
-      "Franklin D. Roosevelt",
-      "Winston Churchill"
+      "Winston Churchill",
+      "Franklin D. Roosevelt"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -18770,7 +24024,12 @@ const RAW_DATA = [
       "Ngô Đình Diệm",
       "Bảo Đại"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1890,
@@ -18791,7 +24050,12 @@ const RAW_DATA = [
       "Văn Cao",
       "Phạm Duy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1891,
@@ -18810,10 +24074,15 @@ const RAW_DATA = [
     "relations": [
       "Dmitri Shostakovich",
       "Selim Palmgren",
-      "Igor Stravinsky"
+      "Franz Liszt"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -18837,6 +24106,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -18854,12 +24128,17 @@ const RAW_DATA = [
     "fullName": "Walter Model",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Walther_Model_on_the_front_%28b%29_%28cropped%29.jpg",
     "relations": [
-      "Erich von Manstein",
+      "Gerd von Rundstedt",
       "Fedor von Bock",
-      "Bernard Montgomery"
+      "Erwin Rommel"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -18879,10 +24158,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Doãn Kế Thiện",
-      "Dư Hoa",
-      "J.R.R. Tolkien"
+      "Chu Ân Lai",
+      "Bình Nguyên Lộc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1891,
@@ -18904,7 +24188,12 @@ const RAW_DATA = [
       "Tô Hoài",
       "Trần Trọng Kim"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1891,
@@ -18926,7 +24215,12 @@ const RAW_DATA = [
       "Rabindranath Tagore",
       "Mahatma Gandhi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1892,
@@ -18947,7 +24241,12 @@ const RAW_DATA = [
       "Junichiro Tanizaki",
       "Dazai Osamu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1892,
@@ -18964,11 +24263,16 @@ const RAW_DATA = [
     "fullName": "J.R.R. Tolkien (John Ronald Reuel Tolkien, Lord of the Rings)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/J._R._R._Tolkien%2C_ca._1925.jpg/500px-J._R._R._Tolkien%2C_ca._1925.jpg",
     "relations": [
-      "Robert Bly",
-      "Anne Carson",
-      "Hồ Thích"
+      "Jorge Luis Borges",
+      "Thomas Mann",
+      "Eiji Yoshikawa"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1892,
@@ -18985,11 +24289,16 @@ const RAW_DATA = [
     "fullName": "Francisco Franco",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Francisco_Franco_posed_portrait_photograph.jpg",
     "relations": [
+      "Federico García Lorca",
       "Dwight D. Eisenhower",
-      "Charles de Gaulle",
-      "Tưởng Giới Thạch"
+      "Charles de Gaulle"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1892,
@@ -19011,8 +24320,13 @@ const RAW_DATA = [
     ],
     "relations": [
       "Robert Ley",
-      "Alfred Rosenberg",
-      "Reinhard Heydrich"
+      "Adolf Hitler",
+      "Alfred Rosenberg"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19033,9 +24347,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Manfred_von_Richthofen.jpg",
     "relations": [
+      "Erich Ludendorff",
       "Bernard Montgomery",
-      "Ion Antonescu",
-      "T. E. Lawrence"
+      "Franz Ferdinand"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -19054,10 +24373,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nguy%E1%BB%85n_Hy%2C_Souverains_et_notabilites_d%27Indochine_%28cropped%29.jpg",
     "relations": [
       "Đỗ Quang",
-      "Thành Thái",
-      "Phạm Phú Thứ"
+      "Phạm Phú Thứ",
+      "Tôn Thất Đạm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)",
+      "cùng triều đại (nhà Nguyễn)"
+    ]
   },
   {
     "born": 1892,
@@ -19080,6 +24404,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -19101,7 +24430,12 @@ const RAW_DATA = [
       "Kawabata Yasunari",
       "Akira Kurosawa"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1892,
@@ -19124,6 +24458,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -19141,12 +24480,17 @@ const RAW_DATA = [
     "fullName": "Hermann Göring (Hermann Wilhelm Göring, Luftwaffe chief)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Hermann_Goering_-_Nuremberg_2_%28cropped%29.jpg/500px-Hermann_Goering_-_Nuremberg_2_%28cropped%29.jpg",
     "relations": [
-      "Adolf Hitler",
       "Heinrich Himmler",
-      "Ion Antonescu"
+      "Adolf Hitler",
+      "Simo Häyhä"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19165,11 +24509,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Mao_Zedong_1950_Portrait_%283x4_cropped%29.jpg/500px-Mao_Zedong_1950_Portrait_%283x4_cropped%29.jpg",
     "relations": [
       "Kim Nhật Thành",
-      "Đặng Tiểu Bình",
-      "Charles de Gaulle"
+      "Lưu Thiếu Kỳ",
+      "Lâm Bưu"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -19191,9 +24540,14 @@ const RAW_DATA = [
       "World War II"
     ],
     "relations": [
-      "Arthur Seyss-Inquart",
       "Günther von Kluge",
+      "Arthur Seyss-Inquart",
       "Ion Antonescu"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19212,10 +24566,15 @@ const RAW_DATA = [
     "relations": [
       "Heinz Guderian",
       "Ion Antonescu",
-      "Yamamoto Isoroku"
+      "Aleksandr Mikhailovich Vasilevsky"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Mikhail_Tukhachevsky.jpg/500px-Mikhail_Tukhachevsky.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Mikhail_Tukhachevsky.jpg/500px-Mikhail_Tukhachevsky.jpg",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1893,
@@ -19233,10 +24592,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/%E5%AE%8B%E5%BA%86%E9%BE%84%E6%A0%87%E5%87%86%E5%83%8F.jpg/500px-%E5%AE%8B%E5%BA%86%E9%BE%84%E6%A0%87%E5%87%86%E5%83%8F.jpg",
     "relations": [
       "Tôn Trung Sơn",
-      "Mao Trạch Đông",
-      "Lưu Thiếu Kỳ"
+      "Tống Ái Linh",
+      "Mao Trạch Đông"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1893,
@@ -19253,12 +24617,17 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Claire_L._Chennault.jpg/500px-Claire_L._Chennault.jpg",
     "relations": [
+      "George S. Patton",
       "Hermann Göring",
-      "Günther von Kluge",
-      "George S. Patton"
+      "Gerd von Rundstedt"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19276,11 +24645,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Portrait_of_writer_Ng%C3%B4_T%E1%BA%A5t_T%E1%BB%91.jpg",
     "relations": [
-      "Trần Dần",
-      "Jon Fosse",
-      "Doãn Kế Thiện"
+      "Kim Lân",
+      "Nam Cao",
+      "Hồ Chí Minh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1894,
@@ -19298,11 +24672,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bundesarchiv_Bild_183-1987-0313-507%2C_Rudolf_Hess_%28cropped%29%28b%29%282%29.jpg",
     "relations": [
       "Adolf Hitler",
-      "Joseph Goebbels",
-      "Franz von Papen"
+      "Franz von Papen",
+      "Joseph Goebbels"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19326,7 +24705,12 @@ const RAW_DATA = [
     "relations": [
       "Franz Ferdinand",
       "Archduke Franz Ferdinand",
-      "Ion Antonescu"
+      "Nikolai II"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War I)",
+      "cùng chủ đề (World War I)"
     ]
   },
   {
@@ -19343,12 +24727,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Lê Hồng Phong",
       "Hoàng Tụy",
-      "Nguyễn Trường Tộ"
+      "Tôn Đức Thắng",
+      "Vũ Hoàng Chương"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Nguy%E1%BB%85n_S%C6%A1n_H%C3%A0_%281894_-_1980%29.jpg/500px-Nguy%E1%BB%85n_S%C6%A1n_H%C3%A0_%281894_-_1980%29.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Nguy%E1%BB%85n_S%C6%A1n_H%C3%A0_%281894_-_1980%29.jpg/500px-Nguy%E1%BB%85n_S%C6%A1n_H%C3%A0_%281894_-_1980%29.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1894,
@@ -19365,11 +24754,44 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Dorothy_Maud_Wrinch_1921.jpg/500px-Dorothy_Maud_Wrinch_1921.jpg",
     "relations": [
-      "John von Neumann",
-      "Arthur Eddington",
-      "Jean Piaget"
+      "Roger Penrose",
+      "Henri Poincaré",
+      "Freeman Dyson"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1894,
+    "died": 1974,
+    "title": "Satyendra Nath Bose",
+    "fullName": "Satyendra Nath Bose (Natt Bose)",
+    "desc": "Nhà vật lý lý thuyết kiệt xuất người Ấn Độ, người tiên phong trong cơ học lượng tử đầu thập niên 1920. Công trình hợp tác của ông với Albert Einstein dẫn đến thống kê Bose–Einstein và khái niệm hạt 'boson' được đặt theo tên ông.",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "Indian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/SatyenBose1925.jpg",
+    "relations": [
+      "Albert Einstein",
+      "Paul Dirac",
+      "Max Planck"
+    ],
+    "themes": [
+      "Quantum Physics"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
+    ]
   },
   {
     "born": 1895,
@@ -19387,11 +24809,16 @@ const RAW_DATA = [
     "fullName": "Buster Keaton",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Busterkeaton_edit.jpg",
     "relations": [
-      "Anna May Wong",
       "Charlie Chaplin",
-      "Agnès Varda"
+      "Miloš Forman",
+      "Alfred Hitchcock"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1895,
@@ -19408,11 +24835,16 @@ const RAW_DATA = [
     "fullName": "J. Edgar Hoover",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Hoover-JEdgar-LOC.jpg/500px-Hoover-JEdgar-LOC.jpg",
     "relations": [
-      "Bảy Viễn",
-      "Venus Williams",
-      "Akihito"
+      "Al Capone",
+      "Robert Ley",
+      "Mario Puzo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1895,
@@ -19429,12 +24861,17 @@ const RAW_DATA = [
     "fullName": "Aleksandr Mikhailovich Vasilevsky",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Aleksandr_Vasilevsky_4.jpg",
     "relations": [
+      "Georgy Zhukov",
       "Günther von Kluge",
-      "Yamamoto Isoroku",
-      "Georgy Zhukov"
+      "Yamamoto Isoroku"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19452,12 +24889,17 @@ const RAW_DATA = [
     "fullName": "Khorloogiin Choibalsan",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Horloogiyn_Choybalsan.jpg",
     "relations": [
-      "Dwight D. Eisenhower",
-      "Charles de Gaulle",
-      "Adolf Hitler"
+      "Winston Churchill",
+      "Franklin D. Roosevelt",
+      "Charles de Gaulle"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19476,10 +24918,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ezhov_NI.jpg",
     "relations": [
       "Lavrenty Pavlovich Beria",
-      "Haile Selassie",
-      "Nguyễn Hy"
+      "Lưu Thiếu Kỳ",
+      "Heinrich Himmler"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1895,
@@ -19496,12 +24943,17 @@ const RAW_DATA = [
     "fullName": "Santiago Bernabéu",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Santiago_Bernabeu.jpg",
     "relations": [
-      "José Mourinho",
-      "Michael Laudrup",
+      "Alfredo Di Stefano",
+      "Florentino Pérez",
       "Kylian Mbappé"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -19523,9 +24975,14 @@ const RAW_DATA = [
       "Psychoanalysis"
     ],
     "relations": [
-      "Karen Horney",
       "Melanie Klein",
+      "Sigmund Freud",
       "Wilhelm Reich"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -19544,12 +25001,17 @@ const RAW_DATA = [
     "fullName": "Phạm Hồng Thái",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/PhamHongThai.jpg",
     "relations": [
-      "Nguyễn Thái Học",
-      "Hồ Chí Minh",
-      "Hoàng Văn Thụ"
+      "Paul Doumer",
+      "Trần Quốc Hoàn",
+      "Nguyễn Thái Học"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -19568,10 +25030,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Portrait_of_Ho%C3%A0ng_Ng%E1%BB%8Dc_Ph%C3%A1ch.png",
     "relations": [
       "Hồ Biểu Chánh",
-      "Ngô Tất Tố",
-      "Virginia Woolf"
+      "Nam Cao",
+      "Ma Văn Kháng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1896,
@@ -19589,11 +25056,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Martin_van_Maele_-_La_Comtesse_au_fouet_01.jpg",
     "relations": [
       "Melanie Klein",
-      "Carl Jung",
-      "Erich Fromm"
+      "Erich Fromm",
+      "Otto Rank"
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -19611,11 +25083,16 @@ const RAW_DATA = [
     "fullName": "Lev Vygotsky",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Lev_Vygotsky_1896-1934.jpg",
     "relations": [
+      "Joseph Stalin",
       "Melanie Klein",
-      "Abraham Maslow",
       "Vladimir Bekhterev"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1896,
@@ -19632,12 +25109,17 @@ const RAW_DATA = [
     "fullName": "Georgy Zhukov (Georgy Konstantinovich Zhukov, Жуков, Marshal of Victory)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Zhukov-LIFE-1944-1945_cropped.jpg",
     "relations": [
-      "Günther von Kluge",
-      "Ion Antonescu",
-      "George S. Patton"
+      "Aleksandr Mikhailovich Vasilevsky",
+      "Erich von Manstein",
+      "Douglas MacArthur"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19655,11 +25137,16 @@ const RAW_DATA = [
     "fullName": "Anna Anderson",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/AnnaAnderson1922.jpg",
     "relations": [
+      "Karen Horney",
       "Oskar Schindler",
-      "Günther von Kluge",
-      "Bernard Montgomery"
+      "Erich Fromm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1896,
@@ -19676,11 +25163,16 @@ const RAW_DATA = [
     "fullName": "Khái Hưng (Trần Khánh Giư)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Khaihung.jpg",
     "relations": [
-      "Hoàng Ngọc Phách",
-      "Ngô Tất Tố",
-      "Hồ Biểu Chánh"
+      "Nguyễn Huy Tưởng",
+      "Phùng Cung",
+      "Hoàng Ngọc Phách"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1896,
@@ -19698,10 +25190,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/F._Scott_Fitzgerald_%281921_portrait_-_crop%29_Retouched.jpg",
     "relations": [
       "Ernest Hemingway",
-      "Kawabata Yasunari",
-      "William Somerset Maugham"
+      "Italo Calvino",
+      "W. Somerset Maugham"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1896,
@@ -19718,12 +25215,17 @@ const RAW_DATA = [
     "nationality": "ASEAN",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Paulino_alcantara_barca_%28cropped%29.jpg",
     "relations": [
-      "Sir Bobby Robson",
       "Pep Guardiola",
-      "Tim Cahill"
+      "Harry Kane",
+      "Landon Donovan"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -19742,11 +25244,16 @@ const RAW_DATA = [
     "nationality": "Swiss",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Piaget_in_Ann_Arbor_(cropped).png",
     "relations": [
-      "Robert Lucas, Jr.",
+      "Carl Jung",
       "Erwin Schrödinger",
-      "Karl Deisseroth"
+      "Noam Chomsky"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1897,
@@ -19764,11 +25271,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Otto_Strasser.jpg",
     "relations": [
       "Joseph Goebbels",
-      "Charles de Gaulle",
-      "Rudolf Hess"
+      "Kurt von Schleicher",
+      "Baldur von Schirach"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19788,10 +25300,15 @@ const RAW_DATA = [
     "relations": [
       "Nguyễn Chánh Thi",
       "Trần Quốc Hoàn",
-      "Trần Thiện Khiêm"
+      "Vương Thừa Vũ"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -19809,12 +25326,17 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Portrait_Aragon.jpg/500px-Portrait_Aragon.jpg",
     "relations": [
-      "Günther von Kluge",
-      "Trần Dần",
-      "Ion Antonescu"
+      "Charles de Gaulle",
+      "Claire Lee Chennault",
+      "Aleksandr Mikhailovich Vasilevsky"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19839,6 +25361,11 @@ const RAW_DATA = [
       "Heinrich Himmler",
       "Adolf Hitler",
       "Albert Speer"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -19860,9 +25387,14 @@ const RAW_DATA = [
       "Psychoanalysis"
     ],
     "relations": [
+      "Sigmund Freud",
       "Anna Freud",
-      "Otto Rank",
-      "Karen Horney"
+      "Otto Rank"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -19880,11 +25412,16 @@ const RAW_DATA = [
     "nationality": "Scandinavian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Paavo_Nurmi_%28Antwerp_1920%29.jpg",
     "relations": [
-      "Boris Becker",
-      "Venus Williams",
-      "Andy Murray"
+      "Suzanne Lenglen",
+      "José Raúl Capablanca",
+      "Tove Jansson"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Jomo Kenyatta",
@@ -19907,6 +25444,11 @@ const RAW_DATA = [
       "Daniel arap Moi",
       "Uhuru Kenyatta",
       "Sylvanus Olympio"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (African Independence)"
     ]
   },
   {
@@ -19925,10 +25467,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/d/dc/D%C6%B0%C6%A1ng_Qu%E1%BA%A3ng_H%C3%A0m.jpg",
     "relations": [
       "Nguyễn Hiến Lê",
-      "Ngô Tất Tố",
-      "Hồ Biểu Chánh"
+      "Trần Dần",
+      "Đặng Thai Mai"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1898,
@@ -19945,12 +25492,17 @@ const RAW_DATA = [
     "fullName": "Bành Đức Hoài",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/General_Peng_Dehuai.jpg",
     "relations": [
-      "Bạc Hy Lai",
-      "Hermann Göring",
-      "Vương Thừa Vũ"
+      "Từ Tài Hậu",
+      "Chu Ân Lai",
+      "Triệu Lạc Tế"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -19968,12 +25520,17 @@ const RAW_DATA = [
     "fullName": "Chu Ân Lai",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Zhou_Enlai_1972.jpg/500px-Zhou_Enlai_1972.jpg",
     "relations": [
-      "Mao Trạch Đông",
-      "Charles de Gaulle",
-      "Thái Kỳ"
+      "Thái Kỳ",
+      "Đặng Tiểu Bình",
+      "Mao Trạch Đông"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -19992,10 +25549,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Federico_Garc%C3%ADa_Lorca._Huerta_de_San_Vicente%2C_Granada.jpg",
     "relations": [
       "Nguyễn Huy Tưởng",
-      "Nguyễn Hiến Lê",
-      "Nam Cao"
+      "Junichiro Tanizaki",
+      "Francisco Franco"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1898,
@@ -20011,14 +25573,19 @@ const RAW_DATA = [
     ],
     "nationality": "French",
     "relations": [
+      "Hoàng Văn Thái",
       "Võ Nguyên Giáp",
-      "Vương Thừa Vũ",
-      "Hoàng Văn Thái"
+      "Jean de Lattre de Tassigny"
     ],
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/500px-Henri_Navarre_of_Indochina.png"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/500px-Henri_Navarre_of_Indochina.png",
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
+    ]
   },
   {
     "born": 1898,
@@ -20037,9 +25604,14 @@ const RAW_DATA = [
     "relations": [
       "Hồng y Trịnh Văn Căn",
       "Hồng y Phạm Minh Mẫn",
-      "Trần Đăng Ninh"
+      "Desmond Tutu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1898,
@@ -20057,10 +25629,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Madame_Chiang_Kai-shek%2C_seated_portrait_%28cropped%29.jpg/500px-Madame_Chiang_Kai-shek%2C_seated_portrait_%28cropped%29.jpg",
     "relations": [
       "Tưởng Giới Thạch",
-      "Mao Trạch Đông",
-      "Charles de Gaulle"
+      "Tưởng Kinh Quốc",
+      "Tống Khánh Linh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1898,
@@ -20078,10 +25655,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/USIA_66-1476.jpg/500px-USIA_66-1476.jpg",
     "relations": [
       "Mao Trạch Đông",
-      "Hồ Chí Minh",
-      "Lê Giản"
+      "Lâm Bưu",
+      "Tôn Trung Sơn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1898,
@@ -20100,10 +25682,41 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bertolt-Brecht.jpg",
     "relations": [
       "Cao Văn Lầu",
-      "Agnès Varda",
-      "Dmitri Shostakovich"
+      "Kazimir Malevich",
+      "Pablo Picasso"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1898,
+    "died": 1979,
+    "title": "Herbert Marcuse",
+    "fullName": "Herbert Marcuse",
+    "desc": "Triết gia, nhà xã hội học và lý thuyết chính trị người Mỹ gốc Đức, một trong những gương mặt trụ cột của Trường phái Frankfurt. Tác phẩm nổi tiếng 'Con người một chiều' (One-Dimensional Man, 1964) của ông phê phán sâu sắc xã hội tiêu dùng hiện đại và truyền cảm hứng mạnh mẽ cho phong trào Cánh tả Mới thập niên 1960.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Herbert_Marcuse_in_Newton%2C_Massachusetts_1955_%28cropped%29.jpg",
+    "relations": [
+      "Karl Marx",
+      "Martin Heidegger",
+      "Raymond Aron"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1899,
@@ -20120,11 +25733,16 @@ const RAW_DATA = [
     "fullName": "Al Capone",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Al_Capone_in_1930_%28manually_dusted%29.jpg/500px-Al_Capone_in_1930_%28manually_dusted%29.jpg",
     "relations": [
-      "Năm Cam",
-      "Nemesio Oseguera Cervantes",
-      "Nayib Bukele"
+      "J. Edgar Hoover",
+      "Bảy Viễn",
+      "Mario Puzo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1899,
@@ -20142,11 +25760,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ernest_Hemingway_1923_passport_photo.jpg",
     "relations": [
       "Jon Fosse",
-      "Kawabata Yasunari",
-      "Toni Morrison"
+      "Toni Morrison",
+      "Octavio Paz"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -20164,12 +25787,17 @@ const RAW_DATA = [
     "fullName": "Kawabata Yasunari (川端康成)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Yasunari_Kawabata_1938.jpg",
     "relations": [
-      "Junichiro Tanizaki",
       "Akutagawa Ryūnosuke",
+      "Junichiro Tanizaki",
       "Yukio Mishima"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -20188,11 +25816,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Lavrentiy_Beria_portrait_2.jpg",
     "relations": [
       "Joseph Stalin",
-      "Otto Strasser",
-      "Joseph Goebbels"
+      "Franz von Papen",
+      "Baldur von Schirach"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -20210,11 +25843,16 @@ const RAW_DATA = [
     "nationality": "Russian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Vladimir_Nabokov_1973.jpg/500px-Vladimir_Nabokov_1973.jpg",
     "relations": [
-      "Eiji Yoshikawa",
-      "Ernest Hemingway",
-      "Kawabata Yasunari"
+      "Junichiro Tanizaki",
+      "Nguyên Hồng",
+      "Virginia Woolf"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1899,
@@ -20231,11 +25869,16 @@ const RAW_DATA = [
     "nationality": "Argentine",
     "image": "",
     "relations": [
-      "Nguyễn Hiến Lê",
-      "Nguyễn Huy Thiệp",
-      "Éric-Emmanuel Schmitt"
+      "J.R.R. Tolkien",
+      "Paul Celan",
+      "Chu Nhữ Xương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1899,
@@ -20253,11 +25896,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Suzanne_Lenglen_1922.jpg",
     "relations": [
       "Steffi Graf",
-      "Boris Becker",
+      "Venus Williams",
       "Pete Sampras"
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)"
     ]
   },
   {
@@ -20276,10 +25924,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Hitchcock%2C_Alfred_02.jpg/500px-Hitchcock%2C_Alfred_02.jpg",
     "relations": [
       "François Truffaut",
-      "Jean-Luc Godard"
+      "Jean-Luc Godard",
+      "Georges Méliès"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -20297,11 +25951,16 @@ const RAW_DATA = [
     "fullName": "Hồ Đắc Di",
     "image": "https://upload.wikimedia.org/wikipedia/vi/3/3e/H%E1%BB%93_%C4%90%E1%BA%AFc_Di.gif",
     "relations": [
-      "Hoàng Tích Trí",
-      "Phạm Ngọc Thạch",
-      "Đặng Văn Ngữ"
+      "Tạ Quang Bửu",
+      "Đỗ Đức Dục",
+      "Hoàng Tụy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1900,
@@ -20318,12 +25977,17 @@ const RAW_DATA = [
     "fullName": "Duy Tân (Nguyễn Phúc Vĩnh San, Duy Tan)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Vua_Duy_Tan_nho.jpg/500px-Vua_Duy_Tan_nho.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "relations": [
-      "Hoàng Văn Thụ",
-      "Hồ Chí Minh",
-      "Tôn Đức Thắng"
+      "Yves Claude Vĩnh San",
+      "Lương Khải Siêu",
+      "Trần Cao Vân"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -20342,11 +26006,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Heinrich_Himmler_%283x4_cropped%29_%282%29.jpg/500px-Heinrich_Himmler_%283x4_cropped%29_%282%29.jpg",
     "relations": [
       "Adolf Hitler",
-      "Joseph Goebbels",
-      "Hermann Göring"
+      "Hermann Göring",
+      "Joseph Goebbels"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -20365,12 +26034,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pauli.jpg",
     "relations": [
       "Carl Jung",
-      "Erwin Schrödinger",
-      "Enrico Fermi"
+      "Max Planck",
+      "Max Born"
     ],
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -20393,8 +26067,13 @@ const RAW_DATA = [
     ],
     "relations": [
       "Karen Horney",
-      "Claude Lévi-Strauss",
-      "Carl Jung"
+      "Sigmund Freud",
+      "Otto Rank"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -20413,10 +26092,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Hans-Georg_Gadamer.jpg/500px-Hans-Georg_Gadamer.jpg",
     "relations": [
       "Martin Heidegger",
-      "Cao Xuân Huy",
-      "Émile Benveniste"
+      "John Rawls",
+      "Serge Latouche"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1900,
@@ -20433,11 +26117,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/vi/0/0c/Cxhuy.jpg",
     "relations": [
-      "Nguyễn Trường Tộ",
-      "Raymond Aron",
-      "Kim Định"
+      "Nguyễn Hiến Lê",
+      "Trần Đình Hượu",
+      "Karl Jaspers"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1901,
@@ -20454,12 +26143,17 @@ const RAW_DATA = [
     "fullName": "Jacques Lacan",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Jacques_Lacan_during_an_interview_1969.jpg",
     "relations": [
-      "Carl Jung",
-      "Karen Horney",
-      "Slavoj Žižek"
+      "Slavoj Žižek",
+      "Wilhelm Reich",
+      "Karen Horney"
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -20479,10 +26173,15 @@ const RAW_DATA = [
     "relations": [
       "Dương Văn Minh",
       "Phạm Công Tắc",
-      "Trần Thiện Khiêm"
+      "Nguyễn Hữu Có"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -20506,6 +26205,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -20524,13 +26228,18 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Enrico_Fermi_1943-49.jpg",
     "relations": [
       "Hans Bethe",
-      "Richard Feynman",
-      "Werner Heisenberg"
+      "Niels Bohr",
+      "Richard Feynman"
     ],
     "themes": [
       "Quantum Physics",
       "World War II",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -20548,13 +26257,18 @@ const RAW_DATA = [
     "fullName": "Werner Heisenberg",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/500px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg",
     "relations": [
-      "Enrico Fermi",
+      "Max Born",
       "Paul Dirac",
-      "Shinichiro Tomonaga"
+      "Max Planck"
     ],
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -20574,9 +26288,14 @@ const RAW_DATA = [
     "relations": [
       "Sylvanus Olympio",
       "Jomo Kenyatta",
-      "Ngô Đình Diệm"
+      "Franklin D. Roosevelt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "André Malraux",
@@ -20594,11 +26313,16 @@ const RAW_DATA = [
     "nationality": "French",
     "relations": [
       "Trần Dần",
-      "Kawabata Yasunari",
-      "Nguyễn Hiến Lê"
+      "Marcel Proust",
+      "Kawabata Yasunari"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Andr%C3%A9_Malraux%2C_Pic%2C_22.jpg/500px-Andr%C3%A9_Malraux%2C_Pic%2C_22.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Andr%C3%A9_Malraux%2C_Pic%2C_22.jpg/500px-Andr%C3%A9_Malraux%2C_Pic%2C_22.jpg",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1901,
@@ -20615,11 +26339,16 @@ const RAW_DATA = [
     "fullName": "Louis Daniel Armstrong",
     "image": "",
     "relations": [
-      "John Cage",
-      "Frank Sinatra",
-      "Chloe Chua"
+      "Bill Evans",
+      "Nat King Cole",
+      "Chet Baker"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1901,
@@ -20637,11 +26366,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Pauling.jpg/500px-Pauling.jpg",
     "relations": [
       "Lev Landau",
-      "Shinichiro Tomonaga",
-      "Paul Dirac"
+      "Al Gore",
+      "Malala Yousafzai"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -20660,11 +26394,16 @@ const RAW_DATA = [
     "nationality": "Polish",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Alfred_Tarski_1968_%28as-is%2C_cropped%29_%28cropped%29.jpg",
     "relations": [
-      "Stanisław Leśniewski",
-      "Tadeusz Kotarbiński",
-      "Izydora Dąmbska"
+      "Kurt Gödel",
+      "Gottlob Frege",
+      "Aristotle"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1902,
@@ -20682,11 +26421,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nguy%E1%BB%85n_Th%C3%A1i_H%E1%BB%8Dc.jpg/500px-Nguy%E1%BB%85n_Th%C3%A1i_H%E1%BB%8Dc.jpg",
     "relations": [
       "Đoàn Trần Nghiệp",
-      "Hồ Chí Minh",
-      "Tôn Đức Thắng"
+      "Hoàng Hoa Thám",
+      "Phạm Hồng Thái"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -20705,12 +26449,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Paul_Dirac%2C_1933.jpg",
     "relations": [
       "Erwin Schrödinger",
-      "Shinichiro Tomonaga",
-      "Enrico Fermi"
+      "Richard Feynman",
+      "Freeman Dyson"
     ],
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -20729,11 +26478,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Le_Hong_Phong.gif",
     "relations": [
       "Nguyễn Thị Minh Khai",
-      "Hoàng Văn Thụ",
-      "Đoàn Trần Nghiệp"
+      "Nguyễn Văn Cừ",
+      "Hoàng Văn Thụ"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -20741,7 +26495,7 @@ const RAW_DATA = [
     "fullName": "Đặng Thai Mai",
     "born": 1902,
     "died": 1984,
-    "desc": "Giáo sư, nhà giáo, nhà lý luận phê bình văn học và một học giả lớn của Việt Nam hiện đại, có nhiều đóng góp sâu sắc cho văn hóa nước nhà.",
+    "desc": "Giáo sư, nhà giáo, nhà lý luận phê bình văn học và nhà hoạt động văn hóa lớn của Việt Nam thế kỷ 20. Ông là Bộ trưởng Bộ Giáo dục (1946), Hiệu trưởng đầu tiên của Trường Đại học Sư phạm Văn khoa, Chủ tịch Hội Liên hiệp Văn học Nghệ thuật Việt Nam và là tác giả nhiều công trình nghiên cứu văn học mẫu mực.",
     "color": "#4a7c5a",
     "position": "top",
     "primary_tag": "Literature",
@@ -20750,12 +26504,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Dương Quảng Hàm",
-      "Hoàng Ngọc Phách",
-      "Hoài Thanh"
+      "Cao Xuân Huy",
+      "Trần Đình Hượu",
+      "Dương Quảng Hàm"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Madame_Nguyen_Cao_Ky%2C_1970.jpg/500px-Madame_Nguyen_Cao_Ky%2C_1970.jpg"
+    "image": "",
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Nguyễn Phong Sắc",
@@ -20773,10 +26532,15 @@ const RAW_DATA = [
     "relations": [
       "Nguyễn Chí Diểu",
       "Hoàng Văn Thụ",
-      "Nguyễn Đức Cảnh"
+      "Lê Giản"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Portrait_of_Nguy%E1%BB%85n_Phong_S%E1%BA%AFc_%281902-1931%29.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Portrait_of_Nguy%E1%BB%85n_Phong_S%E1%BA%AFc_%281902-1931%29.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1902,
@@ -20792,14 +26556,19 @@ const RAW_DATA = [
     ],
     "nationality": "French",
     "relations": [
-      "Henri Navarre",
       "Jean de Lattre de Tassigny",
-      "Vương Thừa Vũ"
+      "Charles de Gaulle",
+      "Henri Navarre"
     ],
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/G%C3%A9n%C3%A9ral_Leclerc.jpg/500px-G%C3%A9n%C3%A9ral_Leclerc.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/G%C3%A9n%C3%A9ral_Leclerc.jpg/500px-G%C3%A9n%C3%A9ral_Leclerc.jpg",
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
+    ]
   },
   {
     "born": 1902,
@@ -20817,12 +26586,17 @@ const RAW_DATA = [
     "relations": [
       "Lê Trọng Tấn",
       "Vương Thừa Vũ",
-      "Võ Nguyên Giáp"
+      "Henri Navarre"
     ],
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
+    ]
   },
   {
     "born": 1902,
@@ -20845,6 +26619,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -20863,11 +26642,69 @@ const RAW_DATA = [
     "fullName": "Émile Benveniste",
     "image": "",
     "relations": [
-      "Michel Foucault",
+      "Claude Lévi-Strauss",
       "Jacques Derrida",
-      "Claude Lévi-Strauss"
+      "Michel Foucault"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1902,
+    "died": 1987,
+    "title": "Ca Văn Thỉnh",
+    "fullName": "Ca Văn Thỉnh (Ngạc Xuyên)",
+    "desc": "Giáo sư, nhà nghiên cứu văn học sử và nhà hoạt động cách mạng tiêu biểu của Nam Bộ. Ông từng giữ chức Bộ trưởng Bộ Giáo dục Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam và có nhiều công trình nghiên cứu giá trị về văn thơ yêu nước Nam Bộ.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Đào Duy Anh",
+      "Nguyễn Văn Huyên",
+      "Huỳnh Tấn Phát"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước"
+    ]
+  },
+  {
+    "born": 1902,
+    "died": 1999,
+    "title": "Rafael Alberti",
+    "fullName": "Rafael Alberti Merello",
+    "desc": "Nhà thơ và nhà viết kịch lừng danh người Tây Ban Nha, một trong những gương mặt tiêu biểu nhất của 'Thế hệ 27' (Generación del 27). Sau Nội chiến Tây Ban Nha, ông sống lưu vong gần 40 năm trước khi trở về quê hương và được trao Giải thưởng Cervantes năm 1983.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Spanish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Rafael_Alberti_1978-10-01.jpg/500px-Rafael_Alberti_1978-10-01.jpg",
+    "relations": [
+      "María Teresa León",
+      "Federico García Lorca",
+      "Sławomir Mrożek"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1903,
@@ -20890,6 +26727,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -20908,9 +26750,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Germ%C3%A1n_Busch_-_2.jpg",
     "themes": [],
     "relations": [
-      "Sylvanus Olympio",
       "Gamal Abdel Nasser",
-      "Jomo Kenyatta"
+      "Jacobo Árbenz",
+      "Đặng Tiểu Bình"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -20928,11 +26775,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Đặng Văn Ngữ",
-      "Hồ Đắc Di",
-      "Thái Văn Lung"
+      "Trần Quốc Hoàn",
+      "Văn Tiến Dũng"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/vi/4/48/HoangTichTri.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/vi/4/48/HoangTichTri.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1903,
@@ -20950,12 +26802,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/JohnvonNeumann-LosAlamos.gif",
     "relations": [
       "J. Robert Oppenheimer",
-      "Richard Feynman",
-      "Enrico Fermi"
+      "Niels Bohr",
+      "Alan Turing"
     ],
     "themes": [
       "Quantum Physics",
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -20973,11 +26830,42 @@ const RAW_DATA = [
     "fullName": "Aram Ilyich Khachaturian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Aram_Khachaturian%2C_Pic%2C_17.jpg/500px-Aram_Khachaturian%2C_Pic%2C_17.jpg",
     "relations": [
-      "Louis Armstrong",
-      "Dmitri Shostakovich",
-      "John Cage"
+      "Sergei Parajanov",
+      "Hà Thị Cầu",
+      "Selim Palmgren"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1903,
+    "died": 1988,
+    "title": "María Teresa León",
+    "fullName": "María Teresa León Goyri",
+    "desc": "Nhà văn, nhà viết kịch và nhà hoạt động văn hóa người Tây Ban Nha thuộc Thế hệ 27, đồng thời là bạn đời của nhà thơ Rafael Alberti. Trong Nội chiến Tây Ban Nha, bà tham gia bảo vệ các kiệt tác của Bảo tàng Prado và viết tập hồi ký nổi tiếng 'Memoria de la melancolía'.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Spanish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Maria-teresa-1930b.jpg",
+    "relations": [
+      "Rafael Alberti",
+      "Federico García Lorca",
+      "Nguyên Ngọc"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1904,
@@ -20995,10 +26883,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Lieutenant_colonel_L%C3%AA_V%C4%83n_Vi%E1%BB%85n%2C_during_his_cooperation_with_the_French.jpg",
     "relations": [
       "Lê Thanh Vân",
-      "Lê Trọng Tấn",
-      "Dương Văn Minh"
+      "Bảo Đại",
+      "Ngô Đình Diệm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1904,
@@ -21016,11 +26909,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Tran_Phu.gif/500px-Tran_Phu.gif",
     "relations": [
       "Lê Duẩn",
-      "Lê Giản",
-      "Trần Quốc Hoàn"
+      "Nguyễn Văn Cừ",
+      "Trần Đăng Ninh"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -21038,12 +26936,17 @@ const RAW_DATA = [
     "fullName": "Đặng Tiểu Bình",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored%28cropped%29.jpg/500px-Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored%28cropped%29.jpg",
     "relations": [
+      "Hồ Cẩm Đào",
       "Mao Trạch Đông",
-      "Ôn Gia Bảo",
-      "Lâm Bưu"
+      "Tập Cận Bình"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -21068,6 +26971,11 @@ const RAW_DATA = [
     "themes": [
       "Quantum Physics",
       "World War II"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -21085,12 +26993,17 @@ const RAW_DATA = [
     "fullName": "Pavel Alekseyevich Cherenkov",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cerenkov.jpg",
     "relations": [
-      "Shinichiro Tomonaga",
-      "Albert Einstein",
-      "Robert Lucas, Jr."
+      "Wilhelm Röntgen",
+      "Lev Landau",
+      "Albert Einstein"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -21112,9 +27025,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Reinhard_Heydrich_1940_Portrait_%283x4_cropped%29_%282%29.jpg",
     "relations": [
+      "Heinrich Himmler",
       "Robert Ley",
-      "Arthur Seyss-Inquart",
-      "Heinrich Himmler"
+      "Chester W. Nimitz"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -21134,9 +27052,14 @@ const RAW_DATA = [
     "relations": [
       "Jacobo Árbenz",
       "Sukarno",
-      "Hoàng Văn Thụ"
+      "Joseph Goebbels"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Nguyễn Lương Bằng",
@@ -21152,14 +27075,19 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Trần Quốc Hoàn",
-      "Đỗ Mười",
-      "Lê Thanh Nghị"
+      "Hồ Chí Minh",
+      "Tôn Đức Thắng",
+      "Trần Thanh Mẫn"
     ],
     "themes": [
       "VN Modern Communism"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Nguyenluongbang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Nguyenluongbang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
+    ]
   },
   {
     "born": 1904,
@@ -21176,13 +27104,18 @@ const RAW_DATA = [
     "fullName": "Hoàng Minh Giám",
     "image": "",
     "relations": [
-      "Phạm Hùng",
+      "Nguyễn Cơ Thạch",
       "Lê Duẩn",
-      "Võ Chí Công"
+      "Tôn Đức Thắng"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -21200,11 +27133,69 @@ const RAW_DATA = [
     "nationality": "Polish",
     "image": "",
     "relations": [
-      "Sandro Botticelli",
+      "Tadeusz Kotarbiński",
       "Alfred Tarski",
-      "Kim Định"
+      "Jan Łukasiewicz"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1904,
+    "died": 1988,
+    "title": "Đào Duy Anh",
+    "fullName": "Đào Duy Anh (Vệ Thạch)",
+    "desc": "Nhà sử học, nhà ngôn ngữ học, nhà văn hóa học và nhà từ điển học hàng đầu của Việt Nam thế kỷ 20. Ông là tác giả của nhiều công trình nền tảng như 'Việt Nam văn hóa sử cương', 'Hán-Việt từ điển' và 'Lịch sử cổ đại Việt Nam'.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Science"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nguyễn Văn Huyên",
+      "Ca Văn Thỉnh",
+      "Nguyễn Hiến Lê"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1904,
+    "died": 1989,
+    "title": "Salvador Dalí",
+    "fullName": "Salvador Dalí (Salvador Domingo Felipe Jacinto Dalí)",
+    "desc": "Họa sĩ siêu thực vĩ đại người Tây Ban Nha, nổi tiếng với trí tưởng tượng kỳ dị, kỹ thuật vẽ hàn lâm điêu luyện và hình tượng bộ ria mép đặc trưng. Kiệt tác 'Sự dai dẳng của ký ức' (1931) với những chiếc đồng hồ tan chảy của ông là một trong những biểu tượng nổi tiếng nhất của nghệ thuật thế kỷ 20.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "Spanish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Salvador_Dal%C3%AD_1939.jpg/500px-Salvador_Dal%C3%AD_1939.jpg",
+    "relations": [
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Federico Fellini"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1905,
@@ -21223,10 +27214,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Anna_May_Wong_-_portrait.jpg",
     "relations": [
       "Frank Sinatra",
-      "Woody Allen",
-      "Diane Keaton"
+      "Marilyn Monroe",
+      "Woody Allen"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1905,
@@ -21244,10 +27240,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Ayn_Rand_%281943_Talbot_portrait%29.jpg/500px-Ayn_Rand_%281943_Talbot_portrait%29.jpg",
     "relations": [
       "Leonard Peikoff",
-      "Nguyễn Hiến Lê",
-      "Albert Camus"
+      "Nikos Kazantzakis",
+      "Milan Kundera"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1905,
@@ -21265,11 +27266,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Mestariampuja_Simo_H%C3%A4yh%C3%A4_%22Saharan_kauhun%22_komppaniasta%2C_SAKuva-9479.jpg/500px-Mestariampuja_Simo_H%C3%A4yh%C3%A4_%22Saharan_kauhun%22_komppaniasta%2C_SAKuva-9479.jpg",
     "relations": [
       "Hermann Göring",
-      "Walter Model",
-      "Georgy Zhukov"
+      "Georgy Zhukov",
+      "Carl Gustaf Emil Mannerheim"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -21295,6 +27301,11 @@ const RAW_DATA = [
       "Psychoanalysis",
       "Existentialism",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -21313,11 +27324,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Portrait_of_Phan_Kh%E1%BA%AFc_S%E1%BB%ADu%2C_Chief_of_State.jpg/500px-Portrait_of_Phan_Kh%E1%BA%AFc_S%E1%BB%ADu%2C_Chief_of_State.jpg",
     "relations": [
       "Phan Huy Quát",
-      "Trần Văn Tuyên",
-      "Trần Văn Hương"
+      "Trần Văn Hương",
+      "Nguyễn Văn Thiệu"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -21341,7 +27357,12 @@ const RAW_DATA = [
     "relations": [
       "Joseph Goebbels",
       "Heinrich Himmler",
-      "Baldur von Schirach"
+      "Günther von Kluge"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -21359,13 +27380,18 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Đỗ Mười",
-      "Vương Đình Huệ",
-      "Trần Quốc Hoàn"
+      "Lê Khả Phiêu",
+      "Vương Đình Huệ"
     ],
     "themes": [
       "VN Modern Communism"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/4/46/Ho%C3%A0ng_Qu%E1%BB%91c_Vi%E1%BB%87t.jpg/250px-Ho%C3%A0ng_Qu%E1%BB%91c_Vi%E1%BB%87t.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/4/46/Ho%C3%A0ng_Qu%E1%BB%91c_Vi%E1%BB%87t.jpg/250px-Ho%C3%A0ng_Qu%E1%BB%91c_Vi%E1%BB%87t.jpg",
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
+    ]
   },
   {
     "born": 1905,
@@ -21387,7 +27413,43 @@ const RAW_DATA = [
       "Michel Foucault",
       "Albert Camus"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1905,
+    "died": 1975,
+    "title": "Nguyễn Văn Huyên",
+    "fullName": "Nguyễn Văn Huyên",
+    "desc": "Giáo sư, tiến sĩ sử học, nhà dân tộc học và chính khách Việt Nam. Ông giữ chức Bộ trưởng Bộ Giáo dục liên tục gần 30 năm (1946–1975), đặt nền móng cho nền giáo dục quốc dân Việt Nam hiện đại và có nhiều công trình nghiên cứu sâu sắc về văn hóa Việt Nam.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Science",
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ong_Huyen.jpg/500px-Ong_Huyen.jpg",
+    "relations": [
+      "Ngụy Như Kon Tum",
+      "Đào Duy Anh",
+      "Hồ Chí Minh"
+    ],
+    "themes": [
+      "Khang chien chong Phap",
+      "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1906,
@@ -21406,10 +27468,15 @@ const RAW_DATA = [
     "relations": [
       "Sergei Prokofiev",
       "Robert Schumann",
-      "Thelonious Monk"
+      "Ludwig van Beethoven"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -21428,10 +27495,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Ha_Huy_Tap.jpg/500px-Ha_Huy_Tap.jpg",
     "relations": [
       "Nguyễn Đức Cảnh",
-      "Trường Chinh",
-      "Đoàn Trần Nghiệp"
+      "Hoàng Văn Thụ",
+      "Nguyễn Xuân Oánh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1906,
@@ -21449,11 +27521,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Ta-Thu-Thau_1906-1945.jpg/500px-Ta-Thu-Thau_1906-1945.jpg",
     "relations": [
       "Phan Châu Trinh",
-      "Trần Quốc Hoàn",
+      "Tôn Đức Thắng",
       "Hoàng Văn Thụ"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -21471,12 +27548,17 @@ const RAW_DATA = [
     "fullName": "Phổ Nghi (Puyi, Last Emperor, Aisin-Gioro, 溥儀)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Pu_Yi%2C_Qing_dynasty%2C_China%2C_Last_emperor.jpg/500px-Pu_Yi%2C_Qing_dynasty%2C_China%2C_Last_emperor.jpg",
     "relations": [
+      "Wilhelm II",
       "Hirohito",
-      "Haile Selassie",
-      "Albert Speer"
+      "Harry S. Truman"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -21496,12 +27578,17 @@ const RAW_DATA = [
     "relations": [
       "J. Robert Oppenheimer",
       "Enrico Fermi",
-      "Richard Feynman"
+      "Klaus Fuchs"
     ],
     "themes": [
       "Quantum Physics",
       "World War II",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -21521,9 +27608,14 @@ const RAW_DATA = [
     "relations": [
       "Alfred Tarski",
       "Alan Turing",
-      "Giuseppe Peano"
+      "John von Neumann"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1906,
@@ -21540,12 +27632,17 @@ const RAW_DATA = [
     "fullName": "Léopold Sédar Senghor",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/L%C3%A9opold_S%C3%A9dar_Senghor.jpg",
     "relations": [
-      "Sylvanus Olympio",
       "Amadou-Mahtar M'Bow",
-      "Gnassingbé Eyadéma"
+      "Gnassingbé Eyadéma",
+      "Sylvanus Olympio"
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -21563,11 +27660,16 @@ const RAW_DATA = [
     "fullName": "Tô Ngọc Vân",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Portrait_of_T%C3%B4_Ng%E1%BB%8Dc_V%C3%A2n.png/500px-Portrait_of_T%C3%B4_Ng%E1%BB%8Dc_V%C3%A2n.png",
     "relations": [
-      "Văn Cao",
-      "Lê Trọng Tấn",
-      "Hoàng Văn Thái"
+      "Lê Thị Lựu",
+      "Lemur Cát Tường",
+      "Văn Cao"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1906,
@@ -21586,10 +27688,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/H%E1%BB%99i_Ngh%E1%BB%8B_%C4%90%C3%A0_L%E1%BA%A1t_%28cropped%29.jpg",
     "relations": [
       "Thạch Lam",
-      "Vũ Khắc Khoan",
-      "Huy Cận"
+      "Hà Thúc Ký",
+      "Đoàn Trần Nghiệp"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Phạm Văn Đồng",
@@ -21605,16 +27712,21 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
+      "Nguyễn Cơ Thạch",
       "Lê Giản",
-      "Huỳnh Tấn Phát",
-      "Lê Duẩn"
+      "Hồ Chí Minh"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Ph%E1%BA%A1m_V%C4%83n_%C4%90%E1%BB%93ng_1972.jpg/500px-Ph%E1%BA%A1m_V%C4%83n_%C4%90%E1%BB%93ng_1972.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Ph%E1%BA%A1m_V%C4%83n_%C4%90%E1%BB%93ng_1972.jpg/500px-Ph%E1%BA%A1m_V%C4%83n_%C4%90%E1%BB%93ng_1972.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1906,
@@ -21631,11 +27743,16 @@ const RAW_DATA = [
     "nationality": "Russian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Leonid_Brezhnev%2C_Staatshoofden%2C_portretten%2C_Bestanddeelnr_925-6564_%28cropped%29%282%29.jpg/500px-Leonid_Brezhnev%2C_Staatshoofden%2C_portretten%2C_Bestanddeelnr_925-6564_%28cropped%29%282%29.jpg",
     "relations": [
+      "Joseph Stalin",
       "Jomo Kenyatta",
-      "Phan Huy Quát",
-      "Đỗ Mười"
+      "Nguyễn Xuân Oánh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1906,
@@ -21653,11 +27770,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Roberto_Rossellini.jpg",
     "relations": [
       "Federico Fellini",
-      "Agnès Varda",
-      "Dương Đức Xương"
+      "Dương Đức Xương",
+      "Alfred Hitchcock"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -21680,8 +27802,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tomonaga.jpg",
     "relations": [
       "Richard Feynman",
-      "Albert Einstein",
-      "Paul Dirac"
+      "Paul Dirac",
+      "Freeman Dyson"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -21702,9 +27829,41 @@ const RAW_DATA = [
     "relations": [
       "Hoàng Văn Thái",
       "Lê Trọng Tấn",
-      "Vương Thừa Vũ"
+      "Bùi Tín"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
+  },
+  {
+    "born": 1906,
+    "died": 1975,
+    "title": "Hannah Arendt",
+    "fullName": "Hannah Arendt (Johanna Arendt)",
+    "desc": "Nhà triết học và lý thuyết chính trị người Mỹ gốc Do Thái Đức, một trong những nhà tư tưởng quan trọng nhất thế kỷ 20 về bản chất quyền lực, chủ nghĩa toàn trị và tự do. Các tác phẩm như 'Nguồn gốc của chủ nghĩa toàn trị' và 'Eichmann ở Jerusalem' (khái niệm 'tính tầm thường của cái ác') vẫn còn nguyên giá trị thời sự.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy",
+      "Political"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hannah_Arendt_auf_dem_1._Kulturkritikerkongress%2C_Barbara_Niggl_Radloff%2C_FM-2019-1-5-9-16_%28cropped%29.jpg/500px-Hannah_Arendt_auf_dem_1._Kulturkritikerkongress%2C_Barbara_Niggl_Radloff%2C_FM-2019-1-5-9-16_%28cropped%29.jpg",
+    "relations": [
+      "Karl Jaspers",
+      "Martin Heidegger",
+      "Raymond Aron"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1907,
@@ -21729,6 +27888,11 @@ const RAW_DATA = [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -21747,13 +27911,18 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Truong_Chinh_circa_1951_Edit_Crop_Provisional.jpg/500px-Truong_Chinh_circa_1951_Edit_Crop_Provisional.jpg",
     "relations": [
       "Lê Duẩn",
-      "Trần Quốc Hoàn",
-      "Phạm Hùng"
+      "Nguyễn Hữu Thọ",
+      "Tôn Đức Thắng"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -21772,11 +27941,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Linbiao.jpg",
     "relations": [
       "Mao Trạch Đông",
-      "Đặng Tiểu Bình",
-      "Triệu Tử Dương"
+      "Triệu Tử Dương",
+      "Quách Thanh Côn"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -21798,9 +27972,14 @@ const RAW_DATA = [
       "World War II"
     ],
     "relations": [
-      "Albert Speer",
       "Joseph Goebbels",
-      "Rudolf Hess"
+      "Adolf Hitler",
+      "Franz von Papen"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -21819,12 +27998,17 @@ const RAW_DATA = [
     "relations": [
       "Lưu Trọng Lư",
       "Hoài Thanh",
-      "Vũ Hoàng Chương"
+      "Tế Hanh"
     ],
     "themes": [
       "Tho Moi"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Th%E1%BA%BF_L%E1%BB%AF_in_1936_or_1937_%28cropped%29.jpg/500px-Th%E1%BA%BF_L%E1%BB%AF_in_1936_or_1937_%28cropped%29.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Th%E1%BA%BF_L%E1%BB%AF_in_1936_or_1937_%28cropped%29.jpg/500px-Th%E1%BA%BF_L%E1%BB%AF_in_1936_or_1937_%28cropped%29.jpg",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)"
+    ]
   },
   {
     "born": 1907,
@@ -21840,8 +28024,43 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "image": "",
-    "relations": [],
-    "themes": []
+    "relations": [
+      "Doãn Kế Thiện",
+      "Agnès Varda",
+      "Huy Cận"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
+  },
+  {
+    "born": 1907,
+    "died": 2005,
+    "title": "Khương Hữu Dụng",
+    "fullName": "Khương Hữu Dụng",
+    "desc": "Nhà thơ, dịch giả và nhà hoạt động văn hóa tiêu biểu của Việt Nam thế kỷ 20. Ông nổi tiếng với trường ca 'Từ đêm mười chín' viết về Cách mạng tháng Tám cùng nhiều bài thơ giàu nhạc điệu, đồng thời là dịch giả uy tín của văn học cổ điển Trung Quốc.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/KhuongHuuDung1995.jpg/500px-KhuongHuuDung1995.jpg",
+    "relations": [
+      "Nguyễn Thượng Hiền",
+      "Tố Hữu",
+      "Nguyên Ngọc"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1908,
@@ -21858,11 +28077,16 @@ const RAW_DATA = [
     "fullName": "Abraham Maslow",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Photo_of_Abraham_Harold_Maslow_by_William_Carter_%28cropped%29.jpg/500px-Photo_of_Abraham_Harold_Maslow_by_William_Carter_%28cropped%29.jpg",
     "relations": [
-      "Tôn Thất Tùng",
-      "Edward Teller",
-      "Lev Vygotsky"
+      "John Mearsheimer",
+      "Lev Vygotsky",
+      "Tôn Thất Tùng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1908,
@@ -21880,11 +28104,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Schindler%2C_Oskar_%283x4_cropped%29.jpg/500px-Schindler%2C_Oskar_%283x4_cropped%29.jpg",
     "relations": [
       "Anne Frank",
-      "Günther von Kluge",
-      "Ion Antonescu"
+      "Reinhard Heydrich",
+      "Alfred Rosenberg"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -21909,6 +28138,11 @@ const RAW_DATA = [
     "themes": [
       "Existentialism",
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -21928,10 +28162,15 @@ const RAW_DATA = [
     "relations": [
       "Émile Benveniste",
       "Erich Fromm",
-      "Shinichiro Tomonaga"
+      "Otto Rank"
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -21949,13 +28188,18 @@ const RAW_DATA = [
     "fullName": "Edward Teller",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/EdwardTeller1958_fewer_smudges.jpg/500px-EdwardTeller1958_fewer_smudges.jpg",
     "relations": [
-      "Hans Bethe",
+      "Klaus Fuchs",
       "J. Robert Oppenheimer",
-      "Ngô Kiện Hùng"
+      "Hans Bethe"
     ],
     "themes": [
       "Quantum Physics",
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -21974,9 +28218,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Salvador_Allende_Gossens-.jpg",
     "themes": [],
     "relations": [
+      "Carlos Prats",
       "Germán Busch",
-      "Nguyễn Văn Thiệu",
-      "Augusto Pinochet"
+      "Raoul Ruiz"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -21993,12 +28242,17 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
+      "Nguyễn Thị Minh Khai",
       "Nguyễn Lương Bằng",
-      "Đỗ Đức Dục",
-      "Đoàn Trần Nghiệp"
+      "Trần Đăng Ninh"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Ho_Chi_Minh_City_panorama_2019_%28cropped2%29.jpg/500px-Ho_Chi_Minh_City_panorama_2019_%28cropped2%29.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Ho_Chi_Minh_City_panorama_2019_%28cropped2%29.jpg/500px-Ho_Chi_Minh_City_panorama_2019_%28cropped2%29.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Nguyễn Đức Cảnh",
@@ -22015,11 +28269,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Đoàn Trần Nghiệp",
-      "Lê Hồng Phong",
-      "Hoàng Văn Thụ"
+      "Hoàng Quốc Việt",
+      "Lê Hồng Phong"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Nguyen_Duc_Canh.jpg/500px-Nguyen_Duc_Canh.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Nguyen_Duc_Canh.jpg/500px-Nguyen_Duc_Canh.jpg",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Đoàn Trần Nghiệp",
@@ -22043,7 +28302,12 @@ const RAW_DATA = [
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/K%C3%BD_Con.jpg/500px-K%C3%BD_Con.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/K%C3%BD_Con.jpg/500px-K%C3%BD_Con.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1908,
@@ -22061,12 +28325,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Landau.jpg/500px-Landau.jpg",
     "relations": [
       "Paul Dirac",
-      "Shinichiro Tomonaga",
-      "Enrico Fermi"
+      "Werner Heisenberg",
+      "Max Born"
     ],
     "themes": [
       "Quantum Physics",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -22087,9 +28356,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg/500px-Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg",
     "relations": [
-      "Donald Trump",
+      "Robert McNamara",
       "John F. Kennedy",
-      "Richard Nixon"
+      "Andrew Jackson"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -22113,6 +28387,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -22136,6 +28415,64 @@ const RAW_DATA = [
     ],
     "themes": [
       "Existentialism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1908,
+    "died": 1996,
+    "title": "Hoàng Xuân Hãn",
+    "fullName": "Hoàng Xuân Hãn",
+    "desc": "Giáo sư toán học, nhà sử học, nhà ngôn ngữ học và nhà giáo dục uyên bác của Việt Nam. Ông là tác giả bộ 'Danh từ khoa học' (1942) đặt nền móng cho việc giảng dạy khoa học bằng tiếng Việt, từng giữ chức Bộ trưởng Bộ Giáo dục và Mỹ thuật trong Chính phủ Trần Trọng Kim (1945) và có nhiều công trình sử học giá trị.",
+    "color": "#247ba0",
+    "position": "top",
+    "primary_tag": "Science",
+    "tags": [
+      "Science",
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ho%C3%A0ng_Xu%C3%A2n_H%C3%A3n_%28%E9%BB%83%E6%98%A5%E7%80%9A%29_-_1945.jpg",
+    "relations": [
+      "Nguyễn Văn Huyên",
+      "Đào Duy Anh",
+      "Ngụy Như Kon Tum"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1908,
+    "died": 1993,
+    "title": "Nguyễn Gia Trí",
+    "fullName": "Nguyễn Gia Trí",
+    "desc": "Họa sĩ bậc thầy của nền mỹ thuật hiện đại Việt Nam, người được mệnh danh là 'cha đẻ của tranh sơn mài Việt Nam hiện đại' trong bộ tứ 'Nhất Trí, nhì Vân, tam Lân, tứ Cẩn'. Tốt nghiệp Trường Cao đẳng Mỹ thuật Đông Dương, các tác phẩm như 'Vườn xuân Trung Nam Bắc' của ông được công nhận là Bảo vật quốc gia.",
+    "color": "#e46a6a",
+    "position": "top",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Tô Ngọc Vân",
+      "Lê Thị Lựu",
+      "Bùi Xuân Phái"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -22155,9 +28492,14 @@ const RAW_DATA = [
     "relations": [
       "Junichiro Tanizaki",
       "Akutagawa Ryūnosuke",
-      "Mario Puzo"
+      "Thanh Tâm Tuyền"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1909,
@@ -22175,11 +28517,16 @@ const RAW_DATA = [
     "fullName": "Phạm Ngọc Thạch",
     "image": "https://upload.wikimedia.org/wikipedia/vi/b/bb/Phamngocthach.jpg",
     "relations": [
-      "Đặng Văn Ngữ",
-      "Hồ Đắc Di",
-      "Nguyễn Đức Cảnh"
+      "Hồ Chí Minh",
+      "Lê Giản",
+      "Nguyễn Hải Thần"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1909,
@@ -22199,8 +28546,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Stepan_Bandera_photo.jpg",
     "relations": [
       "Mykhailo Drapatyi",
-      "Viktor Yanukovych",
-      "Joseph Stalin"
+      "Joseph Stalin",
+      "Viktor Yanukovych"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -22217,12 +28569,17 @@ const RAW_DATA = [
     ],
     "nationality": "Laotian",
     "relations": [
-      "Thái Văn Lung",
-      "Nguyễn Đức Cảnh",
-      "Kim Nhật Thành"
+      "Jawaharlal Nehru",
+      "Kim Nhật Thành",
+      "Samora Machel"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Souphanouvong1978.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Souphanouvong1978.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1909,
@@ -22241,11 +28598,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Lê Hồng Phong",
-      "Đoàn Trần Nghiệp",
-      "Nguyễn Thị Minh Khai"
+      "Nguyễn Thị Minh Khai",
+      "Nguyễn Văn Cừ"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -22264,11 +28626,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Vũ Hoàng Chương",
-      "Lưu Trọng Lư",
-      "Thế Lữ"
+      "Tản Đà",
+      "Lưu Trọng Lư"
     ],
     "themes": [
       "Tho Moi"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Tho Moi)"
     ]
   },
   {
@@ -22293,6 +28660,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -22310,12 +28682,17 @@ const RAW_DATA = [
     "fullName": "Akira Kurosawa (Kurosawa Akira, Tenno - The Emperor of cinema)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Akirakurosawa-onthesetof7samurai-1953-page88.jpg",
     "relations": [
+      "Satyajit Ray",
       "Federico Fellini",
-      "Joe Hisaishi",
-      "Eiji Yoshikawa"
+      "Joe Hisaishi"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -22333,11 +28710,16 @@ const RAW_DATA = [
     "fullName": "Lee Byung-chul",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Lee_Byung-chul_%28cropped%29.jpg",
     "relations": [
-      "Che Guevara",
-      "Shinzo Abe",
-      "Ajay Banga"
+      "John Maynard Keynes",
+      "Jean-Michel Cazes",
+      "Kim Nhật Thành"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1910,
@@ -22355,10 +28737,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/5/56/%C4%90%E1%BA%B7ng_V%C4%83n_Ng%E1%BB%AF.jpeg",
     "relations": [
       "Hoàng Tích Trí",
-      "Phạm Ngọc Thạch",
-      "Phạm Hùng"
+      "Huy Cận",
+      "Nguyễn Hữu Cầu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1910,
@@ -22375,13 +28762,18 @@ const RAW_DATA = [
     "fullName": "Nguyễn Hữu Thọ",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Nguy%E1%BB%85n_H%E1%BB%AFu_Th%E1%BB%8D.jpg",
     "relations": [
-      "Phạm Hùng",
-      "Lê Duẩn",
-      "Trường Chinh"
+      "Trường Chinh",
+      "Nguyễn Thị Bình",
+      "Lê Duẩn"
     ],
     "themes": [
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -22399,12 +28791,17 @@ const RAW_DATA = [
     "fullName": "Mother Teresa",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Mother_Teresa_1.jpg/500px-Mother_Teresa_1.jpg",
     "relations": [
-      "Malala Yousafzai",
       "Jimmy Carter",
-      "Robert Lucas, Jr."
+      "Lê Đức Thọ",
+      "Malala Yousafzai"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -22428,6 +28825,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -22444,15 +28846,20 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Lê Đức Thọ",
+      "Nguyễn Cơ Thạch",
       "Xuân Thủy",
-      "Huỳnh Tấn Phát"
+      "Nguyễn Thị Bình"
     ],
     "themes": [
       "Khang chien chong My",
       "VN Modern Communism"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/NguyenDuyTrinh1973.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/NguyenDuyTrinh1973.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
+    ]
   },
   {
     "born": 1910,
@@ -22475,6 +28882,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -22496,7 +28908,12 @@ const RAW_DATA = [
       "Tưởng Vạn An",
       "Tống Mỹ Linh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1910,
@@ -22515,10 +28932,15 @@ const RAW_DATA = [
     "relations": [
       "Chế Lan Viên",
       "Hoài Thanh",
-      "Lưu Trọng Lư"
+      "Tản Đà"
     ],
     "themes": [
       "Tho Moi"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)"
     ]
   },
   {
@@ -22536,11 +28958,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Portrait_of_writer_Th%E1%BA%A1ch_Lam.jpg",
     "relations": [
-      "Chế Lan Viên",
-      "Jon Fosse",
-      "Thâm Tâm"
+      "Nhất Linh",
+      "Dương Nghiễm Mậu",
+      "Chế Lan Viên"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1910,
@@ -22559,10 +28986,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ta_Quang_Buu.jpg",
     "relations": [
       "Hoàng Tụy",
-      "Werner Heisenberg",
-      "Jean Piaget"
+      "Hồ Đắc Di",
+      "Phan Huy Quát"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1910,
@@ -22587,6 +29019,11 @@ const RAW_DATA = [
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -22612,6 +29049,37 @@ const RAW_DATA = [
     "themes": [
       "Khang chien chong Phap",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1910,
+    "died": 1987,
+    "title": "Nguyễn Tuân",
+    "fullName": "Nguyễn Tuân",
+    "desc": "Nhà văn bậc thầy của văn học Việt Nam hiện đại, nổi tiếng với phong cách tùy bút và truyện ngắn độc đáo, tài hoa, uyên bác cùng vốn ngôn ngữ tiếng Việt giàu có. Các tác phẩm kinh điển như 'Vang bóng một thời', 'Sông Đà' và 'Hà Nội ta đánh Mỹ giỏi' ghi dấu ấn sâu đậm về cái đẹp và tinh thần dân tộc.",
+    "color": "#4a7c5a",
+    "position": "top",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Nam Cao",
+      "Vũ Trọng Phụng",
+      "Xuân Diệu"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -22629,11 +29097,16 @@ const RAW_DATA = [
     "fullName": "Władysław Szpilman",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/W%C5%82adys%C5%82aw_Szpilman.jpg",
     "relations": [
-      "Frank Sinatra",
-      "John Cage",
-      "Dmitri Shostakovich"
+      "Sergei Prokofiev",
+      "Emil Gilels",
+      "Bill Evans"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1911,
@@ -22651,11 +29124,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Klaus_Fuchs_-_police_photograph.jpg/500px-Klaus_Fuchs_-_police_photograph.jpg",
     "relations": [
       "Edward Teller",
-      "Julius Rosenberg",
-      "Hans Bethe"
+      "Hans Bethe",
+      "J. Robert Oppenheimer"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -22674,13 +29152,18 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mr._Vo_Nguyen_Giap_%28cropped%29.jpg",
     "relations": [
       "Hồ Chí Minh",
-      "Lê Trọng Tấn",
-      "Hoàng Văn Thái"
+      "Trần Hưng Đạo",
+      "Napoleon Bonaparte"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -22698,14 +29181,19 @@ const RAW_DATA = [
     "fullName": "Lê Đức Thọ",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Le_Duc_Tho_at_Orly_Field_1972_%28cropped%29.jpg",
     "relations": [
-      "Nguyễn Duy Trinh",
-      "Huỳnh Tấn Phát",
-      "Nguyễn Hữu Thọ"
+      "Nguyễn Cơ Thạch",
+      "Nguyễn Thị Bình",
+      "Richard Nixon"
     ],
     "themes": [
       "Khang chien chong My",
       "VN Modern Communism",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -22726,10 +29214,15 @@ const RAW_DATA = [
     "relations": [
       "Donald Trump",
       "Theodore Roosevelt",
-      "John F. Kennedy"
+      "John Quincy Adams"
     ],
     "themes": [
       "US Presidents"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -22746,14 +29239,19 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
+      "Vương Đình Huệ",
       "Nguyễn Lương Bằng",
-      "Lê Đức Thọ",
-      "Trần Quốc Hoàn"
+      "Nguyễn Xuân Phúc"
     ],
     "themes": [
       "VN Modern Communism"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Le_duan.png/500px-Le_duan.png"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Le_duan.png/500px-Le_duan.png",
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
+    ]
   },
   {
     "born": 1911,
@@ -22771,11 +29269,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Thế Lữ",
-      "Hàn Mặc Tử",
-      "Xuân Diệu"
+      "Xuân Diệu",
+      "Hàn Mặc Tử"
     ],
     "themes": [
       "Tho Moi"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -22793,10 +29296,45 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
+      "Lemur Cát Tường",
       "Tô Ngọc Vân",
-      "Lemur Cát Tường"
+      "Văn Cao"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1911,
+    "died": 1995,
+    "title": "Emil Cioran",
+    "fullName": "Emil Cioran (E. M. Cioran)",
+    "desc": "Triết gia và nhà văn viết tiểu luận người Pháp gốc Romania, nổi tiếng với phong cách viết châm ngôn sắc lạnh mang đậm tinh thần hư vô và bi quan triết học. Các tác phẩm như 'Trên đỉnh tuyệt vọng' và 'Lược sử suy tàn' khám phá sâu sắc nỗi cô đơn, cái chết và sự phi lý của tồn tại.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy",
+      "Literature"
+    ],
+    "nationality": "European",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Cioran_in_Romania.jpg/500px-Cioran_in_Romania.jpg",
+    "relations": [
+      "Jean-Paul Sartre",
+      "Albert Camus",
+      "Friedrich Nietzsche"
+    ],
+    "themes": [
+      "Existentialism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1912,
@@ -22819,6 +29357,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tho Moi"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Tho Moi)"
     ]
   },
   {
@@ -22837,10 +29380,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Vu_Trong_Phung.jpg",
     "relations": [
       "Nguyễn Hiến Lê",
-      "Trần Dần",
-      "Nam Cao"
+      "Trần Đình Hượu",
+      "Phạm Duy Tốn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1912,
@@ -22857,11 +29405,16 @@ const RAW_DATA = [
     "fullName": "Tôn Thất Tùng",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Professor_T%C3%B4n_Th%E1%BA%A5t_T%C3%B9ng_%281947%29.jpg",
     "relations": [
-      "Abraham Maslow",
-      "Karl Deisseroth",
-      "Aaron Swartz"
+      "Võ Văn Kiệt",
+      "Hồ Đắc Di",
+      "Abraham Maslow"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1912,
@@ -22878,12 +29431,17 @@ const RAW_DATA = [
     "fullName": "Alan Turing",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Alan_turing_header.jpg/500px-Alan_turing_header.jpg",
     "relations": [
+      "Noam Chomsky",
       "John von Neumann",
-      "J. Robert Oppenheimer",
-      "Edward Teller"
+      "Fedor von Bock"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -22901,11 +29459,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/John_Cage_%281988%29.jpg/500px-John_Cage_%281988%29.jpg",
     "relations": [
-      "Thelonious Monk",
-      "Louis Armstrong",
-      "Dmitri Shostakovich"
+      "Federico Fellini",
+      "Charles Ives",
+      "Abbas Kiarostami"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1912,
@@ -22927,8 +29490,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chien-shiung_Wu_%281912-1997%29_C.jpg",
     "relations": [
       "Edward Teller",
-      "Hans Bethe",
+      "Enrico Fermi",
       "J. Robert Oppenheimer"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -22946,14 +29514,19 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Nguyễn Duy Trinh",
-      "Phạm Hùng",
-      "Trần Quốc Hoàn"
+      "Nguyễn Cơ Thạch",
+      "Nguyễn Thị Bình"
     ],
     "themes": [
       "Khang chien chong My",
       "VN Modern Communism"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/XuanThuy1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/XuanThuy1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
+    ]
   },
   {
     "born": 1912,
@@ -22976,6 +29549,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -22995,12 +29573,17 @@ const RAW_DATA = [
     "relations": [
       "Trần Quốc Hoàn",
       "Võ Chí Công",
-      "Huỳnh Tấn Phát"
+      "Nguyễn Cơ Thạch"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -23018,14 +29601,19 @@ const RAW_DATA = [
     "fullName": "Võ Chí Công",
     "image": "",
     "relations": [
-      "Phạm Hùng",
       "Tôn Đức Thắng",
-      "Lê Duẩn"
+      "Phạm Hùng",
+      "Huỳnh Tấn Phát"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -23044,10 +29632,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Nam Cao",
-      "Vũ Khắc Khoan",
-      "Trần Dần"
+      "Phùng Quán",
+      "Nguyễn Văn Cừ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1912,
@@ -23072,6 +29665,11 @@ const RAW_DATA = [
     "themes": [
       "Cold War",
       "Marxism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -23094,7 +29692,12 @@ const RAW_DATA = [
       "Kim Định",
       "Vũ Trọng Phụng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1912,
@@ -23111,10 +29714,71 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
+      "Lê Thị Lựu",
       "Tô Ngọc Vân",
-      "Lê Thị Lựu"
+      "Đỗ Đức Dục"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước"
+    ]
+  },
+  {
+    "born": 1912,
+    "died": 2011,
+    "title": "Vũ Đình Hòe",
+    "fullName": "Vũ Đình Hòe",
+    "desc": "Luật sư, nhà báo và chính khách Việt Nam, từng giữ chức Bộ trưởng Bộ Quốc gia Giáo dục đầu tiên của nước Việt Nam Dân chủ Cộng hòa (1945–1946) và Bộ trưởng Bộ Tư pháp suốt 15 năm (1946–1960). Ông cũng là người sáng lập tờ báo Thanh Nghị nổi tiếng.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Mr._Vu_Dinh_Hoe.jpg",
+    "relations": [
+      "Nguyễn Văn Huyên",
+      "Hồ Chí Minh",
+      "Thái Văn Lung"
+    ],
+    "themes": [
+      "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Khang chien chong Phap)"
+    ]
+  },
+  {
+    "born": 1912,
+    "died": 1937,
+    "title": "Rafael Rodríguez Rapún",
+    "fullName": "Rafael Rodríguez Rapún",
+    "desc": "Kỹ sư mỏ, cầu thủ bóng đá và diễn viên sân khấu người Tây Ban Nha, thư ký của đoàn kịch lưu động La Barraca do Federico García Lorca sáng lập. Ông là bạn thân thiết và nguồn cảm hứng cho tập thơ 'Sonetos del amor oscuro' của Lorca, trước khi hy sinh trong Nội chiến Tây Ban Nha năm 1937.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art",
+      "Sport"
+    ],
+    "nationality": "Spanish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Rafael-Rodriguez-Rapun.jpg",
+    "relations": [
+      "Federico García Lorca",
+      "Santiago Bernabéu",
+      "Cao Văn Lầu"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1913,
@@ -23132,12 +29796,17 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Albert_Camus%2C_gagnant_de_prix_Nobel%2C_portrait_en_buste%2C_pos%C3%A9_au_bureau%2C_faisant_face_%C3%A0_gauche%2C_cigarette_de_tabagisme.jpg/500px-Albert_Camus%2C_gagnant_de_prix_Nobel%2C_portrait_en_buste%2C_pos%C3%A9_au_bureau%2C_faisant_face_%C3%A0_gauche%2C_cigarette_de_tabagisme.jpg",
     "relations": [
       "Raymond Aron",
-      "Jean-Paul Sartre",
-      "Martin Heidegger"
+      "Martin Heidegger",
+      "Friedrich Nietzsche"
     ],
     "themes": [
       "Existentialism",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Existentialism)",
+      "cùng chủ đề (Existentialism)"
     ]
   },
   {
@@ -23155,11 +29824,16 @@ const RAW_DATA = [
     "fullName": "Nam Phương Hoàng hậu (Nguyễn Hữu Thị Lan)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Portrait_of_Empress_Nam_Phuong_during_her_Wedding_Day%2C_1934.jpg/500px-Portrait_of_Empress_Nam_Phuong_during_her_Wedding_Day%2C_1934.jpg",
     "relations": [
-      "Bảo Đại",
       "Thái tử Bảo Long",
-      "Hoàng tử Bảo Thăng"
+      "Hoàng tử Bảo Thăng",
+      "Bảo Đại"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1913,
@@ -23177,10 +29851,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/500px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg",
     "relations": [
       "Harriet Tubman",
-      "Che Guevara",
-      "Steve Biko"
+      "Nelson Mandela",
+      "Che Guevara"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1913,
@@ -23197,11 +29876,16 @@ const RAW_DATA = [
     "fullName": "Paul Erdős",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Erdos_budapest_fall_1992_%28cropped%29.jpg",
     "relations": [
-      "Freeman Dyson",
       "Hoàng Tụy",
-      "J. Robert Oppenheimer"
+      "Freeman Dyson",
+      "Chu Hảo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1913,
@@ -23218,12 +29902,17 @@ const RAW_DATA = [
     "fullName": "Trần Văn Tuyên",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Tr%E1%BA%A7n_V%C4%83n_Tuy%C3%AAn%2C_Secretary_of_State_at_the_Presidency.jpg/500px-Tr%E1%BA%A7n_V%C4%83n_Tuy%C3%AAn%2C_Secretary_of_State_at_the_Presidency.jpg",
     "relations": [
-      "Nguyễn Văn Thiệu",
       "Hà Thúc Ký",
-      "Nguyễn Hữu Thọ"
+      "Trần Văn Hương",
+      "Nguyễn Văn Thiệu"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -23244,7 +29933,12 @@ const RAW_DATA = [
     "relations": [
       "Germán Busch",
       "Gamal Abdel Nasser",
-      "Juan José Torres"
+      "Gnassingbé Eyadéma"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -23261,15 +29955,20 @@ const RAW_DATA = [
     ],
     "nationality": "American",
     "relations": [
-      "Nguyễn Văn Thiệu",
       "Nguyễn Thị Bình",
-      "John F. Kennedy"
+      "Bill Clinton",
+      "Lê Đức Thọ"
     ],
     "themes": [
       "Khang chien chong My",
       "US Presidents"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Richard_Nixon_presidential_portrait_%281%29.jpg/500px-Richard_Nixon_presidential_portrait_%281%29.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Richard_Nixon_presidential_portrait_%281%29.jpg/500px-Richard_Nixon_presidential_portrait_%281%29.jpg",
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (Khang chien chong My)"
+    ]
   },
   {
     "title": "Nguyễn Hữu Đang",
@@ -23287,9 +29986,14 @@ const RAW_DATA = [
     "position": "top",
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/e/ea/Nguyenhuudang.jpg/250px-Nguyenhuudang.jpg",
     "relations": [
-      "Phan Khôi",
       "Thụy An",
+      "Phan Khôi",
       "Trần Dần"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -23309,12 +30013,17 @@ const RAW_DATA = [
     "relations": [
       "Thái Văn Lung",
       "Phạm Hùng",
-      "Trần Quốc Hoàn"
+      "Võ Văn Kiệt"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -23340,6 +30049,37 @@ const RAW_DATA = [
     "themes": [
       "Khang chien chong Phap",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1913,
+    "died": 1991,
+    "title": "Ngụy Như Kon Tum",
+    "fullName": "Ngụy Như Kon Tum",
+    "desc": "Giáo sư vật lý học đầu tiên của Việt Nam và là Hiệu trưởng đầu tiên của Trường Đại học Tổng hợp Hà Nội (1956–1982). Từng học tập và nghiên cứu tại Pháp dưới sự hướng dẫn của các nhà vật lý lớn, ông có công đào tạo nhiều thế hệ nhà khoa học hàng đầu cho đất nước.",
+    "color": "#247ba0",
+    "position": "top",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Professor_Ng%E1%BB%A5y_Nh%C6%B0_Kontum_1943_%28cropped%29.jpg",
+    "relations": [
+      "Nguyễn Văn Huyên",
+      "Tạ Quang Bửu",
+      "Trần Đình Hượu"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -23357,12 +30097,17 @@ const RAW_DATA = [
     "fullName": "Octavio Paz",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Octavio_Paz_-_1988_Malm%C3%B6.jpg",
     "relations": [
-      "Jon Fosse",
-      "Gabriel García Márquez",
-      "Albert Camus"
+      "Ōe Kenzaburo",
+      "Han Kang",
+      "Ernest Hemingway"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -23387,6 +30132,11 @@ const RAW_DATA = [
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -23410,6 +30160,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -23428,11 +30183,16 @@ const RAW_DATA = [
     "fullName": "Hedy Lamarr",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg/500px-Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg",
     "relations": [
-      "Frank Sinatra",
-      "Anna May Wong",
-      "Út Trà Ôn"
+      "Woody Allen",
+      "Diane Keaton",
+      "Anna May Wong"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Nguyễn Nhược Pháp",
@@ -23448,14 +30208,19 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Vũ Hoàng Chương",
       "Lưu Trọng Lư",
-      "Nguyễn Bính"
+      "Tế Hanh",
+      "Phan Khôi"
     ],
     "themes": [
       "Tho Moi"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nguyen-nhuoc-phap-vietnamnet.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nguyen-nhuoc-phap-vietnamnet.jpg",
+    "relationReasons": [
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)"
+    ]
   },
   {
     "born": 1914,
@@ -23473,11 +30238,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Marguerite_Duras_1993.jpg",
     "relations": [
       "Marie Desplechin",
-      "Fadwa Tuqan",
-      "Iris Murdoch"
+      "Virginia Woolf",
+      "Fadwa Tuqan"
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Feminism Movement)",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -23495,11 +30265,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Nam Cao",
-      "Nguyễn Huy Tưởng",
-      "Nguyễn Hiến Lê"
+      "Kim Định",
+      "Cao Xuân Hạo",
+      "Lê Chu Cầu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1914,
@@ -23516,11 +30291,16 @@ const RAW_DATA = [
     "nationality": "Scandinavian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Tove_Jansson_with_flower_crown_001.tiff/lossy-page1-500px-Tove_Jansson_with_flower_crown_001.tiff.jpg",
     "relations": [
-      "Hans Christian Andersen",
-      "Ernest Hemingway",
-      "Junichiro Tanizaki"
+      "René Goscinny",
+      "Junichiro Tanizaki",
+      "Margaret Atwood"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1915,
@@ -23538,11 +30318,16 @@ const RAW_DATA = [
     "fullName": "Frank Sinatra (Francis Albert Sinatra, The Voice, Ol' Blue Eyes)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Frank_Sinatra_1961.jpg",
     "relations": [
-      "Diane Keaton",
-      "Władysław Szpilman",
-      "Lương Triều Vỹ"
+      "Nat King Cole",
+      "Chet Baker",
+      "Grover Washington Jr."
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1915,
@@ -23566,6 +30351,11 @@ const RAW_DATA = [
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -23584,9 +30374,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Augusto_Pinochet_foto_oficial_%28cropped%29%28b%29.jpg",
     "themes": [],
     "relations": [
-      "Nguyễn Văn Thiệu",
-      "Salvador Allende",
-      "Jorge Rafael Videla"
+      "Jorge Rafael Videla",
+      "Muammar Gaddafi",
+      "Salvador Allende"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -23605,9 +30400,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gral._Prats.jpg",
     "themes": [],
     "relations": [
+      "Salvador Allende",
       "Trần Thiện Khiêm",
-      "Vương Thừa Vũ",
-      "Trần Đăng Ninh"
+      "Wilhelm Keitel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -23626,11 +30426,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/4/45/Nguy%E1%BB%85n_V%C4%83n_Linh.jpg",
     "relations": [
       "Đỗ Mười",
-      "Tô Lâm",
-      "Lê Giản"
+      "Nông Đức Mạnh",
+      "Tô Lâm"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -23648,11 +30453,16 @@ const RAW_DATA = [
     "nationality": "Scandinavian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Ingrid_Bergman_by_Whitey_Schafer_1940.jpg/500px-Ingrid_Bergman_by_Whitey_Schafer_1940.jpg",
     "relations": [
-      "Meryl Streep",
       "Roberto Rossellini",
-      "Diane Keaton"
+      "Federico Fellini",
+      "Miloš Forman"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1915,
@@ -23670,11 +30480,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Trần Quốc Hoàn",
       "Thái Văn Lung",
-      "Nguyễn Đức Cảnh"
+      "Huy Cận",
+      "Nguyên Ngọc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1915,
@@ -23691,11 +30506,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Portrait_of_Nam_Cao.jpg",
     "relations": [
-      "Nguyễn Huy Tưởng",
-      "Nguyên Hồng",
-      "Trần Dần"
+      "Ma Văn Kháng",
+      "Italo Calvino",
+      "Nguyễn Huy Tưởng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Ethel Rosenberg",
@@ -23716,7 +30536,12 @@ const RAW_DATA = [
     "relations": [
       "Julius Rosenberg",
       "Klaus Fuchs",
-      "Trần Dụ Châu"
+      "Robert Hanssen"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -23738,7 +30563,12 @@ const RAW_DATA = [
       "Phan Khôi",
       "Trần Trọng Kim"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1916,
@@ -23761,6 +30591,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tho Moi"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Tho Moi)"
     ]
   },
   {
@@ -23784,6 +30619,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -23802,13 +30642,18 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Võ Nguyên Giáp",
-      "Lê Duẩn",
-      "Huỳnh Tấn Phát"
+      "Huỳnh Tấn Phát",
+      "Lê Duẩn"
     ],
     "themes": [
       "Khang chien chong Phap"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Thaivanlung.jpg/500px-Thaivanlung.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Thaivanlung.jpg/500px-Thaivanlung.jpg",
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1916,
@@ -23825,14 +30670,19 @@ const RAW_DATA = [
     ],
     "nationality": "American",
     "relations": [
-      "Trần Thiện Khiêm",
-      "Hoàng Văn Thái",
-      "Văn Tiến Dũng"
+      "Lyndon B. Johnson",
+      "John F. Kennedy",
+      "Phan Huy Quát"
     ],
     "themes": [
       "Khang chien chong My"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Robert_McNamara_official_portrait.jpg/500px-Robert_McNamara_official_portrait.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Robert_McNamara_official_portrait.jpg/500px-Robert_McNamara_official_portrait.jpg",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong My)"
+    ]
   },
   {
     "title": "Thụy An",
@@ -23850,9 +30700,14 @@ const RAW_DATA = [
     "position": "top",
     "image": "",
     "relations": [
-      "Phan Khôi",
       "Nguyễn Hữu Đang",
+      "Phan Khôi",
       "Trần Dần"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -23870,11 +30725,16 @@ const RAW_DATA = [
     "fullName": "Emil Grigoryevich Gilels",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Emil_Gilels_by_Aram_Alban.jpg/500px-Emil_Gilels_by_Aram_Alban.jpg",
     "relations": [
-      "Agnès Varda",
-      "Chloe Chua",
-      "John Cage"
+      "Dmitri Shostakovich",
+      "Władysław Szpilman",
+      "Arthur Rubinstein"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1916,
@@ -23891,11 +30751,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
+      "Nguyễn Huy Thiệp",
       "Vũ Hoàng Chương",
-      "Nam Cao",
-      "Nguyễn Huy Thiệp"
+      "Kawabata Yasunari"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1916,
@@ -23921,6 +30786,11 @@ const RAW_DATA = [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -23944,6 +30814,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tho Moi"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -23963,9 +30838,14 @@ const RAW_DATA = [
     "relations": [
       "Dmitri Shostakovich",
       "Miles Davis",
-      "John Cage"
+      "Grover Washington Jr."
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1917,
@@ -23983,11 +30863,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Van_Tien_Dung_1954.jpg",
     "relations": [
       "Lê Trọng Tấn",
-      "Võ Nguyên Giáp",
-      "Hoàng Văn Thái"
+      "Hồ Chí Minh",
+      "Võ Nguyên Giáp"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -24007,9 +30892,14 @@ const RAW_DATA = [
     "relations": [
       "Jawaharlal Nehru",
       "B. R. Ambedkar",
-      "Đỗ Mười"
+      "Margaret Thatcher"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1917,
@@ -24026,13 +30916,18 @@ const RAW_DATA = [
     "fullName": "John F. Kennedy",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg/500px-John_F._Kennedy%2C_White_House_color_photo_portrait.jpg",
     "relations": [
-      "Richard Nixon",
       "Lyndon B. Johnson",
+      "Robert McNamara",
       "Jimmy Carter"
     ],
     "themes": [
       "Khang chien chong My",
       "US Presidents"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -24050,11 +30945,16 @@ const RAW_DATA = [
     "fullName": "Park Chung-hee",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Park_Chung_Hee_%28%EB%B0%95%EC%A0%95%ED%9D%AC%29_Presidential_Portrait.jpg",
     "relations": [
-      "Nguyễn Văn Thiệu",
-      "Phan Huy Quát",
-      "Leonid Ilyich Brezhnev"
+      "Ôn Gia Bảo",
+      "Jomo Kenyatta",
+      "Bill Clinton"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1917,
@@ -24072,11 +30972,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tran_Duc_Thao.jpg",
     "relations": [
       "Maurice Merleau-Ponty",
-      "Trần Dần",
-      "Kim Định"
+      "Edmund Husserl",
+      "Nguyễn Hữu Đang"
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -24094,11 +30999,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Nh%C3%A0_th%C6%A1_Th%C3%A2m_T%C3%A2m_%281917%E2%80%931950%29.JPG/500px-Nh%C3%A0_th%C6%A1_Th%C3%A2m_T%C3%A2m_%281917%E2%80%931950%29.JPG",
     "relations": [
-      "Trần Dần",
       "Cù Chính Lan",
-      "Thái Văn Lung"
+      "Thái Văn Lung",
+      "Trần Dần"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1917,
@@ -24116,11 +31026,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Do_Muoi_cropped.jpg/500px-Do_Muoi_cropped.jpg",
     "relations": [
       "Nguyễn Văn Linh",
-      "Trương Tấn Sang",
-      "Lâm Thị Phương Thanh"
+      "Tô Lâm",
+      "Lê Khả Phiêu"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -24138,11 +31053,16 @@ const RAW_DATA = [
     "fullName": "Gwendolyn Elizabeth Brooks",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gwendolyn_Brooks_ACME_1950.jpg/500px-Gwendolyn_Brooks_ACME_1950.jpg",
     "relations": [
-      "Nguyễn Hiến Lê",
-      "Toni Morrison",
-      "Nguyễn Huy Tưởng"
+      "Sylvia Plath",
+      "Helen Keller",
+      "Toni Morrison"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1917,
@@ -24159,11 +31079,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Nguyên Ngọc",
-      "Vũ Hoàng Chương",
-      "Nguyễn Huy Tưởng"
+      "Kim Định",
+      "Lưu Quang Vũ",
+      "Cao Văn Lầu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1917,
@@ -24180,12 +31105,43 @@ const RAW_DATA = [
     "fullName": "Fadwa Tuqan (فدوى طوقان)",
     "image": "",
     "relations": [
-      "Simone de Beauvoir",
       "Anne Carson",
+      "Simone de Beauvoir",
       "Edward Said"
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1917,
+    "died": 1967,
+    "title": "Carson McCullers",
+    "fullName": "Carson McCullers (Lula Carson Smith)",
+    "desc": "Nhà văn, nhà viết kịch và nhà thơ người Mỹ nổi tiếng với dòng văn học Gothic miền Nam (Southern Gothic). Kiệt tác đầu tay 'The Heart Is a Lonely Hunter' (1940) xuất bản khi bà mới 23 tuổi đã khắc họa sâu sắc nỗi cô đơn và khát vọng đồng cảm của con người.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Carsonmccullers.jpg/500px-Carsonmccullers.jpg",
+    "relations": [
+      "Nguyễn Khoa Điềm",
+      "Hélène Cixous",
+      "Nguyên Hồng"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -24204,10 +31160,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Nguy%E1%BB%85n_Nguy%C3%AAn_H%E1%BB%93ng.jpg",
     "relations": [
       "Nam Cao",
-      "Trần Dần",
-      "Mario Puzo"
+      "Marguerite Duras",
+      "Trần Dần"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1918,
@@ -24226,11 +31187,16 @@ const RAW_DATA = [
     "relations": [
       "Desmond Tutu",
       "Julius Nyerere",
-      "Robert Mugabe"
+      "Steve Biko"
     ],
     "themes": [
       "Giai Nobel",
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -24248,11 +31214,16 @@ const RAW_DATA = [
     "fullName": "Nicolae Ceaușescu",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nicolae_Ceau%C8%99escu_%283x4_cropped%29.jpg/500px-Nicolae_Ceau%C8%99escu_%283x4_cropped%29.jpg",
     "relations": [
-      "Giang Trạch Dân",
       "Leonid Ilyich Brezhnev",
-      "Đỗ Mười"
+      "Trường Chinh",
+      "Giang Trạch Dân"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1918,
@@ -24271,12 +31242,17 @@ const RAW_DATA = [
     "relations": [
       "J. Robert Oppenheimer",
       "Shinichiro Tomonaga",
-      "Hans Bethe"
+      "Freeman Dyson"
     ],
     "themes": [
       "Quantum Physics",
       "World War II",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Quantum Physics)"
     ]
   },
   {
@@ -24294,11 +31270,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Tế Hanh",
-      "Vũ Hoàng Chương",
-      "Lưu Trọng Lư"
+      "Hoài Thanh",
+      "Phan Khôi"
     ],
     "themes": [
       "Tho Moi"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)"
     ]
   },
   {
@@ -24317,11 +31298,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Anwar_Sadat_cropped.jpg/500px-Anwar_Sadat_cropped.jpg",
     "relations": [
       "Jimmy Carter",
-      "Barack Obama",
-      "Lê Đức Thọ"
+      "Lê Đức Thọ",
+      "Barack Obama"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -24340,10 +31326,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Paul Celan",
-      "Trần Dần",
-      "Nguyễn Xí"
+      "Jorge Luis Borges",
+      "Nguyên Hồng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Julius Rosenberg",
@@ -24363,8 +31354,13 @@ const RAW_DATA = [
     "nationality": "American",
     "relations": [
       "Ethel Rosenberg",
-      "Klaus Fuchs",
-      "Robert Hanssen"
+      "Robert Hanssen",
+      "Klaus Fuchs"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -24384,10 +31380,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Louis_Althusser.png",
     "relations": [
       "Michel Foucault",
-      "Jacques Derrida",
-      "Karl Marx"
+      "Karl Marx",
+      "Jacques Derrida"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1918,
@@ -24411,6 +31412,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -24428,11 +31434,16 @@ const RAW_DATA = [
     "fullName": "Nat King Cole",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nat_King_Cole_1947.jpg",
     "relations": [
+      "Grover Washington Jr.",
       "Chet Baker",
-      "Thelonious Monk",
       "Frank Sinatra"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1919,
@@ -24453,7 +31464,12 @@ const RAW_DATA = [
       "Phạm Duy",
       "Trịnh Công Sơn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1919,
@@ -24470,12 +31486,17 @@ const RAW_DATA = [
     "fullName": "Huy Cận",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Portrait_of_poet_Huy_C%E1%BA%ADn_%28cropped%29.jpg",
     "relations": [
+      "Cù Huy Hà Vũ",
       "Chế Lan Viên",
-      "Vũ Hoàng Chương",
       "Hoài Thanh"
     ],
     "themes": [
       "Tho Moi"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)"
     ]
   },
   {
@@ -24493,11 +31514,16 @@ const RAW_DATA = [
     "fullName": "Mikhail Timofeyevich Kalashnikov",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Kalashnikov_Mikhail_%281%29.jpg",
     "relations": [
+      "Nguyễn Ngọc Loan",
       "Lê Trọng Tấn",
-      "Trần Văn Trà",
-      "Văn Tiến Dũng"
+      "Chester W. Nimitz"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1919,
@@ -24514,11 +31540,16 @@ const RAW_DATA = [
     "fullName": "Edmund Hillary",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg/500px-Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg",
     "relations": [
-      "Anne Frank",
       "Yuri Gagarin",
-      "Phạm Tuân"
+      "Phạm Tuân",
+      "Anne Frank"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1919,
@@ -24536,10 +31567,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Herman_Gmeiner_cropped.jpg/500px-Herman_Gmeiner_cropped.jpg",
     "relations": [
       "Frank Caprio",
-      "Betty Friedan",
-      "Trần Quốc Hoàn"
+      "Oskar Schindler",
+      "Anne Frank"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1919,
@@ -24558,9 +31594,14 @@ const RAW_DATA = [
     "relations": [
       "Phan Huy Quát",
       "Phạm Công Tắc",
-      "Nam Phương Hoàng hậu"
+      "Hoàng tử Bảo Thăng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1919,
@@ -24577,12 +31618,17 @@ const RAW_DATA = [
     "fullName": "Triệu Tử Dương",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Bezoek_Chinese_premier_Zhao_Ziyang_%2C_met_premier_Lubbers_tijdens_regeringsdiner%2C_Bestanddeelnr_933-3563_%28cropped%29.jpg/500px-Bezoek_Chinese_premier_Zhao_Ziyang_%2C_met_premier_Lubbers_tijdens_regeringsdiner%2C_Bestanddeelnr_933-3563_%28cropped%29.jpg",
     "relations": [
-      "Giang Trạch Dân",
-      "Đặng Tiểu Bình",
-      "Hồ Cẩm Đào"
+      "Hồ Cẩm Đào",
+      "Lệnh Kế Hoạch",
+      "Giang Trạch Dân"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -24600,11 +31646,16 @@ const RAW_DATA = [
     "nationality": "Iranian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Mohammad_Reza_Pahlavi_portrait_%281%29.jpg",
     "relations": [
-      "Ian Smith",
-      "Trần Quốc Hoàn",
-      "Đỗ Đức Dục"
+      "Robert Mugabe",
+      "Muammar Gaddafi",
+      "Corazon Aquino"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1919,
@@ -24622,11 +31673,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/H%C3%A0_Th%C3%BAc_K%C3%BD.png/500px-H%C3%A0_Th%C3%BAc_K%C3%BD.png",
     "relations": [
       "Trần Văn Tuyên",
-      "Trần Quốc Hoàn",
-      "Nguyễn Văn Thiệu"
+      "Nguyễn Chánh Thi",
+      "Trần Lệ Xuân"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -24645,12 +31701,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tranvantra.jpg",
     "relations": [
+      "Hồ Chí Minh",
       "Võ Nguyên Giáp",
-      "Văn Tiến Dũng",
-      "Hoàng Văn Thái"
+      "Trần Đăng Ninh"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -24669,12 +31730,17 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "",
     "relations": [
-      "Marguerite Duras",
-      "Fadwa Tuqan",
-      "Betty Friedan"
+      "Betty Friedan",
+      "Margaret Atwood",
+      "Marguerite Duras"
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Feminism Movement)",
+      "cùng chủ đề (Feminism Movement)",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -24699,6 +31765,39 @@ const RAW_DATA = [
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1919,
+    "died": 2002,
+    "title": "Diệp Minh Châu",
+    "fullName": "Diệp Minh Châu",
+    "desc": "Họa sĩ và nhà điêu khắc nổi tiếng của nền mỹ thuật hiện đại Việt Nam, tác giả bức tranh lụa lịch sử vẽ Chủ tịch Hồ Chí Minh và ba em thiếu nhi Bắc - Trung - Nam bằng chính máu của mình năm 1947. Ông được trao Giải thưởng Hồ Chí Minh về Văn học Nghệ thuật năm 1996.",
+    "color": "#e46a6a",
+    "position": "top",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Hồ Chí Minh",
+      "Tô Ngọc Vân",
+      "Phạm Văn Đồng"
+    ],
+    "themes": [
+      "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -24720,7 +31819,12 @@ const RAW_DATA = [
       "Thích Quảng Độ",
       "Thích Nhất Hạnh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1920,
@@ -24739,9 +31843,14 @@ const RAW_DATA = [
     "relations": [
       "Phạm Duy",
       "Văn Cao",
-      "Út Trà Ôn"
+      "Tôn-Thất Tiết"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1920,
@@ -24759,9 +31868,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Juan_Jos%C3%A9_Torres._Eguino%2C_Antonio._c._1970%E2%80%931971._Palacio_Quemado%2C_La_Paz.png/500px-Juan_Jos%C3%A9_Torres._Eguino%2C_Antonio._c._1970%E2%80%931971._Palacio_Quemado%2C_La_Paz.png",
     "themes": [],
     "relations": [
+      "Germán Busch",
       "Nguyễn Cao Kỳ",
-      "Gamal Abdel Nasser",
-      "Nguyễn Văn Thiệu"
+      "Gustavo Petro"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -24785,7 +31899,12 @@ const RAW_DATA = [
     "relations": [
       "Jean-Luc Godard",
       "François Truffaut",
-      "Chris Marker"
+      "Jean Eustache"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (French New Wave)",
+      "cùng chủ đề (French New Wave)",
+      "cùng chủ đề (French New Wave)"
     ]
   },
   {
@@ -24803,11 +31922,16 @@ const RAW_DATA = [
     "fullName": "Rosalind Elsie Franklin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Rosalind_Franklin_%28retouched%29.jpg",
     "relations": [
-      "Dương Chấn Ninh",
-      "Claude Lévi-Strauss",
-      "Freeman Dyson"
+      "Erwin Schrödinger",
+      "Peter Debye",
+      "Dương Chấn Ninh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1920,
@@ -24826,12 +31950,17 @@ const RAW_DATA = [
     "relations": [
       "Vũ Hoàng Chương",
       "Huy Cận",
-      "Trần Quốc Hoàn"
+      "Tôn Đức Thắng"
     ],
     "themes": [
       "Tho Moi",
       "Khang chien chong Phap",
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -24851,9 +31980,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Mario_Puzo_1972_%28cropped%29.jpg/500px-Mario_Puzo_1972_%28cropped%29.jpg",
     "relations": [
-      "Éric-Emmanuel Schmitt",
-      "Jon Fosse",
-      "L. M. Montgomery"
+      "Diane Keaton",
+      "Ray Bradbury",
+      "Agatha Christie"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -24871,11 +32005,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Thâm Tâm",
-      "Nam Cao",
-      "Nguyễn Quang Sáng"
+      "Ngô Tất Tố",
+      "Nguyễn Quang Sáng",
+      "Phạm Duy Tốn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1920,
@@ -24893,10 +32032,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/To_Hoai_by_Tran_Van_Luu.jpg",
     "relations": [
       "Doãn Kế Thiện",
-      "Nam Cao",
-      "Vũ Tú Nam"
+      "Vũ Tú Nam",
+      "Trần Đăng Khoa"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1920,
@@ -24913,11 +32057,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/vi/1/18/To_Huu.jpg",
     "relations": [
+      "Nguyễn Cơ Thạch",
       "Nguyễn Khoa Điềm",
-      "Huy Cận",
-      "Takaichi Sanae"
+      "Huy Cận"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1920,
@@ -24934,23 +32083,27 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "",
     "relations": [
-      "Mario Puzo",
-      "Italo Calvino",
-      "Nam Cao"
+      "Stephen King",
+      "Margaret Atwood",
+      "F. Scott Fitzgerald"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1920,
     "died": 1993,
     "title": "Federico Fellini",
     "desc": "Đạo diễn và nhà biên kịch điện ảnh vĩ đại người Ý, một trong những nghệ sĩ có tầm ảnh hưởng lớn nhất lịch sử điện ảnh thế giới thế kỷ 20. Nổi tiếng với phong cách nghệ thuật siêu thực pha trộn ký ức, giấc mơ và tính carnival (\"Felliniesque\"), các kiệt tác bất hủ của ông như \"La Strada\" (1954), \"La Dolce Vita\" (1960), \"8½\" (1963) và \"Amarcord\" (1973) đã mang về 4 tượng vàng Oscar Phim nói tiếng nước ngoài xuất sắc nhất cùng Giải Cành cọ vàng Cannes.",
-    "color": "#ff006e",
+    "color": "#e46a6a",
     "position": "bottom",
     "primary_tag": "Art",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Art"
     ],
     "nationality": "Italian",
     "fullName": "Federico Fellini",
@@ -24962,6 +32115,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -24980,10 +32138,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Paul_Celan_%281938%29.jpg",
     "relations": [
       "Anne Carson",
-      "Martin Heidegger",
-      "Franz Kafka"
+      "Franz Kafka",
+      "Martin Heidegger"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1920,
@@ -25002,9 +32165,14 @@ const RAW_DATA = [
     "relations": [
       "Magnus Carlsen",
       "Kawabata Yasunari",
-      "Pete Sampras"
+      "Alfredo Di Stefano"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1921,
@@ -25025,7 +32193,12 @@ const RAW_DATA = [
       "Văn Cao",
       "Bùi Xuân Phái"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1921,
@@ -25042,12 +32215,17 @@ const RAW_DATA = [
     "fullName": "Hoàng Minh Thảo",
     "image": "https://upload.wikimedia.org/wikipedia/vi/0/00/Hoangminhthao.gif",
     "relations": [
-      "Văn Tiến Dũng",
-      "Dương Văn Minh",
-      "Võ Nguyên Giáp"
+      "Hoàng Đan",
+      "Võ Nguyên Giáp",
+      "Trần Thiện Khiêm"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -25065,11 +32243,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Xuân Oánh",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Nguy%E1%BB%85n_Xu%C3%A2n_O%C3%A1nh%2C_Viet-Nam_Bulletin_Viet-Nam_info_series.jpg/500px-Nguy%E1%BB%85n_Xu%C3%A2n_O%C3%A1nh%2C_Viet-Nam_Bulletin_Viet-Nam_info_series.jpg",
     "relations": [
-      "Nguyễn Văn Thiệu",
-      "Đỗ Mười",
-      "Nguyễn Cao Kỳ"
+      "Lê Duẩn",
+      "Tô Lâm",
+      "Đỗ Mười"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1921,
@@ -25092,6 +32275,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25108,14 +32296,19 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Huy Cận",
       "Nguyễn Bính",
-      "Vũ Hoàng Chương"
+      "Thế Lữ",
+      "Phan Khôi"
     ],
     "themes": [
       "Tho Moi"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/vi/8/88/TeHanh.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/vi/8/88/TeHanh.jpg",
+    "relationReasons": [
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)",
+      "cùng chủ đề (Tho Moi)"
+    ]
   },
   {
     "born": 1921,
@@ -25139,6 +32332,11 @@ const RAW_DATA = [
     "themes": [
       "French New Wave",
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25156,11 +32354,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/7/7f/H%E1%BB%93ng_y_Giuse_Maria_Tr%E1%BB%8Bnh_V%C4%83n_C%C4%83n_-_AD_LIMA_1980.jpg/500px-H%E1%BB%93ng_y_Giuse_Maria_Tr%E1%BB%8Bnh_V%C4%83n_C%C4%83n_-_AD_LIMA_1980.jpg",
     "relations": [
-      "Hồng y Phạm Minh Mẫn",
       "Hồng y Trịnh Như Khuê",
+      "Hồng y Phạm Minh Mẫn",
       "Vương Đình Huệ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1921,
@@ -25178,11 +32381,16 @@ const RAW_DATA = [
     "fullName": "John Bordley Rawls",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/John_Rawls_%281971_photo_portrait%29.jpg/330px-John_Rawls_%281971_photo_portrait%29.jpg",
     "relations": [
-      "Jürgen Habermas",
       "Immanuel Kant",
+      "Jürgen Habermas",
       "John Locke"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1921,
@@ -25207,6 +32415,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25224,12 +32437,17 @@ const RAW_DATA = [
     "fullName": "Amadou-Mahtar M'Bow",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Unesco_history%2C_M%27Bow_-_UNESCO_-_PHOTO0000002701_0001.tiff/lossy-page1-500px-Unesco_history%2C_M%27Bow_-_UNESCO_-_PHOTO0000002701_0001.tiff.jpg",
     "relations": [
-      "Julius Nyerere",
       "Léopold Sédar Senghor",
+      "Julius Nyerere",
       "Nelson Mandela"
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25253,6 +32471,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25270,15 +32493,18 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Nguy%E1%BB%85n_C%C6%A1_Th%E1%BA%A1ch_1976.jpg/500px-Nguy%E1%BB%85n_C%C6%A1_Th%E1%BA%A1ch_1976.jpg",
     "relations": [
-      "Phạm Văn Đồng",
-      "Lê Đức Thọ",
       "Nguyễn Duy Trinh",
-      "Võ Văn Kiệt",
-      "Phạm Bình Minh"
+      "Lê Đức Thọ",
+      "Phạm Văn Đồng"
     ],
     "themes": [
       "VN Modern Communism",
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25296,10 +32522,44 @@ const RAW_DATA = [
     "nationality": "Indian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Satyajit_Ray_in_New_York_%28cropped%29.jpg",
     "relations": [
-      "Akira Kurosawa"
+      "Akira Kurosawa",
+      "Federico Fellini",
+      "Vương Gia Vệ"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
+    ]
+  },
+  {
+    "born": 1921,
+    "died": 1997,
+    "title": "Paulo Freire",
+    "fullName": "Paulo Reglus Neves Freire",
+    "desc": "Nhà giáo dục và triết gia có tầm ảnh hưởng lớn người Brazil, người sáng lập trường phái sư phạm phê phán (critical pedagogy). Tác phẩm kinh điển 'Sư phạm của người bị áp bức' (1968) của ông đề xuất mô hình giáo dục đối thoại, giải phóng tư duy và xóa bỏ bất bình đẳng xã hội.",
+    "color": "#5e239d",
+    "position": "bottom",
+    "primary_tag": "Philosophy",
+    "tags": [
+      "Philosophy",
+      "Literature"
+    ],
+    "nationality": "Latin American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Paulo_Freire_1977_%28cropped%29.jpg",
+    "relations": [
+      "Pierre Bourdieu",
+      "Louis Althusser",
+      "Trần Đức Thảo"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -25317,13 +32577,18 @@ const RAW_DATA = [
     "fullName": "Phạm Ngọc Thảo",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Ph%E1%BA%A1m_Ng%E1%BB%8Dc_Th%E1%BA%A3o_%281922%E2%80%931965%29.png",
     "relations": [
-      "Trần Quốc Hoàn",
       "Huỳnh Tấn Phát",
-      "Võ Chí Công"
+      "Trần Quốc Hoàn",
+      "Hoàng Văn Thái"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -25340,16 +32605,21 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
+      "Nguyễn Cơ Thạch",
       "Huỳnh Tấn Phát",
-      "Trần Quốc Hoàn",
-      "Phạm Hùng"
+      "Nguyễn Xuân Phúc"
     ],
     "themes": [
       "Khang chien chong Phap",
       "Khang chien chong My",
       "VN Modern Communism"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Mr._Vo_Van_Kiet.jpg/500px-Mr._Vo_Van_Kiet.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Mr._Vo_Van_Kiet.jpg/500px-Mr._Vo_Van_Kiet.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (VN Modern Communism)"
+    ]
   },
   {
     "born": 1922,
@@ -25373,6 +32643,11 @@ const RAW_DATA = [
     "themes": [
       "French New Wave",
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25396,6 +32671,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -25415,8 +32695,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/6/6e/HoangMinhChinh150.jpg",
     "relations": [
       "Bùi Tín",
-      "Nguyễn Hữu Đang",
-      "Trần Độ"
+      "Huy Đức",
+      "Cù Huy Hà Vũ"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -25435,11 +32720,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/HD.3F.010_%2811086446676%29%28Chen_Ning_Yang%29.jpg/500px-HD.3F.010_%2811086446676%29%28Chen_Ning_Yang%29.jpg",
     "relations": [
       "Lý Chính Đạo",
-      "Robert Lucas, Jr.",
+      "Albert Einstein",
       "Steven Weinberg"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -25459,11 +32749,16 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/President_Nyerere_van_Tanzania%2C_koppen%2C_Bestanddeelnr_928-2879_%28cropped%29.jpg/500px-President_Nyerere_van_Tanzania%2C_koppen%2C_Bestanddeelnr_928-2879_%28cropped%29.jpg",
     "relations": [
       "Samora Machel",
-      "Robert Mugabe",
-      "Nelson Mandela"
+      "Nelson Mandela",
+      "Robert Mugabe"
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25481,11 +32776,16 @@ const RAW_DATA = [
     "fullName": "Italo Calvino",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Italo-Calvino.jpg",
     "relations": [
-      "Nam Cao",
+      "Kawabata Yasunari",
       "Gabriel García Márquez",
-      "Phùng Quán"
+      "Nam Cao"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1923,
@@ -25503,11 +32803,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/9/90/Nguyen_Chanh_Thi.png/250px-Nguyen_Chanh_Thi.png",
     "relations": [
       "Nguyễn Hữu Có",
-      "Trần Thiện Khiêm",
-      "Dương Văn Minh"
+      "Ngô Đình Diệm",
+      "Trần Thiện Khiêm"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -25531,6 +32836,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -25548,13 +32858,18 @@ const RAW_DATA = [
     "fullName": "Henry Kissinger (Heinz Alfred Kissinger, Secretary of State)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Henry_A._Kissinger%2C_U.S._Secretary_of_State%2C_1973-1977.jpg/500px-Henry_A._Kissinger%2C_U.S._Secretary_of_State%2C_1973-1977.jpg",
     "relations": [
+      "Robert McNamara",
       "Phan Huy Quát",
-      "Xuân Thủy",
-      "Trần Thiện Khiêm"
+      "Richard Nixon"
     ],
     "themes": [
       "Khang chien chong My",
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -25577,7 +32892,12 @@ const RAW_DATA = [
       "Phạm Duy",
       "Bùi Xuân Phái"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1923,
@@ -25597,8 +32917,13 @@ const RAW_DATA = [
     "themes": [],
     "relations": [
       "Michel Foucault",
-      "Kim Định",
-      "Gilles Deleuze"
+      "Slavoj Žižek",
+      "Serge Latouche"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -25617,9 +32942,14 @@ const RAW_DATA = [
     "position": "top",
     "image": "https://upload.wikimedia.org/wikipedia/vi/a/a4/Trung_tuong_Tran_Do.jpg",
     "relations": [
-      "Đỗ Mười",
-      "Hoàng Minh Chính",
-      "Trần Quốc Hoàn"
+      "Bùi Tín",
+      "Nguyễn Hưng Quốc",
+      "Nguyễn Hữu Đang"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -25643,6 +32973,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -25664,8 +32999,39 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Freeman_Dyson_%282005%29.jpg/500px-Freeman_Dyson_%282005%29.jpg",
     "relations": [
       "Shinichiro Tomonaga",
-      "Richard Feynman",
-      "Edward Teller"
+      "Paul Dirac",
+      "Richard Feynman"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)",
+      "cùng chủ đề (Quantum Physics)"
+    ]
+  },
+  {
+    "born": 1923,
+    "died": 2015,
+    "title": "Lý Quang Diệu",
+    "fullName": "Lý Quang Diệu (Lee Kuan Yew / 李光耀)",
+    "desc": "Chính khách kiệt xuất và Thủ tướng lập quốc đầu tiên của Singapore (1959–1990). Dưới sự lãnh đạo quyết đoán và tầm nhìn chiến lược của ông, Singapore từ một quốc đảo nhỏ nghèo tài nguyên đã vươn mình thành một trong những trung tâm tài chính, thương mại và giáo dục thịnh vượng nhất thế giới.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Singaporean",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Prime_Minister_Lee_Kuan_Yew_of_Singapore_Making_a_Toast_at_a_State_Dinner_Held_in_His_Honor%2C_1975.jpg/500px-Prime_Minister_Lee_Kuan_Yew_of_Singapore_Making_a_Toast_at_a_State_Dinner_Held_in_His_Honor%2C_1975.jpg",
+    "relations": [
+      "Hồ Chí Minh",
+      "Đặng Tiểu Bình",
+      "Jomo Kenyatta"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -25683,12 +33049,17 @@ const RAW_DATA = [
     "fullName": "Trần Lệ Xuân",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Madame_Nhu_in_her_thirties_%281950s%29.jpg/500px-Madame_Nhu_in_her_thirties_%281950s%29.jpg",
     "relations": [
-      "Trần Quốc Hoàn",
-      "Nguyễn Văn Thiệu",
-      "Hà Thúc Ký"
+      "Trần Văn Tuyên",
+      "Ngô Đình Diệm",
+      "Nguyễn Ngọc Loan"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -25712,6 +33083,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -25729,12 +33105,17 @@ const RAW_DATA = [
     "fullName": "Sergei Parajanov",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Sergei_Parajanov._1._Yuri_Mechitov.jpg/500px-Sergei_Parajanov._1._Yuri_Mechitov.jpg",
     "relations": [
-      "Federico Fellini",
-      "Woody Allen",
-      "Christopher Nolan"
+      "Christopher Nolan",
+      "Vương Gia Vệ",
+      "Satyajit Ray"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -25757,8 +33138,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jimmy_Carter_Official_Portrait2_%283x4_cropped%29.jpg/500px-Jimmy_Carter_Official_Portrait2_%283x4_cropped%29.jpg",
     "relations": [
       "Anwar Al-Sadad",
-      "Barack Obama",
-      "John F. Kennedy"
+      "Joe Biden",
+      "Barack Obama"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -25776,11 +33162,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "",
     "relations": [
-      "Gabriel García Márquez",
-      "Italo Calvino",
-      "Trần Dần"
+      "Lý Tiểu Long",
+      "Lưu Từ Hân",
+      "Du Tử Lê"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Daniel arap Moi",
@@ -25801,8 +33192,13 @@ const RAW_DATA = [
     "nationality": "Kenyan",
     "relations": [
       "Jomo Kenyatta",
-      "William Ruto",
-      "Uhuru Kenyatta"
+      "Uhuru Kenyatta",
+      "William Ruto"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25823,10 +33219,15 @@ const RAW_DATA = [
     "relations": [
       "Muammar Gaddafi",
       "Nelson Mandela",
-      "Ian Smith"
+      "Desmond Tutu"
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25851,6 +33252,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25869,10 +33275,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Yukio_Mishima%2C_1955_%28cropped_850%C3%97950_px%29.jpg",
     "relations": [
       "Kawabata Yasunari",
-      "Nguyễn Quang Sáng",
-      "Dương Nghiễm Mậu"
+      "Ichikawa Takuji",
+      "Ernest Hemingway"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1925,
@@ -25895,6 +33306,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -25912,12 +33328,17 @@ const RAW_DATA = [
     "fullName": "Gilles Deleuze",
     "image": "",
     "relations": [
-      "Michel Foucault",
+      "Julia Kristeva",
       "Jacques Derrida",
-      "Pierre Bourdieu"
+      "Jean-Paul Sartre"
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -25935,11 +33356,16 @@ const RAW_DATA = [
     "fullName": "Malcolm X",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Malcolm_X_1963_press_photo.jpg/500px-Malcolm_X_1963_press_photo.jpg",
     "relations": [
-      "Đỗ Đức Dục",
+      "Aung San Suu Kyi",
       "Rosa Parks",
-      "Harriet Tubman"
+      "Steve Biko"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1925,
@@ -25957,10 +33383,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Baroness_Thatcher_in_2005.jpg/500px-Baroness_Thatcher_in_2005.jpg",
     "relations": [
       "Leopoldo Galtieri",
-      "Ian Smith",
-      "Tony Blair"
+      "Tony Blair",
+      "Rishi Sunak"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1925,
@@ -25977,12 +33408,17 @@ const RAW_DATA = [
     "fullName": "Patrice Lumumba",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Patrice_Lumumba%2C_1960_%28cropped%29.jpg",
     "relations": [
-      "Amílcar Cabral",
       "Kwame Nkrumah",
-      "Amadou-Mahtar M'Bow"
+      "Amílcar Cabral",
+      "Jomo Kenyatta"
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (African Independence)"
     ]
   },
   {
@@ -26001,11 +33437,16 @@ const RAW_DATA = [
     "fullName": "Pol Pot (Saloth Sâr)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Pol_Pot_%28cropped%29.jpg",
     "relations": [
-      "Trần Thiện Khiêm",
-      "Nguyễn Văn Thiệu",
-      "Dương Văn Minh"
+      "Hun Sen",
+      "Năm Cam",
+      "Bảy Viễn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1925,
@@ -26029,6 +33470,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -26048,9 +33494,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Retrato_Oficial_Jorge_Rafael_Videla_1976_%28cropped%29_%28b%29.jpg",
     "themes": [],
     "relations": [
-      "Gnassingbé Eyadéma",
-      "Saddam Hussein",
-      "Isabel Perón"
+      "Augusto Pinochet",
+      "Muammar Gaddafi",
+      "Alberto Fujimori"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -26070,12 +33521,17 @@ const RAW_DATA = [
     "fullName": "Frantz Omar Fanon",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_%281967%29_dust_jacket.webp/500px-Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_%281967%29_dust_jacket.webp",
     "relations": [
-      "Steve Biko",
       "Amílcar Cabral",
+      "Steve Biko",
       "Jean-Paul Sartre"
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -26094,10 +33550,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Monroecirca1953.jpg",
     "relations": [
       "John Lennon",
-      "Brad Pitt",
-      "James Dean"
+      "Anna May Wong",
+      "Frank Sinatra"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1926,
@@ -26114,11 +33575,16 @@ const RAW_DATA = [
     "fullName": "Miles Davis",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miles_Davis_1987.png",
     "relations": [
+      "Bill Evans",
       "Thelonious Monk",
-      "Chet Baker",
-      "Nat King Cole"
+      "Grover Washington Jr."
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1926,
@@ -26135,19 +33601,24 @@ const RAW_DATA = [
     "fullName": "Trần Dần",
     "image": "https://upload.wikimedia.org/wikipedia/vi/4/49/Tr%E1%BA%A7n_D%E1%BA%A7n.jpg",
     "relations": [
-      "Phùng Quán",
       "Phan Khôi",
+      "Phùng Quán",
       "Lê Đạt"
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
     "born": 1926,
     "died": 1998,
     "title": "Bùi Giáng",
-    "desc": "Nhà thơ, dịch giả và nhà phê bình văn học Việt Nam, nổi tiếng với lối sống lập dị và những tác phẩm thơ sâu sắc, độc đáo.",
+    "desc": "Thi sĩ, dịch giả và học giả kỳ tài bậc nhất của văn học Việt Nam hiện đại. Nổi tiếng với phong cách thơ siêu thực, ngôn từ biến hóa đầy triết lý và lối sống du ca phóng khoáng, ông để lại các tập thơ kinh điển như 'Mưa nguồn', 'Lá hoa cồn' cùng hàng loạt bản dịch kiệt tác triết học và văn học thế giới.",
     "color": "#2f5233",
     "position": "top",
     "primary_tag": "Literature",
@@ -26158,11 +33629,16 @@ const RAW_DATA = [
     "fullName": "Bùi Giáng",
     "image": "https://upload.wikimedia.org/wikipedia/vi/4/41/Buigiang-chandung.jpg",
     "relations": [
-      "Thanh Tâm Tuyền",
+      "Du Tử Lê",
       "Dương Nghiễm Mậu",
-      "Du Tử Lê"
+      "Thanh Tâm Tuyền"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1926,
@@ -26185,6 +33661,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -26202,11 +33683,16 @@ const RAW_DATA = [
     "fullName": "Elizabeth II",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg/500px-Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg",
     "relations": [
-      "Che Guevara",
       "Andy Murray",
-      "Akihito"
+      "Margaret Thatcher",
+      "Che Guevara"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1926,
@@ -26223,11 +33709,16 @@ const RAW_DATA = [
     "fullName": "Fidel Castro",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Fidel_Castro_1950s.jpg",
     "relations": [
-      "Che Guevara",
       "Raul Castro",
+      "Che Guevara",
       "Camilo Cienfuegos"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1926,
@@ -26250,6 +33741,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -26267,11 +33763,16 @@ const RAW_DATA = [
     "fullName": "Thích Nhất Hạnh",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Thich_Nhat_Hanh_12_%28cropped%29.jpg/500px-Thich_Nhat_Hanh_12_%28cropped%29.jpg",
     "relations": [
+      "Trịnh Công Sơn",
       "Thích Quảng Độ",
-      "Huỳnh Phú Sổ",
-      "Desmond Tutu"
+      "Thích Tuệ Sỹ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1926,
@@ -26288,12 +33789,17 @@ const RAW_DATA = [
     "fullName": "Danny Blanchflower",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Danny_Blanchflower_%28cropped2%29.jpg/500px-Danny_Blanchflower_%28cropped2%29.jpg",
     "relations": [
-      "Alfredo Di Stefano",
       "Son Heung-min",
-      "Sir Bobby Charlton"
+      "Ange Postecoglou",
+      "Harry Kane"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -26314,9 +33820,14 @@ const RAW_DATA = [
     "relations": [
       "Tove Jansson",
       "Jean Teulé",
-      "Marguerite Duras"
+      "Louis Aragon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1926,
@@ -26334,11 +33845,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/TD_Lee.jpg",
     "relations": [
       "Dương Chấn Ninh",
-      "Roger Penrose",
-      "Steven Weinberg"
+      "Steven Weinberg",
+      "Max Planck"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -26357,11 +33873,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Abdus_Salam_1987.jpg/500px-Abdus_Salam_1987.jpg",
     "relations": [
       "Steven Weinberg",
-      "Robert Lucas, Jr.",
-      "Roger Penrose"
+      "Shinichiro Tomonaga",
+      "Joseph John Thomson"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -26381,10 +33902,15 @@ const RAW_DATA = [
     "relations": [
       "Diego Simeone",
       "Zinedine Zidane",
-      "Kylian Mbappé"
+      "Vicente del Bosque"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -26405,8 +33931,13 @@ const RAW_DATA = [
     "nationality": "Argentine",
     "relations": [
       "Margaret Thatcher",
-      "Dương Văn Minh",
-      "Charles de Gaulle"
+      "Vương Bột",
+      "Dương Văn Minh"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -26429,7 +33960,12 @@ const RAW_DATA = [
       "Betty Friedan",
       "Leonard Peikoff"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1926,
@@ -26447,11 +33983,16 @@ const RAW_DATA = [
     "fullName": "Trần Đình Hượu",
     "image": "",
     "relations": [
-      "Nguyễn Hiến Lê",
       "Kim Định",
+      "Nguyễn Hiến Lê",
       "Phan Khôi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1927,
@@ -26468,12 +34009,17 @@ const RAW_DATA = [
     "fullName": "Phạm Xuân Ẩn",
     "image": "https://upload.wikimedia.org/wikipedia/vi/4/44/PhamXuanAn.jpg",
     "relations": [
+      "Hoàng Văn Thái",
       "Trần Quốc Hoàn",
-      "Che Guevara",
-      "Nguyễn Văn Thiệu"
+      "Robert McNamara"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -26491,12 +34037,17 @@ const RAW_DATA = [
     "fullName": "Ferenc Puskás",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ferenc_Puskas_en_1965.jpg",
     "relations": [
-      "Henrique Calisto",
-      "Otto Rehhagel",
-      "Moacir Barbosa"
+      "Pelé",
+      "Tim Cahill",
+      "Vicente del Bosque"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -26514,13 +34065,18 @@ const RAW_DATA = [
     "fullName": "Nguyễn Thị Bình (Nguyễn Thị Châu Sa, Madame Bình)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Nguyen_Thi_Binh.jpg",
     "relations": [
-      "Đỗ Mười",
-      "Xuân Thủy",
-      "Phạm Hùng"
+      "Nguyễn Cơ Thạch",
+      "Nguyễn Duy Trinh",
+      "Richard Nixon"
     ],
     "themes": [
       "Khang chien chong My",
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -26539,11 +34095,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Khánh",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Nguy%E1%BB%85n_Kh%C3%A1nh_1964.jpg/500px-Nguy%E1%BB%85n_Kh%C3%A1nh_1964.jpg",
     "relations": [
+      "Phan Khắc Sửu",
       "Trần Thiện Khiêm",
-      "Nguyễn Hữu Có",
-      "Hoàng Văn Thái"
+      "Nguyễn Văn Thiệu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Mstislav Rostropovich",
@@ -26561,9 +34122,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/RIAN_archive_438589_Mstislav_Rostropovich.jpg/500px-RIAN_archive_438589_Mstislav_Rostropovich.jpg",
     "relations": [
-      "Niccolò Paganini",
       "Chloe Chua",
-      "Hà Thị Cầu"
+      "Niccolò Paganini",
+      "Igor Stravinsky"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -26583,9 +34149,14 @@ const RAW_DATA = [
     "position": "top",
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/6/6f/Nh%C3%A0_b%C3%A1o_B%C3%B9i_T%C3%ADn.jpg/250px-Nh%C3%A0_b%C3%A1o_B%C3%B9i_T%C3%ADn.jpg",
     "relations": [
+      "Bùi Bằng Đoàn",
       "Hoàng Minh Chính",
-      "Cù Huy Hà Vũ",
-      "Vương Đình Huệ"
+      "Trần Huỳnh Duy Thức"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -26604,10 +34175,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Aankomst_Koning_Bhumibol_en_Koningin_Sirikit_te_Den_Haag%2C_Koning_Bhumibol%2C_Bestanddeelnr_911-6993_%28cropped%29%282%29.jpg/500px-Aankomst_Koning_Bhumibol_en_Koningin_Sirikit_te_Den_Haag%2C_Koning_Bhumibol%2C_Bestanddeelnr_911-6993_%28cropped%29%282%29.jpg",
     "relations": [
       "Rama X",
-      "Elizabeth II",
-      "Thái Văn Lung"
+      "Julius Nyerere",
+      "Elizabeth II"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1927,
@@ -26628,7 +34204,12 @@ const RAW_DATA = [
       "Tạ Quang Bửu",
       "Ngô Bảo Châu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1927,
@@ -26649,7 +34230,12 @@ const RAW_DATA = [
       "Fidel Castro",
       "Nelson Mandela"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1928,
@@ -26667,13 +34253,18 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Agn%C3%A8s_Varda_%28Berlinale_2019%29_%28cropped%29.jpg",
     "relations": [
       "Chris Marker",
-      "Alain Resnais",
-      "Jean Eustache"
+      "Jean Eustache",
+      "Alain Resnais"
     ],
     "themes": [
       "French New Wave",
       "Feminism Movement",
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -26697,13 +34288,18 @@ const RAW_DATA = [
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
     "born": 1928,
     "died": 2003,
     "title": "Hoàng Đan",
-    "desc": "Tướng Việt Nam giữ vai trò chỉ huy lực lượng chủ chốt trong Chiến tranh Việt Nam, nổi tiếng với khả năng lãnh đạo trong các chiến dịch lớn.",
+    "desc": "Thiếu tướng Quân đội nhân dân Việt Nam, vị tướng trận mạc dày dạn kinh nghiệm qua hai cuộc kháng chiến chống Pháp, chống Mỹ và chiến tranh bảo vệ biên giới. Ông trực tiếp chỉ huy nhiều chiến dịch lớn như Điện Biên Phủ, Đường 9 - Nam Lào, Quảng Trị (1972) và Chiến dịch Hồ Chí Minh lịch sử.",
     "color": "#780606",
     "position": "top",
     "primary_tag": "Military",
@@ -26714,12 +34310,17 @@ const RAW_DATA = [
     "fullName": "Hoàng Đan",
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/7/7b/HoangDan_02.jpg/250px-HoangDan_02.jpg",
     "relations": [
-      "Trần Thiện Khiêm",
       "Hoàng Minh Thảo",
-      "Văn Tiến Dũng"
+      "Văn Tiến Dũng",
+      "Trần Thiện Khiêm"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -26739,10 +34340,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/500px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
     "relations": [
       "Camilo Cienfuegos",
-      "Fidel Castro",
-      "Raul Castro"
+      "Raul Castro",
+      "Fidel Castro"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "title": "Thích Quảng Độ",
@@ -26761,8 +34367,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/7/79/H%C3%B2a_th%C6%B0%E1%BB%A3ng_Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%99.jpg",
     "relations": [
       "Thích Tuệ Sỹ",
-      "Desmond Tutu",
-      "Trần Dần"
+      "Lê Mạnh Thát",
+      "Phạm Đoan Trang"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -26782,8 +34393,13 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Lê Đạt",
-      "Thụy An",
-      "Trần Dần"
+      "Trần Dần",
+      "Thụy An"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -26802,11 +34418,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/John_Forbes_Nash%2C_Jr._by_Peter_Badge.jpg/500px-John_Forbes_Nash%2C_Jr._by_Peter_Badge.jpg",
     "relations": [
       "Robert Lucas, Jr.",
-      "Roger Penrose",
-      "Steven Weinberg"
+      "Albert Einstein",
+      "Roger Penrose"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -26828,7 +34449,12 @@ const RAW_DATA = [
       "Văn Cao",
       "Phạm Tuyên"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1928,
@@ -26848,11 +34474,73 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Noam_Chomsky_portrait_2017_retouched.jpg/500px-Noam_Chomsky_portrait_2017_retouched.jpg",
     "relations": [
       "Edward Sapir",
-      "Bertrand Russell",
       "Michel Foucault",
-      "Alan Turing"
+      "Bertrand Russell"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1928,
+    "died": 1999,
+    "title": "Stanley Kubrick",
+    "fullName": "Stanley Kubrick",
+    "desc": "Đạo diễn, nhà sản xuất và nhà biên kịch vĩ đại người Mỹ, một trong những nhà làm phim có tầm ảnh hưởng sâu rộng và hoàn hảo nhất lịch sử điện ảnh. Với các kiệt tác vượt mọi thể loại như '2001: A Space Odyssey', 'A Clockwork Orange', 'The Shining' và 'Full Metal Jacket', ông định hình chuẩn mực mới về quay phim và nghệ thuật kể chuyện.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg/500px-Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg",
+    "relations": [
+      "Steven Spielberg",
+      "Federico Fellini",
+      "Alfred Hitchcock"
+    ],
+    "themes": [
+      "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1928,
+    "died": 2016,
+    "title": "Elie Wiesel",
+    "fullName": "Elie Wiesel (Eliezer Wiesel)",
+    "desc": "Nhà văn, giáo sư, nhà hoạt động nhân quyền người Mỹ gốc Do Thái và là người sống sót sau thảm họa Holocaust. Tác phẩm tự truyện nổi tiếng 'Đêm' (Night) của ông ghi lại ký ức kinh hoàng tại trại tập trung Auschwitz và Buchenwald, và ông được trao giải Nobel Hòa bình năm 1986.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature",
+      "Political"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/ELIE_WIESEL_%285112581267%29.jpg/500px-ELIE_WIESEL_%285112581267%29.jpg",
+    "relations": [
+      "Annie Ernaux",
+      "Malala Yousafzai",
+      "Mother Teresa"
+    ],
+    "themes": [
+      "Giai Nobel",
+      "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
+    ]
   },
   {
     "born": 1929,
@@ -26872,9 +34560,14 @@ const RAW_DATA = [
     "relations": [
       "Nat King Cole",
       "Grover Washington Jr.",
-      "Miles Davis"
+      "Louis Armstrong"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1929,
@@ -26893,9 +34586,14 @@ const RAW_DATA = [
     "relations": [
       "Jaromil Jireš",
       "Jon Fosse",
-      "Sławomir Mrożek"
+      "Khaled Hosseini"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1929,
@@ -26912,11 +34610,16 @@ const RAW_DATA = [
     "fullName": "David Rosenhan",
     "image": "",
     "relations": [
-      "Carl Jung",
-      "Erwin Schrödinger",
-      "Karen Horney"
+      "Abraham Maslow",
+      "Robert Bly",
+      "Jacques Lacan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1929,
@@ -26933,12 +34636,17 @@ const RAW_DATA = [
     "fullName": "Anne Frank (Annelies Marie Frank, The Diary of a Young Girl)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg/500px-Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg",
     "relations": [
+      "Oskar Schindler",
       "Charles de Gaulle",
-      "J. Robert Oppenheimer",
-      "Che Guevara"
+      "Fedor von Bock"
     ],
     "themes": [
       "World War II"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)",
+      "cùng chủ đề (World War II)"
     ]
   },
   {
@@ -26957,11 +34665,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/e/ec/B%C3%B9i_Thi%E1%BB%87n_Ng%E1%BB%99.jpg/250px-B%C3%B9i_Thi%E1%BB%87n_Ng%E1%BB%99.jpg",
     "relations": [
       "Trần Quốc Hoàn",
-      "Đỗ Mười",
+      "Tô Ân Xô",
       "Nguyễn Sinh Hùng"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -26980,11 +34693,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Martin_Luther_King%2C_Jr..jpg/500px-Martin_Luther_King%2C_Jr..jpg",
     "relations": [
       "Harriet Tubman",
-      "Nelson Mandela",
-      "Aung San Suu Kyi"
+      "Aung San Suu Kyi",
+      "Henry Kissinger"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -27002,11 +34720,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Hubert_Dreyfus_%28cropped%29.jpg/500px-Hubert_Dreyfus_%28cropped%29.jpg",
     "relations": [
-      "Serge Latouche",
-      "Quentin Skinner",
-      "Jean-Paul Sartre"
+      "Jean-Paul Sartre",
+      "Bùi Văn Nam Sơn",
+      "Serge Latouche"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1929,
@@ -27025,11 +34748,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/M%E1%BB%99_Kim_%C4%90%E1%BB%93ng%2C_Cao_B%E1%BA%B1ng.JPG/500px-M%E1%BB%99_Kim_%C4%90%E1%BB%93ng%2C_Cao_B%E1%BA%B1ng.JPG",
     "relations": [
       "Hồ Chí Minh",
-      "Trần Quốc Hoàn",
-      "Thái Văn Lung"
+      "Phạm Hùng",
+      "Lê Hồng Phong"
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -27051,7 +34779,12 @@ const RAW_DATA = [
       "Karl Marx",
       "Bùi Văn Nam Sơn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "title": "Lê Đạt",
@@ -27070,8 +34803,13 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Trần Dần",
-      "Phùng Cung",
-      "Phùng Quán"
+      "Phùng Quán",
+      "Phùng Cung"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -27091,9 +34829,14 @@ const RAW_DATA = [
     "relations": [
       "Tô Hoài",
       "Phùng Quán",
-      "Nguyễn Quang Sáng"
+      "Dương Trung Quốc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1929,
@@ -27117,6 +34860,37 @@ const RAW_DATA = [
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1929,
+    "died": 1980,
+    "title": "Bill Evans",
+    "fullName": "William John Evans (Bill Evans)",
+    "desc": "Nghệ sĩ dương cầm và nhà soạn nhạc jazz vĩ đại người Mỹ, một trong những nhân vật có ảnh hưởng sâu rộng nhất lịch sử nhạc jazz hiện đại. Nổi tiếng với lối hòa âm ấn tượng tinh tế và phong cách tam tấu tương tác kinh điển (như album Waltz for Debby), ông còn góp phần lớn vào kiệt tác Kind of Blue của Miles Davis.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Bill_Evans_%281961_publicity_photo_by_Steve_Schapiro%29.jpg/500px-Bill_Evans_%281961_publicity_photo_by_Steve_Schapiro%29.jpg",
+    "relations": [
+      "Miles Davis",
+      "Louis Armstrong",
+      "Woody Allen"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -27141,6 +34915,11 @@ const RAW_DATA = [
     "themes": [
       "French New Wave",
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -27158,11 +34937,16 @@ const RAW_DATA = [
     "fullName": "Warren Buffett",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/500px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg",
     "relations": [
-      "Yves Saint-Laurent",
-      "Johns Hopkins",
-      "John D. Rockefeller"
+      "Bill Gates",
+      "Muhammad Ali",
+      "Frank Sinatra"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1930,
@@ -27180,10 +34964,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Buzz_Aldrin.jpg/500px-Buzz_Aldrin.jpg",
     "relations": [
       "Neil Armstrong",
-      "Yuri Gagarin",
-      "Steffi Graf"
+      "Phạm Tuân",
+      "Jeff Bezos"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1930,
@@ -27201,10 +34990,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/500px-Neil_Armstrong_pose.jpg",
     "relations": [
       "Buzz Aldrin",
-      "Yuri Gagarin",
-      "Tom Cruise"
+      "Jeff Bezos",
+      "Phạm Tuân"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1930,
@@ -27221,12 +35015,17 @@ const RAW_DATA = [
     "fullName": "Jacques Derrida",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Derrida_EHESS_%28cropped%29.png/500px-Derrida_EHESS_%28cropped%29.png",
     "relations": [
+      "Émile Benveniste",
       "Louis Althusser",
-      "Serge Latouche",
-      "Émile Benveniste"
+      "Serge Latouche"
     ],
     "themes": [
       "Psychoanalysis"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -27244,12 +35043,17 @@ const RAW_DATA = [
     "fullName": "Nguyễn Cao Kỳ",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/USIA_66-1476.jpg",
     "relations": [
-      "Nguyễn Văn Thiệu",
       "Nguyễn Hữu Có",
+      "Nguyễn Văn Thiệu",
       "Nguyễn Chánh Thi"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -27273,6 +35077,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -27292,10 +35101,15 @@ const RAW_DATA = [
     "relations": [
       "Hoàng Văn Thái",
       "Nguyễn Hữu Có",
-      "Trần Thiện Khiêm"
+      "Phan Khắc Sửu"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -27313,12 +35127,17 @@ const RAW_DATA = [
     "fullName": "Tu Youyou",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Tu_Youyou_5012-1-2015.jpg/500px-Tu_Youyou_5012-1-2015.jpg",
     "relations": [
-      "Alexander Fleming",
+      "Ivan Pavlov",
       "Robert Lucas, Jr.",
-      "Jimmy Carter"
+      "Alexander Fleming"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -27327,12 +35146,12 @@ const RAW_DATA = [
     "title": "Clint Eastwood",
     "fullName": "Clint Eastwood",
     "desc": "Nam diễn viên, đạo diễn và nhà sản xuất phim huyền thoại người Mỹ. Nổi danh từ những vai diễn biểu tượng trong các bộ phim viễn tây Ý (Spaghetti Western) và loạt phim 'Dirty Harry', ông đã vươn lên trở thành một đạo diễn xuất chúng, đoạt nhiều giải Oscar với các kiệt tác như 'Unforgiven' và 'Million Dollar Baby'.",
-    "color": "#e46a6a",
+    "color": "#ff006e",
     "position": "bottom",
-    "primary_tag": "Art",
+    "primary_tag": "Entertainment",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Entertainment",
+      "Art"
     ],
     "nationality": "American",
     "themes": [
@@ -27340,9 +35159,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/500px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg",
     "relations": [
-      "Woody Allen",
+      "Diane Keaton",
       "Miloš Forman",
-      "Diane Keaton"
+      "Woody Allen"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -27360,11 +35184,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Kim Lân",
-      "Trần Dần",
-      "Dương Nghiễm Mậu"
+      "Nguyễn Huy Thiệp",
+      "Ma Văn Kháng",
+      "Kim Lân"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1930,
@@ -27381,11 +35210,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Trần Dần",
-      "Cao Xuân Hạo",
-      "Du Tử Lê"
+      "Nguyễn Huy Thiệp",
+      "Éric-Emmanuel Schmitt",
+      "Lưu Quang Vũ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1930,
@@ -27403,10 +35237,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/4/4c/Caoxuanhao.jpg",
     "relations": [
       "Lê Chu Cầu",
-      "Trần Dần",
-      "Nguyễn Minh Châu"
+      "Nguyên Ngọc",
+      "Bình Nguyên Lộc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1930,
@@ -27424,10 +35263,15 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/NS_Ph%E1%BA%A1m_Tuy%C3%AAn.jpg/500px-NS_Ph%E1%BA%A1m_Tuy%C3%AAn.jpg",
     "relations": [
       "Văn Cao",
-      "Phạm Duy",
-      "Trịnh Công Sơn"
+      "Trịnh Công Sơn",
+      "Phạm Duy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1930,
@@ -27449,7 +35293,12 @@ const RAW_DATA = [
       "Michel Foucault",
       "Émile Durkheim"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1930,
@@ -27467,11 +35316,16 @@ const RAW_DATA = [
     "fullName": "Sławomir Mrożek",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Slawomir_Mrozek.JPG",
     "relations": [
-      "Milan Kundera",
       "Franz Kafka",
+      "Milan Kundera",
       "Henrik Ibsen"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1931,
@@ -27488,12 +35342,17 @@ const RAW_DATA = [
     "fullName": "Roger Penrose",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Penrose_at_Festival_della_Scienza_Oct_29_2011.jpg",
     "relations": [
-      "Robert Lucas, Jr.",
+      "Stephen Hawking",
       "Max Planck",
-      "Steven Weinberg"
+      "Robert Lucas, Jr."
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -27511,11 +35370,16 @@ const RAW_DATA = [
     "fullName": "Werner Israel",
     "image": "",
     "relations": [
-      "Lý Chính Đạo",
-      "Robert Trivers",
-      "Roger Penrose"
+      "Roger Penrose",
+      "Remo Ruffini",
+      "Richard Feynman"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1931,
@@ -27532,13 +35396,18 @@ const RAW_DATA = [
     "fullName": "Jacques Demy",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Identite-Demy-1956-Sacem.jpg/500px-Identite-Demy-1956-Sacem.jpg",
     "relations": [
+      "Alain Resnais",
       "Jean-Luc Godard",
-      "Agnès Varda",
-      "Alain Resnais"
+      "Chantal Akerman"
     ],
     "themes": [
       "French New Wave",
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (French New Wave)",
+      "cùng chủ đề (French New Wave)",
+      "cùng chủ đề (French New Wave)"
     ]
   },
   {
@@ -27561,7 +35430,12 @@ const RAW_DATA = [
       "Fidel Castro",
       "Camilo Cienfuegos"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1931,
@@ -27579,9 +35453,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Isabel_Martinez_de_Peron.jpg",
     "themes": [],
     "relations": [
-      "Lula da Silva",
-      "Nguyễn Văn Thiệu",
-      "Leopoldo Galtieri"
+      "Sylvanus Olympio",
+      "Robert Mugabe",
+      "Jimmy Carter"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -27605,6 +35484,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -27623,12 +35507,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Lekhaphieu2011.jpg/500px-Lekhaphieu2011.jpg",
     "relations": [
-      "Đỗ Mười",
       "Nông Đức Mạnh",
+      "Đỗ Mười",
       "Tô Lâm"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -27646,12 +35535,17 @@ const RAW_DATA = [
     "fullName": "Toni Morrison",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Toni_Morrison_2008.jpg/500px-Toni_Morrison_2008.jpg",
     "relations": [
-      "Gabriel García Márquez",
-      "Ōe Kenzaburo",
-      "Cao Hành Kiện"
+      "Ernest Hemingway",
+      "Cao Hành Kiện",
+      "László Krasznahorkai"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -27671,9 +35565,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/James_Dean_in_Rebel_Without_a_Cause_%28HQ%29.jpg/500px-James_Dean_in_Rebel_Without_a_Cause_%28HQ%29.jpg",
     "relations": [
-      "Lê Công Tuấn Anh",
-      "Diane Keaton",
-      "Marilyn Monroe"
+      "Brad Pitt",
+      "Robin Williams",
+      "Lý Tiểu Long"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -27696,6 +35595,39 @@ const RAW_DATA = [
       "Nelson Mandela",
       "Steve Biko",
       "Robert Mugabe"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
+  },
+  {
+    "born": 1931,
+    "died": 2022,
+    "title": "Mikhail Gorbachev",
+    "fullName": "Mikhail Sergeyevich Gorbachev",
+    "desc": "Tổng Bí thư cuối cùng của Đảng Cộng sản Liên Xô và Tổng thống đầu tiên (kiêm cuối cùng) của Liên Xô (1985–1991). Chính sách cải tổ 'Perestroika' và công khai hóa 'Glasnost' của ông đã góp phần chấm dứt Chiến tranh Lạnh (giành giải Nobel Hòa bình 1990), đồng thời dẫn tới sự tan rã của Liên Xô năm 1991.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Russian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg",
+    "relations": [
+      "Vladimir Lenin",
+      "Ronald Reagan",
+      "Al Gore"
+    ],
+    "themes": [
+      "Giai Nobel"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -27714,11 +35646,16 @@ const RAW_DATA = [
     "image": "https://d2csxpduxe849s.cloudfront.net/media/7F8951FF-19D4-45D4-B982D6125B7E7BD3/0BE90231-536D-4EBE-9B24BC53C9116824/600D6BB2-2679-4EE1-8AEF4B6EC15C8FB3/web%20hires%20jpg%2072dpi-Andrei%20Arsenyevich%20Tarkovsky.jpg",
     "relations": [
       "Roy Andersson",
-      "Federico Fellini",
+      "Satyajit Ray",
       "Theo Angelopoulos"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -27737,10 +35674,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Ted_Kennedy%2C_official_photo_portrait_crop.jpg/500px-Ted_Kennedy%2C_official_photo_portrait_crop.jpg",
     "relations": [
       "Bernie Sanders",
-      "Joe Biden",
-      "Lê Khả Phiêu"
+      "Gustavo Petro",
+      "Maurice Glasman"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1932,
@@ -27763,7 +35705,12 @@ const RAW_DATA = [
     "relations": [
       "Jean Eustache",
       "Alain Resnais",
-      "Jean-Luc Godard"
+      "Alfred Hitchcock"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -27785,6 +35732,11 @@ const RAW_DATA = [
       "Trần Dần",
       "Lê Đạt",
       "Nguyên Ngọc"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -27807,6 +35759,11 @@ const RAW_DATA = [
       "Che Guevara",
       "Fidel Castro",
       "Raul Castro"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -27825,10 +35782,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Kim Lân",
-      "Dương Nghiễm Mậu",
+      "Nguyễn Huy Thiệp",
       "Sławomir Mrożek"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1932,
@@ -27843,13 +35805,18 @@ const RAW_DATA = [
       "Literature"
     ],
     "nationality": "American",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Sylvia_Plath.jpg",
     "relations": [
-      "Ray Bradbury",
+      "Gwendolyn Brooks",
       "Stephen King",
       "Margaret Atwood"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1932,
@@ -27873,6 +35840,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -27897,6 +35869,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -27915,10 +35892,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Phạm Duy",
-      "Út Trà Ôn",
-      "Maurice Ravel"
+      "Trần Đình Hượu",
+      "Út Trà Ôn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1933,
@@ -27935,11 +35917,16 @@ const RAW_DATA = [
     "fullName": "Fujiko Fujio (藤子・F・不二雄, Doraemon)",
     "image": "https://upload.wikimedia.org/wikipedia/en/thumb/0/00/Fujiko_Fujio.jpg/500px-Fujiko_Fujio.jpg",
     "relations": [
+      "Aoyama Gōshō",
       "Andrei Tarkovsky",
-      "Trịnh Công Sơn",
-      "Diane Keaton"
+      "Yoshitaka Amano"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1933,
@@ -27957,11 +35944,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Kylian Mbappé",
-      "Tim Cahill",
-      "Landon Donovan"
+      "Landon Donovan",
+      "Tim Cahill"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -27981,10 +35973,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Dr_Ali_Shariati.jpg",
     "relations": [
       "Che Guevara",
-      "Gamal Abdel Nasser",
-      "Ali Khamenei"
+      "Mohammad Reza Pahlavi",
+      "Gamal Abdel Nasser"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1933,
@@ -28008,6 +36005,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Khang chien chong Phap"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)",
+      "cùng chủ đề (Khang chien chong Phap)"
     ]
   },
   {
@@ -28026,11 +36028,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Steven-weinberg.jpg",
     "relations": [
       "Abdus Salam",
-      "Roger Penrose",
-      "Lý Chính Đạo"
+      "Lý Chính Đạo",
+      "Shinichiro Tomonaga"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -28050,16 +36057,21 @@ const RAW_DATA = [
     "relations": [
       "Moacir Barbosa",
       "Pelé",
-      "Ferenc Puskás"
+      "Tim Cahill"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Football)"
     ]
   },
   {
     "born": 1933,
     "died": 2009,
-    "title": "Sir Bobby Robson",
+    "title": "Bobby Robson",
     "desc": "Cựu danh thủ và là một trong những huấn luyện viên bóng đá Anh được kính trọng nhất lịch sử. Ông đã dẫn dắt nhiều câu lạc bộ hàng đầu châu Âu như PSV, Porto, Barcelona, Newcastle và đưa tuyển Anh vào bán kết World Cup 1990.",
     "color": "#f46036",
     "position": "bottom",
@@ -28068,15 +36080,20 @@ const RAW_DATA = [
       "Sport"
     ],
     "nationality": "British",
-    "fullName": "Robert William Robson",
+    "fullName": "Robert William Robson (Sir Bobby Robson)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Anefo_934-2658%2C_Bobby_Robson%2C_Netherlands%2C_14-06-1988.jpg/500px-Anefo_934-2658%2C_Bobby_Robson%2C_Netherlands%2C_14-06-1988.jpg",
     "relations": [
-      "Otto Rehhagel",
-      "Ferenc Puskás",
-      "Johan Cruyff"
+      "Alan Pardew",
+      "Paulino Alcantara",
+      "Thierry Henry"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -28095,9 +36112,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Corazon_Aquino_1986.jpg/500px-Corazon_Aquino_1986.jpg",
     "relations": [
+      "Che Guevara",
       "Samora Machel",
-      "Hồ Chí Minh",
-      "Che Guevara"
+      "Isabel Perón"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -28120,7 +36142,12 @@ const RAW_DATA = [
       "Hirohito",
       "Shinzo Abe"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1933,
@@ -28142,7 +36169,12 @@ const RAW_DATA = [
       "John Rawls",
       "Thomas Hobbes"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1933,
@@ -28166,6 +36198,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -28185,10 +36222,15 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif/lossy-page1-500px-Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif.jpg",
     "relations": [
       "John Malkovich",
-      "Meryl Streep",
-      "Heath Ledger"
+      "Heath Ledger",
+      "Meryl Streep"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1934,
@@ -28206,10 +36248,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Yuri_Gagarin_with_awards_%28cropped%29_2.jpg",
     "relations": [
       "Phạm Tuân",
-      "La Malinche",
-      "Neil Armstrong"
+      "Edmund Hillary",
+      "Buzz Aldrin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1934,
@@ -28226,11 +36273,16 @@ const RAW_DATA = [
     "fullName": "Yves Claude Vĩnh San (Nguyễn Phúc Bảo Vàng)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Baovangnguyen.jpg",
     "relations": [
+      "Duy Tân",
       "Thái tử Bảo Long",
-      "Hoàng tử Bảo Thăng",
-      "Duy Tân"
+      "Nam Phương Hoàng hậu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1934,
@@ -28247,11 +36299,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/%C4%90%E1%BB%A9c_H%E1%BB%93ng_Y_Gioan_Baotixita_Ph%E1%BA%A1m_Minh_M%E1%BA%ABn.jpg/500px-%C4%90%E1%BB%A9c_H%E1%BB%93ng_Y_Gioan_Baotixita_Ph%E1%BA%A1m_Minh_M%E1%BA%ABn.jpg",
     "relations": [
+      "Hồ Chí Minh",
       "Hồng y Trịnh Văn Căn",
-      "Hồng y Trịnh Như Khuê",
-      "Hồ Chí Minh"
+      "Hồng y Trịnh Như Khuê"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1934,
@@ -28268,11 +36325,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_%2822365513310%29_%282%29_%28cropped_2%29.jpg/500px-thumbnail.jpg",
     "relations": [
-      "Chu Hảo",
+      "Claude Lévi-Strauss",
       "Robert Trivers",
-      "Freeman Dyson"
+      "Chu Hảo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1934,
@@ -28290,11 +36352,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "",
     "relations": [
-      "Erwin Schrödinger",
-      "Robert Lucas, Jr.",
-      "Lê Văn Lan"
+      "Robin Williams",
+      "Remo Ruffini",
+      "Al Gore"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1935,
@@ -28311,12 +36378,17 @@ const RAW_DATA = [
     "fullName": "Ōe Kenzaburo (大江健三郎)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Paris_-_Salon_du_livre_2012_-_Kenzabur%C5%8D_%C5%8Ce_-_003.jpg",
     "relations": [
-      "Toni Morrison",
-      "Gabriel García Márquez",
-      "Cao Hành Kiện"
+      "Mạc Ngôn",
+      "Octavio Paz",
+      "Thomas Mann"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -28337,9 +36409,14 @@ const RAW_DATA = [
     "relations": [
       "Kwame Anthony Appiah",
       "Fadwa Tuqan",
-      "Slavoj Žižek"
+      "Michel Foucault"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1935,
@@ -28358,11 +36435,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/500px-Elvis_Presley_promoting_Jailhouse_Rock.jpg",
     "relations": [
       "John Lennon",
-      "Ringo Starr",
-      "Thom Yorke"
+      "Noel Gallagher",
+      "Julian Casablancas"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -28382,10 +36464,15 @@ const RAW_DATA = [
     "relations": [
       "Abbas Kiarostami",
       "Federico Fellini",
-      "Roy Andersson"
+      "Werner Herzog"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -28406,9 +36493,14 @@ const RAW_DATA = [
     "relations": [
       "Yamandú Orsi",
       "Che Guevara",
-      "Donald Trump"
+      "Stepan Bandera"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1935,
@@ -28426,10 +36518,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Ajay Banga",
-      "Mieko Kawakami",
-      "Stephen Curry"
+      "Florentino Pérez",
+      "Éric-Emmanuel Schmitt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1935,
@@ -28449,10 +36546,15 @@ const RAW_DATA = [
     "relations": [
       "Diane Keaton",
       "Clint Eastwood",
-      "Miloš Forman"
+      "Charlie Chaplin"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -28477,6 +36579,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -28488,19 +36595,51 @@ const RAW_DATA = [
     "position": "bottom",
     "primary_tag": "Art",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Art"
     ],
     "nationality": "Czech",
     "fullName": "Jaromil Jireš",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jaromil_Jire%C5%A1_1986.jpg/500px-Jaromil_Jire%C5%A1_1986.jpg",
     "relations": [
-      "Agnès Varda",
       "Miloš Forman",
+      "Agnès Varda",
       "Milan Kundera"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1935,
+    "died": null,
+    "title": "Arvo Pärt",
+    "fullName": "Arvo Pärt",
+    "desc": "Nhà soạn nhạc cổ điển đương đại vĩ đại người Estonia, một trong những nhà soạn nhạc sống được biểu diễn nhiều nhất trên thế giới. Ông nổi tiếng với phong cách tối giản tâm linh (holy minimalism) và kỹ thuật sáng tác 'tintinnabuli' do chính ông sáng tạo qua các tác phẩm như Spiegel im Spiegel và Fratres.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "European",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Arvo_P%C3%A4rt.jpg/500px-Arvo_P%C3%A4rt.jpg",
+    "relations": [
+      "Charles Ives",
+      "Chloe Chua",
+      "Mstislav Rostropovich"
+    ],
+    "themes": [
+      "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -28518,11 +36657,16 @@ const RAW_DATA = [
     "fullName": "Silvio Berlusconi",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Silvio_Berlusconi_%282010%29_cropped.jpg",
     "relations": [
-      "Nguyễn Cao Kỳ",
-      "Donald Trump",
-      "Aso Taro"
+      "Takaichi Sanae",
+      "Hà Thúc Ký",
+      "Nguyễn Cao Kỳ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1936,
@@ -28543,7 +36687,12 @@ const RAW_DATA = [
       "Du Tử Lê",
       "Bùi Giáng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1936,
@@ -28560,11 +36709,16 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "",
     "relations": [
-      "Warren Buffett",
-      "Jean-Michel Cazes",
-      "Jean-Luc Godard"
+      "Jean-Luc Godard",
+      "Jacques Derrida",
+      "Simone de Beauvoir"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1936,
@@ -28581,11 +36735,16 @@ const RAW_DATA = [
     "fullName": "Dương Nghiễm Mậu (Dương Nghiêm Mậu, Phí Ích Nghiễm)",
     "image": "",
     "relations": [
-      "Thanh Tâm Tuyền",
       "Du Tử Lê",
+      "Thanh Tâm Tuyền",
       "Bùi Giáng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1936,
@@ -28603,9 +36762,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/en/5/59/Chikatilo-mugshot.jpg",
     "themes": [],
     "relations": [
-      "Gary Ridgway",
       "Ted Bundy",
+      "Gary Ridgway",
       "Lê Thanh Vân"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -28624,10 +36788,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Crown_prince_Bao_Long.jpg",
     "relations": [
       "Nam Phương Hoàng hậu",
-      "Hoàng tử Bảo Thăng",
-      "Bảo Đại"
+      "Bảo Đại",
+      "Hoàng tử Bảo Thăng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1936,
@@ -28647,9 +36816,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Mikhail_Tal_1962.jpg/500px-Mikhail_Tal_1962.jpg",
     "relations": [
-      "Michael Schumacher",
-      "Bobby Fischer",
-      "Max Verstappen"
+      "Judit Polgár",
+      "Alexander Alekhine",
+      "Đinh Lập Nhân"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -28667,11 +36841,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Thanh Tâm Tuyền",
-      "Dương Nghiễm Mậu",
+      "Nam Cao",
+      "Nguyễn Huy Thiệp",
       "Nguyễn Khải"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1936,
@@ -28688,11 +36867,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
+      "Tạ Quang Bửu",
       "Karl Deisseroth",
-      "Lê Văn Lan",
-      "Chu Hảo"
+      "Hoàng Tụy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1936,
@@ -28713,7 +36897,12 @@ const RAW_DATA = [
       "Lê Mạnh Thát",
       "Trần Trọng Kim"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1936,
@@ -28734,7 +36923,12 @@ const RAW_DATA = [
       "Woody Allen",
       "Bo Burnham"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1937,
@@ -28752,18 +36946,23 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Theo Angelopoulos",
-      "Woody Allen",
-      "Jaromil Jireš"
+      "Ruben Östlund",
+      "Cristian Mungiu"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
     "born": 1937,
     "died": 1938,
     "title": "Jack Nicholson",
-    "desc": "Diễn viên và nhà làm phim người Mỹ có sự nghiệp kéo dài hơn 50 năm. Anh được biết đến với nhiều vai chính và vai phụ, bao gồm cả hài kịch châm biếm và lãng mạn.",
+    "desc": "Nam diễn viên và nhà làm phim huyền thoại người Mỹ, biểu tượng của kỷ nguyên New Hollywood với sự nghiệp kéo dài hơn nửa thế kỷ. Với 12 lần đề cử và 3 lần giành giải Oscar (Bay trên tổ chim cúc cu, Terms of Endearment, As Good as It Gets) cùng các vai diễn kinh điển trong Chinatown và The Shining, ông là một trong những diễn viên vĩ đại nhất lịch sử điện ảnh.",
     "color": "#e46a6a",
     "position": "bottom",
     "primary_tag": "Art",
@@ -28776,10 +36975,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Jack_Nicholson_2002.jpg",
     "relations": [
       "Jaromil Jireš",
-      "Woody Allen",
-      "Diane Keaton"
+      "Edward Norton",
+      "Shunji Iwai"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1937,
@@ -28797,11 +37001,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/H%C3%A9l%C3%A8ne_Cixous_par_Claude_Truong-Ngoc_2011.jpg/500px-H%C3%A9l%C3%A8ne_Cixous_par_Claude_Truong-Ngoc_2011.jpg",
     "relations": [
       "Marie Desplechin",
-      "Margaret Atwood",
-      "Rosalind Miles"
+      "Julia Kristeva",
+      "Virginia Woolf"
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Feminism Movement)",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -28820,15 +37029,20 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Saddam_Hussein_in_1998.png/500px-Saddam_Hussein_in_1998.png",
     "relations": [
       "Alberto Fujimori",
-      "Gnassingbé Eyadéma",
-      "Samora Machel"
+      "Fidel Castro",
+      "Che Guevara"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1937,
     "died": 2023,
-    "title": "Sir Bobby Charlton",
+    "title": "Bobby Charlton",
     "desc": "Cầu thủ bóng đá người Anh và là một trong những cầu thủ vĩ đại nhất trong lịch sử của Manchester United, Charlton đã giành được nhiều giải thưởng, bao gồm cả FIFA World Cup 1966. Những kỹ năng vượt trội và tinh thần thể thao của anh ấy đã mang lại cho anh ấy một di sản lâu dài trong môn thể thao này.",
     "color": "#f46036",
     "position": "bottom",
@@ -28841,11 +37055,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/LondonHouseAmsterdam1966_Bobby_Charlton.jpg/500px-LondonHouseAmsterdam1966_Bobby_Charlton.jpg",
     "relations": [
       "Pelé",
-      "Tim Cahill",
-      "Landon Donovan"
+      "Diego Maradona",
+      "George Best"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -28863,11 +37082,16 @@ const RAW_DATA = [
     "fullName": "Xavier Le Pichon",
     "image": "",
     "relations": [
-      "PewDiePie",
-      "Hoàng Tụy",
-      "Karl Deisseroth"
+      "Frantz Fanon",
+      "Karl Deisseroth",
+      "Hoàng Tụy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1937,
@@ -28885,9 +37109,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "",
     "relations": [
-      "Xuân Quỳnh",
-      "Thanh Tâm Tuyền",
-      "Nguyên Ngọc"
+      "Nguyên Ngọc",
+      "Văn Cao",
+      "Xuân Quỳnh"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -28905,12 +37134,17 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/La_Revoluci%C3%B3n_Industrial_Pasado_y_Futuro%2C_Robert_E._Lucas_Jr._screenshot_%28cropped%29.jpg",
     "relations": [
-      "Jean Piaget",
-      "Erwin Schrödinger",
-      "Roger Penrose"
+      "Roger Penrose",
+      "Shinichiro Tomonaga",
+      "Dương Chấn Ninh"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -28928,11 +37162,16 @@ const RAW_DATA = [
     "fullName": "Alberto Fujimori",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Visit_of_Alberto_Fujimori%2C_President_of_Peru%2C_to_the_CEC_%28cropped%29.jpg",
     "relations": [
-      "Vương Kỳ Sơn",
       "Keiko Fujimori",
-      "Leopoldo Galtieri"
+      "Saddam Hussein",
+      "Vương Kỳ Sơn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1938,
@@ -28949,13 +37188,18 @@ const RAW_DATA = [
     "fullName": "Kofi Annan",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Kofi_Annan_2012_%28cropped%29.jpg",
     "relations": [
-      "Muammar Gaddafi",
-      "Al Gore",
-      "Jimmy Carter"
+      "Amadou-Mahtar M'Bow",
+      "Barack Obama",
+      "Anwar Al-Sadad"
     ],
     "themes": [
       "Giai Nobel",
       "African Independence"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (African Independence)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -28973,12 +37217,17 @@ const RAW_DATA = [
     "fullName": "Otto Rehhagel",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Otto_Rehhagel_01-2.jpg/500px-Otto_Rehhagel_01-2.jpg",
     "relations": [
-      "Alfred Riedl",
+      "Luis de la Fuente",
       "Henrique Calisto",
-      "Ferenc Puskás"
+      "Alfred Riedl"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -28990,8 +37239,7 @@ const RAW_DATA = [
     "position": "bottom",
     "primary_tag": "Art",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Art"
     ],
     "nationality": "French",
     "fullName": "Jean Eustache",
@@ -29004,6 +37252,11 @@ const RAW_DATA = [
     "themes": [
       "French New Wave",
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -29021,11 +37274,16 @@ const RAW_DATA = [
     "fullName": "Trịnh Công Sơn (Trich Cong Son, nhạc sĩ thiên tài Việt Nam)",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmcVvNIAbmcHey3-JQvJdH6N-aYBKMcGlSMPzVnYnX9FTwb7ehTMBwnMfNuNd5-3Uj1JREXZN5sHBwMJfJG5N6zb-F7_C1rmpyeaTsGw&s=10",
     "relations": [
-      "Văn Cao",
       "Phạm Duy",
+      "Văn Cao",
       "Joan Baez"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1939,
@@ -29042,12 +37300,17 @@ const RAW_DATA = [
     "fullName": "Tăng Khánh Hồng",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Zeng_Qinghong_in_2000.jpg",
     "relations": [
-      "Vương Kỳ Sơn",
-      "Lệnh Kế Hoạch",
+      "Đỗ Phủ",
+      "Giang Trạch Dân",
       "Tập Cận Bình"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -29065,11 +37328,16 @@ const RAW_DATA = [
     "nationality": "Iranian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Ali_Khamenei_Nowruz_message_official_portrait_1397_02.jpg",
     "relations": [
-      "Nguyễn Cao Kỳ",
-      "Tăng Khánh Hồng",
-      "Hàn Chính"
+      "Mojtaba Khamenei",
+      "Vương Đình Huệ",
+      "Nguyễn Cao Kỳ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1939,
@@ -29088,10 +37356,15 @@ const RAW_DATA = [
     "relations": [
       "Anne Carson",
       "Khaled Hosseini",
-      "Rosalind Miles"
+      "Clara Zetkin"
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -29110,10 +37383,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Nguy%E1%BB%85n_%C3%81nh_9.jpg",
     "relations": [
       "Tôn-Thất Tiết",
-      "Trịnh Công Sơn",
-      "Trần Tiến"
+      "Văn Cao",
+      "Clint Mansell"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1940,
@@ -29130,12 +37408,17 @@ const RAW_DATA = [
     "fullName": "Abbas Kiarostami (عباس کیارستمی)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Abbas_Kiarostami%27s_Portrait.jpg",
     "relations": [
-      "Theo Angelopoulos",
+      "Federico Fellini",
       "Agnès Varda",
-      "Federico Fellini"
+      "Theo Angelopoulos"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -29156,10 +37439,15 @@ const RAW_DATA = [
     "relations": [
       "Paul McCartney",
       "Ringo Starr",
-      "Elvis Presley"
+      "Liam Gallagher"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -29177,12 +37465,17 @@ const RAW_DATA = [
     "fullName": "Cao Hành Kiện (Gao Xingjian, 高行健)",
     "image": "",
     "relations": [
-      "Toni Morrison",
-      "Gabriel García Márquez",
-      "László Krasznahorkai"
+      "Bernard Shaw",
+      "László Krasznahorkai",
+      "Toni Morrison"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -29202,10 +37495,15 @@ const RAW_DATA = [
     "relations": [
       "Rivaldo",
       "Moacir Barbosa",
-      "Garrincha"
+      "Kylian Mbappé"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -29223,12 +37521,17 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Annie_Ernaux_in_2022_%284_av_11%29.jpg/500px-Annie_Ernaux_in_2022_%284_av_11%29.jpg",
     "relations": [
+      "Toni Morrison",
       "Cao Hành Kiện",
-      "Ōe Kenzaburo",
-      "Toni Morrison"
+      "Kazuo Ishiguro"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -29247,9 +37550,14 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Jaime_Rold%C3%B3s_Aguilera_%28cropped%29.png",
     "themes": [],
     "relations": [
+      "Samora Machel",
       "Saddam Hussein",
-      "Alberto Fujimori",
-      "Gnassingbé Eyadéma"
+      "Alberto Fujimori"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -29268,12 +37576,17 @@ const RAW_DATA = [
     "fullName": "Ringo Starr (Sir Richard Starkey, The Beatles)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/ARTIST_INTERVIEW_-_Ringo_Starr_%28Former_the_Beatles%29_exclusive_interview_0-14_screenshot_%28portrait_crop%29.jpg/500px-ARTIST_INTERVIEW_-_Ringo_Starr_%28Former_the_Beatles%29_exclusive_interview_0-14_screenshot_%28portrait_crop%29.jpg",
     "relations": [
-      "John Lennon",
+      "Liam Gallagher",
       "Paul McCartney",
-      "Liam Gallagher"
+      "George Harrison"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -29293,10 +37606,15 @@ const RAW_DATA = [
     "relations": [
       "Lê Khả Phiêu",
       "Đỗ Mười",
-      "Nguyễn Phú Trọng"
+      "Tô Lâm"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -29314,11 +37632,16 @@ const RAW_DATA = [
     "fullName": "Maxine Hong Kingston",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Maxine_Hong_Kingston_by_David_Shankbone.jpg/500px-Maxine_Hong_Kingston_by_David_Shankbone.jpg",
     "relations": [
-      "Trần Dần",
-      "Dương Nghiễm Mậu",
-      "Đỗ Quang"
+      "Mario Puzo",
+      "Stephen King",
+      "Han Kang"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1940,
@@ -29342,6 +37665,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -29363,7 +37691,12 @@ const RAW_DATA = [
       "Takaichi Sanae",
       "Akihito"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1940,
@@ -29381,11 +37714,16 @@ const RAW_DATA = [
     "fullName": "Serge Latouche",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Serge_Latouche_-_Festival_Economia_2012_%28cropped%29.JPG/330px-Serge_Latouche_-_Festival_Economia_2012_%28cropped%29.JPG",
     "relations": [
-      "Michel Foucault",
       "Jean-Paul Sartre",
+      "Michel Foucault",
       "Jacques Derrida"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1940,
@@ -29403,11 +37741,43 @@ const RAW_DATA = [
     "fullName": "Quentin Robert Duthie Skinner",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Quentin_skinner_david_cobley.jpg/330px-Quentin_skinner_david_cobley.jpg",
     "relations": [
-      "John Locke",
       "Thomas Hobbes",
+      "John Locke",
       "Niccolò Machiavelli"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1940,
+    "died": 1973,
+    "title": "Lý Tiểu Long",
+    "fullName": "Lý Tiểu Long (Bruce Lee / Lý Chấn Phiên / 李小龍)",
+    "desc": "Võ sư, diễn viên, đạo diễn và triết gia võ thuật người Mỹ gốc Hoa, biểu tượng văn hóa đại chúng toàn cầu thế kỷ 20. Ông sáng lập môn phái Triệt Quyền Đạo (Jeet Kune Do) và đưa điện ảnh võ thuật Hồng Kông vươn tầm thế giới qua các tác phẩm như Tinh Võ Môn, Mãnh Long Quá Giang và Long Tranh Hổ Đấu.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment",
+      "Sport"
+    ],
+    "nationality": "Chinese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg/500px-Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg",
+    "relations": [
+      "Arnold Schwarzenegger",
+      "Trương Mạn Ngọc",
+      "James Dean"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1941,
@@ -29425,10 +37795,15 @@ const RAW_DATA = [
     "image": "https://phamcongthien.com/images/oziogallery3/gal1/pct.jpg",
     "relations": [
       "Michel Foucault",
-      "Quentin Skinner",
-      "Silvia Federici"
+      "Đặng Thai Mai",
+      "Thích Quảng Độ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1941,
@@ -29445,13 +37820,18 @@ const RAW_DATA = [
     "fullName": "Julia Kristeva",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Julia_Kristeva_%C3%A0_Paris_en_2008.jpg",
     "relations": [
-      "Silvia Federici",
+      "Byung-Chul Han",
       "Karen Horney",
-      "Michel Foucault"
+      "Gilles Deleuze"
     ],
     "themes": [
       "Psychoanalysis",
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -29472,12 +37852,17 @@ const RAW_DATA = [
     "themes": [],
     "relations": [
       "Trịnh Công Sơn",
-      "Grover Washington Jr.",
-      "Tôn-Thất Tiết"
+      "Phạm Duy",
+      "Hako Yamasaki"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
-    "title": "Sir Alex Ferguson",
+    "title": "Alex Ferguson",
     "born": 1941,
     "died": null,
     "desc": "Cựu huấn luyện viên và cầu thủ bóng đá người Scotland, nổi tiếng nhất với thời gian dẫn dắt Manchester United từ năm 1986 đến 2013.",
@@ -29493,9 +37878,15 @@ const RAW_DATA = [
     "position": "bottom",
     "relations": [
       "George Best",
-      "Ferenc Puskás",
-      "Sir Bobby Robson"
-    ]
+      "Alan Pardew",
+      "Park Hang-seo"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
+    ],
+    "fullName": "Sir Alex Ferguson"
   },
   {
     "born": 1941,
@@ -29516,30 +37907,39 @@ const RAW_DATA = [
       "Joe Biden",
       "Barack Obama"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1941,
     "died": 2011,
     "title": "Raoul Ruiz",
     "desc": "Đạo diễn điện ảnh tiền phong và nhà lý luận phim lừng danh người Chile - Pháp, tác giả của hơn 100 bộ phim mang đậm màu sắc mê cung, siêu thực và bác học. Sau cuộc đảo chính năm 1973 tại Chile, ông lưu vong sang Pháp và trở thành tượng đài của điện ảnh nghệ thuật châu Âu với các kiệt tác như \"Three Crowns of the Sailor\" (1983), \"Time Regained\" (1999) và \"Mysteries of Lisbon\" (2010).",
-    "color": "#ff006e",
+    "color": "#e46a6a",
     "position": "bottom",
     "primary_tag": "Art",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Art"
     ],
     "nationality": "Latin American",
     "fullName": "Raoul Ruiz (Raúl Ernesto Ruiz Pino)",
     "image": "",
     "relations": [
-      "Agnès Varda",
       "Alejandro González Iñárritu",
+      "Agnès Varda",
       "Wim Wenders"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -29557,12 +37957,17 @@ const RAW_DATA = [
     "fullName": "Chu Vĩnh Khang",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Zhou_Yongkang.png",
     "relations": [
-      "Tăng Khánh Hồng",
+      "Hàn Chính",
       "Từ Tài Hậu",
-      "Bạc Hy Lai"
+      "Ôn Gia Bảo"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -29586,6 +37991,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -29605,9 +38015,14 @@ const RAW_DATA = [
     "relations": [
       "Roger Penrose",
       "Remo Ruffini",
-      "Robert Trivers"
+      "Edward Teller"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1942,
@@ -29624,11 +38039,16 @@ const RAW_DATA = [
     "fullName": "Muhammad Ali",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/500px-Muhammad_Ali_NYWTS.jpg",
     "relations": [
-      "Rafael Nadal",
-      "XANTARES",
-      "George Best"
+      "Serena Williams",
+      "Pelé",
+      "Pete Sampras"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1942,
@@ -29649,7 +38069,12 @@ const RAW_DATA = [
       "Thanh Tâm Tuyền",
       "Bùi Giáng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1942,
@@ -29667,11 +38092,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Werner_Herzog_Venice_Film_Festival_2025.jpg/500px-Werner_Herzog_Venice_Film_Festival_2025.jpg",
     "relations": [
       "Abbas Kiarostami",
-      "Hầu Hiếu Hiền",
-      "Theo Angelopoulos"
+      "Theo Angelopoulos",
+      "Christopher Nolan"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -29689,11 +38119,16 @@ const RAW_DATA = [
     "nationality": "Iranian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mir-Hossein_Mousavi_in_1981.jpg",
     "relations": [
-      "Samora Machel",
       "Robert Mugabe",
-      "Muammar Gaddafi"
+      "William Ruto",
+      "Al Gore"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1942,
@@ -29713,10 +38148,15 @@ const RAW_DATA = [
     "relations": [
       "Gamal Abdel Nasser",
       "Robert Mugabe",
-      "Samora Machel"
+      "Gnassingbé Eyadéma"
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (African Independence)"
     ]
   },
   {
@@ -29736,11 +38176,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg/500px-MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg",
     "relations": [
       "John Lennon",
-      "George Harrison",
+      "Julian Casablancas",
       "Ringo Starr"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -29760,11 +38205,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Dang_Thuy_Tram.jpg/500px-Dang_Thuy_Tram.jpg",
     "relations": [
       "Phạm Xuân Ẩn",
-      "Trần Thiện Khiêm",
-      "Chế Lan Viên"
+      "Phan Huy Quát",
+      "Hoàng Đan"
     ],
     "themes": [
       "Khang chien chong My"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)",
+      "cùng chủ đề (Khang chien chong My)"
     ]
   },
   {
@@ -29782,11 +38232,16 @@ const RAW_DATA = [
     "fullName": "Remo Ruffini",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/RuffiniRemo.jpg",
     "relations": [
-      "Robert Trivers",
       "Roger Penrose",
-      "Stephen Hawking"
+      "Stephen Hawking",
+      "Werner Israel"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1942,
@@ -29807,8 +38262,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/500px-Joe_Biden_presidential_portrait.jpg",
     "relations": [
       "Bernie Sanders",
-      "Bill Clinton",
-      "Barack Obama"
+      "Barack Obama",
+      "Bill Clinton"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -29827,11 +38287,16 @@ const RAW_DATA = [
     "nationality": "Russian",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladimir_Bukovsky_1987.jpg",
     "relations": [
-      "Stepan Bandera",
-      "Muammar Gaddafi",
-      "Shinzo Abe"
+      "Hoàng Minh Chính",
+      "Huy Đức",
+      "Trần Huỳnh Duy Thức"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1942,
@@ -29850,9 +38315,14 @@ const RAW_DATA = [
     "relations": [
       "Lưu Quang Vũ",
       "Hoàng Phủ Ngọc Tường",
-      "Thanh Tâm Tuyền"
+      "Trần Dần"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Ôn Gia Bảo",
@@ -29873,8 +38343,13 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "relations": [
       "Hồ Cẩm Đào",
-      "Tăng Khánh Hồng",
-      "Vương Kỳ Sơn"
+      "Lệnh Kế Hoạch",
+      "Hàn Chính"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -29899,6 +38374,40 @@ const RAW_DATA = [
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1942,
+    "died": 1970,
+    "title": "Jimi Hendrix",
+    "fullName": "Jimi Hendrix (James Marshall Hendrix)",
+    "desc": "Nghệ sĩ guitar, ca sĩ và nhạc sĩ huyền thoại người Mỹ, được tôn vinh rộng rãi là tay guitar điện vĩ đại và có ảnh hưởng nhất lịch sử nhạc rock. Với kỹ thuật chơi đàn đột phá, hiệu ứng âm thanh mới lạ và màn trình diễn kinh điển tại Woodstock 1969, ông làm thay đổi hoàn toàn diện mạo âm nhạc hiện đại.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment",
+      "Art"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Jimi_Hendrix_%281967%29_%28cropped%29.jpg/500px-Jimi_Hendrix_%281967%29_%28cropped%29.jpg",
+    "relations": [
+      "Eric Clapton",
+      "Thom Yorke",
+      "Julian Casablancas"
+    ],
+    "themes": [
+      "Rocker"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -29916,11 +38425,16 @@ const RAW_DATA = [
     "fullName": "Grover Washington Jr.",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Grover_Washington_1995.jpg",
     "relations": [
+      "Nat King Cole",
       "Chet Baker",
-      "Diane Keaton",
-      "Miles Davis"
+      "Thelonious Monk"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1943,
@@ -29937,12 +38451,17 @@ const RAW_DATA = [
     "fullName": "Từ Tài Hậu",
     "image": "",
     "relations": [
+      "Thái Kỳ",
       "Tăng Khánh Hồng",
-      "Vương Kỳ Sơn",
-      "Hàn Chính"
+      "Vương Kỳ Sơn"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -29960,12 +38479,17 @@ const RAW_DATA = [
     "fullName": "Bobby Fischer",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Bobby_Fischer_1972.jpg/500px-Bobby_Fischer_1972.jpg",
     "relations": [
+      "Garry Kasparov",
       "Anatoly Karpov",
-      "Mikhail Tal",
-      "Garry Kasparov"
+      "Hikaru Nakamura"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -29982,12 +38506,17 @@ const RAW_DATA = [
     ],
     "nationality": "German",
     "relations": [
-      "Diane Keaton",
       "Marina Abramovic",
-      "Sally Potter"
+      "Mstislav Rostropovich",
+      "Hedy Lamarr"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Ulay.jpg/500px-Ulay.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Ulay.jpg/500px-Ulay.jpg",
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1943,
@@ -30005,12 +38534,17 @@ const RAW_DATA = [
     "fullName": "George Harrison (The Beatles)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/George-wa-portrait.jpg/500px-George-wa-portrait.jpg",
     "relations": [
+      "Noel Gallagher",
       "Paul McCartney",
-      "John Lennon",
-      "Ringo Starr"
+      "John Lennon"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -30030,10 +38564,15 @@ const RAW_DATA = [
     "relations": [
       "Spike Jonze",
       "Luca Guadagnino",
-      "Agnès Varda"
+      "Kiyoshi Kurosawa"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -30051,11 +38590,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Phúc Bảo Thăng",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bao_Thang.jpg",
     "relations": [
-      "Thái tử Bảo Long",
       "Nam Phương Hoàng hậu",
-      "Yves Claude Vĩnh San"
+      "Bảo Đại",
+      "Thái tử Bảo Long"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1943,
@@ -30075,11 +38619,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/e/e3/Thich_Tue_Sy.png",
     "relations": [
       "Lê Mạnh Thát",
-      "Thích Quảng Độ",
-      "Cù Huy Hà Vũ"
+      "Trần Huỳnh Duy Thức",
+      "Thích Quảng Độ"
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -30097,12 +38646,17 @@ const RAW_DATA = [
     "fullName": "Rosalind Mary Simpson",
     "image": "",
     "relations": [
-      "Margaret Atwood",
-      "Diêm Liên Khoa",
-      "Hélène Cixous"
+      "Virginia Woolf",
+      "Agnès Varda",
+      "Margaret Atwood"
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Feminism Movement)",
+      "cùng chủ đề (Feminism Movement)",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -30122,9 +38676,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "",
     "relations": [
-      "Takaichi Sanae",
-      "Nguyễn Huy Thiệp",
+      "Võ Văn Thưởng",
+      "Vương Đình Huệ",
       "Tố Hữu"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -30147,30 +38706,39 @@ const RAW_DATA = [
       "Thomas Hunt Morgan",
       "Gregor Mendel"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1943,
     "died": null,
     "title": "Roy Andersson",
     "desc": "Đạo diễn điện ảnh kiệt xuất người Thụy Điển, nổi tiếng với phong cách quay tĩnh góc rộng (tableau), tông màu xám nhạt đặc trưng và chất hài kịch phi lý mang tính hiện sinh sâu sắc. Bộ ba tác phẩm \"Living Trilogy\" của ông — gồm \"Songs from the Second Floor\" (2000), \"You, the Living\" (2007) và \"A Pigeon Sat on a Bench Reflecting on Existence\" (đoạt giải Sư tử vàng LHP Venice 2014) — được giới phê bình tôn vinh là đỉnh cao nghệ thuật đương đại châu Âu.",
-    "color": "#ff006e",
+    "color": "#e46a6a",
     "position": "bottom",
     "primary_tag": "Art",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Art"
     ],
     "nationality": "Swedish",
     "fullName": "Roy Arne Lennart Andersson",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Roy_Andersson_in_Aug_2014-3.jpg/500px-Roy_Andersson_in_Aug_2014-3.jpg",
     "relations": [
+      "Bong Joon-ho",
       "Miloš Forman",
-      "Wim Wenders",
-      "Bong Joon-ho"
+      "Wim Wenders"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -30189,10 +38757,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Robert_Hanssen.jpg/500px-Robert_Hanssen.jpg",
     "relations": [
       "Julius Rosenberg",
-      "Lê Thanh Vân",
-      "Trần Quốc Hoàn"
+      "Ethel Rosenberg",
+      "Edward Snowden"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Nguyễn Phú Trọng",
@@ -30209,13 +38782,18 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Lâm Thị Phương Thanh",
-      "Nông Đức Mạnh",
-      "Lê Khả Phiêu"
+      "Phạm Bình Minh",
+      "Nguyễn Văn Linh"
     ],
     "themes": [
       "VN Modern Communism"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Nguyen_Phu_Trong_HN2023.jpg/500px-Nguyen_Phu_Trong_HN2023.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Nguyen_Phu_Trong_HN2023.jpg/500px-Nguyen_Phu_Trong_HN2023.jpg",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (VN Modern Communism)"
+    ]
   },
   {
     "title": "Karl Jenkins",
@@ -30233,9 +38811,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Karl_Jenkins_-_St_David_Awards_2017.png/500px-Karl_Jenkins_-_St_David_Awards_2017.png",
     "relations": [
+      "Edward Elgar",
       "Sergei Prokofiev",
-      "Robert Schumann",
-      "Dmitri Shostakovich"
+      "Selim Palmgren"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -30255,12 +38838,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t_%28cropped%29.jpg/500px-L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t_%28cropped%29.jpg",
     "relations": [
+      "Thích Tuệ Sỹ",
       "Lê Văn Lan",
-      "Dương Trung Quốc",
-      "Thích Tuệ Sỹ"
+      "Dương Trung Quốc"
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -30278,11 +38866,16 @@ const RAW_DATA = [
     "fullName": "Ban Ki-moon",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Ban_Ki-moon_February_2016.jpg/500px-Ban_Ki-moon_February_2016.jpg",
     "relations": [
-      "Antonio Guterres",
-      "Hàn Chính",
-      "Lula da Silva"
+      "Nguyễn Cơ Thạch",
+      "Kofi Annan",
+      "Antonio Guterres"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1945,
@@ -30304,7 +38897,12 @@ const RAW_DATA = [
       "James Dean",
       "John Lennon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1945,
@@ -30321,12 +38919,17 @@ const RAW_DATA = [
     "fullName": "Wim Wenders",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Wim_Wenders_at_Berlinale_2026.jpg",
     "relations": [
-      "Roy Andersson",
       "Raoul Ruiz",
-      "Aki Kaurismäki"
+      "Aki Kaurismäki",
+      "Roy Andersson"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -30344,12 +38947,17 @@ const RAW_DATA = [
     "fullName": "Aung San Suu Kyi",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Aung_San_Suu_Kyi_at_the_Enthronement_of_Naruhito_%281%29.jpg",
     "relations": [
-      "Al Gore",
       "Malala Yousafzai",
-      "Kofi Annan"
+      "Max Born",
+      "Al Gore"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -30367,12 +38975,17 @@ const RAW_DATA = [
     "fullName": "Jacqueline Mary du Pré",
     "image": "",
     "relations": [
-      "Chloe Chua",
-      "Sir Edward Elgar",
-      "Arthur Rubinstein"
+      "Arthur Rubinstein",
+      "Edward Elgar",
+      "Mstislav Rostropovich"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)",
+      "cùng chủ đề (Classical Music)"
     ]
   },
   {
@@ -30394,7 +39007,41 @@ const RAW_DATA = [
       "Javier Milei",
       "Fidel Castro"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1945,
+    "died": null,
+    "title": "Eric Clapton",
+    "fullName": "Eric Patrick Clapton",
+    "desc": "Nghệ sĩ guitar, ca sĩ và nhạc sĩ blues-rock huyền thoại người Anh, người duy nhất ba lần được vinh danh tại Đại sảnh Danh vọng Rock and Roll. Nổi tiếng qua các ban nhạc The Yardbirds, Cream và sự nghiệp solo với 'Layla', 'Tears in Heaven', ông giành 18 giải Grammy.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment",
+      "Art"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/ClaptonGingerEventim170220-38_%28cropped%29.jpg/500px-ClaptonGingerEventim170220-38_%28cropped%29.jpg",
+    "relations": [
+      "Jimi Hendrix",
+      "Matt Bellamy",
+      "George Harrison"
+    ],
+    "themes": [
+      "Rocker"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
+    ]
   },
   {
     "born": 1946,
@@ -30411,12 +39058,17 @@ const RAW_DATA = [
     "fullName": "David Lynch (David Keith Lynch)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/David_Lynch_%281990%29.jpg",
     "relations": [
-      "Raoul Ruiz",
+      "Wes Anderson",
       "Jaromil Jireš",
-      "David Cronenberg"
+      "Hirokazu Kore-eda"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -30434,11 +39086,16 @@ const RAW_DATA = [
     "fullName": "Marina Abramović (Marina Abramovic)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Glasto24_28_300624_%28130_of_545%29_%2853838092455%29_%28cropped%29.jpg",
     "relations": [
-      "Diane Keaton",
-      "Roy Andersson",
-      "David Cronenberg"
+      "Ulay",
+      "Agnès Varda",
+      "Diane Keaton"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1946,
@@ -30458,10 +39115,15 @@ const RAW_DATA = [
     "relations": [
       "Hung Cao",
       "Bill Clinton",
-      "Joe Biden"
+      "Ronald Reagan"
     ],
     "themes": [
       "US Presidents"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (US Presidents)",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -30479,12 +39141,17 @@ const RAW_DATA = [
     "fullName": "George Best",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/George_Best_%281976%29.jpg/500px-George_Best_%281976%29.jpg",
     "relations": [
+      "Alex Ferguson",
       "Diego Maradona",
-      "Pelé",
-      "Sir Alex Ferguson"
+      "David Beckham"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -30502,12 +39169,17 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Claire_Denis_at_Berlinale_2022_Ausschnitt.jpg/500px-Claire_Denis_at_Berlinale_2022_Ausschnitt.jpg",
     "relations": [
-      "Jafar Panahi",
-      "Jacques Demy",
-      "Dương Đức Xương"
+      "Kon Satoshi",
+      "Alain Resnais",
+      "Werner Herzog"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -30526,10 +39198,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ted_Bundy_headshot.jpg/500px-Ted_Bundy_headshot.jpg",
     "relations": [
       "Lê Thanh Vân",
-      "Gary Ridgway",
-      "Năm Cam"
+      "Andrei Chikatilo",
+      "Gary Ridgway"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1946,
@@ -30546,12 +39223,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Le_Thuy_Hai.png",
     "relations": [
-      "Henrique Calisto",
+      "Luis de la Fuente",
       "Marcelo Bielsa",
-      "Diego Simeone"
+      "Henrique Calisto"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -30573,8 +39255,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Bill_Clinton_%28cropped_4%29.jpg/500px-Bill_Clinton_%28cropped_4%29.jpg",
     "relations": [
       "Tony Blair",
-      "Joe Biden",
+      "Al Gore",
       "Donald Trump"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (US Presidents)"
     ]
   },
   {
@@ -30592,12 +39279,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Vương Đình Huệ",
-      "Nguyễn Thiện Nhân",
-      "Nguyễn Thị Kim Ngân"
+      "Trần Thanh Mẫn",
+      "Nguyễn Thị Kim Ngân",
+      "Trương Hòa Bình"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -30620,7 +39312,12 @@ const RAW_DATA = [
       "Clint Eastwood",
       "Charlie Chaplin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1946,
@@ -30638,12 +39335,72 @@ const RAW_DATA = [
     "fullName": "Bantu Stephen Biko",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Steve_Biko_on_Flyer_for_Steve_Biko_Memorial_at_the_Carver_Cultural_Center.jpg/500px-Steve_Biko_on_Flyer_for_Steve_Biko_Memorial_at_the_Carver_Cultural_Center.jpg",
     "relations": [
+      "Desmond Tutu",
       "Nelson Mandela",
-      "Robert Mugabe",
-      "Desmond Tutu"
+      "Robert Mugabe"
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1946,
+    "died": null,
+    "title": "Steven Spielberg",
+    "fullName": "Steven Allan Spielberg",
+    "desc": "Đạo diễn và nhà sản xuất điện ảnh huyền thoại người Mỹ, người tiên phong của kỷ nguyên phim bom tấn Hollywood hiện đại và là một trong những nhà làm phim thành công nhất mọi thời đại. Ông đứng sau hàng loạt tác phẩm kinh điển như 'Jaws', 'E.T.', 'Jurassic Park', 'Schindler's List' và 'Saving Private Ryan', giành 3 giải Oscar.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art",
+      "Entertainment"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg/500px-MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg",
+    "relations": [
+      "Stanley Kubrick",
+      "Alfred Hitchcock",
+      "Akira Kurosawa"
+    ],
+    "themes": [
+      "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1946,
+    "died": 2011,
+    "title": "Vann Nath",
+    "fullName": "Vann Nath",
+    "desc": "Họa sĩ và nhà văn người Campuchia, một trong số rất ít tù nhân sống sót tại nhà tù khét tiếng Tuol Sleng (S-21) dưới chế độ Khmer Đỏ nhờ tài năng vẽ chân dung Pol Pot. Sau năm 1979, những bức tranh hiện thực ám ảnh của ông trở thành bằng chứng lịch sử vô giá về nạn diệt chủng Campuchia.",
+    "color": "#e46a6a",
+    "position": "bottom",
+    "primary_tag": "Art",
+    "tags": [
+      "Art"
+    ],
+    "nationality": "Cambodian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Distribution_of_the_%22Duch%22-verdict_%285%29.jpg/500px-Distribution_of_the_%22Duch%22-verdict_%285%29.jpg",
+    "relations": [
+      "Pol Pot",
+      "Jean Eustache",
+      "Diệp Minh Châu"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -30661,11 +39418,16 @@ const RAW_DATA = [
     "fullName": "Elton John (Sir Elton Hercules John, né Reginald Kenneth Dwight, Rocket Man)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg",
     "relations": [
-      "John Malkovich",
-      "George Harrison",
-      "John Lennon"
+      "Liam Gallagher",
+      "John Lennon",
+      "Michael Jackson"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1947,
@@ -30683,11 +39445,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/The_Assassin_Paris_premiere_7.JPG",
     "relations": [
       "Dương Đức Xương",
-      "Abbas Kiarostami",
-      "Woody Allen"
+      "Cristian Mungiu",
+      "Chloé Zhao"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -30706,11 +39473,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%E7%AC%AC31%E5%B1%86%E9%87%91%E9%A6%AC%E3%80%8C%E6%9C%80%E4%BD%B3%E5%8E%9F%E8%91%97%E5%8A%87%E6%9C%AC%E7%8D%8E%E3%80%8D%E5%BE%97%E4%B8%BB%E6%A5%8A%E5%BE%B7%E6%98%8C.jpg",
     "relations": [
       "Hầu Hiếu Hiền",
-      "Kiyoshi Kurosawa",
-      "Woody Allen"
+      "Cristian Mungiu",
+      "Kiyoshi Kurosawa"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -30728,11 +39500,16 @@ const RAW_DATA = [
     "fullName": "Arnold Schwarzenegger (The Terminator, The Austrian Oak, Governor of California)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Arnold_Schwarzenegger_-_2019_%2833730956438%29_%28cropped%29.jpg",
     "relations": [
-      "Diane Keaton",
-      "John Lennon",
-      "Robin Williams"
+      "Lý Tiểu Long",
+      "Elvis Presley",
+      "John Lennon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1947,
@@ -30749,12 +39526,17 @@ const RAW_DATA = [
     "fullName": "Trần Tiến",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tran_Tien_%287766740934%29_%28cropped%29.jpg",
     "relations": [
+      "Trần Lập",
       "Kurt Cobain",
-      "Elvis Presley",
-      "Trần Lập"
+      "Ringo Starr"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -30773,10 +39555,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/c/c4/Daicanamcam.jpg",
     "relations": [
       "Lê Thanh Vân",
-      "Nguyễn Thanh Long",
-      "Dung Hà"
+      "Dung Hà",
+      "Nguyễn Thanh Long"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1947,
@@ -30794,10 +39581,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Ph%E1%BA%A1m_Tu%C3%A2n_.JPG/500px-Ph%E1%BA%A1m_Tu%C3%A2n_.JPG?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "relations": [
       "Yuri Gagarin",
-      "Hoàng Tụy",
-      "Nguyễn Trường Tộ"
+      "Buzz Aldrin",
+      "Neil Armstrong"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1947,
@@ -30816,9 +39608,14 @@ const RAW_DATA = [
     "relations": [
       "Lê Văn Lan",
       "Lê Mạnh Thát",
-      "Nguyễn Trường Tộ"
+      "Vũ Tú Nam"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1947,
@@ -30835,12 +39632,17 @@ const RAW_DATA = [
     "nationality": "Filipino",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Mike_de_Leon.jpg/500px-Mike_de_Leon.jpg",
     "relations": [
-      "Pedro Almodóvar",
-      "Béla Tarr",
-      "Jafar Panahi"
+      "Lee Chang-dong",
+      "Kon Satoshi",
+      "Claire Denis"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -30860,10 +39662,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/John_Mearsheimer.jpg",
     "relations": [
       "Hồ Cẩm Đào",
-      "Đỗ Văn Chiến",
-      "Nguyễn Bá Thanh"
+      "Henry Kissinger",
+      "Abraham Maslow"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Johan Cruyff",
@@ -30881,9 +39688,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Johan_Cruijff_%281974%29.jpg/500px-Johan_Cruijff_%281974%29.jpg",
     "relations": [
-      "Henrique Calisto",
-      "Marcelo Bielsa",
-      "Otto Rehhagel"
+      "Vicente del Bosque",
+      "Xavi Hernandez",
+      "Paulino Alcantara"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -30902,10 +39714,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Salman_Rushdie%2C_2024.jpg/500px-Salman_Rushdie%2C_2024.jpg",
     "relations": [
       "Michel Houellebecq",
-      "Diêm Liên Khoa",
-      "Mạc Ngôn"
+      "Gabriel García Márquez",
+      "Diêm Liên Khoa"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1947,
@@ -30922,11 +39739,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "",
     "relations": [
-      "Éric-Emmanuel Schmitt",
-      "Jon Fosse",
-      "Mario Puzo"
+      "Ray Bradbury",
+      "Higashino Keigo",
+      "Sylvia Plath"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1947,
@@ -30944,11 +39766,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Lê Chu Cầu",
       "Immanuel Kant",
+      "Georg W. F. Hegel",
       "Jürgen Habermas"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1947,
@@ -30969,7 +39796,12 @@ const RAW_DATA = [
       "Cao Xuân Hạo",
       "Franz Kafka"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1947,
@@ -30992,6 +39824,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -31011,12 +39848,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Florentino_P%C3%A9rez_-_240422_194826_%28cropped%29.jpg/500px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Florentino_P%C3%A9rez_-_240422_194826_%28cropped%29.jpg",
     "relations": [
       "Zinedine Zidane",
-      "Cristiano Ronaldo",
       "José Mourinho",
-      "Vicente del Bosque"
+      "Cristiano Ronaldo"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -31037,9 +39878,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Al_Gore%2C_Vice_President_of_the_United_States%2C_official_portrait_1994.jpg/500px-Al_Gore%2C_Vice_President_of_the_United_States%2C_official_portrait_1994.jpg",
     "relations": [
-      "Aung San Suu Kyi",
-      "Bernie Sanders",
-      "Barack Obama"
+      "Bill Clinton",
+      "Jimmy Carter",
+      "Woodrow Wilson"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -31057,12 +39903,17 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Qishan_at_the_Enthronement_of_Naruhito_(1)_(cropped).jpg",
     "relations": [
+      "Tập Cận Bình",
       "Tăng Khánh Hồng",
-      "Lệnh Kế Hoạch",
       "Hàn Chính"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -31081,10 +39932,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/9/9c/Luu_Quang_Vu.jpg",
     "relations": [
       "Xuân Quỳnh",
-      "Jon Fosse",
-      "Du Tử Lê"
+      "Vũ Khắc Khoan",
+      "Nguyễn Minh Châu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1949,
@@ -31101,11 +39957,16 @@ const RAW_DATA = [
     "fullName": "Pablo Escobar",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Pablo_Escobar_Mug_%28cropped%29%28b%29.jpg",
     "relations": [
-      "Năm Cam",
+      "Nemesio Oseguera Cervantes",
       "Osama bin Laden",
-      "Nemesio Oseguera Cervantes"
+      "Alberto Fujimori"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1949,
@@ -31123,11 +39984,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bo_Xilai_%282004%29.jpg/500px-Bo_Xilai_%282004%29.jpg",
     "relations": [
       "Tăng Khánh Hồng",
-      "Lệnh Kế Hoạch",
-      "Vương Kỳ Sơn"
+      "Tập Cận Bình",
+      "Giang Trạch Dân"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -31145,11 +40011,16 @@ const RAW_DATA = [
     "fullName": "Benjamin Netanyahu",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/500px-Benjamin_Netanyahu%2C_February_2023.jpg",
     "relations": [
-      "Vương Đình Huệ",
+      "Phạm Minh Chính",
       "Aso Taro",
-      "Phạm Minh Chính"
+      "Angela Merkel"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Bắc Đảo",
@@ -31166,11 +40037,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "relations": [
       "Diêm Liên Khoa",
-      "Dư Hoa",
-      "Nguyễn Huy Thiệp"
+      "Nguyễn Khoa Điềm",
+      "Jon Fosse"
     ],
     "themes": [],
-    "image": ""
+    "image": "",
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1949,
@@ -31193,6 +40069,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -31211,11 +40092,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Sallypotter.jpg",
     "relations": [
       "Tilda Swinton",
-      "Dương Đức Xương",
-      "David Cronenberg"
+      "Virginia Woolf",
+      "Jaromil Jireš"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -31233,12 +40119,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/7/73/Tr%C6%B0%C6%A1ng_T%E1%BA%A5n_Sang.jpg/500px-Tr%C6%B0%C6%A1ng_T%E1%BA%A5n_Sang.jpg",
     "relations": [
+      "Trương Hòa Bình",
       "Đỗ Mười",
-      "Vương Đình Huệ",
-      "Trương Hòa Bình"
+      "Võ Văn Thưởng"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -31260,7 +40151,12 @@ const RAW_DATA = [
       "Andrei Chikatilo",
       "Ted Bundy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1949,
@@ -31277,11 +40173,16 @@ const RAW_DATA = [
     "fullName": "António Manuel de Oliveira Guterres",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_%28cropped%29.jpg/500px-Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_%28cropped%29.jpg",
     "relations": [
+      "Kofi Annan",
       "Ban Ki-moon",
-      "Donald Trump",
-      "Lula da Silva"
+      "Hàn Chính"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1949,
@@ -31299,12 +40200,17 @@ const RAW_DATA = [
     "nationality": "African",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Thomas_Sankara_in_Harlem_%281984%29.png",
     "relations": [
-      "Samora Machel",
-      "Robert Mugabe",
+      "Che Guevara",
+      "Gnassingbé Eyadéma",
       "Gamal Abdel Nasser"
     ],
     "themes": [
       "African Independence"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (African Independence)",
+      "cùng chủ đề (African Independence)"
     ]
   },
   {
@@ -31323,10 +40229,15 @@ const RAW_DATA = [
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Slavoj_%C5%BDi%C5%BEek_in_2015_(cropped).jpg",
     "relations": [
       "Kwame Anthony Appiah",
-      "Serge Latouche",
-      "Michel Foucault"
+      "Jacques Lacan",
+      "Julia Kristeva"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1949,
@@ -31344,11 +40255,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg/500px-Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg",
     "relations": [
-      "Brad Pitt",
       "Woody Allen",
+      "Brad Pitt",
       "Leonardo DiCaprio"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1949,
@@ -31366,11 +40282,16 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Alfred_Riedl%2C_Fu%C3%9Fballtrainer%2C_%C3%96sterreich_%2802%29.jpg/500px-Alfred_Riedl%2C_Fu%C3%9Fballtrainer%2C_%C3%96sterreich_%2802%29.jpg",
     "relations": [
       "Henrique Calisto",
-      "Park Hang-seo",
-      "Lê Công Vinh"
+      "Lê Công Vinh",
+      "Park Hang-seo"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -31388,14 +40309,19 @@ const RAW_DATA = [
     "fullName": "Chantal Akerman",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Chantal_Akerman_-_video_still_%28cropped%29.jpg",
     "relations": [
-      "Agnès Varda",
       "Jean Eustache",
+      "Chris Marker",
       "Sally Potter"
     ],
     "themes": [
       "French New Wave",
       "Feminism Movement",
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (French New Wave)",
+      "cùng chủ đề (French New Wave)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -31413,11 +40339,16 @@ const RAW_DATA = [
     "fullName": "Marianne Bachmeier",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Marianne_Bachmeier_1982.jpg",
     "relations": [
-      "Helen Keller",
+      "Boris Becker",
       "Dung Hà",
-      "Edward Snowden"
+      "Năm Cam"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1950,
@@ -31436,9 +40367,14 @@ const RAW_DATA = [
     "relations": [
       "Dương Thu Hương",
       "Nguyên Ngọc",
-      "Jon Fosse"
+      "Kazuo Ishiguro"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1950,
@@ -31456,10 +40392,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ma_Ying-jeou_MOFA_Presidential_Portrait_2008.png",
     "relations": [
       "Tưởng Vạn An",
-      "Thái Anh Văn",
-      "Vương Đình Huệ"
+      "Trần Thủy Biển",
+      "Thái Anh Văn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1950,
@@ -31476,11 +40417,16 @@ const RAW_DATA = [
     "fullName": "Trần Thủy Biển",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E9%99%B3%E6%B0%B4%E6%89%81%E7%B8%BD%E7%B5%B1_1.jpg",
     "relations": [
-      "Donald Trump",
       "Mã Anh Cửu",
-      "Thái Anh Văn"
+      "Thái Anh Văn",
+      "Bernie Sanders"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1950,
@@ -31497,11 +40443,16 @@ const RAW_DATA = [
     "fullName": "Viktor Yanukovych",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Viktor_Yanukovych_official_portrait.jpg",
     "relations": [
+      "Stepan Bandera",
       "Mykhailo Drapatyi",
-      "Mykhailo Fedorov",
-      "Stepan Bandera"
+      "Mykhailo Fedorov"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1950,
@@ -31519,12 +40470,17 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Zhang_Yimou_from_%22Full_River_Red%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_%2853347207442%29_%28cropped%29.jpg/500px-Zhang_Yimou_from_%22Full_River_Red%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_%2853347207442%29_%28cropped%29.jpg",
     "relations": [
-      "Vương Gia Vệ",
       "Dư Hoa",
-      "Jaromil Jireš"
+      "Vương Gia Vệ",
+      "Chloé Zhao"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -31542,12 +40498,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/vi/3/3f/Le_Thanh_Hai_14032013.jpg",
     "relations": [
-      "Đỗ Văn Chiến",
+      "Hồ Chí Minh",
       "Tất Thành Cang",
-      "Vương Đình Huệ"
+      "Nguyễn Thiện Nhân"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -31569,7 +40530,12 @@ const RAW_DATA = [
       "Wisława Szymborska",
       "Homer"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1950,
@@ -31591,7 +40557,12 @@ const RAW_DATA = [
       "Hans Zimmer",
       "Akira Kurosawa"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1950,
@@ -31608,13 +40579,17 @@ const RAW_DATA = [
     "nationality": "Spanish",
     "image": "",
     "relations": [
-      "Florentino Pérez",
       "Luis de la Fuente",
-      "Pep Guardiola",
-      "Zinedine Zidane"
+      "Florentino Pérez",
+      "Pep Guardiola"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -31633,11 +40608,16 @@ const RAW_DATA = [
     "fullName": "Robin Williams (Robin McLaurin Williams)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg",
     "relations": [
-      "John Malkovich",
-      "Michael Caine",
-      "Tom Cruise"
+      "Brad Pitt",
+      "James Dean",
+      "John Malkovich"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1951,
@@ -31655,10 +40635,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Shimon_Sakaguchi_cropped_2_Shimon_Sakaguchi_201711.jpg",
     "relations": [
       "Đồ U U",
-      "Ignaz Semmelweis",
-      "Hoàng Tụy"
+      "Naruhito",
+      "Mieko Kawakami"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Anatoly Karpov",
@@ -31677,8 +40662,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Anatoly_Karpov_2017_april.jpg/500px-Anatoly_Karpov_2017_april.jpg",
     "relations": [
       "Garry Kasparov",
-      "Bobby Fischer",
-      "Mikhail Tal"
+      "Gukesh D",
+      "Ian Nepomniachtchi"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -31697,11 +40687,16 @@ const RAW_DATA = [
     "fullName": "Theresa Hak Kyung Cha",
     "image": "https://upload.wikimedia.org/wikipedia/en/9/91/Theresa_Hak_Kyung_Cha_%28Barnes%2C_1980%29.png",
     "relations": [
-      "Anne Carson",
-      "Éric-Emmanuel Schmitt",
-      "Dư Hoa"
+      "Mieko Kawakami",
+      "Italo Calvino",
+      "Han Kang"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1952,
@@ -31718,11 +40713,16 @@ const RAW_DATA = [
     "fullName": "Harvey Weinstein",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Harvey_Weinstein_2011_Shankbone.JPG/500px-Harvey_Weinstein_2011_Shankbone.JPG",
     "relations": [
-      "Trịnh Xuân Thanh",
       "Jeffrey Epstein",
-      "Lê Thanh Vân"
+      "Brad Pitt",
+      "David Fincher"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1952,
@@ -31740,10 +40740,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hun_Sen_July_2019.jpg/500px-Hun_Sen_July_2019.jpg",
     "relations": [
       "Angela Merkel",
-      "Hàn Chính",
-      "Shinzo Abe"
+      "Pol Pot",
+      "Justin Trudeau"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1952,
@@ -31760,11 +40765,16 @@ const RAW_DATA = [
     "fullName": "Yoshitaka Amano (天野 喜孝)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Yoshitaka_Amano_Oct_2006.jpg",
     "relations": [
-      "Joe Hisaishi",
       "Aoyama Gōshō",
-      "Shunji Iwai"
+      "Joe Hisaishi",
+      "Fujiko Fujio"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Roberto Benigni",
@@ -31782,11 +40792,16 @@ const RAW_DATA = [
     "nationality": "Italian",
     "relations": [
       "Federico Fellini",
-      "Diane Keaton",
-      "Lương Triều Vỹ"
+      "Woody Allen",
+      "Edward Norton"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Roberto_Benigni-5274.jpg/500px-Roberto_Benigni-5274.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Roberto_Benigni-5274.jpg/500px-Roberto_Benigni-5274.jpg",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1952,
@@ -31804,10 +40819,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/King_Rama_X_official_%28cropped%29.png/500px-King_Rama_X_official_%28cropped%29.png",
     "relations": [
       "Rama IX",
-      "Rama V",
+      "Lê Minh Hưng",
       "Trương Tấn Sang"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1952,
@@ -31825,11 +40845,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Osvaldo_Ardiles_%281981%29.jpg/500px-Osvaldo_Ardiles_%281981%29.jpg",
     "relations": [
       "Mario Kempes",
-      "Tim Cahill",
-      "Graeme Souness"
+      "Park Ji-sung",
+      "Landon Donovan"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -31847,12 +40872,17 @@ const RAW_DATA = [
     "nationality": "Turkish",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orhan_Pamuk_2009_Shankbone.jpg",
     "relations": [
+      "Knut Hamsun",
       "Kazuo Ishiguro",
-      "Jon Fosse",
-      "Knut Hamsun"
+      "Annie Ernaux"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -31872,9 +40902,14 @@ const RAW_DATA = [
     "relations": [
       "Dương Thu Hương",
       "Trần Dần",
-      "Du Tử Lê"
+      "Dư Hoa"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1953,
@@ -31891,11 +40926,16 @@ const RAW_DATA = [
     "fullName": "Isabelle Huppert",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Isabelle_Huppert_at_Berlinale_2026-1.jpg",
     "relations": [
+      "Thang Duy",
       "Tilda Swinton",
-      "Raoul Ruiz",
-      "Sally Potter"
+      "Nuri Bilge Ceylan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1953,
@@ -31906,18 +40946,22 @@ const RAW_DATA = [
     "position": "bottom",
     "primary_tag": "Art",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Art"
     ],
     "nationality": "Japanese",
     "fullName": "Yoshiko Sai (さいよしこ)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/%C4%90o%E1%BA%A1n_tr%C6%B0%E1%BB%9Dng_t%C3%A2n_thanh.png/500px-%C4%90o%E1%BA%A1n_tr%C6%B0%E1%BB%9Dng_t%C3%A2n_thanh.png",
     "relations": [
       "Hako Yamasaki",
-      "Shunji Iwai",
+      "Agnès Varda",
       "Tôn-Thất Tiết"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1953,
@@ -31935,10 +40979,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Jeffrey_epstein_2008_mugshot_%28cropped%29.jpg",
     "relations": [
       "Elizabeth Holmes",
-      "Năm Cam",
-      "Lê Thanh Vân"
+      "Harvey Weinstein",
+      "Năm Cam"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1953,
@@ -31955,11 +41004,16 @@ const RAW_DATA = [
     "fullName": "Jean Teulé",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Jean_Teul%C3%A9_-_Salon_du_livre_de_Paris_2010_2.jpg/500px-Jean_Teul%C3%A9_-_Salon_du_livre_de_Paris_2010_2.jpg",
     "relations": [
+      "René Goscinny",
       "Éric-Emmanuel Schmitt",
-      "Michel Houellebecq",
       "Cao Hành Kiện"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1953,
@@ -31977,10 +41031,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%E6%AE%8B%E9%9B%AA1.jpg",
     "relations": [
       "Dư Hoa",
-      "Diêm Liên Khoa",
-      "Michel Houellebecq"
+      "Michel Houellebecq",
+      "Diêm Liên Khoa"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1953,
@@ -31998,11 +41057,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg/500px-Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg",
     "relations": [
       "Hồ Cẩm Đào",
-      "Lệnh Kế Hoạch",
-      "Tăng Khánh Hồng"
+      "Triệu Lạc Tế",
+      "Thái Kỳ"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -32021,11 +41085,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Henrique_Calisto.jpg",
     "relations": [
       "Alfred Riedl",
-      "Lê Thụy Hải",
-      "Diego Simeone"
+      "Luis de la Fuente",
+      "Vicente del Bosque"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -32043,12 +41112,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mrs._Nguyen_Thi_Kim_Tien.jpg",
     "relations": [
-      "Lâm Thị Phương Thanh",
       "Nguyễn Thiện Nhân",
-      "Vương Đình Huệ"
+      "Lê Hải An",
+      "Huỳnh Tấn Phát"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -32066,12 +41140,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/vi/6/6d/Nguyen_Ba_Thanh.jpg",
     "relations": [
-      "Nguyễn Thiện Nhân",
       "Vương Đình Huệ",
-      "Đỗ Văn Chiến"
+      "Lê Thanh Hải",
+      "Võ Văn Thưởng"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -32089,12 +41168,17 @@ const RAW_DATA = [
     "fullName": "Graeme James Souness",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Souness_%28retouched%29.jpg/500px-Souness_%28retouched%29.jpg",
     "relations": [
-      "Didier Drogba",
-      "George Weah",
-      "Mario Kempes"
+      "Luka Modrić",
+      "Landon Donovan",
+      "Tim Cahill"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -32112,12 +41196,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mr._Nguyen_Thien_Nhan.jpg",
     "relations": [
-      "Vương Đình Huệ",
-      "Nguyễn Sinh Hùng",
-      "Đỗ Văn Chiến"
+      "Hồ Chí Minh",
+      "Đỗ Văn Chiến",
+      "Nguyễn Sinh Hùng"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -32140,7 +41229,12 @@ const RAW_DATA = [
       "Brad Pitt",
       "Woody Allen"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1953,
@@ -32161,7 +41255,12 @@ const RAW_DATA = [
       "Bill Clinton",
       "Margaret Thatcher"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1954,
@@ -32178,12 +41277,17 @@ const RAW_DATA = [
     "fullName": "Lee Chang-dong (이창동)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Lee_Chang-dong_2010.jpg",
     "relations": [
-      "Vương Gia Vệ",
-      "Sally Potter",
-      "Abbas Kiarostami"
+      "Noel Gallagher",
+      "Liam Gallagher",
+      "Yilmaz Güney"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -32202,11 +41306,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Krasznahorkai_L%C3%A1szl%C3%B3_%28D%C3%A9ri_Mikl%C3%B3s%29_%283x4_cropped%29.jpg/500px-Krasznahorkai_L%C3%A1szl%C3%B3_%28D%C3%A9ri_Mikl%C3%B3s%29_%283x4_cropped%29.jpg",
     "relations": [
       "Mihály Víg",
-      "Jon Fosse",
+      "Béla Tarr",
       "Cao Hành Kiện"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -32224,11 +41333,16 @@ const RAW_DATA = [
     "fullName": "Ngô Xuân Lịch",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Gen._Ng%C3%B4_Xu%C3%A2n_L%E1%BB%8Bch.jpg/500px-Gen._Ng%C3%B4_Xu%C3%A2n_L%E1%BB%8Bch.jpg",
     "relations": [
-      "Trần Thiện Khiêm",
-      "Nguyễn Chí Vịnh",
-      "Nguyễn Hữu Có"
+      "Phan Văn Giang",
+      "Bùi Thiện Ngộ",
+      "Trần Thiện Khiêm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1954,
@@ -32245,11 +41359,16 @@ const RAW_DATA = [
     "fullName": "Angela Merkel",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Angela_Merkel_2019_cropped.jpg/500px-Angela_Merkel_2019_cropped.jpg",
     "relations": [
+      "Nguyễn Cao Kỳ",
       "Hun Sen",
-      "Takaichi Sanae",
-      "Hàn Chính"
+      "Aso Taro"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1954,
@@ -32266,12 +41385,17 @@ const RAW_DATA = [
     "fullName": "Kazuo Ishiguro (石黒一雄, Nobel Prize 2017, Never Let Me Go, Remains of the Day)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Kazuo_Ishiguro_in_Stockholm_2017_02.jpg/500px-Kazuo_Ishiguro_in_Stockholm_2017_02.jpg",
     "relations": [
-      "Jon Fosse",
+      "Albert Camus",
       "Orhan Pamuk",
-      "Nguyễn Huy Thiệp"
+      "Maurice Maeterlinck"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -32292,9 +41416,14 @@ const RAW_DATA = [
     "relations": [
       "Gustavo Petro",
       "Yamandú Orsi",
-      "Lula da Silva"
+      "Viktor Yanukovych"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Nguyễn Xuân Phúc",
@@ -32310,14 +41439,19 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Vũ Đức Đam",
-      "Nguyễn Sinh Hùng",
-      "Trương Hòa Bình"
+      "Đỗ Văn Chiến",
+      "Võ Văn Kiệt",
+      "Nguyễn Sinh Hùng"
     ],
     "themes": [
       "VN Modern Communism"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Nguyen_Xuan_Phuc_20210323.jpg/500px-Nguyen_Xuan_Phuc_20210323.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Nguyen_Xuan_Phuc_20210323.jpg/500px-Nguyen_Xuan_Phuc_20210323.jpg",
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
+    ]
   },
   {
     "title": "Tòng Thị Phóng",
@@ -32336,8 +41470,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Tongthiphong2018.jpg",
     "relations": [
       "Nguyễn Thị Kim Ngân",
-      "Nguyễn Sinh Hùng",
-      "Trần Thanh Mẫn"
+      "Trần Thanh Mẫn",
+      "Trần Quốc Hoàn"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -32357,8 +41496,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Nguy%E1%BB%85n_Th%E1%BB%8B_Kim_Ng%C3%A2n_20191211.jpg/500px-Nguy%E1%BB%85n_Th%E1%BB%8B_Kim_Ng%C3%A2n_20191211.jpg",
     "relations": [
       "Nguyễn Sinh Hùng",
-      "Tòng Thị Phóng",
-      "Vương Đình Huệ"
+      "Trần Thanh Mẫn",
+      "Tòng Thị Phóng"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -32377,11 +41521,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kempes_Valencia_CF.jpg",
     "relations": [
       "Osvaldo Ardiles",
-      "Henrique Calisto",
-      "Graeme Souness"
+      "Rivaldo",
+      "Son Heung-min"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -32399,12 +41548,17 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Han_Zheng_(55309839831)_(cropped).jpg",
     "relations": [
-      "Quách Thanh Côn",
       "Vương Kỳ Sơn",
+      "Quách Thanh Côn",
       "Thái Kỳ"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -32422,12 +41576,17 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guo_Shengkun_2015.jpg",
     "relations": [
-      "Hàn Chính",
       "Vương Kỳ Sơn",
-      "Vương Đình Huệ"
+      "Hàn Chính",
+      "Triệu Lạc Tế"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -32449,7 +41608,12 @@ const RAW_DATA = [
       "Takaichi Sanae",
       "Naruhito"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1954,
@@ -32467,11 +41631,43 @@ const RAW_DATA = [
     "fullName": "Kwame Anthony Akroma-Ampim Kusi Appiah",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Kwame_Anthony_Appiah_in_2024_at_the_Library_of_Congress_Great_Hall_%28cropped%29.jpg/330px-Kwame_Anthony_Appiah_in_2024_at_the_Library_of_Congress_Great_Hall_%28cropped%29.jpg",
     "relations": [
-      "Slavoj Žižek",
       "John Rawls",
+      "Slavoj Žižek",
       "Edward Said"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1954,
+    "died": null,
+    "title": "Thành Long",
+    "fullName": "Thành Long (Jackie Chan / Trần Cảng Sinh / 成龍)",
+    "desc": "Diễn viên, đạo diễn, nhà sản xuất phim và võ sư người Hồng Kông, biểu tượng toàn cầu của dòng phim hành động hài võ thuật. Với phong cách tự thực hiện các pha mạo hiểm nguy hiểm trong Túy Quyền, Câu chuyện cảnh sát hay Giờ cao điểm, ông được trao giải Oscar Thành tựu trọn đời năm 2016.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment",
+      "Art"
+    ],
+    "nationality": "Chinese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Jackie_Chan_%283x4_cropped%29.jpg/500px-Jackie_Chan_%283x4_cropped%29.jpg",
+    "relations": [
+      "Lý Tiểu Long",
+      "Tom Cruise",
+      "Trương Mạn Ngọc"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1955,
@@ -32489,11 +41685,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/B%C3%A9la_Tarr.jpg",
     "relations": [
       "Mihály Víg",
-      "Dương Đức Xương",
-      "Mike de Leon"
+      "László Krasznahorkai",
+      "Ryusuke Hamaguchi"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -32512,11 +41713,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Kiyoshi_Kurosawa_at_the_2024_Toronto_International_Film_Festival.jpg",
     "relations": [
       "Dương Đức Xương",
-      "Vương Gia Vệ",
-      "Hầu Hiếu Hiền"
+      "Hầu Hiếu Hiền",
+      "David Cronenberg"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -32535,10 +41741,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg/500px-Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg",
     "relations": [
       "Jeff Bezos",
-      "Ajay Banga",
-      "Karl Deisseroth"
+      "Karl Deisseroth",
+      "Nadiem Makarim"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1955,
@@ -32557,10 +41768,15 @@ const RAW_DATA = [
     "relations": [
       "Dư Hoa",
       "Gabriel García Márquez",
-      "Jon Fosse"
+      "Ōe Kenzaburo"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -32579,10 +41795,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Katalin_Karik%C3%B3_at_the_United_States_Embassy_Sweden%2C_2023_Nobel_Reception_%28cropped%29.jpg/500px-Katalin_Karik%C3%B3_at_the_United_States_Embassy_Sweden%2C_2023_Nobel_Reception_%28cropped%29.jpg",
     "relations": [
       "Karl Deisseroth",
-      "Elizabeth Holmes",
-      "Ivan Pavlov"
+      "Judit Polgár",
+      "Mihály Víg"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1955,
@@ -32599,12 +41820,17 @@ const RAW_DATA = [
     "fullName": "Vương Hỗ Ninh",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Wang_Huning_2025_National_People%27s_Congress.jpg/500px-Wang_Huning_2025_National_People%27s_Congress.jpg",
     "relations": [
-      "Thái Kỳ",
-      "Hàn Chính",
+      "Triệu Lạc Tế",
+      "Giang Trạch Dân",
       "Tập Cận Bình"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -32622,12 +41848,17 @@ const RAW_DATA = [
     "fullName": "Thái Kỳ",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Cai_in_Vietnam.jpg/500px-Cai_in_Vietnam.jpg",
     "relations": [
-      "Lệnh Kế Hoạch",
+      "Tập Cận Bình",
       "Vương Kỳ Sơn",
-      "Tập Cận Bình"
+      "Tăng Khánh Hồng"
     ],
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chinese Communism)",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -32646,11 +41877,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Marcelo_Bielsa.jpg",
     "relations": [
       "Lê Thụy Hải",
-      "Diego Simeone",
-      "Henrique Calisto"
+      "Ange Postecoglou",
+      "Pep Guardiola"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -32669,9 +41905,67 @@ const RAW_DATA = [
     "position": "top",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Mr._Truong_Hoa_Binh.jpg/500px-Mr._Truong_Hoa_Binh.jpg",
     "relations": [
-      "Trương Tấn Sang",
+      "Vũ Đức Đam",
       "Nguyễn Sinh Hùng",
-      "Lâm Thị Phương Thanh"
+      "Phạm Bình Minh"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
+    ]
+  },
+  {
+    "born": 1955,
+    "died": 2011,
+    "title": "Steve Jobs",
+    "fullName": "Steve Jobs (Steven Paul Jobs)",
+    "desc": "Doanh nhân, nhà phát minh và người đồng sáng lập Apple Inc. cùng Pixar, biểu tượng của cuộc cách mạng công nghệ cá nhân. Dưới sự dẫn dắt của ông, các sản phẩm như Macintosh, iPod, iPhone và iPad đã tái định hình hoàn toàn ngành công nghiệp máy tính, âm nhạc, điện thoại di động và hoạt hình kỹ thuật số.",
+    "color": "#ff9f1c",
+    "position": "bottom",
+    "primary_tag": "Business",
+    "tags": [
+      "Business",
+      "Science"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Steve_Jobs_Headshot_2010_%28cropped_6%29.jpg/500px-Steve_Jobs_Headshot_2010_%28cropped_6%29.jpg",
+    "relations": [
+      "Bill Gates",
+      "Jeff Bezos",
+      "Elon Musk"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1955,
+    "died": null,
+    "title": "Tim Berners-Lee",
+    "fullName": "Sir Tim Berners-Lee (Timothy John Berners-Lee)",
+    "desc": "Nhà khoa học máy tính người Anh, người phát minh ra World Wide Web (WWW) vào năm 1989 khi làm việc tại CERN. Ông thiết kế giao thức HTTP, ngôn ngữ HTML và trình duyệt web đầu tiên rồi trao miễn phí cho toàn nhân loại, mở ra kỷ nguyên Internet hiện đại và được trao giải Turing năm 2016.",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg/500px-Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg",
+    "relations": [
+      "Alan Turing",
+      "Steve Jobs",
+      "Bill Gates"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -32689,11 +41983,16 @@ const RAW_DATA = [
     "fullName": "Koji Yakusho (役所広司)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Yakusho_Koji_from_%22Perfect_Days%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_%2853348111441%29.jpg",
     "relations": [
-      "Tilda Swinton",
-      "Edward Norton",
-      "Kiyoshi Kurosawa"
+      "Yoshiko Sai",
+      "Roberto Benigni",
+      "Edward Norton"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1956,
@@ -32711,11 +42010,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Lars_von_Trier_2014_%28cropped%29.jpg",
     "relations": [
       "Sally Potter",
-      "Spike Jonze",
-      "Vương Gia Vệ"
+      "Gaspar Noé",
+      "Alain Resnais"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -32733,11 +42037,16 @@ const RAW_DATA = [
     "fullName": "Mircea Cărtărescu",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Mircea_Cartarescu_-_Zsolnay-Lesefest.JPG/500px-Mircea_Cartarescu_-_Zsolnay-Lesefest.JPG",
     "relations": [
-      "Marie Desplechin",
-      "Anne Carson",
-      "Mieko Kawakami"
+      "Mieko Kawakami",
+      "Salman Rushdie",
+      "Dương Thu Hương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1956,
@@ -32756,9 +42065,14 @@ const RAW_DATA = [
     "relations": [
       "Tưởng Vạn An",
       "Mã Anh Cửu",
-      "Joe Biden"
+      "Trần Thủy Biển"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1956,
@@ -32776,10 +42090,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2008.06.09._Michel_Houellebecq_Fot_Mariusz_Kubik_01_%28cropped%29.jpg",
     "relations": [
       "Diêm Liên Khoa",
-      "Salman Rushdie",
-      "Milan Kundera"
+      "Milan Kundera",
+      "Salman Rushdie"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1956,
@@ -32796,13 +42115,18 @@ const RAW_DATA = [
     ],
     "nationality": "Chinese",
     "relations": [
-      "Vương Kỳ Sơn",
-      "Tăng Khánh Hồng",
-      "Hồ Cẩm Đào"
+      "Hồ Cẩm Đào",
+      "Tập Cận Bình",
+      "Tăng Khánh Hồng"
     ],
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ling_Jihua_in_2009.jpg",
     "themes": [
       "Chinese Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chinese Communism)"
     ]
   },
   {
@@ -32824,7 +42148,64 @@ const RAW_DATA = [
       "Dung Hà",
       "Bảy Viễn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1956,
+    "died": null,
+    "title": "David Copperfield",
+    "fullName": "David Copperfield (David Seth Kotkin)",
+    "desc": "Ảo thuật gia lừng danh người Mỹ, được Forbes đánh giá là ảo thuật gia thành công nhất về mặt thương mại trong lịch sử. Ông nổi tiếng với những màn trình diễn quy mô khổng lồ trên truyền hình như làm biến mất tượng Nữ thần Tự Do, bay trên không trung và đi xuyên Vạn Lý Trường Thành.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/DCatAGT.JPG/500px-DCatAGT.JPG",
+    "relations": [
+      "Donald Trump",
+      "Meryl Streep",
+      "Kim Kardashian"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
+  },
+  {
+    "born": 1956,
+    "died": null,
+    "title": "Trương Gia Bình",
+    "fullName": "Trương Gia Bình",
+    "desc": "Doanh nhân, nhà khoa học và người đồng sáng lập, Chủ tịch Hội đồng Quản trị Tập đoàn FPT — tập đoàn công nghệ thông tin hàng đầu Việt Nam. Ông là một trong những người tiên phong đặt nền móng cho ngành phần mềm và xuất khẩu công nghệ thông tin của Việt Nam ra thế giới.",
+    "color": "#ff9f1c",
+    "position": "top",
+    "primary_tag": "Business",
+    "tags": [
+      "Business"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Hoàng Nam Tiến",
+      "Võ Nguyên Giáp",
+      "Ariane de Rothschild"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1957,
@@ -32841,12 +42222,17 @@ const RAW_DATA = [
     "fullName": "Thái Minh Lượng (Tsai Ming-liang, 蔡明亮)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tsai_Ming-liang_at_82nd_Venice_International_Film_Festival-1.jpg",
     "relations": [
-      "Hầu Hiếu Hiền",
-      "Dương Đức Xương",
-      "Aki Kaurismäki"
+      "Aki Kaurismäki",
+      "Vương Gia Vệ",
+      "Chantal Akerman"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -32864,11 +42250,16 @@ const RAW_DATA = [
     "fullName": "Osama bin Laden",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Osama_bin_Laden_portrait.jpg",
     "relations": [
-      "Ion Antonescu",
-      "Muammar Gaddafi",
-      "Trần Dần"
+      "Saddam Hussein",
+      "Trịnh Xuân Thanh",
+      "Pablo Escobar"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1957,
@@ -32885,12 +42276,17 @@ const RAW_DATA = [
     "fullName": "Cù Huy Hà Vũ",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/C%C3%B9_Huy_H%C3%A0_V%C5%A9_in_an_interview_with_VOA.png",
     "relations": [
-      "Huy Đức",
-      "Bùi Tín",
-      "Hoàng Minh Chính"
+      "Trần Huỳnh Duy Thức",
+      "Huy Cận",
+      "Bùi Tín"
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -32909,11 +42305,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Park_Hang-seo_1_%28cropped%29.JPG",
     "relations": [
       "Alfred Riedl",
-      "Henrique Calisto",
-      "Lê Thụy Hải"
+      "Gareth Southgate",
+      "Henrique Calisto"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -32937,6 +42338,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -32954,19 +42360,24 @@ const RAW_DATA = [
     "nationality": "Iranian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Mohsen_makhmalbaf.jpg",
     "relations": [
+      "Abbas Kiarostami",
       "Hầu Hiếu Hiền",
-      "Jafar Panahi",
-      "Asghar Farhadi"
+      "Cristian Mungiu"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
     "born": 1957,
     "died": 2026,
     "title": "Hako Yamasaki",
-    "fullName": "Hako Yamasaki (山崎 ハコ)",
+    "fullName": "Hako Yamasaki (Hako Yamazaki, 山崎 ハコ)",
     "desc": "Ca sĩ kiêm nhạc sĩ nhạc blues và nhạc dân gian Nhật Bản, được biết đến với phong cách thanh nhạc độc đáo và biểu cảm.",
     "color": "#e46a6a",
     "position": "bottom",
@@ -32979,10 +42390,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Yoshiko Sai",
-      "Rei Harakami",
-      "Diane Keaton"
+      "milet",
+      "Joan Baez"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1957,
@@ -32999,11 +42415,16 @@ const RAW_DATA = [
     "fullName": "Jean-Philippe Toussaint",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Jean-Philippe_Toussaint%2C_Florence_%28Italie%29%2C_2013.JPG/500px-Jean-Philippe_Toussaint%2C_Florence_%28Italie%29%2C_2013.JPG",
     "relations": [
-      "Éric-Emmanuel Schmitt",
+      "László Krasznahorkai",
       "Jon Fosse",
-      "Marie Desplechin"
+      "Cao Hành Kiện"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1957,
@@ -33026,6 +42447,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -33043,12 +42469,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Cù Huy Hà Vũ",
-      "Huy Đức",
-      "Trần Độ"
+      "Trần Độ",
+      "Nguyễn Hữu Đang",
+      "Trần Huỳnh Duy Thức"
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -33073,6 +42504,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -33095,7 +42531,12 @@ const RAW_DATA = [
       "Clint Mansell",
       "Christopher Nolan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1957,
@@ -33113,10 +42554,43 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/V%C3%ADg_Mih%C3%A1ly.jpg/500px-V%C3%ADg_Mih%C3%A1ly.jpg",
     "relations": [
       "Clint Mansell",
-      "Béla Tarr",
-      "László Krasznahorkai"
+      "László Krasznahorkai",
+      "Béla Tarr"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1957,
+    "died": null,
+    "title": "Triệu Lạc Tế",
+    "fullName": "Triệu Lạc Tế (Zhao Leji / 赵乐际)",
+    "desc": "Chính khách cấp cao Trung Quốc, Ủy viên Thường vụ Bộ Chính trị Đảng Cộng sản Trung Quốc và Ủy viên trưởng Ủy ban Thường vụ Đại hội Đại biểu Nhân dân Toàn quốc (Chủ tịch Quốc hội Trung Quốc) từ năm 2023. Trước đó, ông từng giữ chức Bí thư Ủy ban Kiểm tra Kỷ luật Trung ương (2017–2022).",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Chinese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Zhao_Leji_meets_Keir_Starmer_Jan_2026.jpg/500px-Zhao_Leji_meets_Keir_Starmer_Jan_2026.jpg",
+    "relations": [
+      "Tập Cận Bình",
+      "Vương Hỗ Ninh",
+      "Vương Kỳ Sơn"
+    ],
+    "themes": [
+      "Chinese Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Chinese Communism)"
+    ]
   },
   {
     "born": 1958,
@@ -33134,11 +42608,16 @@ const RAW_DATA = [
     "fullName": "Michael Jackson (Michael Joseph Jackson, MJ, King of Pop)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg",
     "relations": [
-      "Rei Harakami",
-      "Kurt Cobain",
-      "Eminem"
+      "Nat King Cole",
+      "Julian Casablancas",
+      "Thom Yorke"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1958,
@@ -33155,12 +42634,17 @@ const RAW_DATA = [
     "fullName": "Phạm Minh Chính",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Pham_Minh_Chinh_2021.jpg/500px-Pham_Minh_Chinh_2021.jpg",
     "relations": [
-      "Vương Đình Huệ",
+      "Phạm Bình Minh",
       "Đỗ Văn Chiến",
-      "Nguyễn Sinh Hùng"
+      "Bùi Thiện Ngộ"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -33178,11 +42662,16 @@ const RAW_DATA = [
     "fullName": "Hân Nhiên (Tiết Hân Nhiên, Xinran, 薛欣然)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Hayfestival-2016-Xin-Ran.jpg/500px-Hayfestival-2016-Xin-Ran.jpg",
     "relations": [
-      "Diêm Liên Khoa",
-      "Dư Hoa",
-      "Mạc Ngôn"
+      "Theresa Hak Kyung Cha",
+      "Mạc Ngôn",
+      "Nguyên Ngọc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1958,
@@ -33202,8 +42691,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Anna_Politkovskaja_im_Gespr%C3%A4ch_mit_Christhard_L%C3%A4pple.jpg",
     "relations": [
       "Lệnh Kế Hoạch",
-      "Shinzo Abe",
-      "Donald Trump"
+      "Tăng Khánh Hồng",
+      "Shinzo Abe"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -33223,9 +42717,14 @@ const RAW_DATA = [
     "relations": [
       "Dư Hoa",
       "Michel Houellebecq",
-      "Jon Fosse"
+      "Franz Kafka"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1958,
@@ -33242,11 +42741,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Lê Chu Cầu",
-      "Nguyễn Khoa Điềm",
-      "Anne Carson"
+      "Tô Hoài",
+      "Thanh Tâm Tuyền",
+      "Marie Desplechin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1958,
@@ -33263,11 +42767,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Xu_Jiayin_in_Aug%2C_2026.jpg",
     "relations": [
+      "Phạm Nhật Vượng",
       "Ajay Banga",
-      "Jack Ma",
-      "Lôi Quân"
+      "Vương Kỳ Sơn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1958,
@@ -33291,6 +42800,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -33298,23 +42812,53 @@ const RAW_DATA = [
     "died": null,
     "title": "Lav Diaz",
     "desc": "Nhà làm phim độc lập hàng đầu người Philippines và là gương mặt tiên phong tiêu biểu nhất của trào lưu Điện ảnh Chậm (Slow Cinema) thế giới. Với các bộ phim đen trắng có thời lượng sử thi kéo dài từ 4 đến 11 tiếng như \"Norte, the End of History\" (2013), \"From What Is Before\" (2014) và \"The Woman Who Left\" (đoạt giải Sư tử vàng LHP Venice 2016), ông khắc họa sâu sắc lịch sử, bi kịch thuộc địa và tâm hồn con người Philippines.",
-    "color": "#ff006e",
+    "color": "#e46a6a",
     "position": "bottom",
     "primary_tag": "Art",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Art"
     ],
     "nationality": "Filipino",
     "fullName": "Lavrente Indico Diaz",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Lav_Diaz-7798.jpg/500px-Lav_Diaz-7798.jpg",
     "relations": [
-      "Bong Joon-ho",
       "Apichatpong Weerasethakul",
+      "Bong Joon-ho",
       "Ryusuke Hamaguchi"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1958,
+    "died": 2026,
+    "title": "Higashino Keigo",
+    "fullName": "Higashino Keigo (東野 圭吾 / Đông Dã Khuê Ngô)",
+    "desc": "Nhà văn trinh thám hàng đầu Nhật Bản, tác giả của hơn 100 tiểu thuyết bán chạy trên toàn cầu. Nổi tiếng với các kiệt tác như 'Phía sau nghi can X', 'Bạch dạ hành' và 'Điều kỳ diệu của tiệm tạp hóa Namiya', ông kết hợp sắc sảo giữa suy luận logic và chiều sâu tâm lý con người.",
+    "color": "#4a7c5a",
+    "position": "bottom",
+    "primary_tag": "Literature",
+    "tags": [
+      "Literature"
+    ],
+    "nationality": "Japanese",
+    "image": "",
+    "relations": [
+      "Stephen King",
+      "Khaled Hosseini",
+      "Mieko Kawakami"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -33332,12 +42876,17 @@ const RAW_DATA = [
     "fullName": "Nuri Bilge Ceylan",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Nuri_Bilge_Ceylan%2C_Cines_del_Sur.jpg/500px-Nuri_Bilge_Ceylan%2C_Cines_del_Sur.jpg",
     "relations": [
-      "Jafar Panahi",
-      "Shunji Iwai",
-      "Alejandro González Iñárritu"
+      "Yilmaz Güney",
+      "Raoul Ruiz",
+      "Jafar Panahi"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -33355,11 +42904,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Chí Vịnh",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Nguyen_Chi_Vinh_-_United_States_and_Vietnam_Sign_Land_Handover_Memorandum_to_Initiate_Dioxin_Remediation_at_Bien_Hoa_Airbase_Area.jpg/500px-Nguyen_Chi_Vinh_-_United_States_and_Vietnam_Sign_Land_Handover_Memorandum_to_Initiate_Dioxin_Remediation_at_Bien_Hoa_Airbase_Area.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "relations": [
-      "Lê Trọng Tấn",
-      "Hoàng Văn Thái",
-      "Đỗ Mười"
+      "Trần Văn Trà",
+      "Phạm Bình Minh",
+      "Lê Hải An"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1959,
@@ -33380,8 +42934,13 @@ const RAW_DATA = [
     ],
     "relations": [
       "Julia Kristeva",
-      "Slavoj Žižek",
-      "Gilles Deleuze"
+      "Gilles Deleuze",
+      "Jean-Paul Sartre"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)",
+      "cùng chủ đề (Psychoanalysis)"
     ]
   },
   {
@@ -33400,9 +42959,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Boris_Nemtsov_2014.jpg",
     "relations": [
+      "Javier Milei",
       "Dmitry Medvedev",
-      "Gustavo Petro",
-      "Vương Đình Huệ"
+      "Bernie Sanders"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -33426,6 +42990,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -33445,11 +43014,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Julia Kristeva",
-      "Simone de Beauvoir",
-      "Flora Tristan"
+      "Silvia Federici",
+      "Mary Wollstonecraft"
     ],
     "themes": [
       "Feminism Movement"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Feminism Movement)",
+      "cùng chủ đề (Feminism Movement)",
+      "cùng chủ đề (Feminism Movement)"
     ]
   },
   {
@@ -33468,10 +43042,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Diêm Liên Khoa",
-      "Kazuo Ishiguro",
-      "Anne Carson"
+      "Mieko Kawakami",
+      "Kazuo Ishiguro"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1959,
@@ -33489,10 +43068,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Ajay_Banga_portrait.jpg/500px-Ajay_Banga_portrait.jpg",
     "relations": [
       "Elon Musk",
-      "Nadiem Makarim",
-      "Thái Kỳ"
+      "Triệu Trường Bằng",
+      "Phạm Nhật Vượng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1959,
@@ -33515,6 +43099,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -33536,7 +43125,12 @@ const RAW_DATA = [
       "Hélène Cixous",
       "Simone de Beauvoir"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1959,
@@ -33554,11 +43148,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/e/e0/Pham_Binh_Minh_27052022.jpg/500px-Pham_Binh_Minh_27052022.jpg",
     "relations": [
       "Nguyễn Cơ Thạch",
-      "Nguyễn Phú Trọng",
-      "Phạm Minh Chính"
+      "Phạm Minh Chính",
+      "Nguyễn Phú Trọng"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -33578,10 +43177,15 @@ const RAW_DATA = [
     "relations": [
       "Wes Anderson",
       "Alejandro González Iñárritu",
-      "Sally Potter"
+      "Park Chan-wook"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -33600,11 +43204,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kim_Ki-duk_at_the_69th_Venice_International_Film_Festival_%28cropped%29.jpg",
     "relations": [
       "Bong Joon-ho",
-      "Gaspar Noé",
-      "Park Chan-wook"
+      "Jaromil Jireš",
+      "Gaspar Noé"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -33624,10 +43233,15 @@ const RAW_DATA = [
     "relations": [
       "Tô Lâm",
       "Lâm Thị Phương Thanh",
-      "Vương Đình Huệ"
+      "Võ Văn Thưởng"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -33645,12 +43259,17 @@ const RAW_DATA = [
     "fullName": "Diego Maradona",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Argentina_celebrando_copa_%28cropped%29.jpg",
     "relations": [
+      "David Beckham",
       "Pierluigi Collina",
-      "George Best",
-      "Diego Simeone"
+      "Pelé"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -33672,7 +43291,12 @@ const RAW_DATA = [
       "Lewis Hamilton",
       "Michael Schumacher"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1960,
@@ -33689,12 +43313,17 @@ const RAW_DATA = [
     "fullName": "Đinh La Thăng",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Mr._Dinh_La_Thang.jpg/500px-Mr._Dinh_La_Thang.jpg",
     "relations": [
-      "Nguyễn Sinh Hùng",
-      "Tô Lâm",
-      "Vương Đình Huệ"
+      "Hồ Chí Minh",
+      "Tất Thành Cang",
+      "Nguyễn Thiện Nhân"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -33714,9 +43343,14 @@ const RAW_DATA = [
     "relations": [
       "Jon Fosse",
       "Anne Carson",
-      "Mario Puzo"
+      "Nguyễn Khoa Điềm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Pierluigi Collina",
@@ -33739,7 +43373,12 @@ const RAW_DATA = [
     "themes": [
       "Football"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Pierluigi_Collina_2010.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Pierluigi_Collina_2010.jpg",
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1960,
@@ -33758,9 +43397,14 @@ const RAW_DATA = [
     "relations": [
       "Sally Potter",
       "Luca Guadagnino",
-      "Alejandro González Iñárritu"
+      "Thang Duy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1960,
@@ -33781,7 +43425,12 @@ const RAW_DATA = [
       "Shinzo Abe",
       "Hirohito"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1960,
@@ -33799,10 +43448,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Yu_hua.jpg",
     "relations": [
       "Diêm Liên Khoa",
-      "Mạc Ngôn",
-      "Trương Nghệ Mưu"
+      "Trương Nghệ Mưu",
+      "Mạc Ngôn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1960,
@@ -33823,7 +43477,12 @@ const RAW_DATA = [
       "Hugo Chávez",
       "Gabriel García Márquez"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1961,
@@ -33841,10 +43500,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/GervaisPall230921_%285_of_17%29_%2851528328440%29_%28cropped%29.jpg",
     "relations": [
       "Diane Morgan",
-      "Owen Cooper",
+      "Anya Taylor-Joy",
       "Nicole Kidman"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1961,
@@ -33868,6 +43532,11 @@ const RAW_DATA = [
     "themes": [
       "Giai Nobel",
       "US Presidents"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -33885,11 +43554,16 @@ const RAW_DATA = [
     "fullName": "Công nương Diana",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg/500px-Diana%2C_Princess_of_Wales_1997_%282%29.jpg",
     "relations": [
-      "Shinzo Abe",
+      "Công nương Kate",
       "Akihito",
-      "Lee Jae-myung"
+      "Vladimir Bukovsky"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Uhuru Kenyatta",
@@ -33908,8 +43582,13 @@ const RAW_DATA = [
     "nationality": "Kenyan",
     "relations": [
       "William Ruto",
-      "Jomo Kenyatta",
-      "Daniel arap Moi"
+      "Daniel arap Moi",
+      "Jomo Kenyatta"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -33927,11 +43606,16 @@ const RAW_DATA = [
     "nationality": "Japanese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg/500px-Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg",
     "relations": [
-      "Shinzo Abe",
       "Aso Taro",
+      "Shinzo Abe",
       "Naruhito"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1961,
@@ -33953,7 +43637,12 @@ const RAW_DATA = [
       "Tony Blair",
       "John Maynard Keynes"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1961,
@@ -33970,10 +43659,17 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Alan_Pardew.jpg/500px-Alan_Pardew.jpg",
     "relations": [
-      "Gareth Southgate"
+      "Gareth Southgate",
+      "Bobby Robson",
+      "Diego Simeone"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -33992,10 +43688,43 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Luis_de_la_Fuente_Castillo_-_2023_05_06_Final_de_la_Copa_del_Rey_0001_%28cropped%29.jpg/500px-Luis_de_la_Fuente_Castillo_-_2023_05_06_Final_de_la_Copa_del_Rey_0001_%28cropped%29.jpg",
     "relations": [
       "Vicente del Bosque",
-      "Pep Guardiola"
+      "Pep Guardiola",
+      "Henrique Calisto"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Football)"
+    ]
+  },
+  {
+    "born": 1961,
+    "died": null,
+    "title": "Radomir Saičić",
+    "fullName": "Radomir N. Saičić",
+    "desc": "Nhà hóa học hữu cơ, giáo sư Đại học Belgrade và viện sĩ Viện Hàn lâm Khoa học & Nghệ thuật Serbia (SANU). Bên cạnh sự nghiệp nghiên cứu tổng hợp hữu cơ và hóa dược, ông trở thành gương mặt tiêu biểu ủng hộ phong trào biểu tình chống tham nhũng tại Serbia và được đề cử làm ứng viên tổng thống năm 2026.",
+    "color": "#247ba0",
+    "position": "bottom",
+    "primary_tag": "Science",
+    "tags": [
+      "Science",
+      "Political"
+    ],
+    "nationality": "European",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Radomir_Sai%C4%8Di%C4%87_%282026-10-09%29.png",
+    "relations": [
+      "Karl Deisseroth",
+      "Roger Penrose",
+      "Lê Văn Lan"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -34015,11 +43744,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg/500px-TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg",
     "relations": [
       "Wes Anderson",
-      "Park Chan-wook",
-      "Vương Gia Vệ"
+      "Spike Jonze",
+      "Park Chan-wook"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -34037,12 +43771,17 @@ const RAW_DATA = [
     "fullName": "Hirokazu Kore-eda (是枝裕和)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Hirokazu_Kore-eda_-_The_Egyptian_Theatre.jpg",
     "relations": [
-      "Kiyoshi Kurosawa",
-      "Kon Satoshi",
-      "Shunji Iwai"
+      "Akira Kurosawa",
+      "Kim Ki-duk",
+      "David Lynch"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -34065,7 +43804,12 @@ const RAW_DATA = [
       "Diane Keaton",
       "Trần Anh Hùng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1962,
@@ -34082,12 +43826,17 @@ const RAW_DATA = [
     "fullName": "Trần Anh Hùng",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tran_Anh_Hung_%22International_Competition_Jury%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822453104525%29_%28cropped%29.jpg",
     "relations": [
-      "Lương Triều Vỹ",
       "Vương Gia Vệ",
+      "Lương Triều Vỹ",
       "Lê Công Tuấn Anh"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -34107,10 +43856,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Jim_Carrey_2020_%28cropped2%29.jpg",
     "relations": [
       "Cameron Diaz",
-      "Nicole Kidman",
-      "Brad Pitt"
+      "Sydney Sweeney",
+      "Clint Eastwood"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1962,
@@ -34127,11 +43881,16 @@ const RAW_DATA = [
     "fullName": "Ichikawa Takuji (市川拓司)",
     "image": "",
     "relations": [
+      "Đặng Hoàng Giang",
       "Mieko Kawakami",
-      "Jon Fosse",
-      "Đặng Hoàng Giang"
+      "Yukio Mishima"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1962,
@@ -34148,11 +43907,16 @@ const RAW_DATA = [
     "fullName": "Lê Bá Khánh Trình",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/L%C3%AA_B%C3%A1_Kh%C3%A1nh_Tr%C3%ACnh.jpg",
     "relations": [
+      "Nguyễn Thúy Hiền",
       "Ngô Bảo Châu",
-      "Vương Đình Huệ",
-      "Hoàng Xuân Vinh"
+      "Hoàng Tụy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1962,
@@ -34170,12 +43934,17 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Daniel_Levy.jpg/500px-Daniel_Levy.jpg",
     "relations": [
-      "Todd Boehly",
+      "Osvaldo Ardiles",
       "Son Heung-min",
-      "Ajay Banga"
+      "Todd Boehly"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -34194,9 +43963,14 @@ const RAW_DATA = [
     "position": "top",
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/7/78/Do_Van_Chien_29072025.jpg/500px-Do_Van_Chien_29072025.jpg",
     "relations": [
-      "Vương Đình Huệ",
-      "Lê Thanh Hải",
-      "Nguyễn Thiện Nhân"
+      "Nguyễn Thiện Nhân",
+      "Trần Thanh Mẫn",
+      "Lê Thanh Hải"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -34215,9 +43989,14 @@ const RAW_DATA = [
     "position": "top",
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/e/e3/Tr%E1%BA%A7n_Thanh_M%E1%BA%ABn_02052026.jpg/500px-Tr%E1%BA%A7n_Thanh_M%E1%BA%ABn_02052026.jpg",
     "relations": [
-      "Vương Đình Huệ",
-      "Võ Văn Thưởng",
-      "Tòng Thị Phóng"
+      "Nguyễn Sinh Hùng",
+      "Đỗ Văn Chiến",
+      "Nguyễn Thị Kim Ngân"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -34235,11 +44014,16 @@ const RAW_DATA = [
     "fullName": "Yōko Ogawa",
     "image": "",
     "relations": [
-      "Ichikawa Takuji",
-      "Mieko Kawakami",
-      "Kazuo Ishiguro"
+      "Orhan Pamuk",
+      "Kazuo Ishiguro",
+      "Ichikawa Takuji"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1962,
@@ -34257,12 +44041,17 @@ const RAW_DATA = [
     "fullName": "Trương Huy San",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Huy_Duc.JPG/500px-Huy_Duc.JPG",
     "relations": [
-      "Cù Huy Hà Vũ",
-      "Bùi Tín",
-      "Hoàng Minh Chính"
+      "Trần Huỳnh Duy Thức",
+      "Hoàng Minh Chính",
+      "Bùi Tín"
     ],
     "themes": [
       "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -34284,7 +44073,12 @@ const RAW_DATA = [
       "Cameron Diaz",
       "Leonardo DiCaprio"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1962,
@@ -34305,7 +44099,12 @@ const RAW_DATA = [
       "Maurice Glasman",
       "Winston Churchill"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1963,
@@ -34323,12 +44122,17 @@ const RAW_DATA = [
     "fullName": "Kon Satoshi (今敏)",
     "image": "",
     "relations": [
-      "Kiyoshi Kurosawa",
-      "Ryusuke Hamaguchi",
-      "Jafar Panahi"
+      "Claire Denis",
+      "Shunji Iwai",
+      "Mike de Leon"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -34346,11 +44150,16 @@ const RAW_DATA = [
     "fullName": "Lưu Từ Hân (Liu Cixin, 刘慈欣, Three-Body Problem, Tam Thể)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Cixin_Liu_at_Worldcon_75%2C_Helsinki%2C_before_the_Hugo_Awards.jpg",
     "relations": [
-      "Anne Carson",
-      "Éric-Emmanuel Schmitt",
-      "Mạc Ngôn"
+      "Kim Dung",
+      "Dương Thu Hương",
+      "Anne Carson"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1963,
@@ -34367,12 +44176,17 @@ const RAW_DATA = [
     "fullName": "Tô Ân Xô",
     "image": "https://upload.wikimedia.org/wikipedia/vi/thumb/2/2f/To_An_Xo_in_Moscow%2C_09052025.jpg/500px-To_An_Xo_in_Moscow%2C_09052025.jpg",
     "relations": [
-      "Phan Văn Giang",
-      "Lê Thanh Hải",
-      "Đỗ Mười"
+      "Bùi Thiện Ngộ",
+      "Trần Quốc Hoàn",
+      "Lê Thanh Hải"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -34396,6 +44210,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -34416,9 +44235,14 @@ const RAW_DATA = [
     "relations": [
       "LeBron James",
       "Stephen Curry",
-      "Diego Simeone"
+      "Vicente del Bosque"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1963,
@@ -34437,11 +44261,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%EB%B0%95%EC%B0%AC%EC%9A%B1_-_%EC%96%B4%EC%A9%94%EC%88%98%EA%B0%80%EC%97%86%EB%8B%A4.jpg",
     "relations": [
       "Wes Anderson",
-      "Vương Gia Vệ",
-      "Aki Kaurismäki"
+      "Jafar Panahi",
+      "Vương Gia Vệ"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -34461,10 +44290,15 @@ const RAW_DATA = [
     "relations": [
       "Jorge Mendes",
       "Didier Drogba",
-      "Henrique Calisto"
+      "Florentino Pérez"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -34482,11 +44316,16 @@ const RAW_DATA = [
     "fullName": "Aoyama Gōshō (Gosho Aoyama, 青山 剛昌)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Gosho_Aoyama.jpg/500px-Gosho_Aoyama.jpg",
     "relations": [
-      "Lương Triều Vỹ",
-      "Hako Yamasaki",
-      "Yoshitaka Amano"
+      "Fujiko Fujio",
+      "Yoshitaka Amano",
+      "Hako Yamasaki"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1963,
@@ -34503,12 +44342,17 @@ const RAW_DATA = [
     "fullName": "Shunji Iwai (岩井 俊二)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Shunji_Iwai.jpg",
     "relations": [
-      "Alejandro González Iñárritu",
-      "Vương Gia Vệ",
-      "Wes Anderson"
+      "Pedro Almodóvar",
+      "Trương Minh Quý",
+      "Abbas Kiarostami"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -34528,11 +44372,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu_2014.jpg/500px-Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu_2014.jpg",
     "relations": [
       "Raoul Ruiz",
-      "Sofia Coppola",
+      "Chloé Zhao",
       "Vương Gia Vệ"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -34551,9 +44400,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ulf_Kristersson_June_2025_%28cropped%29.jpg/500px-Ulf_Kristersson_June_2025_%28cropped%29.jpg",
     "relations": [
-      "Vương Đình Huệ",
       "Pedro Sánchez",
-      "Gustavo Petro"
+      "Yamandú Orsi",
+      "Zohran Mamdani"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -34571,12 +44425,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Mr._Vu_Duc_Dam.jpg",
     "relations": [
-      "Vương Đình Huệ",
       "Trương Hòa Bình",
-      "Tất Thành Cang"
+      "Tất Thành Cang",
+      "Nguyễn Thiện Nhân"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -34594,12 +44453,17 @@ const RAW_DATA = [
     "nationality": "French",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Gaspar_No%C3%A9_(2021).jpg",
     "relations": [
+      "Lars von Trier",
       "Wes Anderson",
-      "Vương Gia Vệ",
       "Aki Kaurismäki"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -34617,11 +44481,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Brad_Pitt-69858.jpg/500px-Brad_Pitt-69858.jpg",
     "relations": [
-      "Tom Cruise",
       "John Malkovich",
+      "Tom Cruise",
       "Leonardo DiCaprio"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1963,
@@ -34639,11 +44508,43 @@ const RAW_DATA = [
     "fullName": "Clinton Darryl Mansell",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/ClintMansellAndSonusQuartet2009_fragment.jpg",
     "relations": [
-      "Hans Zimmer",
+      "Ludwig Göransson",
       "Mihály Víg",
-      "Ludwig Göransson"
+      "Hans Zimmer"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1963,
+    "died": null,
+    "title": "Jensen Huang",
+    "fullName": "Jensen Huang (Jen-Hsun Huang / Hoàng Nhân Huân / 黃仁勳)",
+    "desc": "Doanh nhân công nghệ và kỹ sư điện người Mỹ gốc Đài Loan, người đồng sáng lập, Chủ tịch kiêm CEO của tập đoàn NVIDIA. Ông là người đưa GPU từ chip xử lý đồ họa game trở thành nền tảng phần cứng cốt lõi thúc đẩy cuộc cách mạng trí tuệ nhân tạo (AI) và điện toán hiệu năng cao toàn cầu.",
+    "color": "#ff9f1c",
+    "position": "bottom",
+    "primary_tag": "Business",
+    "tags": [
+      "Business",
+      "Science"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/500px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg",
+    "relations": [
+      "Mark Zuckerberg",
+      "Steve Jobs",
+      "Elon Musk"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1964,
@@ -34660,11 +44561,16 @@ const RAW_DATA = [
     "fullName": "Ma Yun",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/20th_Anniversary_Schwab_Foundation_Gala_Dinner_%2844887783681%29_%28cropped%29.jpg",
     "relations": [
-      "Lôi Quân",
       "Jeff Bezos",
+      "Lôi Quân",
       "Ajay Banga"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1964,
@@ -34682,11 +44588,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Maggie_Cheung_%28cropped%29.jpg/500px-Maggie_Cheung_%28cropped%29.jpg",
     "relations": [
-      "Brad Pitt",
-      "Lê Công Tuấn Anh",
-      "50 Cent"
+      "Vương Gia Vệ",
+      "Lý Tiểu Long",
+      "Lương Triều Vỹ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1964,
@@ -34703,12 +44614,17 @@ const RAW_DATA = [
     "fullName": "Michael Laudrup",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Michael_Laudrup_2016c_%28cropped%29.jpg/500px-Michael_Laudrup_2016c_%28cropped%29.jpg",
     "relations": [
-      "Diego Simeone",
       "Harry Kane",
-      "Kylian Mbappé"
+      "Xavi Hernandez",
+      "Diego Simeone"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -34726,11 +44642,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg/500px-260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg",
     "relations": [
-      "Bill Gates",
+      "Pavel Durov",
       "Jack Ma",
-      "Ajay Banga"
+      "Neil Armstrong"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1964,
@@ -34748,10 +44669,15 @@ const RAW_DATA = [
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Lee_Jae_Myung_20260306.jpg",
     "relations": [
       "Joshua Wong",
-      "Che Guevara",
-      "Vương Đình Huệ"
+      "Zohran Mamdani",
+      "Bernie Sanders"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1965,
@@ -34768,11 +44694,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Cao Kỳ Duyên",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Nguyen_Cao_Ky_Duyen.jpg",
     "relations": [
-      "Yoo Jae-suk",
       "Jimmy Fallon",
+      "Yoo Jae-suk",
       "Diane Morgan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1965,
@@ -34790,10 +44721,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ariane_de_Rothschild_%28cropped%29.jpg",
     "relations": [
       "Ajay Banga",
-      "Vương Đình Huệ",
-      "Jack Ma"
+      "Phạm Nhật Vượng",
+      "Florentino Pérez"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1965,
@@ -34810,11 +44746,16 @@ const RAW_DATA = [
     "fullName": "Dung Hà",
     "image": "",
     "relations": [
-      "Lê Thanh Vân",
       "Năm Cam",
-      "Cameron Diaz"
+      "Lê Thanh Vân",
+      "Hồ Chí Minh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
+    ]
   },
   {
     "born": 1965,
@@ -34831,11 +44772,16 @@ const RAW_DATA = [
     "fullName": "Dmitry Anatolyevich Medvedev (Dmitry Medvedev)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dmitry_Medvedev_%282026-02-06%29.jpg",
     "relations": [
-      "William Ruto",
-      "Takaichi Sanae",
-      "Vương Đình Huệ"
+      "Ôn Gia Bảo",
+      "Aso Taro",
+      "Boris Nemtsov"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1965,
@@ -34852,12 +44798,17 @@ const RAW_DATA = [
     "nationality": "Australian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Ange_Postecoglou_%28cropped%29.jpg",
     "relations": [
+      "Lê Thụy Hải",
       "Marcelo Bielsa",
-      "Diego Simeone",
-      "Park Hang-seo"
+      "Son Heung-min"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -34879,9 +44830,14 @@ const RAW_DATA = [
       "Football"
     ],
     "relations": [
-      "Howard Webb",
-      "Marcelo Bielsa",
-      "Ronaldinho"
+      "Ali Al-Habsi",
+      "Lionel Messi",
+      "Igor Akinfeev"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -34901,10 +44857,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bashar_al-Assad_%28cropped%29.jpg",
     "relations": [
       "Keiko Fujimori",
-      "Nguyễn Văn Thiệu",
-      "Keir Starmer"
+      "Muammar Gaddafi",
+      "Pedro Sánchez"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1965,
@@ -34925,7 +44886,12 @@ const RAW_DATA = [
       "Milan Kundera",
       "Dương Thu Hương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1966,
@@ -34942,11 +44908,16 @@ const RAW_DATA = [
     "fullName": "Nemesio Oseguera Cervantes",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/El_Mencho_San_Francisco.jpeg",
     "relations": [
-      "Al Capone",
-      "Dung Hà",
+      "Pablo Escobar",
+      "Nayib Bukele",
       "Năm Cam"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1966,
@@ -34964,12 +44935,17 @@ const RAW_DATA = [
     "nationality": "Russian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Roman_Abramovich_%28cropped%29.png",
     "relations": [
-      "Son Heung-min",
-      "Kylian Mbappé",
-      "Serena Williams"
+      "Todd Boehly",
+      "Florentino Pérez",
+      "Graeme Souness"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -34988,11 +44964,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "relations": [
       "Nguyễn Thanh Long",
-      "Đỗ Mười",
-      "Trương Tấn Sang"
+      "Lê Thanh Hải",
+      "Nguyễn Thị Bình"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -35013,7 +44994,12 @@ const RAW_DATA = [
     "relations": [
       "Uhuru Kenyatta",
       "Daniel arap Moi",
-      "Gustavo Petro"
+      "Joe Biden"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -35038,6 +45024,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -35057,11 +45048,16 @@ const RAW_DATA = [
     "fullName": "Nguyễn Thanh Long",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Minister_of_Health_Nguyen_Thanh_Long.jpg/500px-Minister_of_Health_Nguyen_Thanh_Long.jpg",
     "relations": [
-      "Tô Lâm",
       "Trịnh Xuân Thanh",
+      "Tô Lâm",
       "Năm Cam"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1966,
@@ -35085,6 +45081,39 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1966,
+    "died": null,
+    "title": "Trần Huỳnh Duy Thức",
+    "fullName": "Trần Huỳnh Duy Thức",
+    "desc": "Kỹ sư công nghệ thông tin, doanh nhân và nhà hoạt động bất đồng chính kiến tại Việt Nam. Ông bị bắt giữ năm 2009 và chịu án 16 năm tù với cáo buộc 'Hoạt động nhằm lật đổ chính quyền nhân dân', trước khi được trả tự do theo quyết định đặc xá vào tháng 9 năm 2024.",
+    "color": "#5b1a99",
+    "position": "top",
+    "primary_tag": "Political",
+    "tags": [
+      "Political"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Huy Đức",
+      "Cù Huy Hà Vũ",
+      "Phạm Đoan Trang"
+    ],
+    "themes": [
+      "Bat dong chinh kien VN"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -35105,10 +45134,15 @@ const RAW_DATA = [
     "relations": [
       "Julian Casablancas",
       "Chester Bennington",
-      "Noel Gallagher"
+      "George Harrison"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -35126,11 +45160,16 @@ const RAW_DATA = [
     "fullName": "Nicole Kidman (Nicole Mary Kidman, Eyes Wide Shut, Moulin Rouge)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Nicole_Kidman-66059_%28cropped%29.jpg",
     "relations": [
-      "Meryl Streep",
-      "Lê Công Tuấn Anh",
-      "Brad Pitt"
+      "Margot Robbie",
+      "Cameron Diaz",
+      "Ricky Gervais"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1967,
@@ -35147,11 +45186,16 @@ const RAW_DATA = [
     "nationality": "Japanese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Okada_Yukiko.jpg",
     "relations": [
-      "Lương Triều Vỹ",
-      "Kon Satoshi",
-      "Koji Yakusho"
+      "Koji Yakusho",
+      "Marina Abramovic",
+      "Mihály Víg"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1967,
@@ -35174,6 +45218,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -35191,11 +45240,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Éric-Emmanuel Schmitt",
-      "Marie Desplechin",
-      "Dương Thu Hương"
+      "Dương Thu Hương",
+      "Dương Nghiễm Mậu",
+      "Đặng Hoàng Giang"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1967,
@@ -35213,10 +45267,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Jimmy_Kimmel_June_2022.jpg",
     "relations": [
       "Jimmy Fallon",
-      "John Malkovich",
-      "Ricky Gervais"
+      "Sydney Sweeney",
+      "Diane Morgan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1967,
@@ -35236,10 +45295,15 @@ const RAW_DATA = [
     "relations": [
       "Julian Casablancas",
       "Liam Gallagher",
-      "Thom Yorke"
+      "Lee Chang-dong"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -35262,7 +45326,12 @@ const RAW_DATA = [
       "Trần Anh Hùng",
       "Xuân Bắc"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1967,
@@ -35283,7 +45352,12 @@ const RAW_DATA = [
       "Javier Milei",
       "José Mujica"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1967,
@@ -35306,6 +45380,66 @@ const RAW_DATA = [
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1967,
+    "died": null,
+    "title": "Hibatullah Akhundzada",
+    "fullName": "Hibatullah Akhundzada (Mullah Hibatullah)",
+    "desc": "Học giả Hồi giáo và lãnh tụ tối cao của Taliban từ năm 2016, trở thành nguyên thủ thực quyền của Tiểu vương quốc Hồi giáo Afghanistan sau khi Taliban tái chiếm Kabul năm 2021. Ông nắm giữ quyền lực tuyệt đối về cả chính trị, quân sự lẫn tôn giáo tại Afghanistan.",
+    "color": "#5b1a99",
+    "position": "bottom",
+    "primary_tag": "Political",
+    "tags": [
+      "Political",
+      "Religious"
+    ],
+    "nationality": "Others",
+    "image": "",
+    "relations": [
+      "Ali Khamenei",
+      "Lệnh Kế Hoạch",
+      "Vương Đình Huệ"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1967,
+    "died": null,
+    "title": "Jürgen Klopp",
+    "fullName": "Jürgen Norbert Klopp",
+    "desc": "Cựu cầu thủ và huấn luyện viên bóng đá lừng danh người Đức, nổi tiếng với triết lý bóng đá 'gegenpressing' giàu năng lượng. Ông giúp Borussia Dortmund giành 2 chức vô địch Bundesliga trước khi dẫn dắt Liverpool vô địch UEFA Champions League 2019 và Premier League 2020 sau 30 năm chờ đợi.",
+    "color": "#55a630",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "German",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2243_by_Stepro_%28cropped%29_%28cropped%29.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2243_by_Stepro_%28cropped%29_%28cropped%29.jpg",
+    "relations": [
+      "Pep Guardiola",
+      "Vicente del Bosque",
+      "Diego Simeone"
+    ],
+    "themes": [
+      "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -35325,11 +45459,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Thom_Yorke_2013.jpg",
     "relations": [
       "Julian Casablancas",
-      "Thành Luke",
-      "Liam Gallagher"
+      "Liam Gallagher",
+      "Thành Luke"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -35348,10 +45487,15 @@ const RAW_DATA = [
     "relations": [
       "Ajay Banga",
       "Hứa Gia Ấn",
-      "Takaichi Sanae"
+      "Florentino Pérez"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Phamnhatvuong2024.jpg/500px-Phamnhatvuong2024.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Phamnhatvuong2024.jpg/500px-Phamnhatvuong2024.jpg",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1968,
@@ -35368,12 +45512,17 @@ const RAW_DATA = [
     "nationality": "Romanian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Cristian_Mungiu_Cannes_2012.jpg",
     "relations": [
-      "Ruben Östlund",
       "Hầu Hiếu Hiền",
-      "Dương Đức Xương"
+      "Ruben Östlund",
+      "Abbas Kiarostami"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -35381,23 +45530,28 @@ const RAW_DATA = [
     "died": 1970,
     "title": "Bong Joon-ho",
     "desc": "Nhà làm phim Hàn Quốc, Bong được biết đến với những bộ phim được giới phê bình đánh giá cao như \"Parasite\", đã đoạt giải Oscar cho Phim hay nhất. Tác phẩm của ông thường pha trộn nhiều thể loại và khám phá các chủ đề xã hội, khiến ông trở thành một trong những đạo diễn có ảnh hưởng nhất trong điện ảnh đương đại.",
-    "color": "#e46a6a",
+    "color": "#ff006e",
     "position": "bottom",
-    "primary_tag": "Art",
+    "primary_tag": "Entertainment",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Entertainment",
+      "Art"
     ],
     "nationality": "Korean",
     "fullName": "Bong Joon-ho (봉준호)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bong_Joon_Ho_at_Busan_Film_Festival%2C_smaller.jpg",
     "relations": [
+      "Roy Andersson",
       "Chloé Zhao",
-      "Ruben Östlund",
-      "Lav Diaz"
+      "Ruben Östlund"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -35415,11 +45569,16 @@ const RAW_DATA = [
     "fullName": "Lôi Quân",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%E9%9B%B7%E5%86%9B_Lei_Jun.jpg",
     "relations": [
-      "Jack Ma",
       "Trương Nhất Minh",
-      "Nadiem Makarim"
+      "Jack Ma",
+      "Triệu Trường Bằng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1969,
@@ -35436,11 +45595,16 @@ const RAW_DATA = [
     "fullName": "Diddy",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Sean_Combs_Cannes_2012_%28cropped%29_4.jpg/500px-Sean_Combs_Cannes_2012_%28cropped%29_4.jpg",
     "relations": [
-      "Elizabeth Holmes",
-      "Ethel Rosenberg",
-      "Alberto Fujimori"
+      "50 Cent",
+      "Donald Trump",
+      "IShowSpeed"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1969,
@@ -35459,9 +45623,14 @@ const RAW_DATA = [
     "relations": [
       "Max Verstappen",
       "Lewis Hamilton",
-      "Sebastian Vettel"
+      "Kimi Antonelli"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1969,
@@ -35479,11 +45648,16 @@ const RAW_DATA = [
     "fullName": "Cate Blanchett (Catherine Elise Blanchett, Lady Galadriel)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Cate_Blanchett-63298_%28cropped_2%29.jpg",
     "relations": [
-      "Tilda Swinton",
+      "Nicole Kidman",
       "Chloé Zhao",
-      "Spike Jonze"
+      "Diane Keaton"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1969,
@@ -35501,10 +45675,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Portrait_of_Mojtaba_Khamenei_%282%29.jpg",
     "relations": [
       "Ali Khamenei",
-      "Lâm Thị Phương Thanh",
-      "Võ Văn Thưởng"
+      "Kim Jong-un",
+      "Vương Hỗ Ninh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1969,
@@ -35523,10 +45702,15 @@ const RAW_DATA = [
     "relations": [
       "Sofia Coppola",
       "David Cronenberg",
-      "Chloé Zhao"
+      "John Malkovich"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -35544,12 +45728,17 @@ const RAW_DATA = [
     ],
     "nationality": "American",
     "relations": [
-      "Tilda Swinton",
-      "Thang Duy",
-      "Lương Triều Vỹ"
+      "John Malkovich",
+      "Woody Allen",
+      "Cameron Diaz"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Ed_Norton_and_Shauna_Robertson_TIFF_2025_%28cropped%29.jpg/500px-Ed_Norton_and_Shauna_Robertson_TIFF_2025_%28cropped%29.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Ed_Norton_and_Shauna_Robertson_TIFF_2025_%28cropped%29.jpg/500px-Ed_Norton_and_Shauna_Robertson_TIFF_2025_%28cropped%29.jpg",
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Steffi Graf",
@@ -35567,12 +45756,17 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Steffi_Graf_in_Hamburg_2010_%28cropped%29.jpg/500px-Steffi_Graf_in_Hamburg_2010_%28cropped%29.jpg",
     "relations": [
-      "Boris Becker",
       "Serena Williams",
+      "Boris Becker",
       "Pete Sampras"
     ],
     "fullName": "Stefanie Maria Graf",
-    "color": "#f46036"
+    "color": "#f46036",
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1969,
@@ -35589,12 +45783,17 @@ const RAW_DATA = [
     "fullName": "Brian Laudrup",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Brian-Laudrup-Darren-Laver-Lars-Hogh_%28cropped%29.jpg",
     "relations": [
-      "Andres Iniesta",
       "Rivaldo",
-      "Ronaldo de Lima"
+      "Otto Rehhagel",
+      "Thierry Henry"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -35616,9 +45815,14 @@ const RAW_DATA = [
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wes_Anderson-7541_%28cropped%29.jpg/500px-Wes_Anderson-7541_%28cropped%29.jpg",
     "relations": [
-      "Vương Gia Vệ",
       "Christopher Nolan",
-      "Federico Fellini"
+      "Jafar Panahi",
+      "Park Chan-wook"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -35637,11 +45841,42 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "",
     "relations": [
-      "Brad Pitt",
-      "Nicole Kidman",
-      "Châu Kiệt Luân"
+      "John Malkovich",
+      "Clint Eastwood",
+      "Nicole Kidman"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1969,
+    "died": 2025,
+    "title": "Hoàng Nam Tiến",
+    "fullName": "Hoàng Nam Tiến",
+    "desc": "Doanh nhân, nhà quản trị công nghệ và tác giả sách nổi tiếng người Việt Nam, con trai út của Thiếu tướng Hoàng Đan. Ông từng giữ chức Chủ tịch FPT Software, FPT Telecom và Phó Chủ tịch Hội đồng trường Đại học FPT, để lại dấu ấn với tác phẩm 'Thư cho em' viết về cha mẹ mình.",
+    "color": "#ff9f1c",
+    "position": "top",
+    "primary_tag": "Business",
+    "tags": [
+      "Business"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Trương Gia Bình",
+      "Hoàng Đan",
+      "Ariane de Rothschild"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1970,
@@ -35659,11 +45894,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Apichatpong_Portrait_02.jpg",
     "relations": [
       "Lav Diaz",
-      "Chloé Zhao",
+      "Federico Fellini",
       "Christopher Nolan"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -35688,6 +45928,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -35705,12 +45950,17 @@ const RAW_DATA = [
     "fullName": "Han Kang (한강, Nobel Prize 2024)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Han_Kang%2C_2024_Nobel_Prize_Laureate_in_Literature_%28cropped%29.jpg",
     "relations": [
-      "Jon Fosse",
-      "Mạc Ngôn",
-      "Mieko Kawakami"
+      "Octavio Paz",
+      "Orhan Pamuk",
+      "Kazuo Ishiguro"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -35729,10 +45979,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Sawano Hiroyuki",
-      "Spike Jonze",
-      "Chloé Zhao"
+      "Hans Zimmer",
+      "Spike Jonze"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1970,
@@ -35749,12 +46004,17 @@ const RAW_DATA = [
     "nationality": "Latin American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Diego_Simeone_-_240422_192621-2_%28cropped%29.jpg",
     "relations": [
+      "Luka Modrić",
       "Didier Drogba",
-      "Pep Guardiola",
-      "Zinedine Zidane"
+      "Vicente del Bosque"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -35772,12 +46032,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Vương Đình Huệ",
       "Võ Văn Thưởng",
-      "Tất Thành Cang"
+      "Vương Đình Huệ",
+      "Bùi Thiện Ngộ"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -35795,12 +46060,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/V%C3%B5_V%C4%83n_Th%C6%B0%E1%BB%9Fng_%282023%29_%28cropped%29.jpg/500px-V%C3%B5_V%C4%83n_Th%C6%B0%E1%BB%9Fng_%282023%29_%28cropped%29.jpg",
     "relations": [
-      "Vương Đình Huệ",
-      "Tất Thành Cang",
-      "Lâm Thị Phương Thanh"
+      "Lâm Thị Phương Thanh",
+      "Lê Minh Hưng",
+      "Nguyễn Thiện Nhân"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -35822,7 +46092,12 @@ const RAW_DATA = [
       "Nayib Bukele",
       "Elon Musk"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1970,
@@ -35839,12 +46114,17 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Southgate_2023.jpg/500px-Southgate_2023.jpg",
     "relations": [
-      "David Beckham",
+      "Alan Pardew",
       "Harry Kane",
-      "Alan Pardew"
+      "David Beckham"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -35864,9 +46144,14 @@ const RAW_DATA = [
     "relations": [
       "Ajay Banga",
       "Mykhailo Fedorov",
-      "Nayib Bukele"
+      "Triệu Trường Bằng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1971,
@@ -35885,9 +46170,14 @@ const RAW_DATA = [
     "relations": [
       "Pedro Sánchez",
       "Ulf Kristersson",
-      "Vương Đình Huệ"
+      "Lee Jae-myung"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1971,
@@ -35904,12 +46194,17 @@ const RAW_DATA = [
     "fullName": "Pep Guardiola",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2797_%28cropped%29.jpg",
     "relations": [
-      "Diego Simeone",
-      "Xavi Hernandez",
-      "Didier Drogba"
+      "Vicente del Bosque",
+      "Luis de la Fuente",
+      "Xavi Hernandez"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -35928,11 +46223,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sofia_Coppola-3275_(cropped).jpg/500px-Sofia_Coppola-3275_(cropped).jpg",
     "relations": [
       "Spike Jonze",
-      "Alejandro González Iñárritu",
-      "Chloé Zhao"
+      "Chloé Zhao",
+      "Miloš Forman"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -35956,6 +46256,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -35973,11 +46278,16 @@ const RAW_DATA = [
     "fullName": "Lance Edward Armstrong",
     "image": "",
     "relations": [
-      "Boris Becker",
       "Steffi Graf",
-      "Venus Williams"
+      "Oscar Pistorius",
+      "Alysa Liu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1971,
@@ -36000,6 +46310,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -36018,11 +46333,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Litmanen_jari.jpg/500px-Litmanen_jari.jpg",
     "relations": [
       "Didier Drogba",
-      "Diego Simeone",
-      "Rivaldo"
+      "Vicente del Bosque",
+      "Eidur Gudjohnsen"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -36042,9 +46362,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Tupac_Shakur_in_1995.jpg/500px-Tupac_Shakur_in_1995.jpg",
     "relations": [
-      "Diane Keaton",
-      "50 Cent",
-      "Tom Cruise"
+      "Eminem",
+      "Mỹ Tâm",
+      "50 Cent"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -36063,12 +46388,17 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Võ Văn Thưởng",
-      "Vương Đình Huệ",
-      "Lâm Thị Phương Thanh"
+      "Hồ Chí Minh",
+      "Lê Thanh Hải",
+      "Đinh La Thăng"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -36088,11 +46418,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Vương Đình Huệ",
-      "Võ Văn Thưởng",
-      "Tất Thành Cang"
+      "Nguyễn Thiện Nhân",
+      "Nguyễn Thị Kim Tiến"
     ],
     "themes": [
       "VN Modern Communism"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)",
+      "cùng chủ đề (VN Modern Communism)"
     ]
   },
   {
@@ -36115,7 +46450,12 @@ const RAW_DATA = [
       "Katalin Karikó",
       "Terence Tao"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1971,
@@ -36134,10 +46474,15 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hung_Cao.jpg/500px-Hung_Cao.jpg",
     "relations": [
       "Donald Trump",
-      "Barack Obama",
-      "Chester W. Nimitz"
+      "Chester W. Nimitz",
+      "Barack Obama"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1971,
@@ -36155,11 +46500,71 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Howard_Webb_march11.jpg/500px-Howard_Webb_march11.jpg",
     "relations": [
       "Pierluigi Collina",
-      "Cristiano Ronaldo",
-      "David Beckham"
+      "David Beckham",
+      "Cristiano Ronaldo"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1971,
+    "died": null,
+    "title": "Quan Kế Huy",
+    "fullName": "Quan Kế Huy (Ke Huy Quan / Jonathan Ke Quan)",
+    "desc": "Nam diễn viên người Mỹ gốc Hoa sinh tại Sài Gòn, nổi tiếng từ thời niên thiếu qua các phim kinh điển 'Indiana Jones and the Temple of Doom' và 'The Goonies'. Sau gần hai thập kỷ vắng bóng, ông trở lại ngoạn mục và giành giải Oscar Nam diễn viên phụ xuất sắc nhất năm 2023 cho 'Everything Everywhere All at Once'.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Ke_Huy_Quan_GalaxyCon_Raleigh_July%2C_24%2C_2026_724.jpg/500px-Ke_Huy_Quan_GalaxyCon_Raleigh_July%2C_24%2C_2026_724.jpg",
+    "relations": [
+      "Brad Pitt",
+      "John Malkovich",
+      "Lê Công Tuấn Anh"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1971,
+    "died": null,
+    "title": "Jonny Greenwood",
+    "fullName": "Jonathan Richard Guy Greenwood",
+    "desc": "Nhạc sĩ, tay guitar chính và nghệ sĩ đa nhạc cụ của ban nhạc rock huyền thoại Radiohead, đồng thời là nhà soạn nhạc phim được đánh giá rất cao tại Hollywood. Anh từng nhận nhiều đề cử Oscar cho nhạc phim xuất sắc qua các tác phẩm hợp tác cùng đạo diễn Paul Thomas Anderson như 'There Will Be Blood' và 'Phantom Thread'.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment",
+      "Art"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/RadioheadO2241125-118_%2854953107146%29_%28cropped%29.jpg/500px-RadioheadO2241125-118_%2854953107146%29_%28cropped%29.jpg",
+    "relations": [
+      "Matt Bellamy",
+      "Thom Yorke",
+      "George Harrison"
+    ],
+    "themes": [
+      "Rocker"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -36178,11 +46583,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Asghar_Farhadi_in_2018-2_%28cropped%29.jpg",
     "relations": [
       "Joachim Trier",
-      "Cristian Mungiu",
-      "Jafar Panahi"
+      "Jafar Panahi",
+      "Dương Đức Xương"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -36202,10 +46612,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Eminem_2021_Color_Corrected.jpg/500px-Eminem_2021_Color_Corrected.jpg",
     "relations": [
       "50 Cent",
-      "Kurt Cobain",
-      "Tupac Shakur"
+      "Tupac Shakur",
+      "XXXTENTACION"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1972,
@@ -36223,10 +46638,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ng%C3%B4_B%E1%BA%A3o_Ch%C3%A2u.JPG",
     "relations": [
       "Hoàng Tụy",
-      "Lê Bá Khánh Trình",
+      "Vương Hồng",
       "Terence Tao"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Phan Thị Bích Hằng",
@@ -36242,11 +46662,16 @@ const RAW_DATA = [
     ],
     "nationality": "Vietnamese",
     "relations": [
-      "Dương Văn Minh",
-      "Shinzo Abe",
-      "Daniel arap Moi"
+      "Lê Công Tuấn Anh",
+      "Dung Hà",
+      "Mỹ Linh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "title": "Zinedine Zidane",
@@ -36264,9 +46689,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg",
     "relations": [
-      "Diego Simeone",
-      "Didier Drogba",
-      "Ali Al-Habsi"
+      "Vicente del Bosque",
+      "Luka Modrić",
+      "Florentino Pérez"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -36284,12 +46714,17 @@ const RAW_DATA = [
     "fullName": "Pavel Nedvěd",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Pavel_Nedv%C4%9Bd.jpg/500px-Pavel_Nedv%C4%9Bd.jpg",
     "relations": [
-      "Ronaldo de Lima",
-      "Didier Drogba",
-      "Rivaldo"
+      "Graeme Souness",
+      "George Weah",
+      "Ronaldo de Lima"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -36307,11 +46742,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
-      "Éric-Emmanuel Schmitt",
-      "Jon Fosse",
-      "Mieko Kawakami"
+      "Nguyễn Khoa Điềm",
+      "Marie Desplechin",
+      "Anne Carson"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1972,
@@ -36329,12 +46769,17 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Liam_Gallagher.jpg",
     "relations": [
-      "Julian Casablancas",
-      "Thom Yorke",
-      "Noel Gallagher"
+      "Noel Gallagher",
+      "Lee Chang-dong",
+      "Ringo Starr"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -36356,7 +46801,12 @@ const RAW_DATA = [
       "Tom Cruise",
       "Leonardo DiCaprio"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1972,
@@ -36377,7 +46827,12 @@ const RAW_DATA = [
       "Justin Trudeau",
       "Emmanuel Macron"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1972,
@@ -36394,11 +46849,16 @@ const RAW_DATA = [
     "fullName": "Yoo Jae-suk (유재석)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Yoo_Jae-suk_%28cropped%29.jpg/500px-Yoo_Jae-suk_%28cropped%29.jpg",
     "relations": [
-      "Lee Kwang-soo",
       "Song Ji-hyo",
+      "Lee Kwang-soo",
       "G-Dragon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1972,
@@ -36416,11 +46876,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Rivaldo.jpg",
     "relations": [
       "Ronaldo de Lima",
-      "Ronaldinho",
-      "Pelé"
+      "Pelé",
+      "Ronaldinho"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -36441,9 +46906,14 @@ const RAW_DATA = [
     "relations": [
       "Tự Long",
       "Xuân Bắc",
-      "Asghar Farhadi"
+      "Lê Công Tuấn Anh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1973,
@@ -36460,12 +46930,17 @@ const RAW_DATA = [
     "fullName": "Todd Boehly",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Todd_Boehly_Autumn_2024.jpg/500px-Todd_Boehly_Autumn_2024.jpg",
     "relations": [
-      "Daniel Levy",
       "Roman Abramovich",
-      "Ajay Banga"
+      "Florentino Pérez",
+      "Daniel Levy"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -36485,10 +46960,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/T%E1%BB%B1%20Long%202026.png",
     "relations": [
       "Xuân Bắc",
-      "Công Lý",
-      "Thang Duy"
+      "Lê Công Tuấn Anh",
+      "Công Lý"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1974,
@@ -36505,12 +46985,17 @@ const RAW_DATA = [
     "fullName": "Joachim Trier",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Joachim_Trier-9987_%28cropped%29.jpg/500px-Joachim_Trier-9987_%28cropped%29.jpg",
     "relations": [
+      "Renate Reinsve",
       "Asghar Farhadi",
-      "Ruben Östlund",
-      "Christopher Nolan"
+      "Hầu Hiếu Hiền"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -36529,11 +47014,16 @@ const RAW_DATA = [
     "fullName": "Leonardo DiCaprio",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/LeoPTABFI191125-28_%28cropped%29.jpg/500px-LeoPTABFI191125-28_%28cropped%29.jpg",
     "relations": [
-      "Cameron Diaz",
       "Meryl Streep",
+      "Cameron Diaz",
       "Tom Cruise"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1974,
@@ -36551,11 +47041,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Tran_Lap_MTV_EXIT_concert_Ha_Noi_2012_01_%28crop%29.jpg/500px-Tran_Lap_MTV_EXIT_concert_Ha_Noi_2012_01_%28crop%29.jpg",
     "relations": [
       "Thành Luke",
-      "Julian Casablancas",
+      "Ringo Starr",
       "Thom Yorke"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -36575,9 +47070,14 @@ const RAW_DATA = [
     "relations": [
       "Dương Thúy Vi",
       "Nguyễn Thúy Hiền",
-      "Boris Becker"
+      "Steffi Graf"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1974,
@@ -36595,10 +47095,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Jimmy_Fallon-TTL_4575_%2811046141004%29_%285x7_cropped_and_rotated%29.jpg",
     "relations": [
       "Jimmy Kimmel",
-      "Diane Morgan",
-      "50 Cent"
+      "Yoo Jae-suk",
+      "Robin Williams"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1974,
@@ -36622,6 +47127,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -36640,9 +47150,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/VictoriaBeckham2018-2-Crop.jpg/500px-VictoriaBeckham2018-2-Crop.jpg",
     "relations": [
-      "David Beckham"
+      "David Beckham",
+      "KSI",
+      "Brad Pitt"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1975,
@@ -36663,7 +47180,12 @@ const RAW_DATA = [
       "Ngô Bảo Châu",
       "Vương Hồng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1975,
@@ -36683,11 +47205,15 @@ const RAW_DATA = [
     "relations": [
       "Landon Donovan",
       "Howard Webb",
-      "Diego Maradona",
-      "Victoria Beckham"
+      "Diego Maradona"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -36705,11 +47231,16 @@ const RAW_DATA = [
     "nationality": "Italian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Asia_Argento_in_2019.jpg",
     "relations": [
+      "Châu Kiệt Luân",
       "PewDiePie",
-      "Leonardo DiCaprio",
-      "Cameron Diaz"
+      "Leonardo DiCaprio"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1975,
@@ -36728,8 +47259,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Curtis_%2250_Cent%22_Jackson_visits_Barksdale_AFB_%285%29_%28cropped%29.jpg/500px-Curtis_%2250_Cent%22_Jackson_visits_Barksdale_AFB_%285%29_%28cropped%29.jpg",
     "relations": [
       "Eminem",
-      "Jimmy Fallon",
+      "Châu Kiệt Luân",
       "Julian Casablancas"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -36747,11 +47283,16 @@ const RAW_DATA = [
     "nationality": "Latin American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Pdta._Keiko_Fujimori_%283x4_cropped%29.jpg/500px-Pdta._Keiko_Fujimori_%283x4_cropped%29.jpg",
     "relations": [
-      "Gustavo Petro",
       "Yamandú Orsi",
+      "Gustavo Petro",
       "Javier Milei"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1975,
@@ -36773,7 +47314,12 @@ const RAW_DATA = [
       "Ricky Gervais",
       "Emma Stone"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1975,
@@ -36790,10 +47336,42 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/M%E1%BB%B9_Linh_GMTQ.jpg/500px-M%E1%BB%B9_Linh_GMTQ.jpg",
     "relations": [
+      "Mỹ Tâm",
       "Trịnh Công Sơn",
-      "Mỹ Tâm"
+      "Lê Công Tuấn Anh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1975,
+    "died": null,
+    "title": "Tiger Woods",
+    "fullName": "Tiger Woods (Eldrick Tont Woods)",
+    "desc": "Vận động viên golf huyền thoại người Mỹ, được xem là một trong những tay golf vĩ đại và có ảnh hưởng nhất lịch sử môn thể thao này. Với 15 danh hiệu major và kỷ lục 82 chiến thắng tại PGA Tour (ngang bằng Sam Snead), anh đã đưa golf trở thành môn thể thao đại chúng toàn cầu.",
+    "color": "#55a630",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg/500px-President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg",
+    "relations": [
+      "Usain Bolt",
+      "Michael Phelps",
+      "Michael Jordan"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1976,
@@ -36817,6 +47395,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -36835,10 +47418,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_%28cropped%29.jpg/500px-Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_%28cropped%29.jpg",
     "relations": [
       "Sandra Hüller",
-      "Thang Duy",
-      "Christopher Nolan"
+      "Edward Norton",
+      "Thang Duy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1976,
@@ -36860,7 +47448,12 @@ const RAW_DATA = [
       "Lê Công Tuấn Anh",
       "Công Lý"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1976,
@@ -36878,10 +47471,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Mieko Kawakami",
-      "Nguyễn Khoa Điềm",
-      "Éric-Emmanuel Schmitt"
+      "Éric-Emmanuel Schmitt",
+      "Nguyễn Khoa Điềm"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1976,
@@ -36898,12 +47496,17 @@ const RAW_DATA = [
     "fullName": "Trương Anh Ngọc",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Truong_Anh_Ngoc_%28cropped%29.jpg/500px-Truong_Anh_Ngoc_%28cropped%29.jpg",
     "relations": [
-      "Lê Công Vinh",
-      "Ronaldo de Lima",
-      "David Beckham"
+      "Osvaldo Ardiles",
+      "Nguyễn Quang Hải",
+      "Lê Thụy Hải"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -36922,9 +47525,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Alexey_Navalny_2018_%28cropped%29.png",
     "relations": [
-      "Mykhailo Fedorov",
-      "Stepan Bandera",
-      "William Ruto"
+      "Vương Kỳ Sơn",
+      "Trương Tấn Sang",
+      "Vladimir Bukovsky"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -36946,7 +47554,12 @@ const RAW_DATA = [
     "relations": [
       "Rivaldo",
       "George Weah",
-      "Landon Donovan"
+      "Luka Modrić"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -36964,11 +47577,16 @@ const RAW_DATA = [
     "nationality": "Taiwanese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ruby_Lin_at_the_57th_Golden_Bell_Awards_in_October_2022.png",
     "relations": [
-      "Châu Kiệt Luân",
       "Hứa Quang Hán",
-      "Lee Kwang-soo"
+      "Châu Kiệt Luân",
+      "Emma Watson"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1976,
@@ -36985,12 +47603,17 @@ const RAW_DATA = [
     "fullName": "Judit Polgár",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Judit_Polg%C3%A1r_2013.jpg/500px-Judit_Polg%C3%A1r_2013.jpg",
     "relations": [
-      "Magnus Carlsen",
       "Garry Kasparov",
-      "Ian Nepomniachtchi"
+      "Magnus Carlsen",
+      "Đinh Lập Nhân"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -37008,11 +47631,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "",
     "relations": [
+      "Nguyễn Trần Duy Nhất",
       "Nguyễn Thúy Hiền",
-      "Venus Williams",
-      "Juan Martín del Potro"
+      "Lý Hoàng Nam"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1976,
@@ -37027,13 +47655,18 @@ const RAW_DATA = [
       "Literature"
     ],
     "nationality": "Japanese",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Mieko_Kawakami.jpg/500px-Mieko_Kawakami.jpg",
     "relations": [
       "Jon Fosse",
-      "Trần Dần",
-      "Che Guevara"
+      "Kazuo Ishiguro",
+      "Anne Carson"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1976,
@@ -37051,10 +47684,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Nguyễn Huy Thiệp",
-      "Nguyễn Quang Sáng",
-      "Kawabata Yasunari"
+      "Michel Houellebecq",
+      "Bảo Ninh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1977,
@@ -37072,10 +47710,15 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Ichikawa Takuji",
-      "Hàn Mặc Tử",
-      "Thuận"
+      "Anne Carson",
+      "Dương Thu Hương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1977,
@@ -37093,10 +47736,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/500px-Emmanuel_Macron_2025_%28cropped%29.jpg",
     "relations": [
       "Pedro Sánchez",
-      "Hung Cao",
-      "Tưởng Vạn An"
+      "Phan Văn Giang",
+      "Đinh La Thăng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1977,
@@ -37114,11 +47762,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Thierry_Henry_%2851649035951%29_%28cropped%29.jpg/500px-Thierry_Henry_%2851649035951%29_%28cropped%29.jpg",
     "relations": [
       "Landon Donovan",
-      "Tim Cahill",
-      "Son Heung-min"
+      "Kylian Mbappé",
+      "Bobby Robson"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -37137,10 +47790,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Tom_Brady_2021.jpg/500px-Tom_Brady_2021.jpg",
     "relations": [
       "Pete Sampras",
-      "Landon Donovan",
-      "Stephen Curry"
+      "Stephen Curry",
+      "Tim Cahill"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1977,
@@ -37159,10 +47817,41 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg",
     "relations": [
       "Gustavo Petro",
-      "Lionel Messi",
-      "Gabriel García Márquez"
+      "Gabriel García Márquez",
+      "Lionel Messi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1977,
+    "died": null,
+    "title": "Triệu Trường Bằng",
+    "fullName": "Triệu Trường Bằng (Changpeng Zhao, CZ, 赵长鹏)",
+    "desc": "Doanh nhân công nghệ người Canada gốc Hoa, người sáng lập và cựu CEO của Binance — sàn giao dịch tiền mã hóa lớn nhất thế giới theo khối lượng giao dịch. Ông là một trong những nhân vật có tầm ảnh hưởng lớn nhất trong ngành công nghiệp blockchain và tài sản số toàn cầu.",
+    "color": "#ff9f1c",
+    "position": "bottom",
+    "primary_tag": "Business",
+    "tags": [
+      "Business"
+    ],
+    "nationality": "Chinese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Changpeng_Zhao_in_2022.jpg/500px-Changpeng_Zhao_in_2022.jpg",
+    "relations": [
+      "Vitalik Buterin",
+      "Elon Musk",
+      "Ajay Banga"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1978,
@@ -37180,11 +47869,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Ryusuke_Hamaguchi_%28HKAFF2018%29_%28cropped%29.png",
     "relations": [
       "Lav Diaz",
-      "Kon Satoshi",
-      "Shunji Iwai"
+      "David Cronenberg",
+      "Béla Tarr"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -37207,7 +47901,12 @@ const RAW_DATA = [
       "Kim Min-hee",
       "Cillian Murphy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1978,
@@ -37226,9 +47925,14 @@ const RAW_DATA = [
     "relations": [
       "LeBron James",
       "Stephen Curry",
-      "David Beckham"
+      "Michael Jordan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Phạm Đoan Trang",
@@ -37246,9 +47950,14 @@ const RAW_DATA = [
     "position": "top",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Pham_Doan_Trang-Headshot-e1646028486289-332x332.jpg/250px-Pham_Doan_Trang-Headshot-e1646028486289-332x332.jpg",
     "relations": [
+      "Trần Huỳnh Duy Thức",
       "Cù Huy Hà Vũ",
-      "Trần Dần",
-      "Huy Đức"
+      "Hoàng Minh Chính"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Bat dong chinh kien VN)",
+      "cùng chủ đề (Bat dong chinh kien VN)"
     ]
   },
   {
@@ -37267,11 +47976,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Ei%C3%B0ur_Gu%C3%B0johnsen_2018.jpg/500px-Ei%C3%B0ur_Gu%C3%B0johnsen_2018.jpg",
     "relations": [
       "Didier Drogba",
-      "Diego Simeone",
-      "Thierry Henry"
+      "Jari Litmanen",
+      "Landon Donovan"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -37291,11 +48005,16 @@ const RAW_DATA = [
     "nationality": "Taiwanese",
     "image": "",
     "relations": [
-      "Khaled Hosseini",
-      "Ocean Vuong",
-      "Éric-Emmanuel Schmitt"
+      "Éric-Emmanuel Schmitt",
+      "Hầu Hiếu Hiền",
+      "Hứa Quang Hán"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1978,
@@ -37319,6 +48038,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -37340,7 +48064,12 @@ const RAW_DATA = [
       "Mã Anh Cửu",
       "Thái Anh Văn"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1978,
@@ -37363,6 +48092,40 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1978,
+    "died": null,
+    "title": "Matt Bellamy",
+    "fullName": "Matt Bellamy (Matthew James Bellamy)",
+    "desc": "Ca sĩ chính, nghệ sĩ guitar, piano và nhạc sĩ sáng tác chính của ban nhạc rock lừng danh nước Anh Muse. Nổi tiếng với chất giọng giả thanh cao vút, kỹ thuật guitar điêu luyện và những buổi trình diễn sân vận động hoành tráng, anh cùng Muse giành 2 giải Grammy.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment",
+      "Art"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/20180603_N%C3%BCrnberg_Rock_im_Park_Muse_0382.jpg/500px-20180603_N%C3%BCrnberg_Rock_im_Park_Muse_0382.jpg",
+    "relations": [
+      "Jonny Greenwood",
+      "Thom Yorke",
+      "Conor Mason"
+    ],
+    "themes": [
+      "Rocker"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -37382,9 +48145,14 @@ const RAW_DATA = [
     "relations": [
       "Sawano Hiroyuki",
       "Triệu Lôi",
-      "G-Dragon"
+      "Julian Casablancas"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1979,
@@ -37403,10 +48171,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Heath_Ledger_%282%29.jpg/500px-Heath_Ledger_%282%29.jpg",
     "relations": [
       "Michael Caine",
-      "Nicole Kidman",
-      "Andrew Garfield"
+      "Leonardo DiCaprio",
+      "Emma Stone"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1979,
@@ -37426,9 +48199,14 @@ const RAW_DATA = [
     "relations": [
       "Chloé Zhao",
       "Tilda Swinton",
-      "Diane Keaton"
+      "Lương Triều Vỹ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1979,
@@ -37451,6 +48229,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -37468,11 +48251,16 @@ const RAW_DATA = [
     "fullName": "Vitas (Vitaliy Vladasovich Grachev)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/VVitas.jpg",
     "relations": [
-      "Tùng Dương",
-      "G-Dragon",
-      "Shakira"
+      "milet",
+      "Shakira",
+      "Tùng Dương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1979,
@@ -37490,10 +48278,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/F12019_Schloss_Gabelhofen_%2822%29_%28cropped%29.jpg/500px-F12019_Schloss_Gabelhofen_%2822%29_%28cropped%29.jpg",
     "relations": [
       "Rory McIlroy",
-      "Stephen Bunting",
-      "Sebastian Vettel"
+      "Sebastian Vettel",
+      "Stephen Bunting"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1979,
@@ -37511,9 +48304,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "",
     "relations": [
-      "Lee Jae-myung",
+      "Trương Tấn Sang",
       "Zohran Mamdani",
-      "Tưởng Vạn An"
+      "Gustavo Petro"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -37535,7 +48333,90 @@ const RAW_DATA = [
       "Nguyễn Trần Duy Nhất",
       "Nguyễn Thị Ánh Viên"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1979,
+    "died": null,
+    "title": "Adam Levine",
+    "fullName": "Adam Noah Levine",
+    "desc": "Ca sĩ, nhạc sĩ và nhân vật truyền hình người Mỹ, thủ lĩnh của ban nhạc pop-rock nổi tiếng Maroon 5. Với hàng loạt bản hit toàn cầu như 'Moves Like Jagger', 'Sugar', 'Girls Like You' và vai trò huấn luyện viên kỳ cựu của chương trình The Voice, anh là gương mặt quen thuộc của văn hóa đại chúng Mỹ.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Maroon_5_11_19_2016_-58_%2831101308922%29_%28cropped%29.jpg/500px-Maroon_5_11_19_2016_-58_%2831101308922%29_%28cropped%29.jpg",
+    "relations": [
+      "Ryan Tedder",
+      "Justin Bieber",
+      "Shakira"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1979,
+    "died": null,
+    "title": "Ryan Tedder",
+    "fullName": "Ryan Benjamin Tedder",
+    "desc": "Ca sĩ chính của ban nhạc OneRepublic, đồng thời là một trong những nhạc sĩ và nhà sản xuất âm nhạc thành công nhất thế giới. Anh đứng sau hàng loạt ca khúc đứng đầu bảng xếp hạng cho Adele ('Rumour Has It'), Beyoncé ('Halo'), Leona Lewis và Taylor Swift, giành 3 giải Grammy.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/RyanTedderphotocall_%28cropped%29.jpg/500px-RyanTedderphotocall_%28cropped%29.jpg",
+    "relations": [
+      "Adam Levine",
+      "Sơn Tùng M-TP",
+      "KSI"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1979,
+    "died": null,
+    "title": "Lee Hyori",
+    "fullName": "Lee Hyori (이효리)",
+    "desc": "Nữ ca sĩ, biểu tượng thời trang và nhân vật giải trí hàng đầu Hàn Quốc, được mệnh danh là 'Nữ hoàng gợi cảm' của K-pop thế hệ đầu. Khởi đầu cùng nhóm Fin.K.L trước khi bùng nổ solo với '10 Minutes' và 'U-Go-Girl', cô có sức ảnh hưởng văn hóa sâu rộng tại Hàn Quốc suốt hơn hai thập kỷ.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "South Korean",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Lee_Hyori_in_May_2025_01.png/500px-Lee_Hyori_in_May_2025_01.png",
+    "relations": [
+      "Mỹ Tâm",
+      "G-Dragon",
+      "Sơn Tùng M-TP"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1980,
@@ -37553,11 +48434,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ronaldinho_in_2019.jpg",
     "relations": [
       "Rivaldo",
-      "Ali Al-Habsi",
-      "Landon Donovan"
+      "Lê Công Vinh",
+      "Nguyễn Quang Hải"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -37576,11 +48462,16 @@ const RAW_DATA = [
     "nationality": "Canadian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg/500px-GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg",
     "relations": [
-      "Andrew Garfield",
-      "Leonardo DiCaprio",
-      "Cameron Diaz"
+      "Oscar Pistorius",
+      "Emma Stone",
+      "Justin Bieber"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1980,
@@ -37603,6 +48494,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -37621,11 +48517,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Kim_Kardashian_West_2014.jpg",
     "relations": [
-      "Diane Morgan",
-      "Yoo Jae-suk",
-      "KSI"
+      "Donald Trump",
+      "KSI",
+      "Song Ji-hyo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1980,
@@ -37643,11 +48544,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Xavi_Hern%C3%A1ndez_-_002_%28cropped%29.jpg",
     "relations": [
       "Pep Guardiola",
-      "Diego Simeone",
-      "Landon Donovan"
+      "Luis de la Fuente",
+      "Ferenc Puskás"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -37657,10 +48563,10 @@ const RAW_DATA = [
     "desc": "Nhà soạn nhạc, nhà sản xuất âm nhạc và nghệ sĩ dương cầm lừng danh người Nhật Bản. Ông nổi tiếng toàn cầu với phong cách giao hưởng kết hợp nhạc điện tử và rock (epic/orchestral) hào hùng, giàu cảm xúc, đứng sau những bản nhạc phim kinh điển cho hàng loạt anime bom tấn như \"Đại chiến Titan\" (Attack on Titan), \"Mobile Suit Gundam Unicorn\", \"Kill la Kill\", \"Guilty Crown\", \"Thất hình đại tội\" (The Seven Deadly Sins) và \"Solo Leveling\".",
     "color": "#ff006e",
     "position": "bottom",
-    "primary_tag": "Art",
+    "primary_tag": "Entertainment",
     "tags": [
-      "Art",
-      "Entertainment"
+      "Entertainment",
+      "Art"
     ],
     "nationality": "Japanese",
     "fullName": "Hiroyuki Sawano (澤野 弘之)",
@@ -37670,7 +48576,12 @@ const RAW_DATA = [
       "Vinh Khuất",
       "Kenshi Yonezu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1980,
@@ -37691,7 +48602,12 @@ const RAW_DATA = [
       "Tony Blair",
       "Margaret Thatcher"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1981,
@@ -37714,6 +48630,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -37737,6 +48658,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -37755,11 +48681,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Park_Ji-sung_G20_Seoul_Summit_Ambassador_%28cropped%29.jpg",
     "relations": [
       "Ali Al-Habsi",
-      "Tim Cahill",
+      "Osvaldo Ardiles",
       "Son Heung-min"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -37780,7 +48711,12 @@ const RAW_DATA = [
     "relations": [
       "Châu Kiệt Luân",
       "Trang Pháp",
-      "KSI"
+      "Olivia Rodrigo"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -37804,6 +48740,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -37825,7 +48766,12 @@ const RAW_DATA = [
       "Gustavo Petro",
       "Elon Musk"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1981,
@@ -37846,7 +48792,12 @@ const RAW_DATA = [
       "Yoo Jae-suk",
       "Taeyeon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1981,
@@ -37864,9 +48815,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/MY_TAM_-_LIGHT_%26_SHADOW_LIVE_-_INAX_VIETNAM.jpg/500px-MY_TAM_-_LIGHT_%26_SHADOW_LIVE_-_INAX_VIETNAM.jpg",
     "relations": [
       "Mỹ Linh",
-      "Trịnh Công Sơn"
+      "Trịnh Công Sơn",
+      "Sơn Tùng M-TP"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1982,
@@ -37885,9 +48842,14 @@ const RAW_DATA = [
     "relations": [
       "Bong Joon-ho",
       "Thang Duy",
-      "Ruben Östlund"
+      "Sandra Hüller"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1982,
@@ -37904,11 +48866,16 @@ const RAW_DATA = [
     "fullName": "Công nương Kate",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Princess_of_Wales_in_2023_%28cropped%2903.JPG/500px-Princess_of_Wales_in_2023_%28cropped%2903.JPG",
     "relations": [
-      "Nayib Bukele",
-      "Tất Thành Cang",
-      "Dominik Tarczyński"
+      "Công nương Diana",
+      "Victoria Beckham",
+      "Thái Kỳ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1982,
@@ -37925,11 +48892,16 @@ const RAW_DATA = [
     "fullName": "Lee Chong Wei",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Lee_Chong_Wei%2C_SEA_Games_2017_%28cropped%29.jpg",
     "relations": [
-      "Boris Becker",
+      "Lin Dan",
       "Venus Williams",
       "Stephen Curry"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1982,
@@ -37950,7 +48922,12 @@ const RAW_DATA = [
       "Mykhailo Fedorov",
       "Viktor Yanukovych"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1982,
@@ -37968,12 +48945,17 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Chlo%C3%A9_Zhao_at_the_2026_Berlin_International_Film_Festival-68507.jpg/500px-Chlo%C3%A9_Zhao_at_the_2026_Berlin_International_Film_Festival-68507.jpg",
     "relations": [
-      "Christopher Nolan",
       "Vương Gia Vệ",
+      "Christopher Nolan",
       "Bong Joon-ho"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -37997,6 +48979,38 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1982,
+    "died": null,
+    "title": "Nguyễn Ngọc Thủy",
+    "fullName": "Nguyễn Ngọc Thủy (Shark Thủy)",
+    "desc": "Doanh nhân Việt Nam, nhà sáng lập và Chủ tịch Tập đoàn Egroup cùng hệ thống trung tâm Anh ngữ Apax Leaders, từng được biết đến rộng rãi qua chương trình Shark Tank Việt Nam. Năm 2024, ông bị khởi tố và bắt tạm giam để điều tra về tội lừa đảo chiếm đoạt tài sản.",
+    "color": "#555555",
+    "position": "top",
+    "primary_tag": "Criminal",
+    "tags": [
+      "Criminal",
+      "Business"
+    ],
+    "nationality": "Vietnamese",
+    "image": "",
+    "relations": [
+      "Elizabeth Holmes",
+      "Nguyễn Thanh Long",
+      "Trương Gia Bình"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
     ]
   },
   {
@@ -38015,10 +49029,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Edward_Snowden_2013-10-9_%281%29_%28cropped%29.jpg/500px-Edward_Snowden_2013-10-9_%281%29_%28cropped%29.jpg",
     "relations": [
       "Aaron Swartz",
-      "Venus Williams",
-      "Helen Keller"
+      "Robert Hanssen",
+      "Venus Williams"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1983,
@@ -38035,11 +49054,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Point_Won_%287758865282%29.jpg/500px-Point_Won_%287758865282%29.jpg",
     "relations": [
-      "Venus Williams",
-      "Andy Murray",
-      "Maria Sharapova"
+      "Lee Chong Wei",
+      "Steffi Graf",
+      "Serena Williams"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1983,
@@ -38060,7 +49084,12 @@ const RAW_DATA = [
       "Nadiem Makarim",
       "Pavel Durov"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1983,
@@ -38077,12 +49106,17 @@ const RAW_DATA = [
     "nationality": "Belgian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Kim_Clijsters.jpg/500px-Kim_Clijsters.jpg",
     "relations": [
-      "Pete Sampras",
-      "Steffi Graf",
-      "Venus Williams"
+      "John McEnroe",
+      "Alex Eala",
+      "Boris Becker"
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)"
     ]
   },
   {
@@ -38104,7 +49138,12 @@ const RAW_DATA = [
     "relations": [
       "Ca nương Kiều Anh",
       "Trang Pháp",
-      "Trương Minh Quý"
+      "Mỹ Linh"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -38126,7 +49165,12 @@ const RAW_DATA = [
       "Anya Taylor-Joy",
       "Daniel Radcliffe"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1984,
@@ -38144,11 +49188,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Nawapol_Thamrongrattanarit_at_82nd_Venice_International_Film_Festival-1_%28cropped%29.jpg",
     "relations": [
       "Apichatpong Weerasethakul",
-      "Bong Joon-ho",
-      "Trương Minh Quý"
+      "Trương Minh Quý",
+      "Abbas Kiarostami"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -38167,10 +49216,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped%29.jpg",
     "relations": [
       "Pedro Sánchez",
-      "Đỗ Mười",
-      "Trương Tấn Sang"
+      "Thái Kỳ",
+      "Lee Jae-myung"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1984,
@@ -38191,7 +49245,12 @@ const RAW_DATA = [
       "Kobe Bryant",
       "Michael Jordan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1984,
@@ -38209,10 +49268,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Ross_Ulbricht_by_Gage_Skidmore.jpg/500px-Ross_Ulbricht_by_Gage_Skidmore.jpg",
     "relations": [
       "Elizabeth Holmes",
-      "Edward Snowden",
-      "Diddy"
+      "Jeffrey Epstein",
+      "Todd Boehly"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1984,
@@ -38231,9 +49295,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "",
     "relations": [
-      "Ajay Banga",
       "Pavel Durov",
-      "Mykhailo Fedorov"
+      "Ajay Banga",
+      "Trương Nhất Minh"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -38252,9 +49321,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Pavel_Durov_sitting_portrait_%28cropped%29.jpg/500px-Pavel_Durov_sitting_portrait_%28cropped%29.jpg",
     "relations": [
-      "Martin Luther",
-      "Muammar Gaddafi",
-      "Nadiem Makarim"
+      "Jeff Bezos",
+      "Nadiem Makarim",
+      "Triệu Trường Bằng"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -38272,12 +49346,17 @@ const RAW_DATA = [
     "nationality": "Spanish",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Spain_-_Chile_-_10-09-2013_-_Geneva_-_Andres_Iniesta_4.jpg",
     "relations": [
+      "Vicente del Bosque",
       "Tim Cahill",
-      "Rivaldo",
-      "Ronaldo de Lima"
+      "Rivaldo"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -38295,11 +49374,16 @@ const RAW_DATA = [
     "fullName": "Elizabeth Anne Holmes",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/500px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg",
     "relations": [
-      "Ross Ulbricht",
       "Elon Musk",
+      "Ross Ulbricht",
       "Jeffrey Epstein"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1984,
@@ -38321,7 +49405,38 @@ const RAW_DATA = [
       "Clint Mansell",
       "Christopher Nolan"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1984,
+    "died": null,
+    "title": "Mark Zuckerberg",
+    "fullName": "Mark Elliot Zuckerberg",
+    "desc": "Doanh nhân công nghệ và lập trình viên người Mỹ, người đồng sáng lập, Chủ tịch kiêm CEO của Meta Platforms (tiền thân là Facebook). Ra mắt từ ký túc xá Đại học Harvard năm 2004, mạng xã hội của ông đã kết nối hàng tỷ người trên toàn cầu và định hình lại truyền thông kỹ thuật số hiện đại.",
+    "color": "#ff9f1c",
+    "position": "bottom",
+    "primary_tag": "Business",
+    "tags": [
+      "Business"
+    ],
+    "nationality": "American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20260929DT-1655_%2855561811540%29_%28cropped_2%29.jpg",
+    "relations": [
+      "Steve Jobs",
+      "Elon Musk",
+      "Bill Gates"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1985,
@@ -38338,12 +49453,17 @@ const RAW_DATA = [
     "fullName": "Cristiano Ronaldo (Cristiano Ronaldo dos Santos Aveiro, CR7, El Bicho)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/President_Donald_Trump_meets_with_Cristiano_Ronaldo_in_the_Oval_Office_%2854933344262%29_%28cropped_and_rotated%29.jpg/500px-President_Donald_Trump_meets_with_Cristiano_Ronaldo_in_the_Oval_Office_%2854933344262%29_%28cropped_and_rotated%29.jpg",
     "relations": [
-      "Howard Webb",
+      "Jorge Mendes",
       "Erling Haaland",
-      "Jorge Mendes"
+      "Kylian Mbappé"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -38365,7 +49485,12 @@ const RAW_DATA = [
       "Michael Schumacher",
       "Ayrton Senna"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "title": "Stephen Bunting",
@@ -38382,11 +49507,16 @@ const RAW_DATA = [
     "nationality": "British",
     "relations": [
       "LeBron James",
-      "Rafael Nadal",
-      "Juan Martín del Potro"
+      "Juan Martín del Potro",
+      "Howard Webb"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93056.jpg/500px-2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93056.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93056.jpg/500px-2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93056.jpg",
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1985,
@@ -38403,11 +49533,16 @@ const RAW_DATA = [
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Michael_Phelps_Rio_Olympics_2016.jpg/500px-Michael_Phelps_Rio_Olympics_2016.jpg",
     "relations": [
-      "Venus Williams",
       "Serena Williams",
-      "Juan Martín del Potro"
+      "Pete Sampras",
+      "Armand Duplantis"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1985,
@@ -38426,10 +49561,15 @@ const RAW_DATA = [
     "relations": [
       "Alfred Riedl",
       "Landon Donovan",
-      "Lionel Messi"
+      "Rodri"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -38451,7 +49591,40 @@ const RAW_DATA = [
       "Yoo Jae-suk",
       "G-Dragon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1985,
+    "died": null,
+    "title": "Luka Modrić",
+    "fullName": "Luka Modrić",
+    "desc": "Tiền vệ bóng đá huyền thoại người Croatia, đội trưởng đội tuyển quốc gia Croatia và biểu tượng của câu lạc bộ Real Madrid. Ông giành Quả bóng vàng 2018 (phá vỡ thế thống trị 10 năm của Messi và Ronaldo), đưa Croatia vào chung kết World Cup 2018 và giành 6 chức vô địch UEFA Champions League.",
+    "color": "#55a630",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "European",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg/500px-Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+    "relations": [
+      "Zinedine Zidane",
+      "Florentino Pérez",
+      "Cristiano Ronaldo"
+    ],
+    "themes": [
+      "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1986,
@@ -38468,12 +49641,17 @@ const RAW_DATA = [
     "fullName": "Rafael Nadal",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg",
     "relations": [
+      "Roger Federer",
       "Novak Djokovic",
-      "Andy Murray",
-      "Roger Federer"
+      "Andy Murray"
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -38491,11 +49669,16 @@ const RAW_DATA = [
     "fullName": "Oscar Pistorius (Blade Runner, Oscar Leonard Carl Pistorius)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Oscar_Pistorius_in_Warsaw_%28cropped%29.jpg",
     "relations": [
-      "Dương Thúy Vi",
-      "Maria Sharapova",
-      "Venus Williams"
+      "Ryan Gosling",
+      "Lance Armstrong",
+      "Maria Sharapova"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1986,
@@ -38512,12 +49695,17 @@ const RAW_DATA = [
     "nationality": "Russian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Igor_Akinfeev_2020.jpg",
     "relations": [
+      "Ali Al-Habsi",
       "Lionel Messi",
-      "Son Heung-min",
-      "Lê Công Vinh"
+      "Rodri"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -38535,11 +49723,16 @@ const RAW_DATA = [
     "fullName": "Alexander Igoryevich Rybak",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Alexander_Rybak_%284%29_20180510_EuroVisionary_%28cropped%29.jpg/500px-Alexander_Rybak_%284%29_20180510_EuroVisionary_%28cropped%29.jpg",
     "relations": [
+      "Chloe Chua",
       "Sawano Hiroyuki",
-      "Monokate",
-      "Ludwig Göransson"
+      "Joachim Trier"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1986,
@@ -38557,11 +49750,16 @@ const RAW_DATA = [
     "image": "",
     "relations": [
       "Andres Iniesta",
-      "Landon Donovan",
-      "Tim Cahill"
+      "Diego Maradona",
+      "Nguyễn Xuân Son"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -38579,11 +49777,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Photo_zhaolei.jpg/500px-Photo_zhaolei.jpg",
     "relations": [
-      "Châu Kiệt Luân",
       "Trịnh Trung Kiên",
+      "Châu Kiệt Luân",
       "Vinh Khuất"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1986,
@@ -38602,10 +49805,15 @@ const RAW_DATA = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Aaron_Swartz_in_2011.jpg/500px-Aaron_Swartz_in_2011.jpg",
     "relations": [
       "Edward Snowden",
-      "Harriet Tubman",
+      "Zohran Mamdani",
       "Karl Deisseroth"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1986,
@@ -38622,9 +49830,42 @@ const RAW_DATA = [
     "nationality": "Russian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Irina_Shayk_%28Straighten_Crop%29.jpg/500px-Irina_Shayk_%28Straighten_Crop%29.jpg",
     "relations": [
-      "Cristiano Ronaldo"
+      "Cristiano Ronaldo",
+      "Asia Argento",
+      "Sơn Tùng M-TP"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 1986,
+    "died": null,
+    "title": "Usain Bolt",
+    "fullName": "Usain St. Leo Bolt",
+    "desc": "Vận động viên điền kinh huyền thoại người Jamaica, được mệnh danh là 'Tia chớp' và là người chạy nhanh nhất lịch sử nhân loại. Anh giành 8 huy chương vàng Olympic (vô địch cả 100m và 200m tại 3 kỳ Thế vận hội liên tiếp 2008, 2012, 2016) và nắm giữ kỷ lục thế giới 100m (9,58 giây) cùng 200m (19,19 giây).",
+    "color": "#55a630",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "Latin American",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg/500px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg",
+    "relations": [
+      "Tiger Woods",
+      "Michael Phelps",
+      "Muhammad Ali"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1987,
@@ -38641,12 +49882,17 @@ const RAW_DATA = [
     "fullName": "Hikaru Nakamura",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Nakamura_Hikaru_%2829290269410%29_%28cropped%29_%28cropped%29.jpg",
     "relations": [
+      "Bobby Fischer",
       "Ian Nepomniachtchi",
-      "Lê Quang Liêm",
-      "Nguyễn Ngọc Trường Sơn"
+      "Garry Kasparov"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -38670,6 +49916,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -38693,6 +49944,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -38716,6 +49972,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -38739,6 +50000,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -38756,11 +50022,16 @@ const RAW_DATA = [
     "nationality": "Arab",
     "image": "",
     "relations": [
-      "Harriet Tubman",
-      "Đinh Núp",
-      "La Malinche"
+      "Ali Al-Habsi",
+      "Osama bin Laden",
+      "Benjamin Netanyahu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1987,
@@ -38781,7 +50052,38 @@ const RAW_DATA = [
       "Max Verstappen",
       "Lewis Hamilton"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1987,
+    "died": null,
+    "title": "Renate Reinsve",
+    "fullName": "Renate Reinsve",
+    "desc": "Nữ diễn viên người Na Uy nổi tiếng quốc tế qua vai chính trong bộ phim 'The Worst Person in the World' (2021) của đạo diễn Joachim Trier. Vai diễn này mang về cho cô giải Nữ diễn viên xuất sắc nhất tại Liên hoan phim Cannes 2021 và đưa cô trở thành gương mặt tiêu biểu của điện ảnh Bắc Âu đương đại.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "Norwegian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Renate_Reinsve-9937.jpg/500px-Renate_Reinsve-9937.jpg",
+    "relations": [
+      "Joachim Trier",
+      "Sadie Sink",
+      "Hứa Quang Hán"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1988,
@@ -38803,7 +50105,12 @@ const RAW_DATA = [
       "Sadie Sink",
       "Sydney Sweeney"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1988,
@@ -38820,11 +50127,16 @@ const RAW_DATA = [
     "fullName": "Ocean Vuong (Vương Quốc Vinh)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Ocean_vuong_8045064_%2848458986647%29_%28cropped%29.jpg/500px-Ocean_vuong_8045064_%2848458986647%29_%28cropped%29.jpg",
     "relations": [
-      "Trần Dần",
+      "Khaled Hosseini",
       "Mieko Kawakami",
-      "Cửu Bả Đao"
+      "Marie Desplechin"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1988,
@@ -38842,10 +50154,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Stephen_Curry%2C_Olympic_Games_2024_%28cropped%29.jpg/500px-Stephen_Curry%2C_Olympic_Games_2024_%28cropped%29.jpg",
     "relations": [
       "LeBron James",
-      "Kobe Bryant",
-      "Michael Jordan"
+      "Michael Jordan",
+      "Kobe Bryant"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1988,
@@ -38861,12 +50178,17 @@ const RAW_DATA = [
     ],
     "nationality": "Korean",
     "relations": [
-      "Lee Kwang-soo",
       "Oh Hyuk",
-      "Asa"
+      "Asa",
+      "Lee Kwang-soo"
     ],
     "themes": [],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/G-Dragon_in_October_2025.jpg/500px-G-Dragon_in_October_2025.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/G-Dragon_in_October_2025.jpg/500px-G-Dragon_in_October_2025.jpg",
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1988,
@@ -38883,11 +50205,16 @@ const RAW_DATA = [
     "nationality": "Vietnamese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Trinh_Thang_Binh_2019.png/500px-Trinh_Thang_Binh_2019.png",
     "relations": [
-      "Vũ Đinh Trọng Thắng",
+      "Kenshi Yonezu",
       "Trang Pháp",
-      "Thành Luke"
+      "Justin Timberlake"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1988,
@@ -38905,11 +50232,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sergio_Busquets_2018_%28cropped%29.jpg",
     "relations": [
       "Rodri",
-      "Xavi Hernandez",
-      "Lionel Messi"
+      "Lamine Yamal",
+      "Xavi Hernandez"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -38927,12 +50259,17 @@ const RAW_DATA = [
     "nationality": "Argentine",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Del_Potro_en_Indian_Wells_2018.jpg/500px-Del_Potro_en_Indian_Wells_2018.jpg",
     "relations": [
-      "Rafael Nadal",
       "Roger Federer",
+      "Rafael Nadal",
       "Novak Djokovic"
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -38951,11 +50288,16 @@ const RAW_DATA = [
     "nationality": "Ukrainian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Kateryna_Pavlenko%2C_UNICEF_Youth_Awards_Ceremony_%28cropped%29.jpg",
     "relations": [
+      "Vinh Khuất",
       "G-Dragon",
-      "Taeyeon",
-      "Vinh Khuất"
+      "Taeyeon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1989,
@@ -38974,9 +50316,14 @@ const RAW_DATA = [
     "relations": [
       "Andrew Garfield",
       "Emma Watson",
-      "Song Ji-hyo"
+      "Sally Potter"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 1989,
@@ -38993,12 +50340,17 @@ const RAW_DATA = [
     "fullName": "Xavier Dolan",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Xavier_Dolan_Cannes_2016.jpg",
     "relations": [
-      "Chloé Zhao",
-      "Ryusuke Hamaguchi",
-      "Joachim Trier"
+      "Yilmaz Güney",
+      "David Cronenberg",
+      "Asghar Farhadi"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -39017,10 +50369,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/DoMixi1989.jpg/500px-DoMixi1989.jpg",
     "relations": [
       "PewDiePie",
-      "KSI",
-      "Kim Kardashian"
+      "IShowSpeed",
+      "KSI"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1989,
@@ -39038,11 +50395,16 @@ const RAW_DATA = [
     "nationality": "Korean",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/250307_Taeyeon_%40_-The_Tense-_in_Seoul_Day_1_%2854371295597%29_%28cropped%29.jpg/500px-250307_Taeyeon_%40_-The_Tense-_in_Seoul_Day_1_%2854371295597%29_%28cropped%29.jpg",
     "relations": [
-      "Monokate",
+      "Song Ji-hyo",
       "Oh Hyuk",
-      "Song Ji-hyo"
+      "Monokate"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1989,
@@ -39061,9 +50423,14 @@ const RAW_DATA = [
     "relations": [
       "Kimi Raikkonen",
       "Andy Murray",
-      "Stephen Bunting"
+      "Lionel Messi"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1989,
@@ -39086,6 +50453,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -39105,9 +50477,14 @@ const RAW_DATA = [
     "relations": [
       "Nguyễn Thúy Hiền",
       "Dương Thúy Vi",
-      "Lý Hoàng Nam"
+      "Alexander Zverev"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1989,
@@ -39124,11 +50501,16 @@ const RAW_DATA = [
     "nationality": "Swedish",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pewdiepie_head_shot.jpg/500px-Pewdiepie_head_shot.jpg",
     "relations": [
-      "KSI",
       "IShowSpeed",
+      "KSI",
       "Phùng Thanh Độ"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1989,
@@ -39149,7 +50531,12 @@ const RAW_DATA = [
       "Sơn Tùng M-TP",
       "Tùng Dương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1990,
@@ -39168,9 +50555,14 @@ const RAW_DATA = [
     "relations": [
       "Chương Nhược Nam",
       "Sadie Sink",
-      "Song Ji-hyo"
+      "Renate Reinsve"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1990,
@@ -39187,12 +50579,17 @@ const RAW_DATA = [
     "fullName": "Trương Minh Quý",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tr%C6%B0%C6%A1ng_Minh_Qu%C3%BD.jpg",
     "relations": [
-      "Lance Oppenheim",
-      "Vương Gia Vệ",
-      "Chloé Zhao"
+      "Jean Eustache",
+      "Ruben Östlund",
+      "Kiyoshi Kurosawa"
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)",
+      "cùng chủ đề (Film Directors)"
     ]
   },
   {
@@ -39210,11 +50607,16 @@ const RAW_DATA = [
     "fullName": "Balendra Shah",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Signature_of_Balen_Shah.svg/500px-Signature_of_Balen_Shah.svg.png",
     "relations": [
-      "Mykhailo Fedorov",
       "Tưởng Vạn An",
-      "Zohran Mamdani"
+      "Lee Jae-myung",
+      "Gustavo Petro"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1990,
@@ -39232,11 +50634,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Magnus_Carlsen_in_2025.jpg/500px-Magnus_Carlsen_in_2025.jpg",
     "relations": [
       "Sakata Eio",
-      "Alireza Firouzja",
-      "Ian Nepomniachtchi"
+      "Gukesh D",
+      "Alireza Firouzja"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử"
     ]
   },
   {
@@ -39254,11 +50661,16 @@ const RAW_DATA = [
     "fullName": "Margot Robbie (Margot Elise Robbie, Barbie, Wolf of Wall Street)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/29th_Critics_Choice_Awards_-_Margot_Robbie_3_%28cropped%29.jpg",
     "relations": [
-      "Sadie Sink",
       "Nicole Kidman",
-      "Meryl Streep"
+      "Sadie Sink",
+      "Andrew Garfield"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1990,
@@ -39276,11 +50688,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Nepomniachtchi_at_Tata_Steel_Masters_2024_%282%29.jpg",
     "relations": [
       "Magnus Carlsen",
-      "Hikaru Nakamura",
-      "Max Verstappen"
+      "Anatoly Karpov",
+      "Gukesh D"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -39299,10 +50716,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Emma_Watson_in_September_2025_in_an_interview_for_Jay_Shetty_Podcast_%28Youtube_channel%29_%28cropped%29.jpg/500px-Emma_Watson_in_September_2025_in_an_interview_for_Jay_Shetty_Podcast_%28Youtube_channel%29_%28cropped%29.jpg",
     "relations": [
       "Sadie Sink",
-      "Daniel Radcliffe",
-      "Sydney Sweeney"
+      "Lâm Tâm Như",
+      "Daniel Radcliffe"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1990,
@@ -39319,11 +50741,16 @@ const RAW_DATA = [
     "nationality": "Korean",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/20250911_YOONA_Sulwhasoo.jpg/500px-20250911_YOONA_Sulwhasoo.jpg",
     "relations": [
+      "Jang Won-young",
       "Taeyeon",
-      "G-Dragon",
-      "Jang Won-young"
+      "Justin Timberlake"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1990,
@@ -39341,11 +50768,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Nguyen_Ngoc_Truong_Son_in_HDBank_2016.jpg/500px-Nguyen_Ngoc_Truong_Son_in_HDBank_2016.jpg",
     "relations": [
       "Lê Quang Liêm",
-      "Đinh Lập Nhân",
-      "Ian Nepomniachtchi"
+      "Akiba Rubinstein",
+      "Đinh Lập Nhân"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -39363,12 +50795,17 @@ const RAW_DATA = [
     "nationality": "Czech",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Petra_Kvitov%C3%A1_Maud_Watson_trophy_2018.jpg/500px-Petra_Kvitov%C3%A1_Maud_Watson_trophy_2018.jpg",
     "relations": [
-      "Juan Martín del Potro",
       "Kim Clijsters",
-      "Lý Hoàng Nam"
+      "Boris Becker",
+      "Alex Eala"
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)"
     ]
   },
   {
@@ -39388,10 +50825,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Bo_Burnham_2018_%28cropped%29.jpg/500px-Bo_Burnham_2018_%28cropped%29.jpg",
     "relations": [
       "Diane Morgan",
-      "Bernadette Banner",
-      "Lance Oppenheim"
+      "Lance Oppenheim",
+      "Bernadette Banner"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1990,
@@ -39410,9 +50852,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "",
     "relations": [
+      "Monokate",
       "Sawano Hiroyuki",
-      "Chloe Chua",
-      "Monokate"
+      "Chloe Chua"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
     ]
   },
   {
@@ -39432,15 +50879,20 @@ const RAW_DATA = [
     "relations": [
       "Nguyễn Ngọc Trường Sơn",
       "Đinh Lập Nhân",
-      "Hikaru Nakamura"
+      "Mikhail Tal"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
     "born": 1991,
-    "died": 2026,
+    "died": null,
     "title": "Kenshi Yonezu",
     "fullName": "Kenshi Yonezu (米津 玄師)",
     "desc": "Nam ca sĩ, nhạc sĩ kiêm nhà sản xuất âm nhạc xuất chúng người Nhật Bản. Khởi đầu từ sân chơi Vocaloid dưới nghệ danh Hachi, ông đã vươn lên thành ngôi sao hàng đầu của J-pop với siêu hit \"Lemon\" (2018) làm khuynh đảo các bảng xếp hạng âm nhạc châu Á.",
@@ -39458,7 +50910,12 @@ const RAW_DATA = [
       "Sawano Hiroyuki",
       "Justin Bieber"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1991,
@@ -39481,6 +50938,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -39498,11 +50960,16 @@ const RAW_DATA = [
     "nationality": "Chinese",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hong_Wang%2C_2025_%28cropped%29.jpg",
     "relations": [
-      "Nguyễn Xí",
+      "Ngô Bảo Châu",
       "Terence Tao",
-      "Ngô Bảo Châu"
+      "Lê Bá Khánh Trình"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1991,
@@ -39524,7 +50991,12 @@ const RAW_DATA = [
       "Elon Musk",
       "Viktor Yanukovych"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1991,
@@ -39542,10 +51014,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/500px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg",
     "relations": [
       "Joshua Wong",
-      "Bo Burnham",
-      "Barack Obama"
+      "Barack Obama",
+      "Bo Burnham"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1992,
@@ -39562,12 +51039,17 @@ const RAW_DATA = [
     "fullName": "Đinh Lập Nhân",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/DingLiren24a.jpg/500px-DingLiren24a.jpg",
     "relations": [
-      "Magnus Carlsen",
-      "Gukesh D",
-      "Lê Quang Liêm"
+      "Judit Polgár",
+      "Mikhail Tal",
+      "Magnus Carlsen"
     ],
     "themes": [
       "Chess"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -39585,12 +51067,17 @@ const RAW_DATA = [
     "fullName": "Mohamed Salah",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mohamed_Salah_2018.jpg",
     "relations": [
-      "Sadio Mané",
-      "Son Heung-min",
-      "Erling Haaland"
+      "Erling Haaland",
+      "Mickey van de Ven",
+      "Sadio Mané"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -39610,10 +51097,15 @@ const RAW_DATA = [
     "relations": [
       "Tim Cahill",
       "Ali Al-Habsi",
-      "Lionel Messi"
+      "Harry Kane"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -39632,11 +51124,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Esteghlal_F.C._v_Al_Nassr_FC%2C_3_March_2025%2C_Sadio_Man%C3%A9_%28cropped%29.jpg",
     "relations": [
       "Didier Drogba",
-      "Landon Donovan",
-      "Son Heung-min"
+      "Mohamed Salah",
+      "Landon Donovan"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -39658,7 +51155,12 @@ const RAW_DATA = [
       "Faker",
       "s1mple"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1992,
@@ -39681,6 +51183,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -39705,6 +51212,67 @@ const RAW_DATA = [
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1992,
+    "died": null,
+    "title": "Eddie Berg",
+    "fullName": "Eddie Berg",
+    "desc": "Ca sĩ chính, nghệ sĩ violin và thành viên sáng lập của ban nhạc metalcore/alternative metal Thụy Điển Imminence. Anh tạo dấu ấn riêng biệt trong làng nhạc rock/metal hiện đại khi kết hợp giọng hát đầy nội lực với tiếng đàn violin cổ điển trên sân khấu.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "Swedish",
+    "image": "",
+    "relations": [
+      "Conor Mason",
+      "Matt Bellamy",
+      "Chester Bennington"
+    ],
+    "themes": [
+      "Rocker"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
+    ]
+  },
+  {
+    "born": 1992,
+    "died": null,
+    "title": "Conor Mason",
+    "fullName": "Conor Mason",
+    "desc": "Ca sĩ chính của ban nhạc alternative rock nước Anh Nothing But Thieves. Được ca ngợi nhờ quãng giọng rộng và khả năng xử lý cảm xúc tinh tế, anh góp phần đưa các album của nhóm vươn lên vị trí số 1 bảng xếp hạng Anh.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "British",
+    "image": "",
+    "relations": [
+      "Eddie Berg",
+      "Matt Bellamy",
+      "Thom Yorke"
+    ],
+    "themes": [
+      "Rocker"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -39722,12 +51290,17 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Harry_Kane_2023.jpg",
     "relations": [
+      "Gareth Southgate",
       "Landon Donovan",
-      "Son Heung-min",
-      "Ali Al-Habsi"
+      "Son Heung-min"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -39745,11 +51318,16 @@ const RAW_DATA = [
     "nationality": "British",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/KSI_in_2024_%282%29.png/500px-KSI_in_2024_%282%29.png",
     "relations": [
-      "PewDiePie",
       "IShowSpeed",
+      "PewDiePie",
       "Justin Bieber"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1993,
@@ -39770,7 +51348,12 @@ const RAW_DATA = [
       "Max Verstappen",
       "Rafael Nadal"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1993,
@@ -39791,7 +51374,12 @@ const RAW_DATA = [
       "Nguyễn Thị Ánh Viên",
       "Hoàng Xuân Vinh"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1993,
@@ -39809,12 +51397,43 @@ const RAW_DATA = [
     "fullName": "Oh Hyuk (오혁)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/180110_%ED%98%81%EC%98%A4%EB%B0%B4%EB%93%9C.jpg/500px-180110_%ED%98%81%EC%98%A4%EB%B0%B4%EB%93%9C.jpg",
     "relations": [
-      "Kenshi Yonezu",
       "G-Dragon",
+      "Kenshi Yonezu",
       "Taeyeon"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1993,
+    "died": null,
+    "title": "ZAYN",
+    "fullName": "ZAYN (Zayn Malik / Zain Javadd Malik)",
+    "desc": "Ca sĩ và nhạc sĩ người Anh, cựu thành viên của nhóm nhạc nam đình đám One Direction. Sau khi tách ra solo năm 2015, anh gặt hái thành công lớn với phong cách R&B/Pop qua đĩa đơn 'Pillowtalk' và album đầu tay 'Mind of Mine'.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Zayn_Wiki_%28cropped%29.jpg/500px-Zayn_Wiki_%28cropped%29.jpg",
+    "relations": [
+      "Harry Styles",
+      "Justin Timberlake",
+      "MCK"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -39837,7 +51456,12 @@ const RAW_DATA = [
       "Trang Pháp",
       "G-Dragon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1994,
@@ -39854,11 +51478,16 @@ const RAW_DATA = [
     "fullName": "Vitalik Buterin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Vitalik_Buterin_TechCrunch_London_2015_%28cropped%29.jpg/500px-Vitalik_Buterin_TechCrunch_London_2015_%28cropped%29.jpg",
     "relations": [
-      "Trương Nhất Minh",
-      "Pavel Durov",
-      "Nadiem Makarim"
+      "Triệu Trường Bằng",
+      "Jack Ma",
+      "Todd Boehly"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1994,
@@ -39875,11 +51504,16 @@ const RAW_DATA = [
     "fullName": "Giannis Antetokounmpo",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg/500px-Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg",
     "relations": [
-      "Alex Eala",
-      "dev1ce",
-      "KuroKy"
+      "Nikola Jokić",
+      "Nguyễn Xuân Son",
+      "Stephen Curry"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1994,
@@ -39900,7 +51534,12 @@ const RAW_DATA = [
       "Vitas",
       "Oh Hyuk"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1994,
@@ -39921,7 +51560,12 @@ const RAW_DATA = [
       "Anna Shcherbakova",
       "Alexandra Trusova"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp"
+    ]
   },
   {
     "born": 1994,
@@ -39939,10 +51583,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg/500px-Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg",
     "relations": [
       "XANTARES",
-      "Juan Martín del Potro",
-      "dev1ce"
+      "Ali Al-Habsi",
+      "LeBron James"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1994,
@@ -39962,7 +51611,12 @@ const RAW_DATA = [
     "relations": [
       "IShowSpeed",
       "KSI",
-      "Kenshi Yonezu"
+      "Sơn Tùng M-TP"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -39985,7 +51639,12 @@ const RAW_DATA = [
       "Bo Burnham",
       "Emma Stone"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1994,
@@ -40007,7 +51666,38 @@ const RAW_DATA = [
       "Hà Thị Cầu",
       "Tùng Dương"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1994,
+    "died": null,
+    "title": "Harry Styles",
+    "fullName": "Harry Edward Styles",
+    "desc": "Ca sĩ, nhạc sĩ và diễn viên người Anh, khởi đầu sự nghiệp cùng nhóm nhạc One Direction trước khi trở thành một trong những ngôi sao solo lớn nhất thế giới. Album 'Harry's House' (2022) của anh giành giải Grammy cho Album của năm, bên cạnh các vai diễn trong Dunkirk và Don't Worry Darling.",
+    "color": "#ff006e",
+    "position": "bottom",
+    "primary_tag": "Entertainment",
+    "tags": [
+      "Entertainment"
+    ],
+    "nationality": "British",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg/500px-HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg",
+    "relations": [
+      "ZAYN",
+      "Justin Timberlake",
+      "Olivia Rodrigo"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1995,
@@ -40025,11 +51715,16 @@ const RAW_DATA = [
     "fullName": "Phum Viphurit (ภูมิ วิภูริต)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Phum_Viphurit_at_VERY.jpg",
     "relations": [
-      "Oh Hyuk",
       "Monokate",
-      "Yoshiko Sai"
+      "Oh Hyuk",
+      "Vũ Đinh Trọng Thắng"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1995,
@@ -40052,6 +51747,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)"
     ]
   },
   {
@@ -40071,11 +51771,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Ngot_2016.jpg/500px-Ngot_2016.jpg",
     "relations": [
       "Thành Luke",
-      "Oh Hyuk",
-      "Noel Gallagher"
+      "Noel Gallagher",
+      "Oh Hyuk"
     ],
     "themes": [
       "Rocker"
+    ],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "cùng chủ đề (Rocker)",
+      "cùng chủ đề (Rocker)"
     ]
   },
   {
@@ -40096,9 +51801,14 @@ const RAW_DATA = [
     "relations": [
       "Triệu Lôi",
       "Thành Luke",
-      "IShowSpeed"
+      "Oh Hyuk"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1995,
@@ -40119,7 +51829,12 @@ const RAW_DATA = [
       "dev1ce",
       "Faker"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1995,
@@ -40136,11 +51851,42 @@ const RAW_DATA = [
     "nationality": "Scandinavian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Astralis_dev1ce_2020_interview_%28cropped%29.jpg/500px-Astralis_dev1ce_2020_interview_%28cropped%29.jpg",
     "relations": [
-      "XANTARES",
       "s1mple",
+      "XANTARES",
       "Faker"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 1995,
+    "died": null,
+    "title": "Nikola Jokić",
+    "fullName": "Nikola Jokić (The Joker)",
+    "desc": "Cầu thủ bóng rổ chuyên nghiệp người Serbia thi đấu ở vị trí trung phong cho Denver Nuggets tại NBA. Với tư duy chuyền bóng siêu việt hiếm có ở một trung phong, anh đã 3 lần giành danh hiệu NBA MVP và dẫn dắt Denver Nuggets giành chức vô địch NBA đầu tiên trong lịch sử năm 2023.",
+    "color": "#55a630",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "European",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Nikola_Jokic_free_throw_%28cropped%29.jpg/500px-Nikola_Jokic_free_throw_%28cropped%29.jpg",
+    "relations": [
+      "Stephen Curry",
+      "LeBron James",
+      "Giannis Antetokounmpo"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1996,
@@ -40158,11 +51904,16 @@ const RAW_DATA = [
     "fullName": "Phúc Du",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/BICH_PHUONG_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "relations": [
+      "MCK",
       "Tùng Dương",
-      "Trịnh Trung Kiên",
-      "Sơn Tùng M-TP"
+      "Phum Viphurit"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1996,
@@ -40183,7 +51934,12 @@ const RAW_DATA = [
       "Andrew Garfield",
       "Owen Cooper"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1996,
@@ -40204,7 +51960,12 @@ const RAW_DATA = [
       "Dương Thúy Vi",
       "Serena Williams"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1996,
@@ -40221,11 +51982,16 @@ const RAW_DATA = [
     "nationality": "Korean",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Faker_2020_interview.jpg/500px-Faker_2020_interview.jpg",
     "relations": [
+      "s1mple",
       "dev1ce",
-      "KuroKy",
-      "s1mple"
+      "KuroKy"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1996,
@@ -40242,12 +52008,17 @@ const RAW_DATA = [
     "nationality": "Spanish",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/RODRI_-_SWE_vs_ESP_-_UEFA_EURO_2020_QUALIFIERS_-_2019.10.15_%28cropped%29.jpg",
     "relations": [
-      "Lionel Messi",
       "Lamine Yamal",
-      "Ali Al-Habsi"
+      "Sergio Busquets",
+      "Lê Công Vinh"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -40268,7 +52039,12 @@ const RAW_DATA = [
     "relations": [
       "Lee Jae-myung",
       "Zohran Mamdani",
-      "Vương Đình Huệ"
+      "Keiko Fujimori"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -40293,6 +52069,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Film Directors"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -40314,7 +52095,12 @@ const RAW_DATA = [
       "Anya Taylor-Joy",
       "Lee Kwang-soo"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1997,
@@ -40335,7 +52121,12 @@ const RAW_DATA = [
       "Emma Stone",
       "Owen Cooper"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "quan hệ trực tiếp",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1997,
@@ -40353,11 +52144,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Nguy%E1%BB%85n_Quang_H%E1%BA%A3i.jpg",
     "relations": [
       "Lê Công Vinh",
-      "Rodri",
-      "Harry Kane"
+      "Lamine Yamal",
+      "Rodri"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -40375,12 +52171,17 @@ const RAW_DATA = [
     "fullName": "Nguyễn Xuân Son",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Nguyen_Xuan_Son_vs_Singapore_2024.png",
     "relations": [
+      "Park Hang-seo",
       "Nguyễn Quang Hải",
-      "Son Heung-min",
-      "Lionel Messi"
+      "Son Heung-min"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -40398,11 +52199,16 @@ const RAW_DATA = [
     "fullName": "Max Verstappen",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/500px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg",
     "relations": [
-      "Lewis Hamilton",
       "Michael Schumacher",
+      "Lewis Hamilton",
       "Ayrton Senna"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1997,
@@ -40421,10 +52227,15 @@ const RAW_DATA = [
     "relations": [
       "Al Gore",
       "Aung San Suu Kyi",
-      "Mother Teresa"
+      "Anwar Al-Sadad"
     ],
     "themes": [
       "Giai Nobel"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)",
+      "cùng chủ đề (Giai Nobel)"
     ]
   },
   {
@@ -40446,7 +52257,12 @@ const RAW_DATA = [
       "dev1ce",
       "Faker"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 1997,
@@ -40467,8 +52283,13 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Ly_Hoang_Nam.png/500px-Ly_Hoang_Nam.png",
     "relations": [
       "Alex Eala",
-      "Andy Murray",
+      "Boris Becker",
       "Juan Martín del Potro"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)",
+      "cùng chủ đề (Tennis)"
     ]
   },
   {
@@ -40492,6 +52313,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -40510,10 +52336,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Patricia_Jane%C4%8Dkov%C3%A1_March_2022.jpg/500px-Patricia_Jane%C4%8Dkov%C3%A1_March_2022.jpg",
     "relations": [
       "Chloe Chua",
-      "Ludwig Göransson",
-      "Lance Oppenheim"
+      "Thang Duy",
+      "Vinh Khuất"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1998,
@@ -40530,11 +52361,16 @@ const RAW_DATA = [
     "fullName": "XXXTENTACION",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Xxxtentacion_%28cropped%29.jpg/500px-Xxxtentacion_%28cropped%29.jpg",
     "relations": [
-      "KSI",
+      "Chester Bennington",
       "Sadie Sink",
-      "MCK"
+      "KSI"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1998,
@@ -40557,6 +52393,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -40575,10 +52416,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/%E5%88%98%E6%9F%8F%E8%BE%9BLexie_Liu_8_%28cropped%29.jpg/500px-%E5%88%98%E6%9F%8F%E8%BE%9BLexie_Liu_8_%28cropped%29.jpg",
     "relations": [
       "Tùng Dương",
-      "Karina",
-      "Jang Won-young"
+      "G-Dragon",
+      "Phum Viphurit"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1999,
@@ -40595,11 +52441,16 @@ const RAW_DATA = [
     "fullName": "Luka Doncic",
     "image": "",
     "relations": [
-      "Erling Haaland",
-      "Mickey van de Ven",
-      "XANTARES"
+      "Giannis Antetokounmpo",
+      "Nikola Jokić",
+      "LeBron James"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 1999,
@@ -40618,9 +52469,14 @@ const RAW_DATA = [
     "themes": [],
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/MCK_2020.png/500px-MCK_2020.png",
     "relations": [
+      "Thành Luke",
       "Triệu Lôi",
-      "Ca nương Kiều Anh",
-      "Thành Luke"
+      "Trịnh Trung Kiên"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
     ]
   },
   {
@@ -40639,9 +52495,14 @@ const RAW_DATA = [
     "themes": [],
     "nationality": "Swedish",
     "relations": [
+      "Alexander Zverev",
       "Alysa Liu",
-      "Andy Murray",
-      "Alexander Zverev"
+      "dev1ce"
+    ],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
     ]
   },
   {
@@ -40663,7 +52524,12 @@ const RAW_DATA = [
       "s1mple",
       "Faker"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 2000,
@@ -40686,6 +52552,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -40703,10 +52574,15 @@ const RAW_DATA = [
     "nationality": "Korean",
     "relations": [
       "G-Dragon",
-      "Jang Won-young",
-      "Asa"
+      "Asa",
+      "Jang Won-young"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực"
+    ]
   },
   {
     "born": 2001,
@@ -40729,6 +52605,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -40748,10 +52629,15 @@ const RAW_DATA = [
     "relations": [
       "Lamine Yamal",
       "Rodri",
-      "Son Heung-min"
+      "Lionel Messi"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -40769,12 +52655,17 @@ const RAW_DATA = [
     "fullName": "Mickey van de Ven",
     "image": "",
     "relations": [
+      "Lamine Yamal",
       "Sergio Busquets",
-      "Nguyễn Quang Hải",
-      "Rodri"
+      "Mohamed Salah"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -40796,7 +52687,12 @@ const RAW_DATA = [
       "Sydney Sweeney",
       "Emma Watson"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 2003,
@@ -40819,6 +52715,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -40837,10 +52738,15 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Greta_Thunberg_in_November_in_Stockholm_%28cropped%29%282%29.jpg",
     "relations": [
       "Mykhailo Fedorov",
-      "Joshua Wong",
-      "Olof Palme"
+      "Aleksey Navalny",
+      "Joshua Wong"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "title": "Alireza Firouzja",
@@ -40858,9 +52764,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Alireza_Firouzja_2026_Norway_Chess.jpg/500px-Alireza_Firouzja_2026_Norway_Chess.jpg",
     "relations": [
-      "Gukesh D",
       "Magnus Carlsen",
+      "Gukesh D",
       "Đinh Lập Nhân"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chess)",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -40877,8 +52788,17 @@ const RAW_DATA = [
     ],
     "nationality": "American",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Olivia_Rodrigo_at_White_House.jpg/500px-Olivia_Rodrigo_at_White_House.jpg",
-    "relations": [],
-    "themes": []
+    "relations": [
+      "Sơn Tùng M-TP",
+      "Justin Timberlake",
+      "Justin Bieber"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng nước",
+      "đồng thời · cùng lĩnh vực"
+    ]
   },
   {
     "born": 2004,
@@ -40899,7 +52819,12 @@ const RAW_DATA = [
       "Alexandra Trusova",
       "Hanyu Yuzuru"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 2004,
@@ -40920,7 +52845,12 @@ const RAW_DATA = [
       "Alysa Liu",
       "Hanyu Yuzuru"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 2004,
@@ -40937,11 +52867,44 @@ const RAW_DATA = [
     "nationality": "Korean",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Jang_Won-young_at_the_Bulgari_Eclettica_event_in_Seoul%2C_May_12%2C_2026_%281%29.png/500px-Jang_Won-young_at_the_Bulgari_Eclettica_event_in_Seoul%2C_May_12%2C_2026_%281%29.png",
     "relations": [
+      "Yoona",
       "Karina",
-      "IShowSpeed",
       "Asa"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
+  },
+  {
+    "born": 2004,
+    "died": null,
+    "title": "Nguyễn Đình Bắc",
+    "fullName": "Nguyễn Đình Bắc",
+    "desc": "Cầu thủ bóng đá chuyên nghiệp người Việt Nam thi đấu ở vị trí tiền đạo cánh cho câu lạc bộ Công an Hà Nội và đội tuyển quốc gia Việt Nam. Anh gây ấn tượng mạnh tại Asian Cup 2023 khi ghi bàn vào lưới đội tuyển Nhật Bản ở tuổi 19.",
+    "color": "#55a630",
+    "position": "top",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "Vietnamese",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Nguy%E1%BB%85n_%C4%90%C3%ACnh_B%E1%BA%AFc.png/500px-Nguy%E1%BB%85n_%C4%90%C3%ACnh_B%E1%BA%AFc.png",
+    "relations": [
+      "Nguyễn Quang Hải",
+      "Park Hang-seo",
+      "Nguyễn Xuân Son"
+    ],
+    "themes": [
+      "Football"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 2005,
@@ -40958,11 +52921,16 @@ const RAW_DATA = [
     "fullName": "IShowSpeed (Darren Jason Watkins Jr., Speed, YouTuber)",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/IShowSpeed_at_Chinatown_(Portrait)_04.jpg",
     "relations": [
-      "KSI",
       "PewDiePie",
+      "KSI",
       "Justin Bieber"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 2005,
@@ -40983,7 +52951,12 @@ const RAW_DATA = [
       "Alexandra Trusova",
       "Hanyu Yuzuru"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 2005,
@@ -41006,6 +52979,11 @@ const RAW_DATA = [
     ],
     "themes": [
       "Tennis"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -41024,9 +53002,14 @@ const RAW_DATA = [
     "position": "bottom",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Gukesh_in_2025_%28cropped%29.jpg/500px-Gukesh_in_2025_%28cropped%29.jpg",
     "relations": [
-      "Alireza Firouzja",
+      "Magnus Carlsen",
       "Garry Kasparov",
-      "Magnus Carlsen"
+      "Alireza Firouzja"
+    ],
+    "relationReasons": [
+      "được nhắc trong tiểu sử",
+      "được nhắc trong tiểu sử",
+      "cùng chủ đề (Chess)"
     ]
   },
   {
@@ -41048,7 +53031,38 @@ const RAW_DATA = [
       "milet",
       "Taeyeon"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
+  },
+  {
+    "born": 2006,
+    "died": null,
+    "title": "Kimi Antonelli",
+    "fullName": "Andrea Kimi Antonelli",
+    "desc": "Tay đua Công thức 1 (Formula 1) tài năng trẻ người Ý, trưởng thành từ học viện đào tạo của đội Mercedes-AMG Petronas. Sau khi giành nhiều chức vô địch ở các giải đua trẻ châu Âu và Formula 2, anh được Mercedes đôn lên thi đấu chính thức tại F1 từ mùa giải 2025, thay thế Lewis Hamilton.",
+    "color": "#55a630",
+    "position": "bottom",
+    "primary_tag": "Sport",
+    "tags": [
+      "Sport"
+    ],
+    "nationality": "Italian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg/500px-2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg",
+    "relations": [
+      "Max Verstappen",
+      "Lewis Hamilton",
+      "Michael Schumacher"
+    ],
+    "themes": [],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
+    ]
   },
   {
     "born": 2007,
@@ -41066,11 +53080,16 @@ const RAW_DATA = [
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lamine_Yamal_in_2025.jpg",
     "relations": [
       "Rodri",
-      "Son Heung-min",
-      "Lionel Messi"
+      "Lionel Messi",
+      "Sergio Busquets"
     ],
     "themes": [
       "Football"
+    ],
+    "relationReasons": [
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)",
+      "cùng chủ đề (Football)"
     ]
   },
   {
@@ -41088,12 +53107,17 @@ const RAW_DATA = [
     "nationality": "Singaporean",
     "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Chloechuaviolin.png",
     "relations": [
-      "Monokate",
       "Owen Cooper",
+      "Monokate",
       "Vinh Khuất"
     ],
     "themes": [
       "Classical Music"
+    ],
+    "relationReasons": [
+      "ghim ưu tiên",
+      "ghim ưu tiên",
+      "ghim ưu tiên"
     ]
   },
   {
@@ -41114,9 +53138,14 @@ const RAW_DATA = [
     "relations": [
       "Chloe Chua",
       "Anya Taylor-Joy",
-      "Sadie Sink"
+      "Andrew Garfield"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "quan hệ trực tiếp",
+      "đồng thời · cùng nước · cùng lĩnh vực",
+      "đồng thời · cùng nước"
+    ]
   },
   {
     "born": 2009,
@@ -41133,10 +53162,15 @@ const RAW_DATA = [
     "fullName": "Laurent Simons",
     "image": "",
     "relations": [
-      "Giuseppe Peano",
-      "Karen Horney",
-      "Kim Định"
+      "Karl Deisseroth",
+      "Aaron Swartz",
+      "Ngô Bảo Châu"
     ],
-    "themes": []
+    "themes": [],
+    "relationReasons": [
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực",
+      "đồng thời · cùng lĩnh vực"
+    ]
   }
 ];

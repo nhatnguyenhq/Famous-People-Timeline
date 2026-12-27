@@ -2944,7 +2944,7 @@
 
       if (person.relations && person.relations.length > 0) {
         relationsBox.style.display = 'block';
-        person.relations.forEach(relTitle => {
+        person.relations.forEach((relTitle, relIdx) => {
           // Find the object for color/details
           const relPerson = [...vietnamesePeople, ...worldPeople].find(rp => rp.title === relTitle)
             || people.find(rp => rp.title === relTitle);
@@ -2952,6 +2952,9 @@
 
           const chip = document.createElement('div');
           chip.className = 'relation-chip';
+          if (person.relationReasons && person.relationReasons[relIdx]) {
+            chip.title = person.relationReasons[relIdx];
+          }
           chip.innerHTML = `<span style="color:${relPerson.color}">●</span> ${relTitle}`;
           chip.addEventListener('click', () => {
             flyToPerson(relTitle);
@@ -3591,14 +3594,49 @@
       const startScr  = document.getElementById('quiz-start');
       const questionScr = document.getElementById('quiz-question');
       const resultScr = document.getElementById('quiz-result');
+      const confirmModal = document.getElementById('quiz-confirm-modal');
+      const confirmMsg   = document.getElementById('quiz-confirm-msg');
 
       let quizState = { questions: [], current: 0, score: 0, answered: [] };
 
+      function isQuizInProgress() {
+        return questionScr.classList.contains('show');
+      }
+      function hideExitConfirm() {
+        if (confirmModal) {
+          confirmModal.classList.remove('show');
+          confirmModal.setAttribute('aria-hidden', 'true');
+        }
+      }
+      function showExitConfirm() {
+        if (!confirmModal) { closeQuiz(); return; }
+        const step = Math.min(quizState.current + 1, quizState.questions.length || 10);
+        const total = quizState.questions.length || 10;
+        if (confirmMsg) {
+          confirmMsg.textContent = `Bạn đang làm dở câu ${step}/${total}. Thoát bây giờ sẽ mất tiến độ hiện tại.`;
+        }
+        confirmModal.classList.add('show');
+        confirmModal.setAttribute('aria-hidden', 'false');
+      }
+      function requestCloseQuiz() {
+        if (isQuizInProgress()) {
+          if (confirmModal && confirmModal.classList.contains('show')) {
+            hideExitConfirm();
+          } else {
+            showExitConfirm();
+          }
+        } else {
+          closeQuiz();
+        }
+      }
+
       function openQuiz() {
+        hideExitConfirm();
         overlay.classList.add('show');
         showStart();
       }
       function closeQuiz() {
+        hideExitConfirm();
         overlay.classList.remove('show');
         closeQuizDropdown();
       }
@@ -4120,9 +4158,16 @@
       document.getElementById('quiz-replay-btn').addEventListener('click', () => { answered = false; startQuiz(); });
       document.getElementById('quiz-close-btn').addEventListener('click', closeQuiz);
 
-      // Close on backdrop click
-      overlay.addEventListener('click', e => { if (e.target === overlay) closeQuiz(); });
-      document.addEventListener('keydown', e => { if (e.key === 'Escape' && overlay.classList.contains('show')) closeQuiz(); });
+      // Close on backdrop click & Escape (with confirm if mid-quiz)
+      overlay.addEventListener('click', e => { if (e.target === overlay) requestCloseQuiz(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && overlay.classList.contains('show')) requestCloseQuiz(); });
+
+      // Exit confirm modal actions
+      if (confirmModal) {
+        document.getElementById('quiz-confirm-cancel').addEventListener('click', hideExitConfirm);
+        document.getElementById('quiz-confirm-exit').addEventListener('click', closeQuiz);
+        confirmModal.addEventListener('click', e => { if (e.target === confirmModal) hideExitConfirm(); });
+      }
     })();
 
     // ─── INIT ────────────────────────────────────────────────
